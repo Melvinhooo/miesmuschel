@@ -4318,7 +4318,31 @@
       "kategorie": "BTTS-Reality-Check 2. Liga",
       "lesson": "HR11-27-4 Bochum-Darmstadt 2:0 (0:0 HZ, Tore erst 81' Hofmann und 90.+4. Taz) widerlegt die 3:3-Hinspiel-BTTS-These. Mittelfeld-Pairings der 2. Bundesliga produzieren BTTS NICHT zuverlaessig wie Markt-Goldgrube-Statistik suggeriert; defensive 2.-Liga-Spielkultur schlaegt offensive Hinspiel-Form. Praxis: BTTS in der 2. Liga nur dann value, wenn BEIDE Teams nachweislich 1.3+ xG/Spiel im Saisonschnitt liefern - sonst Markt meiden (2. Liga schon jetzt im nach_markt_typ-BTTS-Bluter-Vorfeld).",
       "bezug_spiel_id": "2026-11-27-boc-dar"
+    },
+    {
+      "datum": "2026-11-28",
+      "kategorie": "Zeitfenster-Hartregel verletzt (Dossier-Fehler)",
+      "lesson": "HR11-28-1 3 von 8 Spielen im Tages-Dossier 28.11. lagen nicht am 28.11.: Werder-Gladbach war Fr 27.11. 20:30 (3:3, Fuellkrug 90+2), Everton-Liverpool und BVB-Leverkusen sind erst So 29.11. (12:00/18:30). Die Zeitfenster-Hartregel (CLAUDE.md, validate_datum_scope in fix_schema.py) wurde umgangen, weil die Routine die Spieltermine aus dem Kopf/aus dem Wochenend-Dossier uebernommen hat. Praxis: VOR jedem Tages-Dossier bundesliga.com/spielplan + premierleague.com/fixtures + legaseriea.it live durchgehen und nur Anstoss-Tag == Dossier-Datum (Europe/Berlin) uebernehmen; Werder-Gladbach-Tipps gewannen zwar, waren aber bereits vor Dossier-Veroeffentlichung entschieden - Bilanz-Verfaelschung droht.",
+      "bezug_spiel_id": "2026-11-28-wer-mgl"
+    },
+    {
+      "datum": "2026-11-28",
+      "kategorie": "Short-Odds-SAFE-Falle (2:0-Insurance-Illusion)",
+      "lesson": "HR11-28-2 Bayern-Sieg @1.40 in Hamburg als SAFE eingeplant, Rechtfertigung 2:0-Insurance-Safety-Net. Reales Spiel: 0:0, Kimmich Rot 44. Minute (Griff in die Haare). Die 2:0-Insurance ist KEIN Safety-Net gegen 0:0 oder 1:0-Niederlagen - sie greift nur, wenn das Team zwischenzeitlich tatsaechlich 2:0 fuehrt. Zusaetzlich war Bayerns Offensive durch Kane/Olise/Musiala-Ausfaelle ohnehin geschwaecht. Praxis: 2:0-Insurance nie als Begruendung fuer SAFE-Upgrade nehmen, sondern erst in Begruendung erwaehnen wenn die Grund-Analyse (Klassen-Edge, Aufstellung, Belastung) unabhaengig SAFE rechtfertigt. Bei Star-OUT-Triple (3 Stammspieler out) + Auswaertsspiel beim Heim-starken Aufsteiger ist SAFE out.",
+      "bezug_spiel_id": "2026-11-28-hsv-bay"
+    },
+    {
+      "datum": "2026-11-28",
+      "kategorie": "Trainerwechsel-Krise-Reality (Pochettino-Debut)",
+      "lesson": "HR11-28-3 Manchester United Heim-Sieg vs Brentford als VALUE @1.75 - geriet zu 0:4-Debakel (Wilson 19., 32., Ajer, Schade). Pochettino-Heimdebut endete in Brentfords ersten Old-Trafford-Sieg seit 1937, Man-U mittlerweile 10 PL-Spiele ohne Sieg (2. von unten). Trainerwechsel-Phase = Krisen-Phase: der Markt hatte United noch bei 1.75 fuer Heimsieg gegen den Mittelfeld-Underdog, aber Form und Fluctuation sind nicht mit 2-4-wochen Pochettino-Trainings-Zeit zu beheben. Praxis: Teams nach <6 Wochen Trainerwechsel KEIN VALUE/SAFE auf Heim-Sieg setzen, nur DC X2 auf Underdog als Hedge. Gilt rueckwirkend auch fuer Palace (Frank seit 16.11.) und Forest (Glasner seit 07.), beide Beobachtungs-Kandidaten bis Jahreswechsel.",
+      "bezug_spiel_id": "2026-11-28-mun-bre"
+    },
+    {
+      "datum": "2026-11-28",
+      "kategorie": "Volle-Analyse 8f/8g: Werder-Wahnsinn-Pattern + Mainz-Last-Minute",
+      "lesson": "HR11-28-4 Zwei auffaellige Volle-Analyse-Patterns 8f/8g: (a) Werder-Bremen holte 4. Mal diese Saison einen 2+ Tore-Rueckstand auf (1:3 bei 78. nach 3:3 durch Fuellkrug 90+2) - Drehungs-Cluster bei Werder-Heim bestaetigt, DC 1X + Ueber 2.5 + BTTS JA alle drei getroffen. (b) Mainz drehte 0:1 (Haberer 37.) mit Richter 85. und Caci 90+2 zu 2:1 - Amiri Doppel-Assist. Bei Last-Minute-Comebacks in Klassenerhalt-Spielen zieht DC 1X zuverlaessig an, auch gegen vermeintlich fuehrende Underdogs. Praxis: Werder-Heim-DC 1X und Mainz-Heim-DC 1X aktiv als SAFE/VALUE-Slots in BL-Dossiers suchen, solange der Abstiegskampf-Kontext hinter beiden Teams steht.",
+      "bezug_spiel_id": "2026-11-28-wer-mgl"
     }
   ],
-  "stand": "2026-11-27"
+  "stand": "2026-11-29"
 }

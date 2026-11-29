@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-27",
+  "stand": "2026-11-29",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -1065,6 +1065,15 @@
       "hinweis": "Aufgefallen bei Auswertung 2026-11-26 (Besiktas 2:1 Hapoel, in Batumi): Olaitan traf in der 75' zum 1:0, war Spielentscheider zusammen mit Kokcu. Verpflichtung von Goeztepe am 03.02.2026 fuer 5 Mio Euro, Vertrag 3.5+1 Jahr. Benin-Nationalspieler (nicht Nigeria wie manche Quellen schreiben). Offensives Mittelfeld; aktueller Volume-Scorer-Kandidat neben Vlahovic (Volume-9er) und Kokcu (Spielmacher) - Torschuetzen-Jederzeit-Markt bei Besiktas-Heim-Spielen pruefen.",
       "quelle": "https://www.soccerway.com/player/olaitan-junior/dbzMsTaN/transfers",
       "stand": "2026-11-27"
+    },
+    {
+      "spieler": "Callum Wilson",
+      "nach": "Brentford FC",
+      "von": "West Ham United (ablösefrei)",
+      "datum": "2026-07-09",
+      "ablöse_mio": 0,
+      "hinweis": "Aufgefallen bei Auswertung 2026-11-28: Wilson Doppelpack (19., 32.) beim 0:4-Sieg Brentfords in Old Trafford - erster Brentford-Sieg dort seit 1937. 34-jaehriger Ziel-Stuermer, 1-Jahresvertrag. Letzte PL-Saison 25/26: 7 Tore / 35 PL-Auftritte fuer West Ham. Rolle bei Brentford: Option neben Igor Thiago (Keith-Andrews-Rotation). Fuer Brentford-Torschuetzen-Tipps aktive Option, besonders bei Thiago-Rotation oder als Joker.",
+      "quelle": "https://www.brentfordfc.com/en/news/match-reports-manchester-united-0-brentford-4-premier-league-28-11-2026-callum-wilson-kristoffer-ajer-kevin-schade"
     }
   ],
   "trainer_2026_27": [
