@@ -46,7 +46,7 @@
         },
         {
           "id": "atm-bay-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Kane Torschuetze jederzeit",
           "quote": 2.2,
           "edge_prozent": 8.0,
@@ -54,7 +54,8 @@
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15.0,
           "begruendung": "Kane in CL 2026/27 bisher 4 Tore in 3 Spielen, zentraler Volumen-9er mit Einwechslungs-Boost (Jackson als Backup). Form-Edge erfuellt HR24. Markt Torschuetzen Jederzeit ist Goldgrube (+24% ROI historisch). Einsatz 15€. Quote live.",
-          "liga": "Champions League"
+          "liga": "Champions League",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "atm-bay-3",
@@ -136,7 +137,7 @@
         },
         {
           "id": "bar-avi-3",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Yamal Torschuetze jederzeit",
           "quote": 2.05,
           "edge_prozent": 8.0,
@@ -144,7 +145,8 @@
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15.0,
           "begruendung": "Yamal Form-Edge: Rekordmann der laufenden LaLiga-Saison, Barca-Zentral-Volumen. Torschuetzen Jederzeit Goldgrube (+24% ROI). Einsatz 15€.",
-          "liga": "Champions League"
+          "liga": "Champions League",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "bar-avi-4",
@@ -267,7 +269,7 @@
         },
         {
           "id": "gal-stu-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Osimhen Torschuetze jederzeit",
           "quote": 2.0,
           "edge_prozent": 7.0,
@@ -275,7 +277,8 @@
           "empfohlener_einsatz_prozent": 1.0,
           "empfohlener_einsatz_euro": 10.0,
           "begruendung": "Osimhen zentraler 9er mit Icardi-Backup (Einwechslungs-Boost). Form-Edge: 6 Tore in letzten 10. HR24 erfuellt. Einsatz 10€.",
-          "liga": "Champions League"
+          "liga": "Champions League",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "gal-stu-3",
@@ -397,7 +400,7 @@
         },
         {
           "id": "aek-rma-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Mbappe Torschuetze jederzeit",
           "quote": 1.8,
           "edge_prozent": 7.0,
@@ -405,7 +408,8 @@
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15.0,
           "begruendung": "Mbappe Volumen-9er, Backup Diomande (ab 2026/27 Real-Spieler!) als Einwechslungs-Boost - selbst bei Mbappe-Rotation Tor-Chance. HR24. Einsatz 15€.",
-          "liga": "Champions League"
+          "liga": "Champions League",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "aek-rma-3",
@@ -462,7 +466,7 @@
         },
         {
           "id": "bvb-bet-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Guirassy Torschuetze jederzeit",
           "quote": 1.9,
           "edge_prozent": 6.0,
@@ -470,7 +474,8 @@
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15.0,
           "begruendung": "Guirassy zentraler 9er + Beier als Einwechslungs-Boost. Form-Edge erfuellt. HR24. Einsatz 15€.",
-          "liga": "Champions League"
+          "liga": "Champions League",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "bvb-bet-3",
@@ -540,7 +545,7 @@
         },
         {
           "id": "rbl-mci-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Haaland Torschuetze jederzeit",
           "quote": 1.65,
           "edge_prozent": 5.0,
@@ -548,7 +553,8 @@
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15.0,
           "begruendung": "Haaland Volumen-9er, nach Diomande-Transfer-Verlust Konzentration auf ihn. HR24. Einsatz 15€.",
-          "liga": "Champions League"
+          "liga": "Champions League",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "rbl-mci-3",
@@ -606,7 +612,7 @@
         },
         {
           "id": "sla-ars-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Saka Torschuetze jederzeit",
           "quote": 2.3,
           "edge_prozent": 6.0,
@@ -614,7 +620,8 @@
           "empfohlener_einsatz_prozent": 1.0,
           "empfohlener_einsatz_euro": 10.0,
           "begruendung": "Saka Form-Edge: Dauerbrenner Rechtsaussen, Volumen-Shooter. HR24. Einsatz 10€.",
-          "liga": "Champions League"
+          "liga": "Champions League",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "sla-ars-3",
@@ -1067,7 +1074,7 @@
         },
         {
           "id": "val-rma-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Mbappe Torschuetze jederzeit",
           "quote": 1.75,
           "edge_prozent": 6.0,
@@ -1075,7 +1082,8 @@
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15.0,
           "begruendung": "Mbappe LaLiga-Volumen, Diomande als Einwechslungs-Backup. HR24. Einsatz 15€.",
-          "liga": "LaLiga"
+          "liga": "LaLiga",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "val-rma-3",
@@ -1332,7 +1340,7 @@
         },
         {
           "id": "koe-b04-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Schick Torschuetze jederzeit",
           "quote": 2.2,
           "edge_prozent": 5.0,
@@ -1340,7 +1348,8 @@
           "empfohlener_einsatz_prozent": 1.0,
           "empfohlener_einsatz_euro": 10.0,
           "begruendung": "Schick Leverkusen-9er in Form. HR24. Einsatz 10€.",
-          "liga": "Bundesliga"
+          "liga": "Bundesliga",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "koe-b04-3",

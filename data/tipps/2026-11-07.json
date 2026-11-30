@@ -111,13 +111,14 @@
         },
         {
           "id": "not-mci-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Haaland Torschuetze jederzeit",
           "quote": 1.65,
           "edge_prozent": 9.0,
           "begruendung": "Goldgrube Torschuetze Jederzeit (+24% historisch) + HR24 alle 3 erfuellt: zentraler 9er, kein Backup auf seinem Niveau, Form-Edge sehr hart (9 PL-Tore = Toptorschuetze PL + CL-Tor gegen Dortmund 04.11.). Gegen Forest-Heimdefense (0 eigene Tore ist keine Defense-Kennzahl, aber 1.44 Gegentore/Spiel passt). Einsatz 15€ (1.5%). Startelf-Check 1h vor Anstoss bei bbc.co.uk pflicht.",
           "faire_quote": 1.51,
-          "empfohlener_einsatz_prozent": 1.5
+          "empfohlener_einsatz_prozent": 1.5,
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "not-mci-3",
@@ -333,14 +334,15 @@
         },
         {
           "id": "val-rma-3",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Mbappe Torschuetze jederzeit",
           "quote": 1.75,
           "edge_prozent": 8.5,
           "begruendung": "HR24 alle 3 erfuellt: zentraler 9er bei Real + Form-Edge extrem hart (6 Spiele in Folge Tore / Toptorschuetze LaLiga + CL) + begrenzter Backup (Rodrygo als Fluegel, kein 9er-Backup auf seinem Niveau). Einwechslungs-Boost greift. Einsatz 15€ (1.5%). Startelf 1h vor Anstoss bei marca.com verifizieren.",
           "faire_quote": 1.61,
           "empfohlener_einsatz_prozent": 1.5,
-          "_torschuetze_quelle_warn": "Mbappe seit 6 Spielen Scorer - Startelf extrem wahrscheinlich, trotzdem bei marca.com Lineup-Bestaetigung einholen"
+          "_torschuetze_quelle_warn": "Mbappe seit 6 Spielen Scorer - Startelf extrem wahrscheinlich, trotzdem bei marca.com Lineup-Bestaetigung einholen",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "val-rma-4",

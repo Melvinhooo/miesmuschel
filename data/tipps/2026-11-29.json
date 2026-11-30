@@ -199,7 +199,7 @@
         },
         {
           "id": "bvb-b04-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Patrik Schick Torschuetze jederzeit",
           "quote": 2.4,
           "edge_prozent": 10.0,
@@ -207,7 +207,8 @@
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15,
           "begruendung": "Schick in Hyperform: 9 Tore in 10 BL-Spielen (laut Goal.com). Gegen jede Defensive torgefaehrlich, auch auswaerts. Torschuetzen Jederzeit ist Goldgrube (50% Hit, +24% ROI). HR4 Form-Edge-Torschuetzen-Pflicht.",
-          "liga": "Bundesliga"
+          "liga": "Bundesliga",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "bvb-b04-3",
@@ -307,7 +308,7 @@
         },
         {
           "id": "eve-liv-3",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Alexander Isak Torschuetze jederzeit",
           "quote": 2.1,
           "edge_prozent": 8.0,
@@ -315,7 +316,8 @@
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15,
           "begruendung": "Isak als Hauptstuermer ohne Ekitike/Gakpo-Konkurrenz. Gegen eine Everton-Defensive ohne Tarkowski klare Chance. Goldgrube Torschuetzen Jederzeit. HR3 Backup-/Volume-Pflicht fuer Hauptstuermer bei Starausfall-Risiko (hier Salah/Ekitike).",
-          "liga": "Premier League"
+          "liga": "Premier League",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "eve-liv-4",
@@ -619,7 +621,7 @@
         },
         {
           "id": "ars-mci-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Erling Haaland Torschuetze jederzeit",
           "quote": 2.1,
           "edge_prozent": 7.0,
@@ -627,7 +629,8 @@
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15,
           "begruendung": "Haaland in Form (PL-Toptorjaeger). Arsenal-Defensive mit Saliba/Raya-Fragezeichen - selbst gegen Top-Defensive trifft Haaland regelmaessig. Goldgrube Torschuetzen Jederzeit (+24% ROI). HR4 Form-Edge-Pflicht.",
-          "liga": "Premier League"
+          "liga": "Premier League",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "ars-mci-3",
@@ -757,7 +760,7 @@
         },
         {
           "id": "sas-nap-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Rasmus Hojlund Torschuetze jederzeit",
           "quote": 2.0,
           "edge_prozent": 8.0,
@@ -765,7 +768,8 @@
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15,
           "begruendung": "Hojlund zentraler 9er bei Napoli, in Form unter Allegri ('more freedom'). Sassuolo aus 5 Pleiten -> Defensive-Lecks. Goldgrube Torschuetzen Jederzeit. Konkurrenz: Lang/Politano als Fluegel-Zulieferer.",
-          "liga": "Serie A"
+          "liga": "Serie A",
+          "_markt_bluter_downgrade": true
         },
         {
           "id": "sas-nap-3",

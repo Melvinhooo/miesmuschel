@@ -288,7 +288,7 @@
         },
         {
           "id": "lil-bay-3",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Kane Torschuetze jederzeit",
           "quote": 1.75,
           "edge_prozent": 3.0,
@@ -296,7 +296,8 @@
           "empfohlener_einsatz_prozent": 1.0,
           "empfohlener_einsatz_euro": 10.0,
           "begruendung": "HR24 erfuellt: Kane Volume-9er Bayern, CL-Grosse-Buehne, Einwechslungs-Boost (Diaz-OUT heisst andere Fluegel treffen, Nr-1-Stuermer bleibt Kane). Jederzeit-Markt Goldgrube (+24%). KADER-PFLICHT-CHECK am Spieltag. Einsatz 10€ (1%).",
-          "liga": "UEFA Champions League"
+          "liga": "UEFA Champions League",
+          "_markt_bluter_downgrade": true
         }
       ],
       "kontext_check_status": "OK"
@@ -568,7 +569,7 @@
         },
         {
           "id": "ham-bay-3",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Kane Torschuetze jederzeit",
           "quote": 1.7,
           "edge_prozent": 3.0,
@@ -576,7 +577,8 @@
           "empfohlener_einsatz_prozent": 1.0,
           "empfohlener_einsatz_euro": 10.0,
           "begruendung": "HR24 erfuellt: Kane Volume-9er Bayern, Einwechslungs-Boost (HSV-Aufsteiger-Defense -> jeder Bayern-Backup kann treffen). Jederzeit-Markt Goldgrube (+24%). KADER-PFLICHT-CHECK am Spieltag. Einsatz 10€ (1%).",
-          "liga": "Bundesliga"
+          "liga": "Bundesliga",
+          "_markt_bluter_downgrade": true
         }
       ],
       "kontext_check_status": "OK"
