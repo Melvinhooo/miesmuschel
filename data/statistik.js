@@ -1,16 +1,16 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-11-29T06:15:56+00:00",
+  "letzte_berechnung": "2026-11-30T06:19:46+00:00",
   "gesamt": {
-    "tipps": 263,
-    "gewonnen": 164,
-    "verloren": 87,
+    "tipps": 251,
+    "gewonnen": 154,
+    "verloren": 85,
     "push": 0,
     "offen": 12,
-    "einsatz": 251.0,
-    "netto": 101.02,
-    "trefferquote": 65.3,
-    "roi_prozent": 40.2
+    "einsatz": 239.0,
+    "netto": 84.8,
+    "trefferquote": 64.4,
+    "roi_prozent": 35.5
   },
   "letzte_30_tage": {
     "tipps": 105,
@@ -24,50 +24,17 @@ window.__MIESMUSCHEL_STAT = {
     "roi_prozent": 39.8
   },
   "letzte_90_tage": {
-    "tipps": 263,
-    "gewonnen": 164,
-    "verloren": 87,
+    "tipps": 251,
+    "gewonnen": 154,
+    "verloren": 85,
     "push": 0,
     "offen": 12,
-    "einsatz": 251.0,
-    "netto": 101.02,
-    "trefferquote": 65.3,
-    "roi_prozent": 40.2
+    "einsatz": 239.0,
+    "netto": 84.8,
+    "trefferquote": 64.4,
+    "roi_prozent": 35.5
   },
   "nach_liga": {
-    "Serie A - 2. Spieltag": {
-      "tipps": 4,
-      "gewonnen": 3,
-      "verloren": 1,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 4.0,
-      "netto": 5.27,
-      "trefferquote": 75.0,
-      "roi_prozent": 131.8
-    },
-    "LaLiga - Jornada 3": {
-      "tipps": 5,
-      "gewonnen": 5,
-      "verloren": 0,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 5.0,
-      "netto": 8.15,
-      "trefferquote": 100.0,
-      "roi_prozent": 163.0
-    },
-    "Premier League - Matchday 3": {
-      "tipps": 3,
-      "gewonnen": 2,
-      "verloren": 1,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 3.0,
-      "netto": 2.8,
-      "trefferquote": 66.7,
-      "roi_prozent": 93.3
-    },
     "LaLiga - Jornada 4": {
       "tipps": 5,
       "gewonnen": 2,
@@ -609,137 +576,16 @@ window.__MIESMUSCHEL_STAT = {
     }
   },
   "nach_markt": {
-    "Sieg AS Roma (90 Min)": {
-      "tipps": 1,
-      "gewonnen": 1,
-      "verloren": 0,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 1.0,
-      "netto": 1.5,
-      "trefferquote": 100.0,
-      "roi_prozent": 150.0
-    },
     "Unter 2.5 Tore": {
-      "tipps": 14,
-      "gewonnen": 5,
+      "tipps": 13,
+      "gewonnen": 4,
       "verloren": 9,
       "push": 0,
       "offen": 0,
-      "einsatz": 14.0,
-      "netto": 5.3,
-      "trefferquote": 35.7,
-      "roi_prozent": 37.9
-    },
-    "Doppelte Chance Arsenal oder Remis (X2)": {
-      "tipps": 2,
-      "gewonnen": 2,
-      "verloren": 0,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 2.0,
-      "netto": 1.25,
-      "trefferquote": 100.0,
-      "roi_prozent": 62.5
-    },
-    "Ueber 2.5 Tore": {
-      "tipps": 27,
-      "gewonnen": 15,
-      "verloren": 10,
-      "push": 0,
-      "offen": 2,
-      "einsatz": 25.0,
-      "netto": 7.57,
-      "trefferquote": 60.0,
-      "roi_prozent": 30.3
-    },
-    "Doppelte Chance Osasuna oder Remis (1X)": {
-      "tipps": 1,
-      "gewonnen": 1,
-      "verloren": 0,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 1.0,
-      "netto": 1.4,
-      "trefferquote": 100.0,
-      "roi_prozent": 140.0
-    },
-    "Barcelona Handicap -1 (Asian)": {
-      "tipps": 1,
-      "gewonnen": 1,
-      "verloren": 0,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 1.0,
-      "netto": 1.6,
-      "trefferquote": 100.0,
-      "roi_prozent": 160.0
-    },
-    "Sieg Arsenal (90 Min)": {
-      "tipps": 1,
-      "gewonnen": 1,
-      "verloren": 0,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 1.0,
-      "netto": 1.65,
-      "trefferquote": 100.0,
-      "roi_prozent": 165.0
-    },
-    "Denzel Malen Torschuetze jederzeit": {
-      "tipps": 1,
-      "gewonnen": 1,
-      "verloren": 0,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 1.0,
-      "netto": 1.85,
-      "trefferquote": 100.0,
-      "roi_prozent": 185.0
-    },
-    "Sieg Atalanta (90 Min)": {
-      "tipps": 1,
-      "gewonnen": 1,
-      "verloren": 0,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 1.0,
-      "netto": 1.92,
-      "trefferquote": 100.0,
-      "roi_prozent": 192.0
-    },
-    "Lamine Yamal Torschuetze jederzeit": {
-      "tipps": 2,
-      "gewonnen": 2,
-      "verloren": 0,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 2.0,
-      "netto": 3.0,
-      "trefferquote": 100.0,
-      "roi_prozent": 150.0
-    },
-    "Gianluca Scamacca Torschuetze jederzeit": {
-      "tipps": 1,
-      "gewonnen": 0,
-      "verloren": 1,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 1.0,
-      "netto": 0.0,
-      "trefferquote": 0.0,
-      "roi_prozent": 0.0
-    },
-    "Kai Havertz Torschuetze jederzeit": {
-      "tipps": 1,
-      "gewonnen": 0,
-      "verloren": 1,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 1.0,
-      "netto": 0.0,
-      "trefferquote": 0.0,
-      "roi_prozent": 0.0
+      "einsatz": 13.0,
+      "netto": 3.9,
+      "trefferquote": 30.8,
+      "roi_prozent": 30.0
     },
     "Doppelte Chance Real Sociedad oder Remis": {
       "tipps": 1,
@@ -883,6 +729,17 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 1.6,
       "trefferquote": 100.0,
       "roi_prozent": 160.0
+    },
+    "Ueber 2.5 Tore": {
+      "tipps": 26,
+      "gewonnen": 14,
+      "verloren": 10,
+      "push": 0,
+      "offen": 2,
+      "einsatz": 24.0,
+      "netto": 6.02,
+      "trefferquote": 58.3,
+      "roi_prozent": 25.1
     },
     "Ueber 3.5 Tore": {
       "tipps": 2,
@@ -1687,6 +1544,17 @@ window.__MIESMUSCHEL_STAT = {
       "trefferquote": 100.0,
       "roi_prozent": 80.0
     },
+    "Doppelte Chance Arsenal oder Remis (X2)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.1,
+      "trefferquote": 100.0,
+      "roi_prozent": 10.0
+    },
     "Doppelte Chance Frankfurt oder Remis (X2)": {
       "tipps": 1,
       "gewonnen": 1,
@@ -1884,6 +1752,17 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 0.42,
       "trefferquote": 100.0,
       "roi_prozent": 42.0
+    },
+    "Lamine Yamal Torschuetze jederzeit": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.8,
+      "trefferquote": 100.0,
+      "roi_prozent": 80.0
     },
     "Harry Kane Torschuetze jederzeit": {
       "tipps": 2,
@@ -2525,82 +2404,16 @@ window.__MIESMUSCHEL_STAT = {
     }
   },
   "nach_markt_typ": {
-    "Sieg (1X2 / ML)": {
-      "tipps": 40,
-      "gewonnen": 28,
-      "verloren": 10,
-      "push": 0,
-      "offen": 2,
-      "einsatz": 38.0,
-      "netto": 17.16,
-      "trefferquote": 73.7,
-      "roi_prozent": 45.2
-    },
     "Unter 2.5 Tore": {
-      "tipps": 14,
-      "gewonnen": 5,
+      "tipps": 13,
+      "gewonnen": 4,
       "verloren": 9,
       "push": 0,
       "offen": 0,
-      "einsatz": 14.0,
-      "netto": 5.3,
-      "trefferquote": 35.7,
-      "roi_prozent": 37.9
-    },
-    "Doppelte Chance X2": {
-      "tipps": 23,
-      "gewonnen": 18,
-      "verloren": 4,
-      "push": 0,
-      "offen": 1,
-      "einsatz": 22.0,
-      "netto": 3.0,
-      "trefferquote": 81.8,
-      "roi_prozent": 13.6
-    },
-    "Ueber 2.5 Tore": {
-      "tipps": 47,
-      "gewonnen": 25,
-      "verloren": 18,
-      "push": 0,
-      "offen": 4,
-      "einsatz": 43.0,
-      "netto": 15.23,
-      "trefferquote": 58.1,
-      "roi_prozent": 35.4
-    },
-    "Doppelte Chance 1X": {
-      "tipps": 25,
-      "gewonnen": 18,
-      "verloren": 6,
-      "push": 0,
-      "offen": 1,
-      "einsatz": 24.0,
-      "netto": 11.23,
-      "trefferquote": 75.0,
-      "roi_prozent": 46.8
-    },
-    "Spread/Handicap": {
-      "tipps": 4,
-      "gewonnen": 4,
-      "verloren": 0,
-      "push": 0,
-      "offen": 0,
-      "einsatz": 4.0,
-      "netto": 5.8,
-      "trefferquote": 100.0,
-      "roi_prozent": 145.0
-    },
-    "Torschuetzen Jederzeit": {
-      "tipps": 28,
-      "gewonnen": 9,
-      "verloren": 18,
-      "push": 0,
-      "offen": 1,
-      "einsatz": 27.0,
-      "netto": 1.7,
-      "trefferquote": 33.3,
-      "roi_prozent": 6.3
+      "einsatz": 13.0,
+      "netto": 3.9,
+      "trefferquote": 30.8,
+      "roi_prozent": 30.0
     },
     "Doppelte Chance": {
       "tipps": 45,
@@ -2613,6 +2426,17 @@ window.__MIESMUSCHEL_STAT = {
       "trefferquote": 83.3,
       "roi_prozent": 43.4
     },
+    "Torschuetzen Jederzeit": {
+      "tipps": 24,
+      "gewonnen": 7,
+      "verloren": 16,
+      "push": 0,
+      "offen": 1,
+      "einsatz": 23.0,
+      "netto": -2.35,
+      "trefferquote": 30.4,
+      "roi_prozent": -10.2
+    },
     "Beide Teams treffen NEIN": {
       "tipps": 3,
       "gewonnen": 2,
@@ -2624,6 +2448,17 @@ window.__MIESMUSCHEL_STAT = {
       "trefferquote": 66.7,
       "roi_prozent": 86.3
     },
+    "Spread/Handicap": {
+      "tipps": 3,
+      "gewonnen": 3,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 3.0,
+      "netto": 4.2,
+      "trefferquote": 100.0,
+      "roi_prozent": 140.0
+    },
     "Sabah kein Tor (Under 0.5 Sabah)": {
       "tipps": 1,
       "gewonnen": 1,
@@ -2634,6 +2469,39 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 1.7,
       "trefferquote": 100.0,
       "roi_prozent": 170.0
+    },
+    "Doppelte Chance 1X": {
+      "tipps": 24,
+      "gewonnen": 17,
+      "verloren": 6,
+      "push": 0,
+      "offen": 1,
+      "einsatz": 23.0,
+      "netto": 9.83,
+      "trefferquote": 73.9,
+      "roi_prozent": 42.7
+    },
+    "Doppelte Chance X2": {
+      "tipps": 22,
+      "gewonnen": 17,
+      "verloren": 4,
+      "push": 0,
+      "offen": 1,
+      "einsatz": 21.0,
+      "netto": 1.85,
+      "trefferquote": 81.0,
+      "roi_prozent": 8.8
+    },
+    "Ueber 2.5 Tore": {
+      "tipps": 46,
+      "gewonnen": 24,
+      "verloren": 18,
+      "push": 0,
+      "offen": 4,
+      "einsatz": 42.0,
+      "netto": 13.68,
+      "trefferquote": 57.1,
+      "roi_prozent": 32.6
     },
     "Ueber 3.5 Tore": {
       "tipps": 3,
@@ -2656,6 +2524,17 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 3.2,
       "trefferquote": 60.0,
       "roi_prozent": 32.0
+    },
+    "Sieg (1X2 / ML)": {
+      "tipps": 37,
+      "gewonnen": 25,
+      "verloren": 10,
+      "push": 0,
+      "offen": 2,
+      "einsatz": 35.0,
+      "netto": 12.09,
+      "trefferquote": 71.4,
+      "roi_prozent": 34.5
     },
     "Beide Teams treffen": {
       "tipps": 8,
@@ -2781,37 +2660,26 @@ window.__MIESMUSCHEL_STAT = {
   },
   "nach_quoten_range": {
     "1.50-2.00": {
-      "tipps": 118,
-      "gewonnen": 68,
+      "tipps": 112,
+      "gewonnen": 62,
       "verloren": 45,
       "push": 0,
       "offen": 5,
-      "einsatz": 113.0,
-      "netto": 57.53,
-      "trefferquote": 60.2,
-      "roi_prozent": 50.9
-    },
-    "1.00-1.50": {
-      "tipps": 114,
-      "gewonnen": 88,
-      "verloren": 20,
-      "push": 0,
-      "offen": 6,
-      "einsatz": 108.0,
-      "netto": 37.94,
-      "trefferquote": 81.5,
-      "roi_prozent": 35.1
+      "einsatz": 107.0,
+      "netto": 47.46,
+      "trefferquote": 57.9,
+      "roi_prozent": 44.4
     },
     "2.00-3.00": {
-      "tipps": 22,
-      "gewonnen": 5,
-      "verloren": 16,
+      "tipps": 19,
+      "gewonnen": 4,
+      "verloren": 14,
       "push": 0,
       "offen": 1,
-      "einsatz": 21.0,
-      "netto": -1.65,
-      "trefferquote": 23.8,
-      "roi_prozent": -7.9
+      "einsatz": 18.0,
+      "netto": -3.85,
+      "trefferquote": 22.2,
+      "roi_prozent": -21.4
     },
     "3.00+": {
       "tipps": 9,
@@ -2823,30 +2691,41 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 7.2,
       "trefferquote": 33.3,
       "roi_prozent": 80.0
+    },
+    "1.00-1.50": {
+      "tipps": 111,
+      "gewonnen": 85,
+      "verloren": 20,
+      "push": 0,
+      "offen": 6,
+      "einsatz": 105.0,
+      "netto": 33.99,
+      "trefferquote": 81.0,
+      "roi_prozent": 32.4
     }
   },
   "nach_kategorie": {
     "safe": {
-      "tipps": 57,
-      "gewonnen": 48,
+      "tipps": 51,
+      "gewonnen": 42,
       "verloren": 8,
       "push": 0,
       "offen": 1,
-      "einsatz": 56.0,
-      "netto": 31.23,
-      "trefferquote": 85.7,
-      "roi_prozent": 55.8
+      "einsatz": 50.0,
+      "netto": 22.63,
+      "trefferquote": 84.0,
+      "roi_prozent": 45.3
     },
     "value": {
-      "tipps": 161,
-      "gewonnen": 94,
-      "verloren": 60,
+      "tipps": 155,
+      "gewonnen": 90,
+      "verloren": 58,
       "push": 0,
       "offen": 7,
-      "einsatz": 154.0,
-      "netto": 52.57,
-      "trefferquote": 61.0,
-      "roi_prozent": 34.1
+      "einsatz": 148.0,
+      "netto": 44.95,
+      "trefferquote": 60.8,
+      "roi_prozent": 30.4
     },
     "wackel": {
       "tipps": 43,
@@ -2890,15 +2769,15 @@ window.__MIESMUSCHEL_STAT = {
   "saisons": {
     "aktuelle_saison": "2026/27",
     "gesamt": {
-      "tipps": 263,
-      "gewonnen": 164,
-      "verloren": 87,
+      "tipps": 251,
+      "gewonnen": 154,
+      "verloren": 85,
       "push": 0,
       "offen": 12,
-      "einsatz": 251.0,
-      "netto": 101.02,
-      "trefferquote": 65.3,
-      "roi_prozent": 40.2
+      "einsatz": 239.0,
+      "netto": 84.8,
+      "trefferquote": 64.4,
+      "roi_prozent": 35.5
     },
     "kasse": {
       "name": "2026/27",
@@ -2935,21 +2814,170 @@ window.__MIESMUSCHEL_STAT = {
         "start": "2026-08-22",
         "ende": "2027-06-30",
         "bilanz": {
-          "tipps": 263,
-          "gewonnen": 164,
-          "verloren": 87,
+          "tipps": 251,
+          "gewonnen": 154,
+          "verloren": 85,
           "push": 0,
           "offen": 12,
-          "einsatz": 251.0,
-          "netto": 101.02,
-          "trefferquote": 65.3,
-          "roi_prozent": 40.2
+          "einsatz": 239.0,
+          "netto": 84.8,
+          "trefferquote": 64.4,
+          "roi_prozent": 35.5
         },
         "ist_aktuell": true
       }
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-11-29",
+      "gesamt": {
+        "tipps": 0,
+        "gewonnen": 0,
+        "verloren": 0,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 0.0,
+        "netto": 0.0,
+        "trefferquote": 0.0,
+        "roi_prozent": 0.0
+      },
+      "spiele": [],
+      "kombis": [
+        {
+          "name": "Safe-Kombi",
+          "kategorie": "safe",
+          "gesamtquote": 4.66,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Crystal Palace oder Remis (Doppelte Chance)",
+              "quote": 1.35,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Brighton oder Remis (Doppelte Chance)",
+              "quote": 1.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Freiburg oder Remis (Doppelte Chance)",
+              "quote": 1.45,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Unter 2.5 Tore",
+              "quote": 1.7,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi",
+          "kategorie": "balance",
+          "gesamtquote": 6.75,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.6,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko-Kombi",
+          "kategorie": "risk",
+          "gesamtquote": 21.17,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Patrik Schick Torschuetze jederzeit",
+              "quote": 2.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Alexander Isak Torschuetze jederzeit",
+              "quote": 2.1,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Rasmus Hojlund Torschuetze jederzeit",
+              "quote": 2.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Erling Haaland Torschuetze jederzeit",
+              "quote": 2.1,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Moonshot-Kombi",
+          "kategorie": "moonshot",
+          "gesamtquote": 198.45,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Como zu Null",
+              "quote": 6.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Patrik Schick 2+ Tore",
+              "quote": 7.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Erling Haaland Torschuetze jederzeit",
+              "quote": 2.1,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Alexander Isak Torschuetze jederzeit",
+              "quote": 2.1,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-11-28",
       "gesamt": {
@@ -17606,1688 +17634,6 @@ window.__MIESMUSCHEL_STAT = {
             {
               "markt": "Beide Teams treffen + Über 2.5 (BTTS & Ü2.5)",
               "quote": 3.5,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "datum": "2026-09-01",
-      "gesamt": {
-        "tipps": 8,
-        "gewonnen": 4,
-        "verloren": 4,
-        "push": 0,
-        "offen": 0,
-        "einsatz": 8.0,
-        "netto": 8.2,
-        "trefferquote": 50.0,
-        "roi_prozent": 102.5
-      },
-      "spiele": [
-        {
-          "id": "2026-09-01-heb-bvb",
-          "liga": "DFB-Pokal",
-          "heim": "HEBC Hamburg",
-          "gast": "Borussia Dortmund",
-          "endstand": "0:5",
-          "tipps": [
-            {
-              "markt": "Guirassy Torschütze jederzeit",
-              "quote": 1.2,
-              "kategorie": "safe",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Guirassy startete auf der Bank (Kovac rotierte) und wurde in keinem Live-Ticker als eingewechselt gefuehrt - Ankerposition uebernahm Fabio Silva, der zum 0:5 traf. Einwechslungs-Boost greift NICHT (Boost setzt voraus, dass X selbst ausgewechselt wurde, nicht dass X gar nicht in der Startelf stand)."
-            },
-            {
-              "markt": "Über 4.5 Tore",
-              "quote": 1.75,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.75,
-              "kommentar": "5 Tore = Ueber 4.5 gewonnen (Wrede OG 33', Svensson 36', Inacio 41'+45+2', Silva 59')."
-            },
-            {
-              "markt": "Über 5.5 Tore",
-              "quote": 2.3,
-              "kategorie": "wackel",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "5 Tore = Unter 5.5, Tipp Ueber 5.5 verloren. Kovac bremste in Halbzeit 2 tatsaechlich wie in der Begruendung vermutet - nur 1 weiteres Tor nach HZ 0:4."
-            }
-          ]
-        },
-        {
-          "id": "2026-09-01-par-cre",
-          "liga": "Coppa Italia",
-          "heim": "Parma Calcio 1913",
-          "gast": "US Cremonese",
-          "endstand": "0:2",
-          "tipps": [
-            {
-              "markt": "Unter 2.5 Tore",
-              "quote": 1.8,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.8,
-              "kommentar": "2 Tore = Unter 2.5 gewonnen. Beide Tore vor der Pause (Lottici Tessadri 5', Licina 41'), Halbzeit 2 torlos - Goldgruben-Prognose bestaetigt."
-            },
-            {
-              "markt": "Cremonese oder Remis (Doppelte Chance)",
-              "quote": 1.85,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.85,
-              "kommentar": "Cremonese-Sieg 0:2 nach 90 Min - DC X2 gewonnen. H2H-Tipp aus dem Dossier eingetreten (Tardini erneut Cremonese-Hunting-Ground)."
-            },
-            {
-              "markt": "Cremonese Sieg (90 Min)",
-              "quote": 2.8,
-              "kategorie": "wackel",
-              "status": "gewonnen",
-              "gewinn_faktor": 2.8,
-              "kommentar": "Cremonese 0:2 Sieg nach 90 Min - Wackel-Tipp getroffen. Elfmeter-Fallback nicht gebraucht."
-            }
-          ]
-        },
-        {
-          "id": "2026-09-01-tor-mon",
-          "liga": "Coppa Italia",
-          "heim": "Torino FC",
-          "gast": "AC Monza",
-          "endstand": "0:1",
-          "tipps": [
-            {
-              "markt": "Torino oder Remis (Doppelte Chance)",
-              "quote": 1.22,
-              "kategorie": "safe",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Torino 0:1 verloren, DC 1X verloren. Juric (ex-Torino) tat genau das, was das Dossier als Daempfungs-Faktor benannte - Monza-Coach kannte jede Torino-Schwachstelle."
-            },
-            {
-              "markt": "Simeone Torschütze jederzeit",
-              "quote": 2.2,
-              "kategorie": "value",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Simeone spielte durch (nicht ausgewechselt) und traf nicht. Adams kam zwar in Min 79 rein, aber fuer Ismajli (Innenverteidiger) - kein Einwechslungs-Boost fuer Simeone, da nicht sein direkter Ersatz. Formations-Wechsel zu 3-4-1-2 (statt geplantes 3-4-2-1) machte Simeone zum Solo-9er ohne Ancorage-Partner."
-            }
-          ]
-        }
-      ],
-      "kombis": [
-        {
-          "name": "Safe-Kombi ~3-4x — DC + Tor-Total + Torino-DC",
-          "kategorie": "safe",
-          "gesamtquote": 3.84,
-          "einsatz_prozent": 2.0,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Über 4.5 Tore",
-              "quote": 1.75,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Unter 2.5 Tore",
-              "quote": 1.8,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Torino oder Remis (Doppelte Chance)",
-              "quote": 1.22,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Balance-Kombi ~6-8x — Torschütze + Tor-Totale + Cremonese-DC",
-          "kategorie": "balance",
-          "gesamtquote": 4.88,
-          "einsatz_prozent": 0.8,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Guirassy Torschütze jederzeit",
-              "quote": 1.2,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Cremonese oder Remis (Doppelte Chance)",
-              "quote": 1.85,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Simeone Torschütze jederzeit",
-              "quote": 2.2,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Risiko-Kombi ~28x — Über 5.5 HEB + Torschütze Parma + Adams",
-          "kategorie": "risk",
-          "gesamtquote": 28.18,
-          "einsatz_prozent": 0.25,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Über 5.5 Tore",
-              "quote": 2.3,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Nasti Torschütze jederzeit",
-              "quote": 3.5,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Adams Torschütze jederzeit",
-              "quote": 3.5,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Moonshot-Kombi ~63x — Karetsas + Almqvist + Cutrone",
-          "kategorie": "moonshot",
-          "gesamtquote": 63.0,
-          "einsatz_prozent": 0.1,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Karetsas Torschütze jederzeit",
-              "quote": 4.5,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Almqvist Torschütze jederzeit",
-              "quote": 4.0,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Cutrone Torschütze jederzeit",
-              "quote": 3.5,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "datum": "2026-08-31",
-      "gesamt": {
-        "tipps": 0,
-        "gewonnen": 0,
-        "verloren": 0,
-        "push": 0,
-        "offen": 0,
-        "einsatz": 0.0,
-        "netto": 0.0,
-        "trefferquote": 0.0,
-        "roi_prozent": 0.0
-      },
-      "spiele": [],
-      "kombis": [
-        {
-          "name": "Safe-Kombi",
-          "kategorie": "safe",
-          "gesamtquote": 3.86,
-          "einsatz_prozent": 0.0,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Sieg AS Roma (90 Min)",
-              "quote": 1.5,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Unter 2.5 Tore",
-              "quote": 1.4,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Doppelte Chance Arsenal oder Remis (X2)",
-              "quote": 1.15,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Barcelona Handicap -1 (Asian)",
-              "quote": 1.6,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Balance-Kombi",
-          "kategorie": "balance",
-          "gesamtquote": 7.81,
-          "einsatz_prozent": 0.0,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Sieg Atalanta (90 Min)",
-              "quote": 1.92,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Malen Torschuetze jederzeit",
-              "quote": 1.85,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Yamal Torschuetze jederzeit",
-              "quote": 2.2,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Risiko-Kombi",
-          "kategorie": "risk",
-          "gesamtquote": 15.46,
-          "einsatz_prozent": 0.0,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Scamacca Torschuetze jederzeit",
-              "quote": 2.3,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Sieg Osasuna",
-              "quote": 2.24,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Dybala Torschuetze jederzeit",
-              "quote": 3.0,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Moonshot-Kombi",
-          "kategorie": "moonshot",
-          "gesamtquote": 116.81,
-          "einsatz_prozent": 0.0,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Havertz 2+ Tore",
-              "quote": 4.68,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Budimir Torschuetze jederzeit",
-              "quote": 2.6,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Malen 2+ Tore",
-              "quote": 3.0,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Adeyemi Torschuetze jederzeit",
-              "quote": 3.2,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "datum": "2026-08-30",
-      "gesamt": {
-        "tipps": 12,
-        "gewonnen": 10,
-        "verloren": 2,
-        "push": 0,
-        "offen": 0,
-        "einsatz": 12.0,
-        "netto": 15.55,
-        "trefferquote": 83.3,
-        "roi_prozent": 129.6
-      },
-      "spiele": [
-        {
-          "id": "2026-08-30-fre-bre",
-          "liga": "Bundesliga 2026/27 - 1. Spieltag",
-          "heim": "SC Freiburg",
-          "gast": "SV Werder Bremen",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Freiburg oder Remis (Doppelte Chance)",
-              "quote": 1.3,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.3,
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "id": "2026-08-30-che-bri",
-          "liga": "Premier League 2026/27 - Matchday 3",
-          "heim": "Chelsea FC",
-          "gast": "Brighton & Hove Albion",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Chelsea oder Remis (Doppelte Chance)",
-              "quote": 1.35,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.35,
-              "kommentar": ""
-            },
-            {
-              "markt": "Palmer Torschuetze jederzeit",
-              "quote": 2.6,
-              "kategorie": "wackel",
-              "status": "gewonnen",
-              "gewinn_faktor": 2.6,
-              "kommentar": "Palmer 74."
-            }
-          ]
-        },
-        {
-          "id": "2026-08-30-mun-ips",
-          "liga": "Premier League 2026/27 - Matchday 3",
-          "heim": "Manchester United",
-          "gast": "Ipswich Town",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Manchester United oder Remis (Doppelte Chance)",
-              "quote": 1.15,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.15,
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "id": "2026-08-30-rma-mal",
-          "liga": "LaLiga EA Sports 2026/27 - Jornada 3",
-          "heim": "Real Madrid",
-          "gast": "Malaga CF",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Real Madrid oder Remis (Doppelte Chance)",
-              "quote": 1.05,
-              "kategorie": "safe",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.05,
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.55,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.55,
-              "kommentar": ""
-            },
-            {
-              "markt": "Real Madrid -1.5 Handicap",
-              "quote": 1.75,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.75,
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "id": "2026-08-30-nap-com",
-          "liga": "Serie A 2026/27 - 2. Giornata",
-          "heim": "SSC Napoli",
-          "gast": "Como 1907",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Napoli oder Remis (Doppelte Chance)",
-              "quote": 1.15,
-              "kategorie": "wackel",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Napoli-Heim-Upset - Como gewann 2:1 im Maradona"
-            },
-            {
-              "markt": "Hoejlund Torschuetze jederzeit",
-              "quote": 2.4,
-              "kategorie": "wackel",
-              "status": "gewonnen",
-              "gewinn_faktor": 2.4,
-              "kommentar": "Hojlund 30."
-            }
-          ]
-        },
-        {
-          "id": "2026-08-30-cag-int",
-          "liga": "Serie A 2026/27 - 2. Giornata",
-          "heim": "Cagliari Calcio",
-          "gast": "Inter Mailand",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Inter Mailand oder Remis (Doppelte Chance)",
-              "quote": 1.2,
-              "kategorie": "safe",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.2,
-              "kommentar": ""
-            },
-            {
-              "markt": "Lautaro Martinez Torschuetze jederzeit",
-              "quote": 2.1,
-              "kategorie": "wackel",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Lautaro blank - Inter-Tor durch Calhanoglu; Einwechslungs-Boost nicht bestaetigt"
-            }
-          ]
-        },
-        {
-          "id": "2026-08-30-laz-gen",
-          "liga": "Serie A 2026/27 - 2. Giornata",
-          "heim": "Lazio Rom",
-          "gast": "Genua CFC",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Lazio oder Remis (Doppelte Chance)",
-              "quote": 1.2,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.2,
-              "kommentar": ""
-            }
-          ]
-        }
-      ],
-      "kombis": [
-        {
-          "name": "Safe-Kombi 30.08.",
-          "kategorie": "safe",
-          "gesamtquote": 3.81,
-          "einsatz_prozent": 2.0,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.55,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen NEIN",
-              "quote": 2.05,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Inter oder Remis (Doppelte Chance)",
-              "quote": 1.2,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Balance-Kombi 30.08.",
-          "kategorie": "balance",
-          "gesamtquote": 6.14,
-          "einsatz_prozent": 0.8,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Palmer Torschuetze jederzeit",
-              "quote": 2.6,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Unter 3.5 Tore",
-              "quote": 1.35,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Unter 2.5 Tore",
-              "quote": 1.75,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Risiko-Kombi 30.08.",
-          "kategorie": "risk",
-          "gesamtquote": 15.44,
-          "einsatz_prozent": 0.25,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Lautaro Martinez Torschuetze jederzeit",
-              "quote": 2.1,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Hoejlund Torschuetze jederzeit",
-              "quote": 2.4,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.75,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Real Madrid -1.5 Handicap",
-              "quote": 1.75,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Moonshot-Kombi 30.08.",
-          "kategorie": "moonshot",
-          "gesamtquote": 136.19,
-          "einsatz_prozent": 0.1,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Rutter Torschuetze jederzeit",
-              "quote": 3.8,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Matanovic Torschuetze jederzeit",
-              "quote": 3.2,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Gouiri Torschuetze jederzeit",
-              "quote": 3.2,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "De Bruyne Torschuetze jederzeit",
-              "quote": 3.5,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "datum": "2026-08-29",
-      "gesamt": {
-        "tipps": 21,
-        "gewonnen": 11,
-        "verloren": 10,
-        "push": 0,
-        "offen": 0,
-        "einsatz": 21.0,
-        "netto": 19.16,
-        "trefferquote": 52.4,
-        "roi_prozent": 91.2
-      },
-      "spiele": [
-        {
-          "id": "2026-08-29-liv-nfo",
-          "liga": "Premier League 2026/27 - Matchday 3",
-          "heim": "Liverpool FC",
-          "gast": "Nottingham Forest",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Sieg Liverpool FC (90 Min)",
-              "quote": 1.5,
-              "kategorie": "safe",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "2:2 Remis - Sieg-Tipp verloren. 2:0-Insurance gilt NICHT fuer Premier League (nur BL + CL)."
-            },
-            {
-              "markt": "Alexander Isak Torschuetze jederzeit",
-              "quote": 1.9,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.9,
-              "kommentar": "Isak 60. Anfield-Debut-Tor (Vorlage Gakpo)."
-            },
-            {
-              "markt": "Beide Teams treffen (BTTS Ja)",
-              "quote": 1.9,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.9,
-              "kommentar": "BTTS erfuellt: Ndoye 24. + Gibbs-White (Elfer) 71. fuer Forest, Isak 60. + Munoz 82. fuer Liverpool."
-            },
-            {
-              "markt": "Florian Wirtz Torschuetze jederzeit",
-              "quote": 3.5,
-              "kategorie": "wackel",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Wirtz nur mit Vorlage zum 2:2, kein eigenes Tor. Kein Einwechslungs-Boost (Wirtz stand beim Munoz-Tor selbst noch auf dem Platz)."
-            }
-          ]
-        },
-        {
-          "id": "2026-08-29-rbl-bmg",
-          "liga": "Bundesliga 2026/27 - 1. Spieltag",
-          "heim": "RB Leipzig",
-          "gast": "Borussia Moenchengladbach",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Sieg RB Leipzig (90 Min)",
-              "quote": 1.6,
-              "kategorie": "safe",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.6,
-              "kommentar": "Leipzig 3:0 - Demichelis-Debut mit Kantersieg. 2:0-Insurance nicht benoetigt."
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.47,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.47,
-              "kommentar": "3 Tore - Ueber 2.5 durch."
-            },
-            {
-              "markt": "Antonio Nusa Torschuetze jederzeit",
-              "quote": 2.75,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 2.75,
-              "kommentar": "Nusa 49. mit Wondergoal - Vorlage Gomis."
-            },
-            {
-              "markt": "Tim Kleindienst Torschuetze jederzeit",
-              "quote": 3.1,
-              "kategorie": "wackel",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Gladbach ohne Torschuetzen - Kleindienst traf nicht. Kein Einwechslungs-Boost moeglich weil Gladbach 0 Tore."
-            }
-          ]
-        },
-        {
-          "id": "2026-08-29-uni-sge",
-          "liga": "Bundesliga 2026/27 - 1. Spieltag",
-          "heim": "1. FC Union Berlin",
-          "gast": "Eintracht Frankfurt",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Doppelte Chance 1X (Union oder Remis)",
-              "quote": 1.42,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.42,
-              "kommentar": "3:3 - DC 1X durch (Remis)."
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.9,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.9,
-              "kommentar": "6 Tore - Ueber 2.5 klar erreicht."
-            },
-            {
-              "markt": "Can Uzun Torschuetze jederzeit",
-              "quote": 3.2,
-              "kategorie": "wackel",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Uzun traf nicht. In der 79. Min fuer Arrhov ausgewechselt, Arrhov traf danach nicht - kein Einwechslungs-Boost."
-            }
-          ]
-        },
-        {
-          "id": "2026-08-29-tot-new",
-          "liga": "Premier League 2026/27 - Matchday 3",
-          "heim": "Tottenham Hotspur",
-          "gast": "Newcastle United",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Doppelte Chance 1X (Tottenham oder Remis)",
-              "quote": 1.42,
-              "kategorie": "value",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Newcastle 0:2-Sieg - DC 1X (Tottenham/Remis) verloren."
-            },
-            {
-              "markt": "Beide Teams treffen (BTTS Ja)",
-              "quote": 1.7,
-              "kategorie": "value",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Tottenham 0 Tore - BTTS verloren."
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.9,
-              "kategorie": "wackel",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Nur 2 Tore - Ueber 2.5 knapp verloren."
-            }
-          ]
-        },
-        {
-          "id": "2026-08-29-fio-fro",
-          "liga": "Serie A 2026/27 - 2. Giornata",
-          "heim": "ACF Fiorentina",
-          "gast": "Frosinone Calcio",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Sieg ACF Fiorentina (90 Min)",
-              "quote": 1.5,
-              "kategorie": "safe",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "SCHOCK: Fiorentina 0:3 zu Hause gegen Aufsteiger Frosinone - Sieg-Tipp verloren. 2:0-Insurance gilt nicht fuer Serie A."
-            },
-            {
-              "markt": "Beide Teams treffen (BTTS Ja)",
-              "quote": 1.82,
-              "kategorie": "value",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Fiorentina 0 Tore - BTTS verloren trotz Muster-These."
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.8,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.8,
-              "kommentar": "3 Tore (Frosinone-Show) - Ueber 2.5 durch, wenn auch nicht wie erwartet."
-            }
-          ]
-        },
-        {
-          "id": "2026-08-29-juv-par",
-          "liga": "Serie A 2026/27 - 2. Giornata",
-          "heim": "Juventus FC",
-          "gast": "Parma Calcio 1913",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Sieg Juventus FC (90 Min)",
-              "quote": 1.22,
-              "kategorie": "safe",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.22,
-              "kommentar": "Juve 2:0 - Spalletti-Heim-Debut durch."
-            },
-            {
-              "markt": "Juventus -1.5 Handicap (Juve muss mit 2+ Toren Diff gewinnen)",
-              "quote": 1.85,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.85,
-              "kommentar": "2 Tore Vorsprung - Handicap -1.5 durch (2:0 = genau -2)."
-            },
-            {
-              "markt": "Randal Kolo Muani Torschuetze jederzeit",
-              "quote": 1.9,
-              "kategorie": "value",
-              "status": "verloren",
-              "gewinn_faktor": 0.0,
-              "kommentar": "Kolo Muani spielte 90 Min, blieb ohne Tor. Kein Einwechslungs-Boost - er wurde nicht ausgewechselt."
-            },
-            {
-              "markt": "Unter 3.5 Tore",
-              "quote": 1.35,
-              "kategorie": "wackel",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.35,
-              "kommentar": "Nur 2 Tore - Unter 3.5 durch."
-            }
-          ]
-        }
-      ],
-      "kombis": [
-        {
-          "name": "Safe-Kombi (Klassen-Favoriten Heim-Debuts)",
-          "kategorie": "safe",
-          "gesamtquote": 4.44,
-          "einsatz_prozent": 2.0,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Sieg Liverpool",
-              "quote": 1.5,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Sieg RB Leipzig",
-              "quote": 1.6,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Juventus -1.5 Handicap",
-              "quote": 1.85,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Balance-Kombi (Star-Torschuetze + BTTS + Tor-Total)",
-          "kategorie": "balance",
-          "gesamtquote": 6.14,
-          "einsatz_prozent": 0.8,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Isak Torschuetze jederzeit",
-              "quote": 1.9,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen",
-              "quote": 1.7,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.9,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Risiko-Kombi (Torschuetzen + BTTS)",
-          "kategorie": "risk",
-          "gesamtquote": 16.02,
-          "einsatz_prozent": 0.25,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Nusa Torschuetze jederzeit",
-              "quote": 2.75,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Uzun Torschuetze jederzeit",
-              "quote": 3.2,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen",
-              "quote": 1.82,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Moonshot-Kombi (Doppelpack-Lotto)",
-          "kategorie": "moonshot",
-          "gesamtquote": 110.25,
-          "einsatz_prozent": 0.1,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Kleindienst Doppelpack (2+ Tore)",
-              "quote": 7.0,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Wirtz Torschuetze jederzeit",
-              "quote": 3.5,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Kolo Muani 2+ Tore",
-              "quote": 4.5,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "datum": "2026-08-28",
-      "gesamt": {
-        "tipps": 13,
-        "gewonnen": 9,
-        "verloren": 4,
-        "push": 0,
-        "offen": 0,
-        "einsatz": 13.0,
-        "netto": 2.6,
-        "trefferquote": 69.2,
-        "roi_prozent": 20.0
-      },
-      "spiele": [
-        {
-          "id": "2026-08-28-bay-stu",
-          "liga": "Bundesliga 2026/27 - 1. Spieltag",
-          "heim": "FC Bayern Muenchen",
-          "gast": "VfB Stuttgart",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Sieg FC Bayern Muenchen (90 Min)",
-              "quote": 1.24,
-              "kategorie": "safe",
-              "status": "gewonnen",
-              "gewinn_faktor": 0.24,
-              "kommentar": "Bayern 5:1 - klarer Sieg (2:0-Insurance greift, aber irrelevant, Bayern zog ohnehin weg)."
-            },
-            {
-              "markt": "Harry Kane Torschuetze jederzeit",
-              "quote": 1.35,
-              "kategorie": "value",
-              "status": "verloren",
-              "gewinn_faktor": -1.0,
-              "kommentar": "Kane blank; wurde ca. 63. fuer Lennart Karl ausgewechselt, Karl auch ohne Tor -> Einwechslungs-Boost greift nicht."
-            },
-            {
-              "markt": "Bayern -1.5 Handicap (Bayern muss mit 2+ Toren Diff gewinnen)",
-              "quote": 1.6,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 0.6,
-              "kommentar": "Bayern gewann 5:1, Handicap -1.5 gedeckt (Diff +4)."
-            },
-            {
-              "markt": "Ueber 3.5 Tore",
-              "quote": 1.75,
-              "kategorie": "wackel",
-              "status": "gewonnen",
-              "gewinn_faktor": 0.75,
-              "kommentar": "Endstand 5:1 = 6 Tore, Ueber 3.5 klar durch."
-            }
-          ]
-        },
-        {
-          "id": "2026-08-28-mil-ven",
-          "liga": "Serie A 2026/27 - 2. Giornata",
-          "heim": "AC Milan",
-          "gast": "Venezia FC",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Sieg AC Milan (90 Min)",
-              "quote": 1.35,
-              "kategorie": "safe",
-              "status": "gewonnen",
-              "gewinn_faktor": 0.35,
-              "kommentar": "Milan 2:0, sauberer Heim-Sieg (2:0-Insurance-irrelevant, Serie A)."
-            },
-            {
-              "markt": "Goncalo Ramos Torschuetze jederzeit",
-              "quote": 2.2,
-              "kategorie": "wackel",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.2,
-              "kommentar": "Ramos traf in 69. per Diagonale von links (Saelemaekers-Assist) - Torschuetzen-Debut in San Siro."
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.78,
-              "kategorie": "value",
-              "status": "verloren",
-              "gewinn_faktor": -1.0,
-              "kommentar": "Nur 2 Tore, Ueber 2.5 knapp gerissen."
-            }
-          ]
-        },
-        {
-          "id": "2026-08-28-lil-psg",
-          "liga": "Ligue 1 2026/27 - 2. Spieltag",
-          "heim": "LOSC Lille",
-          "gast": "Paris Saint-Germain",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Beide Teams treffen (BTTS Ja)",
-              "quote": 1.7,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 0.7,
-              "kommentar": "BTTS Ja - Haraldsson 21., Bakwa 84. fuer Lille; Vitinha 91., Marquinhos 95. fuer PSG."
-            },
-            {
-              "markt": "Sieg Paris Saint-Germain (90 Min)",
-              "quote": 1.7,
-              "kategorie": "value",
-              "status": "verloren",
-              "gewinn_faktor": -1.0,
-              "kommentar": "Remis 2:2 nach PSG-Doppel-Comeback in Nachspielzeit (91., 95.). 2:0-Insurance greift bei Ligue 1 NICHT."
-            },
-            {
-              "markt": "Ferran Torres Torschuetze jederzeit",
-              "quote": 2.5,
-              "kategorie": "wackel",
-              "status": "verloren",
-              "gewinn_faktor": -1.0,
-              "kommentar": "Torres blank; wurde in 72. fuer Senny Mayulu ausgewechselt, Mayulu ebenfalls ohne Tor -> Einwechslungs-Boost greift nicht."
-            }
-          ]
-        },
-        {
-          "id": "2026-08-28-rac-elc",
-          "liga": "LaLiga EA Sports 2026/27 - Jornada 3",
-          "heim": "Real Racing Club Santander",
-          "gast": "Elche CF",
-          "endstand": "—",
-          "tipps": [
-            {
-              "markt": "Beide Teams treffen (BTTS Ja)",
-              "quote": 1.66,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 0.66,
-              "kommentar": "BTTS Ja - Racing 3, Elche 2 (Sangare 78., Fer Nino 79.)."
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.88,
-              "kategorie": "value",
-              "status": "gewonnen",
-              "gewinn_faktor": 0.88,
-              "kommentar": "Endstand 3:2 = 5 Tore, Ueber 2.5 klar durch."
-            },
-            {
-              "markt": "Sieg Racing Santander (90 Min)",
-              "quote": 2.22,
-              "kategorie": "wackel",
-              "status": "gewonnen",
-              "gewinn_faktor": 1.22,
-              "kommentar": "Racing gewann 3:2 im Sardinero (Zabiri-Hattrick, wackelte spaet)."
-            }
-          ]
-        }
-      ],
-      "kombis": [
-        {
-          "name": "Safe-Kombi (Auftakt-Favoriten)",
-          "kategorie": "safe",
-          "gesamtquote": 3.67,
-          "einsatz_prozent": 1.5,
-          "status": "verloren",
-          "beine": [
-            {
-              "markt": "Bayern -1.5 Handicap",
-              "quote": 1.6,
-              "status": "gewonnen",
-              "kommentar": "Bayern gewann 5:1, Handicap -1.5 gedeckt (Diff +4)."
-            },
-            {
-              "markt": "Sieg AC Milan",
-              "quote": 1.35,
-              "status": "gewonnen",
-              "kommentar": "Milan 2:0, sauberer Heim-Sieg (2:0-Insurance-irrelevant, Serie A)."
-            },
-            {
-              "markt": "Sieg Paris Saint-Germain",
-              "quote": 1.7,
-              "status": "verloren",
-              "kommentar": "Remis 2:2 nach PSG-Doppel-Comeback in Nachspielzeit (91., 95.). 2:0-Insurance greift bei Ligue 1 NICHT."
-            }
-          ]
-        },
-        {
-          "name": "Balance-Kombi (Torschuetzen + Tor-Total)",
-          "kategorie": "balance",
-          "gesamtquote": 9.49,
-          "einsatz_prozent": 0.5,
-          "status": "verloren",
-          "beine": [
-            {
-              "markt": "Harry Kane Torschuetze jederzeit",
-              "quote": 1.35,
-              "status": "verloren",
-              "kommentar": "Kane blank; wurde ca. 63. fuer Lennart Karl ausgewechselt, Karl auch ohne Tor -> Einwechslungs-Boost greift nicht."
-            },
-            {
-              "markt": "Goncalo Ramos Torschuetze jederzeit",
-              "quote": 2.2,
-              "status": "gewonnen",
-              "kommentar": "Ramos traf in 69. per Diagonale von links (Saelemaekers-Assist) - Torschuetzen-Debut in San Siro."
-            },
-            {
-              "markt": "Beide Teams treffen",
-              "quote": 1.7,
-              "status": "gewonnen",
-              "kommentar": "BTTS Ja - Haraldsson 21., Bakwa 84. fuer Lille; Vitinha 91., Marquinhos 95. fuer PSG."
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.88,
-              "status": "gewonnen",
-              "kommentar": "Endstand 3:2 = 5 Tore, Ueber 2.5 klar durch."
-            }
-          ]
-        },
-        {
-          "name": "Risiko-Kombi (Torschuetzen-Fokus)",
-          "kategorie": "risk",
-          "gesamtquote": 19.25,
-          "einsatz_prozent": 0.25,
-          "status": "verloren",
-          "beine": [
-            {
-              "markt": "Harry Kane 2+ Tore",
-              "quote": 3.5,
-              "status": "verloren",
-              "kommentar": "Kane hat gar nicht getroffen, geschweige denn 2 Tore."
-            },
-            {
-              "markt": "Goncalo Ramos Torschuetze jederzeit",
-              "quote": 2.2,
-              "status": "gewonnen",
-              "kommentar": "Ramos traf in 69. per Diagonale von links (Saelemaekers-Assist) - Torschuetzen-Debut in San Siro."
-            },
-            {
-              "markt": "Ferran Torres Torschuetze jederzeit",
-              "quote": 2.5,
-              "status": "verloren",
-              "kommentar": "Torres blank; wurde in 72. fuer Senny Mayulu ausgewechselt, Mayulu ebenfalls ohne Tor -> Einwechslungs-Boost greift nicht."
-            }
-          ]
-        },
-        {
-          "name": "Moonshot-Kombi (Hattrick-Lotto)",
-          "kategorie": "moonshot",
-          "gesamtquote": 110.0,
-          "einsatz_prozent": 0.1,
-          "status": "verloren",
-          "beine": [
-            {
-              "markt": "Harry Kane Hattrick",
-              "quote": 8.0,
-              "status": "verloren",
-              "kommentar": "Kane blank."
-            },
-            {
-              "markt": "Goncalo Ramos 2+ Tore",
-              "quote": 5.5,
-              "status": "verloren",
-              "kommentar": "Ramos 1 Tor (69.), kein 2+."
-            },
-            {
-              "markt": "Beide Teams treffen + Ueber 2.5 Tore (Kombi-Markt)",
-              "quote": 2.5,
-              "status": "gewonnen",
-              "kommentar": "BTTS Ja + Ueber 2.5 (5 Tore) - beide erfuellt."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "datum": "2026-08-27",
-      "gesamt": {
-        "tipps": 0,
-        "gewonnen": 0,
-        "verloren": 0,
-        "push": 0,
-        "offen": 0,
-        "einsatz": 0.0,
-        "netto": 0.0,
-        "trefferquote": 0.0,
-        "roi_prozent": 0.0
-      },
-      "spiele": [],
-      "kombis": [
-        {
-          "name": "Safe-Playoff-Sieg-Trio",
-          "kategorie": "safe",
-          "gesamtquote": 3.03,
-          "einsatz_prozent": 2.0,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Sieg RSC Anderlecht (90 Min)",
-              "quote": 1.32,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Sieg FC Red Bull Salzburg (90 Min)",
-              "quote": 1.35,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Sieg SL Benfica (90 Min)",
-              "quote": 1.7,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Balance-Tor-Mix",
-          "kategorie": "balance",
-          "gesamtquote": 6.24,
-          "einsatz_prozent": 0.8,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Beide Teams treffen",
-              "quote": 1.8,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.65,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Sieg Ferencvaros TC (90 Min)",
-              "quote": 2.1,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Risiko-BTTS-Ueber-Quartett",
-          "kategorie": "risk",
-          "gesamtquote": 25.53,
-          "einsatz_prozent": 0.25,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Ueber 3.5 Tore",
-              "quote": 2.75,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen",
-              "quote": 1.7,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen",
-              "quote": 2.1,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 3.5 Tore",
-              "quote": 2.6,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Moonshot-Torschuetzen-Pavlidis-Lotto",
-          "kategorie": "moonshot",
-          "gesamtquote": 237.6,
-          "einsatz_prozent": 0.1,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Sieg FC Thun (90 Min)",
-              "quote": 4.0,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen",
-              "quote": 2.2,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 4.5 Tore",
-              "quote": 6.0,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Pavlidis Doppelpack (2+ Tore)",
-              "quote": 4.5,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "datum": "2026-08-26",
-      "gesamt": {
-        "tipps": 0,
-        "gewonnen": 0,
-        "verloren": 0,
-        "push": 0,
-        "offen": 0,
-        "einsatz": 0.0,
-        "netto": 0.0,
-        "trefferquote": 0.0,
-        "roi_prozent": 0.0
-      },
-      "spiele": [],
-      "kombis": [
-        {
-          "name": "Safe-CL-Playoff-Deckel",
-          "kategorie": "safe",
-          "gesamtquote": 3.24,
-          "einsatz_prozent": 2.0,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "AEK Athens Sieg (90 Min)",
-              "quote": 1.44,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Unter 3.5 Tore",
-              "quote": 1.5,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Unter 3.5 Tore",
-              "quote": 1.5,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Balance-BTTS-Torfluss",
-          "kategorie": "balance",
-          "gesamtquote": 6.27,
-          "einsatz_prozent": 0.8,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 2.0,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen JA",
-              "quote": 1.9,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen JA",
-              "quote": 1.65,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Risiko-Doppel-Coinflip-Sieg",
-          "kategorie": "risk",
-          "gesamtquote": 27.97,
-          "einsatz_prozent": 0.25,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Olympique Lyon Sieg (90 Min)",
-              "quote": 2.0,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Viking FK Sieg (90 Min)",
-              "quote": 2.3,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 3.5 Tore",
-              "quote": 3.2,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen JA",
-              "quote": 1.9,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Moonshot-CL-Playoff-Lotterie",
-          "kategorie": "moonshot",
-          "gesamtquote": 100.8,
-          "einsatz_prozent": 0.1,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Slovan Bratislava Sieg (90 Min)",
-              "quote": 3.0,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 3.5 Tore",
-              "quote": 3.0,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 3.5 Tore",
-              "quote": 3.5,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 3.5 Tore",
-              "quote": 3.2,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "datum": "2026-08-25",
-      "gesamt": {
-        "tipps": 0,
-        "gewonnen": 0,
-        "verloren": 0,
-        "push": 0,
-        "offen": 0,
-        "einsatz": 0.0,
-        "netto": 0.0,
-        "trefferquote": 0.0,
-        "roi_prozent": 0.0
-      },
-      "spiele": [],
-      "kombis": [
-        {
-          "name": "Safe-CL-Fav-Kombi",
-          "kategorie": "safe",
-          "gesamtquote": 4.29,
-          "einsatz_prozent": 2.0,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Sieg Celtic (90 Min)",
-              "quote": 1.75,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Sieg Bodoe/Glimt (90 Min)",
-              "quote": 1.4,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen (JA)",
-              "quote": 1.75,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Balance-Ueber-Tore-Kombi",
-          "kategorie": "balance",
-          "gesamtquote": 10.99,
-          "einsatz_prozent": 0.8,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Sieg Valencia (90 Min)",
-              "quote": 2.7,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 2.5 Tore",
-              "quote": 1.85,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 3.5 Tore",
-              "quote": 2.2,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Risiko-Torschuetzen-Kombi",
-          "kategorie": "risk",
-          "gesamtquote": 15.0,
-          "einsatz_prozent": 0.25,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Beide Teams treffen (JA)",
-              "quote": 1.75,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen (JA)",
-              "quote": 1.75,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Cucho Hernandez Torschuetze jederzeit",
-              "quote": 2.8,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Beide Teams treffen (JA)",
-              "quote": 1.75,
-              "status": "offen",
-              "kommentar": ""
-            }
-          ]
-        },
-        {
-          "name": "Moonshot-Torfestival-Kombi",
-          "kategorie": "moonshot",
-          "gesamtquote": 118.8,
-          "einsatz_prozent": 0.1,
-          "status": "offen",
-          "beine": [
-            {
-              "markt": "Ueber 3.5 Tore",
-              "quote": 2.75,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 4.5 Tore",
-              "quote": 3.75,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Ueber 3.5 Tore",
-              "quote": 3.2,
-              "status": "offen",
-              "kommentar": ""
-            },
-            {
-              "markt": "Antony Torschuetze jederzeit",
-              "quote": 3.6,
               "status": "offen",
               "kommentar": ""
             }
