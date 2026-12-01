@@ -1,5 +1,5 @@
 {
-  "letzte_berechnung": "2026-11-30T06:19:46+00:00",
+  "letzte_berechnung": "2026-12-01T06:13:07+00:00",
   "gesamt": {
     "tipps": 251,
     "gewonnen": 154,
@@ -2828,6 +2828,255 @@
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-11-30",
+      "gesamt": {
+        "tipps": 12,
+        "gewonnen": 8,
+        "verloren": 4,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 12.0,
+        "netto": 13.23,
+        "trefferquote": 66.7,
+        "roi_prozent": 110.2
+      },
+      "spiele": [
+        {
+          "id": "2026-11-30-lec-ata",
+          "liga": "Serie A",
+          "heim": "US Lecce",
+          "gast": "Atalanta BC",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Unter 3.5 Tore",
+              "quote": 1.4,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.4,
+              "kommentar": "Endstand 1:2, 3 Tore insgesamt - Unter 3.5 hielt."
+            },
+            {
+              "markt": "Sieg Atalanta (90 Min)",
+              "quote": 1.85,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.85,
+              "kommentar": "Atalanta 1:2 Sieg (Elmas 5., Krstovic 6.)."
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.57,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.57,
+              "kommentar": "BTTS JA: Atalanta (Elmas 5., Krstovic 6.) + Lecce (Berisha 8.)."
+            },
+            {
+              "markt": "Nikola Krstovic Torschuetze jederzeit",
+              "quote": 2.4,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 2.4,
+              "kommentar": "Krstovic traf in der 6. Min zum 0:2 - Torschuetze jederzeit."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-cag-mil",
+          "liga": "Serie A",
+          "heim": "Cagliari Calcio",
+          "gast": "AC Milan",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Milan oder Remis (Doppelte Chance)",
+              "quote": 1.25,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.25,
+              "kommentar": "Milan 0:1 Sieg - DC X2 eingeloest."
+            },
+            {
+              "markt": "Sieg AC Milan (90 Min)",
+              "quote": 1.73,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.73,
+              "kommentar": "Milan-Sieg durch Rabiot (8.)."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.94,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Nur 1 Tor im Spiel (Rabiot 8.) - Ueber 2.5 verfehlt um 2 Tore."
+            },
+            {
+              "markt": "Christian Pulisic Torschuetze jederzeit",
+              "quote": 2.5,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Pulisic blieb torlos - einziger Milan-Scorer war Mittelfeldspieler Rabiot. Kein Einwechslungs-Boost-Trigger (Pulisic selbst nicht als Volume-9er betroffen, Backup-9er traf nicht)."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-esp-get",
+          "liga": "LaLiga",
+          "heim": "RCD Espanyol",
+          "gast": "Getafe CF",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Espanyol oder Remis (Doppelte Chance)",
+              "quote": 1.33,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.33,
+              "kommentar": "0:0 Remis - DC 1X eingeloest."
+            },
+            {
+              "markt": "Sieg RCD Espanyol (90 Min)",
+              "quote": 2.0,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Espanyol-Sieg verfehlt - 0:0 Heim-Remis trotz Dominanz (70% Ballbesitz)."
+            },
+            {
+              "markt": "Unter 2.5 Tore",
+              "quote": 1.7,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.7,
+              "kommentar": "0:0 - Unter 2.5 glatt durch."
+            },
+            {
+              "markt": "Roberto Fernandez Torschuetze jederzeit",
+              "quote": 3.0,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Roberto Fernandez blieb torlos, kein Tor im Spiel. Kein Einwechslungs-Boost-Trigger."
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe-Kombi 3er",
+          "kategorie": "safe",
+          "gesamtquote": 3.08,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Atalanta (90 Min)",
+              "quote": 1.85,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Milan oder Remis (Doppelte Chance)",
+              "quote": 1.25,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Espanyol oder Remis (Doppelte Chance)",
+              "quote": 1.33,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi 3er (Tor-Totals)",
+          "kategorie": "balance",
+          "gesamtquote": 4.62,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Unter 3.5 Tore",
+              "quote": 1.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.94,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Unter 2.5 Tore",
+              "quote": 1.7,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko-Kombi Torschuetzen",
+          "kategorie": "risk",
+          "gesamtquote": 18.0,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Krstovic Torschuetze jederzeit",
+              "quote": 2.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Pulisic Torschuetze jederzeit",
+              "quote": 2.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Roberto Fernandez Torschuetze jederzeit",
+              "quote": 3.0,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Moonshot-Kombi",
+          "kategorie": "moonshot",
+          "gesamtquote": 295.75,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Krstovic 2+ Tore",
+              "quote": 6.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Goncalo Ramos 2+ Tore",
+              "quote": 7.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Roberto Fernandez 2+ Tore",
+              "quote": 6.5,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-11-29",
       "gesamt": {
