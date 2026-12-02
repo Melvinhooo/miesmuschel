@@ -1495,7 +1495,9 @@
       "begruendung": "Bundesliga-Favorit + 5:0-Form gegen 2.BL Kiel. DC X2 Goldgrube + DFB-Pokal 2.Runde Goldgrube. 20€.",
       "liga": "DFB-Pokal 2026/27 - Achtelfinale",
       "rang": 1,
-      "status": "offen"
+      "status": "verloren",
+      "gewinn_faktor": 0,
+      "kommentar": "Kiel 5:2 - DC X2 (Koeln oder Remis) verloren."
     },
     {
       "id": "stu-dre-1",
@@ -1511,7 +1513,9 @@
       "begruendung": "BL-Favorit heim gegen 2.BL, H2H 8 Spiele ungeschlagen. Sieg Goldgrube. 20€.",
       "liga": "DFB-Pokal 2026/27 - Achtelfinale",
       "rang": 2,
-      "status": "offen"
+      "status": "gewonnen",
+      "gewinn_faktor": 1.4,
+      "kommentar": "VfB Stuttgart 2:1 - Sieg eingeloest."
     },
     {
       "id": "int-gen-1",
@@ -1527,7 +1531,9 @@
       "begruendung": "Inter rotiert aber nach 4:0 vor 3 Tagen klarer Favorit. Sieg Goldgrube. 20€.",
       "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
       "rang": 3,
-      "status": "offen"
+      "status": "gewonnen",
+      "gewinn_faktor": 1.3,
+      "kommentar": "Inter 1:0 - Sieg eingeloest, Provedel hielt Messias-Elfmeter in 93."
     },
     {
       "id": "kie-koe-2",
@@ -1543,7 +1549,9 @@
       "begruendung": "Form-Welle (5:0 Elversberg) + BL-Qualitaet, keine 2:0-Insurance (Pokal). 15€.",
       "liga": "DFB-Pokal 2026/27 - Achtelfinale",
       "rang": 4,
-      "status": "offen"
+      "status": "verloren",
+      "gewinn_faktor": 0,
+      "kommentar": "Koeln verlor 2:5 in Kiel - Pokal-Blamage."
     },
     {
       "id": "stu-dre-2",
@@ -1559,7 +1567,9 @@
       "begruendung": "VfB heim offensiv + Pokal gegen BL-Underdog meist hoch. Goldgrube Ueber 2.5. 15€.",
       "liga": "DFB-Pokal 2026/27 - Achtelfinale",
       "rang": 5,
-      "status": "offen"
+      "status": "gewonnen",
+      "gewinn_faktor": 1.8,
+      "kommentar": "Endstand 2:1, 3 Tore insgesamt - knapp ueber 2.5."
     },
     {
       "id": "int-gen-2",
@@ -1575,7 +1585,9 @@
       "begruendung": "Lautaro + Pio Esposito Volume, Chivu-Rotation reduziert Defense-Stabilitaet. Goldgrube Ueber 2.5. 15€.",
       "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
       "rang": 6,
-      "status": "offen"
+      "status": "verloren",
+      "gewinn_faktor": 0,
+      "kommentar": "Endstand 1:0, nur 1 Tor - Ueber 2.5 verfehlt."
     },
     {
       "id": "bay-her-2",
@@ -1591,7 +1603,9 @@
       "begruendung": "Bayern-Offense auch mit Rotation torgefaehrlich, Hertha 4:0 KSC letzte Woche zeigt Scoring-Power. Goldgrube Ueber 2.5. 15€.",
       "liga": "DFB-Pokal 2026/27 - Achtelfinale",
       "rang": 7,
-      "status": "offen"
+      "status": "gewonnen",
+      "gewinn_faktor": 1.65,
+      "kommentar": "Endstand 6:1, 7 Tore - Ueber 2.5 klar."
     },
     {
       "id": "bay-her-3",
@@ -1607,7 +1621,9 @@
       "begruendung": "Hertha 2+Tore pro Spiel in 2.BL, Bayern-Abwehr mit Urbig + B-IV anfaellig. BTTS Goldgrube. 15€.",
       "liga": "DFB-Pokal 2026/27 - Achtelfinale",
       "rang": 8,
-      "status": "offen"
+      "status": "gewonnen",
+      "gewinn_faktor": 1.8,
+      "kommentar": "BTTS JA: Bayern 6 Tore + Sessa (45.) fuer Hertha."
     },
     {
       "id": "cov-ips-1",
@@ -1623,7 +1639,9 @@
       "begruendung": "Beide Abstiegskandidaten mit loechrigen Abwehrreihen, Ipswich mind. 2 Gegentore in 4 Spielen. Goldgrube Ueber 2.5. 15€.",
       "liga": "Premier League 2026/27 - Matchweek 15",
       "rang": 9,
-      "status": "offen"
+      "status": "verloren",
+      "gewinn_faktor": 0,
+      "kommentar": "Endstand 2:0, nur 2 Tore - Ueber 2.5 verfehlt."
     },
     {
       "id": "cov-ips-2",
@@ -1639,7 +1657,9 @@
       "begruendung": "Beide Offensiven ausreichend, beide Defensiven PL-Schlusslicht-typisch. BTTS Goldgrube. 15€.",
       "liga": "Premier League 2026/27 - Matchweek 15",
       "rang": 10,
-      "status": "offen"
+      "status": "verloren",
+      "gewinn_faktor": 0,
+      "kommentar": "Ipswich zu Null - BTTS verloren."
     },
     {
       "id": "bmg-dar-1",
@@ -1655,7 +1675,9 @@
       "begruendung": "BMG in Krise aber zuhause vs 2.BL wahrscheinlichster Ausgang. HR5: Krisen-Team bekommt kein SAFE. DC 1X Goldgrube. 15€.",
       "liga": "DFB-Pokal 2026/27 - Achtelfinale",
       "rang": 11,
-      "status": "offen"
+      "status": "verloren",
+      "gewinn_faktor": 0,
+      "kommentar": "Darmstadt 2:1-Sieg in Gladbach - DC 1X verloren."
     },
     {
       "id": "bay-her-1",
@@ -1671,30 +1693,144 @@
       "begruendung": "Bayern mit 9 Ausfaellen + 3 Pflichtspiele ohne Sieg gegen Hertha-Top-Form. Favorit aber nicht SAFE/VALUE. 10€.",
       "liga": "DFB-Pokal 2026/27 - Achtelfinale",
       "rang": 12,
-      "status": "offen"
+      "status": "gewonnen",
+      "gewinn_faktor": 1.6,
+      "kommentar": "Bayern 6:1 - Sieg deutlich eingeloest."
     }
   ],
   "kombis_ergebnis": [
     {
       "kombi_id": "kombi-safe",
-      "status": "offen",
-      "gesamtquote": 3.46
+      "status": "verloren",
+      "gesamtquote": 3.46,
+      "beine_ergebnis": [
+        {
+          "spiel_id": "2026-12-01-stu-dre",
+          "markt": "Sieg VfB Stuttgart (90 Min)",
+          "quote": 1.4,
+          "status": "gewonnen",
+          "begruendung": "direkter Tipp-Match (stu-dre-1)"
+        },
+        {
+          "spiel_id": "2026-12-01-kie-koe",
+          "markt": "Sieg 1. FC Koeln (90 Min)",
+          "quote": 1.9,
+          "status": "verloren",
+          "begruendung": "direkter Tipp-Match (kie-koe-2)"
+        },
+        {
+          "spiel_id": "2026-12-01-int-gen",
+          "markt": "Sieg Inter Mailand (90 Min)",
+          "quote": 1.3,
+          "status": "gewonnen",
+          "begruendung": "direkter Tipp-Match (int-gen-1)"
+        }
+      ],
+      "gewinn_euro": -20,
+      "auszahlung_euro": 0,
+      "kommentar": "Kombi via Watchdog aufgeloest aus Bein-Status (tipps_ergebnis + volle_analyse)."
     },
     {
       "kombi_id": "kombi-balance",
-      "status": "offen",
-      "gesamtquote": 11.29
+      "status": "verloren",
+      "gesamtquote": 11.29,
+      "beine_ergebnis": [
+        {
+          "spiel_id": "2026-12-01-bay-her",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
+          "status": "gewonnen",
+          "begruendung": "direkter Tipp-Match (bay-her-2)"
+        },
+        {
+          "spiel_id": "2026-12-01-stu-dre",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.8,
+          "status": "gewonnen",
+          "begruendung": "direkter Tipp-Match (stu-dre-2)"
+        },
+        {
+          "spiel_id": "2026-12-01-cov-ips",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.95,
+          "status": "verloren",
+          "begruendung": "direkter Tipp-Match (cov-ips-1)"
+        },
+        {
+          "spiel_id": "2026-12-01-kie-koe",
+          "markt": "Beide Teams treffen",
+          "quote": 1.95,
+          "status": "gewonnen",
+          "begruendung": "direkter Tipp-Match (kie-koe-4)"
+        }
+      ],
+      "gewinn_euro": -8,
+      "auszahlung_euro": 0,
+      "kommentar": "Kombi via Watchdog aufgeloest aus Bein-Status (tipps_ergebnis + volle_analyse)."
     },
     {
       "kombi_id": "kombi-risk",
-      "status": "offen",
-      "gesamtquote": 26.88
+      "status": "verloren",
+      "gesamtquote": 26.88,
+      "beine_ergebnis": [
+        {
+          "spiel_id": "2026-12-01-bay-her",
+          "markt": "Noah Codjo-Evora Torschuetze jederzeit",
+          "quote": 3.0,
+          "status": "gewonnen",
+          "begruendung": "direkter Tipp-Match (bay-her-4)"
+        },
+        {
+          "spiel_id": "2026-12-01-bmg-dar",
+          "markt": "Franck Honorat Torschuetze jederzeit",
+          "quote": 2.8,
+          "status": "verloren",
+          "begruendung": "direkter Tipp-Match (bmg-dar-5)"
+        },
+        {
+          "spiel_id": "2026-12-01-cov-ips",
+          "markt": "Jack Rudoni Torschuetze jederzeit",
+          "quote": 3.2,
+          "status": "verloren",
+          "begruendung": "Jack Rudoni traf nicht, kein Boost"
+        }
+      ],
+      "gewinn_euro": -2.5,
+      "auszahlung_euro": 0,
+      "kommentar": "Kombi via Watchdog aufgeloest aus Bein-Status (tipps_ergebnis + volle_analyse)."
     },
     {
       "kombi_id": "kombi-moonshot",
-      "status": "offen",
-      "gesamtquote": 288.75
+      "status": "verloren",
+      "gesamtquote": 288.75,
+      "beine_ergebnis": [
+        {
+          "spiel_id": "2026-12-01-bay-her",
+          "markt": "Sieg Hertha BSC (90 Min)",
+          "quote": 5.5,
+          "status": "verloren",
+          "begruendung": "Endstand 6:1 - Hertha BSC (90 Min)"
+        },
+        {
+          "spiel_id": "2026-12-01-cov-ips",
+          "markt": "Sieg Ipswich Town (90 Min)",
+          "quote": 3.5,
+          "status": "verloren",
+          "begruendung": "Endstand 2:0 - Ipswich Town (90 Min)"
+        },
+        {
+          "spiel_id": "2026-12-01-int-gen",
+          "markt": "Mario Osmajic 2+ Tore",
+          "quote": 15.0,
+          "status": "verloren",
+          "begruendung": "Mario Osmajic Tore: 0"
+        }
+      ],
+      "kommentar": "Kombi via Watchdog aufgeloest aus Bein-Status (tipps_ergebnis + volle_analyse).",
+      "gewinn_euro": -1,
+      "auszahlung_euro": 0
     }
   ],
-  "ausgewertet_am": "2026-12-02T06:07:56+00:00"
+  "ausgewertet_am": "2026-12-02T06:07:56+00:00",
+  "watchdog_recovery_am": "2026-12-02T07:07:15Z"
 }
