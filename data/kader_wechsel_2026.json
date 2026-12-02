@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-30 (Auswertung 29.11.)",
+  "stand": "2026-12-02 (Auswertung 2026-12-01)",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -1074,6 +1074,62 @@
       "ablöse_mio": 0,
       "hinweis": "Aufgefallen bei Auswertung 2026-11-28: Wilson Doppelpack (19., 32.) beim 0:4-Sieg Brentfords in Old Trafford - erster Brentford-Sieg dort seit 1937. 34-jaehriger Ziel-Stuermer, 1-Jahresvertrag. Letzte PL-Saison 25/26: 7 Tore / 35 PL-Auftritte fuer West Ham. Rolle bei Brentford: Option neben Igor Thiago (Keith-Andrews-Rotation). Fuer Brentford-Torschuetzen-Tipps aktive Option, besonders bei Thiago-Rotation oder als Joker.",
       "quelle": "https://www.brentfordfc.com/en/news/match-reports-manchester-united-0-brentford-4-premier-league-28-11-2026-callum-wilson-kristoffer-ajer-kevin-schade"
+    },
+    {
+      "spieler": "Gyan de Regt",
+      "zu": "Holstein Kiel",
+      "position": "Mittelstuermer",
+      "stand": "2026-12-02",
+      "hinweis": "Kiel-Stamm-9er 2.BL 2026/27, Pokal-Hattrick-Scorer (7., 63., 68.) beim 5:2 gegen 1. FC Koeln am 01.12.2026 (Achtelfinale DFB-Pokal). Volumen-Backup-Stuermer-Profil, Torschuetzen-Volumen-Kandidat gegen BL-Defensen.",
+      "quelle": "https://www.kicker.de/kiel-gegen-koeln-2026-dfb-pokal-5275754/spielinfo"
+    },
+    {
+      "spieler": "Brandon Thomas-Asante",
+      "zu": "Coventry City",
+      "position": "Mittelstuermer",
+      "stand": "2026-12-02",
+      "hinweis": "Coventry-Doppelpack-Scorer (42., 88.) beim 2:0 gegen Ipswich (PL 01.12.2026) - Volumen-9er 2026/27, 3 PL-Heim-Siege in Folge. Fuer Rudoni-Tipps-Kritik: nicht Rudoni, sondern Thomas-Asante ist der Coventry-Volumen-Scorer.",
+      "quelle": "https://www.espn.com/soccer/match/_/gameId/401879221"
+    },
+    {
+      "spieler": "Milan Smit",
+      "zu": "SV Darmstadt 98",
+      "position": "Mittelstuermer",
+      "stand": "2026-12-02",
+      "hinweis": "Darmstadt-Torschuetze (50.) beim Pokal-Sieg 2:1 in Gladbach am 01.12.2026. 2.BL-Volumen-9er 2026/27, Pokal-Scorer gegen BL-Defense.",
+      "quelle": "https://www.hessenschau.de/sport/fussball/darmstadt-98/dfb-pokal-darmstadt-98-feiert-historischen-erfolg-in-gladbach-v1,lilien-gladbach-120.html"
+    },
+    {
+      "spieler": "Fynn-Luca Lakenmacher",
+      "zu": "SV Darmstadt 98",
+      "position": "Mittelstuermer",
+      "stand": "2026-12-02",
+      "hinweis": "Darmstadt-Siegtorschuetze (83.) beim 2:1 in Gladbach am 01.12.2026. Joker-Profil + Volumen-9er in Richter/Vukotic-Verband.",
+      "quelle": "https://www.hessenschau.de/sport/fussball/darmstadt-98/dfb-pokal-darmstadt-98-feiert-historischen-erfolg-in-gladbach-v1,lilien-gladbach-120.html"
+    },
+    {
+      "spieler": "Noah Codjo-Evora",
+      "zu": "FC Bayern Muenchen",
+      "position": "Mittelstuermer (U19-Debuetant)",
+      "stand": "2026-12-02",
+      "hinweis": "Bayern-Debuet in Startelf 01.12.2026 gegen Hertha (Kane-Ausfall). Hat Backheel-Assist zum 1:0 Olise (2. Min) gemacht, selbst nicht getroffen, 60. Min fuer Bischof ausgewechselt (Bischof traf 67. - validiert Einwechslungs-Boost). Volumen-Backup bei Kane-Ausfaellen, Vertrag bis 2030.",
+      "quelle": "https://en.wikipedia.org/wiki/Noah_Codjo-Evora"
+    },
+    {
+      "spieler": "Phil Harres",
+      "zu": "Holstein Kiel",
+      "position": "Mittelstuermer",
+      "stand": "2026-12-02",
+      "hinweis": "Kiel-Elfmeterschuetze zum 5:2 (87.) gegen Koeln am 01.12.2026. Zweiter Volumen-Option neben de Regt.",
+      "quelle": "https://www.kicker.de/kiel-gegen-koeln-2026-dfb-pokal-5275754/spielinfo"
+    },
+    {
+      "spieler": "Jonas Therkelsen",
+      "zu": "Holstein Kiel",
+      "position": "Mittelstuermer/Fluegel",
+      "stand": "2026-12-02",
+      "hinweis": "Kiel-Fruehtor-Schuetze (9.) beim 5:2 gegen Koeln am 01.12.2026. 2.BL-Scorer-Option.",
+      "quelle": "https://www.sportschau.de/fussball/dfbpokal/kiel-erlebt-grossen-pokalabend-gegen-koeln,spielbericht-dfb-pokal-hoelstein-kiel-fc-koeln-100.html"
     }
   ],
   "trainer_2026_27": [

@@ -1,5 +1,5 @@
 {
-  "letzte_berechnung": "2026-12-01T06:13:07+00:00",
+  "letzte_berechnung": "2026-12-02T06:15:07+00:00",
   "gesamt": {
     "tipps": 251,
     "gewonnen": 154,
@@ -12,15 +12,15 @@
     "roi_prozent": 35.5
   },
   "letzte_30_tage": {
-    "tipps": 105,
-    "gewonnen": 57,
-    "verloren": 41,
+    "tipps": 91,
+    "gewonnen": 47,
+    "verloren": 38,
     "push": 0,
-    "offen": 7,
-    "einsatz": 98.0,
-    "netto": 39.0,
-    "trefferquote": 58.2,
-    "roi_prozent": 39.8
+    "offen": 6,
+    "einsatz": 85.0,
+    "netto": 22.05,
+    "trefferquote": 55.3,
+    "roi_prozent": 25.9
   },
   "letzte_90_tage": {
     "tipps": 251,
@@ -2828,6 +2828,288 @@
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-01",
+      "gesamt": {
+        "tipps": 12,
+        "gewonnen": 6,
+        "verloren": 6,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 12.0,
+        "netto": 9.55,
+        "trefferquote": 50.0,
+        "roi_prozent": 79.6
+      },
+      "spiele": [
+        {
+          "id": "2026-12-01-stu-dre",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+          "heim": "VfB Stuttgart",
+          "gast": "SG Dynamo Dresden",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg VfB Stuttgart (90 Min)",
+              "quote": 1.4,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.4,
+              "kommentar": "VfB Stuttgart 2:1 - Sieg eingeloest."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.8,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.8,
+              "kommentar": "Endstand 2:1, 3 Tore insgesamt - knapp ueber 2.5."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-kie-koe",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+          "heim": "Holstein Kiel",
+          "gast": "1. FC Koeln",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "1. FC Koeln oder Remis (Doppelte Chance)",
+              "quote": 1.33,
+              "kategorie": "safe",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Kiel 5:2 - DC X2 (Koeln oder Remis) verloren."
+            },
+            {
+              "markt": "Sieg 1. FC Koeln (90 Min)",
+              "quote": 1.9,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Koeln verlor 2:5 in Kiel - Pokal-Blamage."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-bmg-dar",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+          "heim": "Borussia Moenchengladbach",
+          "gast": "SV Darmstadt 98",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Borussia Moenchengladbach oder Remis (Doppelte Chance)",
+              "quote": 1.3,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Darmstadt 2:1-Sieg in Gladbach - DC 1X verloren."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-bay-her",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+          "heim": "FC Bayern Muenchen",
+          "gast": "Hertha BSC",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg FC Bayern Muenchen (90 Min)",
+              "quote": 1.6,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.6,
+              "kommentar": "Bayern 6:1 - Sieg deutlich eingeloest."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.65,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.65,
+              "kommentar": "Endstand 6:1, 7 Tore - Ueber 2.5 klar."
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.8,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.8,
+              "kommentar": "BTTS JA: Bayern 6 Tore + Sessa (45.) fuer Hertha."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-int-gen",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+          "heim": "Inter Mailand",
+          "gast": "Genoa CFC",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Inter Mailand (90 Min)",
+              "quote": 1.3,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.3,
+              "kommentar": "Inter 1:0 - Sieg eingeloest, Provedel hielt Messias-Elfmeter in 93."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Endstand 1:0, nur 1 Tor - Ueber 2.5 verfehlt."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-cov-ips",
+          "liga": "Premier League 2026/27 - Matchweek 15",
+          "heim": "Coventry City",
+          "gast": "Ipswich Town",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.95,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Endstand 2:0, nur 2 Tore - Ueber 2.5 verfehlt."
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.8,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Ipswich zu Null - BTTS verloren."
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe-Kombi 3er",
+          "kategorie": "safe",
+          "gesamtquote": 3.46,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg VfB Stuttgart (90 Min)",
+              "quote": 1.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg 1. FC Koeln (90 Min)",
+              "quote": 1.9,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Inter Mailand (90 Min)",
+              "quote": 1.3,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi 4er (Tor-Totals + BTTS)",
+          "kategorie": "balance",
+          "gesamtquote": 11.29,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.8,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.95,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.95,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko-Kombi Torschuetzen",
+          "kategorie": "risk",
+          "gesamtquote": 26.88,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Noah Codjo-Evora Torschuetze jederzeit",
+              "quote": 3.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Franck Honorat Torschuetze jederzeit",
+              "quote": 2.8,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Jack Rudoni Torschuetze jederzeit",
+              "quote": 3.2,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Moonshot-Kombi",
+          "kategorie": "moonshot",
+          "gesamtquote": 288.75,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Hertha BSC (90 Min)",
+              "quote": 5.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Ipswich Town (90 Min)",
+              "quote": 3.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Mario Osmajic 2+ Tore",
+              "quote": 15.0,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-11-30",
       "gesamt": {

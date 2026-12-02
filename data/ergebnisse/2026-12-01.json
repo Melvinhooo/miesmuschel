@@ -1,0 +1,1700 @@
+{
+  "datum": "2026-12-01",
+  "erstellt_am": "2026-12-01T13:30:00+01:00",
+  "modus": "tag",
+  "hinweis": "Dienstag 01.12.2026 - Pokal-Tag: DFB-Pokal-Achtelfinale + Coppa Italia-Ottavi + 1 PL-Match. 6 Spiele im Fenster: Stuttgart-Dresden 18:00, Kiel-Koeln 18:00, Gladbach-Darmstadt 20:45, Bayern-Hertha 20:45, Inter-Genoa 21:00, Coventry-Ipswich 21:00. Kasse 1000€, Stufe 1 (konservativ, Saison-ROI noch unter +5%). 2:0-Insurance greift NUR in Bundesliga + CL - DFB-Pokal + Coppa Italia + PL laufen heute OHNE Insurance. Bayern mit halbem Kader (Kane, Musiala, Olise, Davies, Gnabry, Laimer, Saibari, Neuer, Diaz OUT) gegen Hertha-Spitzenreiter (12 Siege 1 Remis in 2.BL) - KEIN SAFE auf Bayern-Sieg trotz Favoritenrolle. BMG Rang 18 Bundesliga (4 Pkt in 10) - auch Heim-Favorit nur Value. Reine Coinflip-Partie Coventry-Ipswich nur 3 Tipps (HR2).",
+  "spiele": [
+    {
+      "id": "2026-12-01-stu-dre",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "heim": "VfB Stuttgart",
+      "gast": "SG Dynamo Dresden",
+      "anstoss": "2026-12-01T18:00:00+01:00",
+      "stadion": "MHP Arena, Stuttgart",
+      "saison_kontext": {
+        "parallel_heim": "keine - VfB im Pokal-Fokus, keine europäische Doppelbelastung diese Woche",
+        "parallel_gast": "keine - Dresden nicht im Europapokal, nur 2. Bundesliga + Pokal",
+        "saisonziel_heim": "Europa-Quali / aktuell Rang 9 Bundesliga mit 14 Pkt aus 12 Spielen - Form-Welle: 1-0 Werder, 0-0 Schalke, 2-2 Frankfurt",
+        "saisonziel_gast": "Klassenerhalt 2. Bundesliga + Pokal-Fortschritt - Dresden erstmals seit 2014/15 wieder im Achtelfinale, bisher 0 Gegentore im Pokal",
+        "motivations_asymmetrie": "Bundesliga-Favorit Stuttgart (Heim, 5. Achtelfinale in Folge) gegen 2.BL-Underdog Dresden. Stuttgart heim ungeschlagen in 8 Pflichtspielen H2H gegen Dresden (5S 3U). Dresden defensiv im Pokal auffallend stabil (0 Gegentore in 2 Runden) - deshalb edge Richtung Stuttgart aber Tor-Total nicht hoch.",
+        "recovery_heim": "4 Tage - Stuttgart 2-2 Frankfurt am 28.11., Rotation moeglich",
+        "recovery_gast": "4 Tage - Dresden zuletzt 28.11. in 2.BL, frisch",
+        "quellen": [
+          "https://www.vfb.de/de/vfb/aktuell/neues/profis/2627/ansetzung-dfb-pokal-achtelfinale-2627/",
+          "https://www.dynamo-dresden.de/aktuelles/news/fans/faninfo-vor-dem-pokalspiel-in-stuttgart",
+          "https://www.bundesliga.com/de/dfb-pokal/spieltag/2026-2027/achtelfinale/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker",
+          "https://www.sport.de/sportwetten/tipps/vfb-stuttgart-vs-dynamo-dresden-wett-tipp-01-12-2026/"
+        ]
+      },
+      "news": [
+        "Stuttgart und Dresden beide bisher 0 Gegentore im Pokal 2026/27 - defensiv-starkes Matchup",
+        "H2H Heimstatistik: VfB in 8 Pflichtspielen zuhause gegen Dresden ungeschlagen (5 Siege, 3 Remis)",
+        "VfB-Form in Bundesliga durchschnittlich: 1-0 Werder (07.11.), 0-0 bei Schalke (21.11.), 2-2 Frankfurt (28.11.) - Rang 9",
+        "2:0-Insurance greift NICHT (DFB-Pokal nicht in bet365-Aktionsregel, nur 1. BL + CL)"
+      ],
+      "tipps": [
+        {
+          "id": "stu-dre-1",
+          "kategorie": "safe",
+          "markt": "Sieg VfB Stuttgart (90 Min)",
+          "quote": 1.4,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.32,
+          "empfohlener_einsatz_prozent": 2.0,
+          "empfohlener_einsatz_euro": 20,
+          "begruendung": "Bundesliga-Favorit heim gegen 2.BL-Underdog, H2H 8 Spiele ungeschlagen, DFB-Pokal 2026/27 Goldgrube (84.6% Hit, +21% ROI). Dresden defensiv stabil aber qualitativ klarer Unterschied. Goldgrube Sieg (71.4%/+34.5%). 20€ bei 1000€ Kasse.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "stu-dre-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.8,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.71,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "VfB zuhause offensiv (1-0, 2-2 in letzten Heimspielen - Tor-Linie bei 2.5). Gegen Dresden-Defense die zwar im Pokal 0 kassierte aber in 2.BL regelmaessig durchlaessig. Pokal-Matches gegen Bundesligisten oft hoch-skorend. Goldgrube Ueber 2.5 (57.1%/+32.6%). 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "stu-dre-3",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 2.1,
+          "edge_prozent": 3.0,
+          "faire_quote": 2.04,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Dresden hat Pokal-Kampfgeist + kann Standards nutzen - BTTS-Pattern nicht ausgeschlossen. Aber VfB-Heim-Defensive im Pokal noch null kassiert + Dresden-Offensive im Pokal wirkte zuhause-fokussiert. BTTS Goldgrube (+43%) aber Wackel wegen Defensiv-Trend beider. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "stu-dre-4",
+          "kategorie": "wackel",
+          "markt": "Deniz Undav Torschuetze jederzeit",
+          "quote": 2.3,
+          "edge_prozent": 2.0,
+          "faire_quote": 2.25,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Undav Stuttgart-Top-Stuermer (Woltemade zu Newcastle Sommer 2026 abgegangen). Torschuetzen Jederzeit ist aktuell Bluter (-10% ROI, 30.4% Hit laut markt_bluter.json) - deshalb nur Wackel. Volume-Chance gegen Pokal-Underdog realistisch. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim_tore": 2,
+        "gast_tore": 1,
+        "halbzeit_heim": 1,
+        "halbzeit_gast": 1,
+        "status": "FINISHED"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "stu-dre-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.4,
+          "kommentar": "VfB Stuttgart 2:1 - Sieg eingeloest."
+        },
+        {
+          "tipp_id": "stu-dre-2",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.8,
+          "kommentar": "Endstand 2:1, 3 Tore insgesamt - knapp ueber 2.5."
+        },
+        {
+          "tipp_id": "stu-dre-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 2.1,
+          "kommentar": "BTTS JA: Fuehrich (22. Stuttgart), Keller (45+2. Dresden ET)."
+        },
+        {
+          "tipp_id": "stu-dre-4",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Undav selbst traf nicht. Als Einwechselspieler/Starter bis 75. - El-Khannouss-Tor 53. fiel vor Auswechslung durch Demirovic (75.) - Einwechslungs-Boost greift nicht."
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "1:1",
+        "endstand": "2:1",
+        "tore": [
+          {
+            "min": 22,
+            "team": "heim",
+            "spieler": "Fuehrich",
+            "stand_danach": "1:0"
+          },
+          {
+            "min": 47,
+            "team": "gast",
+            "spieler": "Keller",
+            "stand_danach": "1:1",
+            "notiz": "45+2 Elfmeter"
+          },
+          {
+            "min": 53,
+            "team": "heim",
+            "spieler": "El Khannouss",
+            "stand_danach": "2:1"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Kein Rueckstand >= 2 Tore - keine Drehung."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": true,
+          "ueber_3_5": false,
+          "halbzeit_endstand": "Unentschieden/Stuttgart",
+          "kein_team_zu_null": true
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Stuttgart gegen 2.BL-Underdog knapp 2:1 - Pokal-Enge wie H2H-Statistik erwarten liess. Dresden-Elfmeter vor der Pause brachte kurze Spannung, El Khannouss (eingewechselt 53.?) direkt mit Siegtor."
+        ]
+      }
+    },
+    {
+      "id": "2026-12-01-kie-koe",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "heim": "Holstein Kiel",
+      "gast": "1. FC Koeln",
+      "anstoss": "2026-12-01T18:00:00+01:00",
+      "stadion": "Holstein-Stadion, Kiel",
+      "saison_kontext": {
+        "parallel_heim": "keine - Kiel nur 2.BL + Pokal",
+        "parallel_gast": "keine - Koeln nach 1:1 bei Bayern und 5:0 gegen Elversberg in Bundesliga-Mittelfeld, kein Europapokal 2026/27",
+        "saisonziel_heim": "Klassenerhalt 2.BL / Pokal-Sensation - Kiel schlug Kaiserslautern 3:0 zuletzt",
+        "saisonziel_gast": "BL-Mittelfeld konsolidieren - Koeln mit 5:0 gegen Elversberg (vor 5 Tagen) in aktueller Form-Welle",
+        "motivations_asymmetrie": "Koeln auswaerts gegen 2.BL-Kiel klarer Favorit. Beide mit mehreren Ausfaellen (Kiel 7 OUT, Koeln 5 OUT). Koeln-Form-Welle (5:0 Elversberg) sticht - aber Pokal ist Pokal, Kiel zuhause mit lauter Kulisse immer gefaehrlich.",
+        "recovery_heim": "4-5 Tage - Kiel zuletzt 28.11., frisch",
+        "recovery_gast": "4-5 Tage - Koeln zuletzt 28.11. mit 5:0 gegen Elversberg, Form + Selbstvertrauen",
+        "quellen": [
+          "https://www.holstein-kiel.de/news-profis/dfb-pokal-achtelfinale-gegen-koeln-zeitgenau-terminiert/",
+          "https://fc.de/aktuelles/news/faninfos-fuer-die-pokal-tour-nach-kiel",
+          "https://www.bundesliga.com/de/dfb-pokal/spieltag/2026-2027/achtelfinale/holstein-kiel-vs-1-fc-koeln/liveticker",
+          "https://www.fussballnationalmannschaft.net/aufstellung-kiel-koeln-dfb-pokal-achtelfinale-123344722.html"
+        ]
+      },
+      "news": [
+        "Koeln letzte Bundesliga-Spiele: 1:1 bei Bayern, 5:0 gegen Elversberg - starker Lauf, Buelter + Said El Mala als Doppelsturm",
+        "Kiel schlug Kaiserslautern 3:0 am 28.11., bisher 0 Gegentore in beiden Pokal-Runden",
+        "Kiel mit 7 Ausfaellen, Koeln mit 5 Ausfaellen - Bank bei beiden schmal",
+        "2:0-Insurance greift NICHT (DFB-Pokal nicht in bet365-Aktionsregel)"
+      ],
+      "tipps": [
+        {
+          "id": "kie-koe-1",
+          "kategorie": "safe",
+          "markt": "1. FC Koeln oder Remis (Doppelte Chance)",
+          "quote": 1.33,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.25,
+          "empfohlener_einsatz_prozent": 2.0,
+          "empfohlener_einsatz_euro": 20,
+          "begruendung": "Bundesliga-Qualitaet + Form-Welle (5:0 Elversberg) schlaegt 2.BL-Kiel auswaerts. Kiel darf gegen Koeln kein eigenes Gewinn-Szenario sein. Goldgrube DC X2 (81%/+8.8%) + DFB-Pokal 2.Runde Goldgrube (+21%). 20€ bei 1000€ Kasse.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "kie-koe-2",
+          "kategorie": "value",
+          "markt": "Sieg 1. FC Koeln (90 Min)",
+          "quote": 1.9,
+          "edge_prozent": 7.0,
+          "faire_quote": 1.78,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Koeln in Form (5:0 gegen Elversberg), Buelter + El Mala im Sturm. Kiel zuhause zwar Pokal-Underdog aber im Pokal 0 Gegentore - deshalb Value nicht Safe. Goldgrube Sieg (+34.5%). 2:0-Insurance greift NICHT (nur BL + CL). 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "kie-koe-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "edge_prozent": 4.0,
+          "faire_quote": 1.68,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Koeln mit 5 Toren im letzten Spiel + Kiel-Offensive kann treffen (3:0 Kaiserslautern). Aber Kiels Pokal-Defense 0 Gegentore ist ein Gegenargument. Goldgrube Ueber 2.5 (+32.6%) - trotzdem Wackel wegen Defensiv-Erfolg Kiel. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "kie-koe-4",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.95,
+          "edge_prozent": 3.0,
+          "faire_quote": 1.89,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Kiel heim treffen fast immer (nur 1 Spiel in 2.BL ohne Tor), Koeln offensiv in Form. Beide schiessen = BTTS plausibel. BTTS Goldgrube (+43%) aber Wackel wegen Kiel-Pokal-Defense. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "kie-koe-5",
+          "kategorie": "wackel",
+          "markt": "Marius Buelter Torschuetze jederzeit",
+          "quote": 2.6,
+          "edge_prozent": 3.0,
+          "faire_quote": 2.52,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Buelter Stamm-9er Koeln (bzw. im Starter-XI laut Aufstellung 01.12.), Volume-Chance gegen 2.BL-Abwehr. Torschuetzen Jederzeit Bluter (-10% ROI) - deshalb Wackel. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim_tore": 5,
+        "gast_tore": 2,
+        "halbzeit_heim": 2,
+        "halbzeit_gast": 1,
+        "status": "FINISHED"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "kie-koe-1",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Kiel 5:2 - DC X2 (Koeln oder Remis) verloren."
+        },
+        {
+          "tipp_id": "kie-koe-2",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Koeln verlor 2:5 in Kiel - Pokal-Blamage."
+        },
+        {
+          "tipp_id": "kie-koe-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.75,
+          "kommentar": "Endstand 5:2, 7 Tore - Ueber 2.5 klar."
+        },
+        {
+          "tipp_id": "kie-koe-4",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.95,
+          "kommentar": "BTTS JA: Kiel (de Regt + Therkelsen + Harres), Koeln (El Mala + Maina)."
+        },
+        {
+          "tipp_id": "kie-koe-5",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Buelter laut Startelf-Quelle (Ligainsider: Kainz/Ache/Maina im Sturm) nicht in Startelf - und traf nicht. Kein Einwechslungs-Boost."
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "2:1",
+        "endstand": "5:2",
+        "tore": [
+          {
+            "min": 7,
+            "team": "heim",
+            "spieler": "de Regt",
+            "stand_danach": "1:0"
+          },
+          {
+            "min": 9,
+            "team": "heim",
+            "spieler": "Therkelsen",
+            "stand_danach": "2:0"
+          },
+          {
+            "min": 17,
+            "team": "gast",
+            "spieler": "El Mala",
+            "stand_danach": "2:1",
+            "notiz": "Elfmeter"
+          },
+          {
+            "min": 50,
+            "team": "gast",
+            "spieler": "Maina",
+            "stand_danach": "2:2"
+          },
+          {
+            "min": 63,
+            "team": "heim",
+            "spieler": "de Regt",
+            "stand_danach": "3:2"
+          },
+          {
+            "min": 68,
+            "team": "heim",
+            "spieler": "de Regt",
+            "stand_danach": "4:2"
+          },
+          {
+            "min": 87,
+            "team": "heim",
+            "spieler": "Harres",
+            "stand_danach": "5:2",
+            "notiz": "Elfmeter nach VAR"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Koeln glich zum 2:2 aus (nur 1-Tor-Differenz Rueckstand max.) - Kiel zog danach davon, keine Drehung."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": true,
+          "ueber_3_5": true,
+          "ueber_4_5": true,
+          "ueber_5_5": true,
+          "ueber_6_5": true,
+          "halbzeit_endstand": "Kiel/Kiel",
+          "kein_team_zu_null": true
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Zweitligist Kiel demontiert Bundesliga-Koeln 5:2 - Dreifachtorschuetze Gyan de Regt (7., 63., 68.) als Kiel-Held. Koeln-Form-Welle (5:0 Elversberg zuvor) voellig verpufft; DC X2 Goldgrube versagte hart bei Pokal-Sensation."
+        ]
+      }
+    },
+    {
+      "id": "2026-12-01-bmg-dar",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "heim": "Borussia Moenchengladbach",
+      "gast": "SV Darmstadt 98",
+      "anstoss": "2026-12-01T20:45:00+01:00",
+      "stadion": "ista-Borussia-Park, Moenchengladbach",
+      "saison_kontext": {
+        "parallel_heim": "keine - BMG nicht im Europapokal 2026/27",
+        "parallel_gast": "keine - Darmstadt 2.BL, kein Europapokal",
+        "saisonziel_heim": "Klassenerhalt 1.BL - BMG als Rang 18 mit 4 Pkt aus 10 Spielen, 1 Sieg 1 Remis 8 Pleiten unter Trainer Alexander Blessin (seit 22.09.2026, 17% Winrate)",
+        "saisonziel_gast": "Oberes Tabellenmittelfeld 2.BL + Pokal-Fortschritt - Darmstadt Richter + Vukotic Stamm-11",
+        "motivations_asymmetrie": "BMG tief in Bundesliga-Krise (Rang 18, nur 1 Sieg in 10 Spielen) - trotz Heim-Favoriten-Rolle KEIN SAFE moeglich (HR5 Selbstwiderspruch). Edge noch Richtung BMG wegen Qualitaet im Kader, aber Darmstadt aus 2.BL-Spielalltag + BMG-Defense durchlaessig = reale Pokal-Ueberraschungs-Chance.",
+        "recovery_heim": "4 Tage - BMG zuletzt 28.11. (vermutlich Niederlage in BL-Serie)",
+        "recovery_gast": "4 Tage - Darmstadt zuletzt 28.11., frisch",
+        "quellen": [
+          "https://www.borussia.de/news/dfb-pokal-achtelfinale-gegen-darmstadt-am-spaeten-dienstagabend",
+          "https://www.mightytips.com/football-predictions/borussia-mgladbach-vs-darmstadt-prediction-01-12-2026/",
+          "https://dailysports.net/predictions/a-cup-escape-from-the-bundesliga-crisis-borussia-monchengladbach-vs-darmstadt-prediction-01122026/",
+          "https://www.footballticketnet.com/de/dfb-pokal/borussia-monchengladbach-vs-sv-darmstadt-98-borussia-park-football-tickets/event/135815",
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_Borussia_M%C3%B6nchengladbach_season"
+        ]
+      },
+      "news": [
+        "BMG Krise: Rang 18 Bundesliga mit 4 Pkt aus 10 Spielen (1S 1U 8N), Trainer Blessin seit 22.09.2026 mit 17% Winrate",
+        "Dicks, Chiarodia, Itakura, Honorat in probabler Elf (Rocco Reitz nicht mehr dabei - zu RB Leipzig Juli 2026)",
+        "Darmstadt mit Vukotic, Petretta, Luehrs, Richter - 2.BL-Stamm-Elf",
+        "2:0-Insurance greift NICHT (DFB-Pokal nicht in bet365-Aktionsregel)"
+      ],
+      "tipps": [
+        {
+          "id": "bmg-dar-1",
+          "kategorie": "value",
+          "markt": "Borussia Moenchengladbach oder Remis (Doppelte Chance)",
+          "quote": 1.3,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.24,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "BMG in Krise aber zuhause gegen 2.BL-Darmstadt wahrscheinlichster Ausgang. Darmstadt-Sieg bleibt moeglich (Pokal) deshalb kein Sieg-Tipp als Safe. Goldgrube DC 1X (73.9%/+42.7%). HR5 Selbstwiderspruch: Krisen-Team bekommt kein SAFE - deshalb Value. 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "bmg-dar-2",
+          "kategorie": "value",
+          "markt": "Unter 3.5 Tore",
+          "quote": 1.45,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.38,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "BMG-Offense versiegt (1 Sieg in 10 BL-Spielen zeigt torarme Form), Darmstadt 2.BL-Niveau. Beide Spiele eher 1-0 / 2-0 / 1-1. Goldgrube Unter 2.5 via Ueberschneidung nutzbar. 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "bmg-dar-3",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.8,
+          "edge_prozent": 3.0,
+          "faire_quote": 1.75,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "BMG-Defense ist gaengig durchlaessig (8 Pleiten in 10 Spielen), Darmstadt-Offensive mit Richter + Vukotic macht realistische Tor-Chancen. BTTS Goldgrube (+43%). Wackel weil BMG Offense selbst limitiert. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "bmg-dar-4",
+          "kategorie": "wackel",
+          "markt": "Sieg Borussia Moenchengladbach (90 Min)",
+          "quote": 1.7,
+          "edge_prozent": 4.0,
+          "faire_quote": 1.63,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "BMG-Sieg direkt ist wegen BL-Form nicht Safe/Value. HR5 Selbstwiderspruch greift: Krise + Favoriten-Rolle ergeben Wackel. 2:0-Insurance greift NICHT (Pokal). 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "bmg-dar-5",
+          "kategorie": "wackel",
+          "markt": "Franck Honorat Torschuetze jederzeit",
+          "quote": 2.8,
+          "edge_prozent": 3.0,
+          "faire_quote": 2.72,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Honorat als BMG-Fluegel/Volumen-Scorer in probabler Startelf. Torschuetzen Jederzeit Bluter (-10%) deshalb Wackel. Form-Krise BMG-weit aber Honorat einer der wenigen Hoffnungstraeger. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim_tore": 1,
+        "gast_tore": 2,
+        "halbzeit_heim": 0,
+        "halbzeit_gast": 0,
+        "status": "FINISHED"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "bmg-dar-1",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Darmstadt 2:1-Sieg in Gladbach - DC 1X verloren."
+        },
+        {
+          "tipp_id": "bmg-dar-2",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.45,
+          "kommentar": "Endstand 1:2, 3 Tore - Unter 3.5 gehalten."
+        },
+        {
+          "tipp_id": "bmg-dar-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.8,
+          "kommentar": "BTTS JA: Itakura (59. Gladbach), Smit + Lakenmacher (Darmstadt)."
+        },
+        {
+          "tipp_id": "bmg-dar-4",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "BMG-Sieg verfehlt (1:2). HR5 Selbstwiderspruch bewahrt Kombi - aber Einzeltipp verloren."
+        },
+        {
+          "tipp_id": "bmg-dar-5",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Honorat kam als Einwechsler rein und leistete sich Ballverlust vor dem 1:2 - traf selbst nicht. Da Honorat NICHT ausgewechselt wurde (sondern eingewechselt), greift kein Einwechslungs-Boost."
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "0:0",
+        "endstand": "1:2",
+        "tore": [
+          {
+            "min": 50,
+            "team": "gast",
+            "spieler": "Smit",
+            "stand_danach": "0:1"
+          },
+          {
+            "min": 59,
+            "team": "heim",
+            "spieler": "Itakura",
+            "stand_danach": "1:1",
+            "notiz": "Kopfball nach Scally-Vorlage"
+          },
+          {
+            "min": 83,
+            "team": "gast",
+            "spieler": "Lakenmacher",
+            "stand_danach": "1:2",
+            "notiz": "nach Weisshaupt-Vorlage, ausgehend von Honorat-Ballverlust"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Rueckstand nur 1 Tor, Ausgleich, dann wieder 1-Tor-Rueckstand - keine >=2-Tor-Fuehrung umgedreht."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": true,
+          "ueber_3_5": false,
+          "halbzeit_endstand": "Unentschieden/Darmstadt",
+          "kein_team_zu_null": true
+        },
+        "rotation_highlights": [
+          {
+            "team": "heim",
+            "spieler": "Blessin-Team",
+            "details": "Trotz Pokal-Fokus keine deutliche Rotation - Krise bleibt sichtbar, 10. BL-Niederlage/Pokal-Aus im 11. Pflichtspiel."
+          }
+        ],
+        "einwechslungs_tor_highlights": [
+          {
+            "team": "heim",
+            "ein": "Honorat",
+            "aus": "n/a",
+            "minute": null,
+            "tor": false,
+            "notiz": "Honorat eingewechselt, Ballverlust fuehrte zum 1:2 - Einwechslungs-Boost greift NICHT weil nicht fuer ihn eingewechselt wurde."
+          }
+        ],
+        "auffaellige_patterns": [
+          "Zweitligist Darmstadt siegt in Gladbach - Pokal-Sensation Nr. 2 des Abends nach Kiel. Krisen-Favoriten-Fluch bestaetigt (HR5 greift richtig): BMG ohne Sieg in Pflichtspielen weiter, Blessin-Winrate sinkt. Geraderichtiger HR5-Call: BMG nur DC/Value, nicht SAFE."
+        ]
+      }
+    },
+    {
+      "id": "2026-12-01-bay-her",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "heim": "FC Bayern Muenchen",
+      "gast": "Hertha BSC",
+      "anstoss": "2026-12-01T20:45:00+01:00",
+      "stadion": "Allianz Arena, Muenchen",
+      "saison_kontext": {
+        "parallel_heim": "UEFA Champions League - Ligaphase-Verlauf (Lille-Pleite 1:2 am 25.11., 3 Spiele ohne Sieg insgesamt)",
+        "parallel_gast": "keine - Hertha nur 2.BL + Pokal, kein Europapokal",
+        "saisonziel_heim": "Meisterschaft + CL - Bayern 1. Bundesliga, Titelverteidiger Pokal, aktuell 3 Pflichtspiele ohne Sieg (1-1 Koeln, 1-2 Lille, 0-0 HSV)",
+        "saisonziel_gast": "Aufstieg 1.BL + Pokal-Sensation - Hertha Spitzenreiter 2.BL mit 37 Pkt aus 13 Spielen (12S 1U 0N), 4-0 KSC am 28.11.",
+        "motivations_asymmetrie": "Bayern mit halbem Kader (Kane, Musiala, Olise, Davies, Gnabry, Laimer, Saibari, Neuer, Diaz OUT) gegen Hertha in historischer Top-Form - kein SAFE auf Bayern-Sieg moeglich (HR5 Selbstwiderspruch + HR2 Starausfall-Backup-Pflicht). Urbig im Tor, Codjo-Evora (19, U19) vorne als Backup fuer Kane. Hertha mit Grønning vorne und Brekalo/Adewumi im Zwischenbereich. Pokal-Sensation-Edge real aber Bayern-Heim-Qualitaet bleibt Favorit.",
+        "recovery_heim": "6 Tage - Bayern 0:0 bei HSV am 25.11. (Bundesliga) nach Lille-CL-Pleite",
+        "recovery_gast": "3 Tage - Hertha 4:0 gegen KSC am 28.11., maximales Momentum",
+        "quellen": [
+          "https://www.fussballnationalmannschaft.net/aufstellung-bayern-hertha-dfb-pokal-achtelfinale-123344718.html",
+          "https://www.fussballnationalmannschaft.net/fussball-heute-fc-bayern-vorschau-hertha-dfb-pokal-achtelfinale-123344915.html",
+          "https://de.nachrichten.yahoo.com/bayern-aufstellung-gegen-hertha-kompany-100540976.html",
+          "https://ran.joyn.de/sports/fussball/dfb-pokal/fc-bayern-vincent-kompany-stellt-verletzten-ranking-auf-so-steht-es-um-die-bayern-stars-vor-dem-hertha-kracher-224663",
+          "https://www.herthabsc.com/de/nachrichten/2026/11/los-achtelfinale-dfb-pokal-2627",
+          "https://fcbinside.de/2026/11/28/startelf-debuet-fuer-bayern-wer-ist-noah-codjo-evora/"
+        ]
+      },
+      "news": [
+        "Bayern 9 Ausfaelle: Kane (Syndesmose), Musiala (Muskel), Olise, Alphonso Davies, Gnabry, Laimer (Sprunggelenk), Saibari, Neuer (Fuss), Luis Diaz (Oberschenkel, OUT bis Monatsende laut Memory)",
+        "Bayern-Probable (4-2-3-1): Urbig; Stanisic, Upamecano, Tah, Ito; Kimmich, Bischof; Karl, Pavlovic, Brown; Codjo-Evora (19, U19-Debuetant als 9er)",
+        "Hertha-Probable (4-2-3-1): Gersbeck; Zeefuik, Gechter, Kolbe, Pedersen; Sessa, Seguin; Adewumi, Thorsteinsson, Brekalo; Groenning",
+        "Hertha-Serie: 12 Siege aus 13 2.BL-Spielen, 4-0 gegen KSC am 28.11. - historisch stark",
+        "Bayern 3 Pflichtspiele ohne Sieg (1-1 Koeln, 1-2 Lille, 0-0 HSV) - Form-Delle",
+        "2:0-Insurance greift NICHT (DFB-Pokal nicht in bet365-Aktionsregel)"
+      ],
+      "tipps": [
+        {
+          "id": "bay-her-1",
+          "kategorie": "wackel",
+          "markt": "Sieg FC Bayern Muenchen (90 Min)",
+          "quote": 1.6,
+          "edge_prozent": 3.0,
+          "faire_quote": 1.55,
+          "empfohlener_einsatz_prozent": 1.0,
+          "empfohlener_einsatz_euro": 10,
+          "begruendung": "Bayern Heim-Qualitaet bleibt Favorit, aber 9 Ausfaelle inkl. Kane + Musiala + Olise + Neuer + Diaz + 3 Pflichtspiele ohne Sieg + Hertha-Top-Form machen SAFE/VALUE unmoeglich. HR5 Selbstwiderspruch greift hart. 2:0-Insurance aus. 10€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "bay-her-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.56,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Bayern-Offense auch mit Rotation torgefaehrlich (Karl, Brown, Codjo-Evora), Hertha-Offensive im 2.BL-Scoring-Modus (4-0 KSC letzte Woche). Beide Mannschaften-Pokal-offensiv-eingestellt. Goldgrube Ueber 2.5 (57.1%/+32.6%). 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "bay-her-3",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.8,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.71,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Hertha mit 2 Toren pro Spiel in 2.BL (Groenning + Brekalo Volume), Bayern-Abwehr mit Urbig (nicht Neuer) hinter B-IV-Reihe auch anfaellig. BTTS Goldgrube (62.5%/+43.1%). 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "bay-her-4",
+          "kategorie": "wackel",
+          "markt": "Noah Codjo-Evora Torschuetze jederzeit",
+          "quote": 3.0,
+          "edge_prozent": 3.0,
+          "faire_quote": 2.91,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Codjo-Evora laut Probable-XI als Stamm-9er (Backup fuer Kane, OUT). 19-Jaehrige U19-Debuetant mit Vertrag bis 2030. HR2 Backup-Pflicht + Einwechslungs-Boost-Markt potenziell. Torschuetzen Bluter deshalb Wackel. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim_tore": 6,
+        "gast_tore": 1,
+        "halbzeit_heim": 3,
+        "halbzeit_gast": 1,
+        "status": "FINISHED"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "bay-her-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.6,
+          "kommentar": "Bayern 6:1 - Sieg deutlich eingeloest."
+        },
+        {
+          "tipp_id": "bay-her-2",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.65,
+          "kommentar": "Endstand 6:1, 7 Tore - Ueber 2.5 klar."
+        },
+        {
+          "tipp_id": "bay-her-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.8,
+          "kommentar": "BTTS JA: Bayern 6 Tore + Sessa (45.) fuer Hertha."
+        },
+        {
+          "tipp_id": "bay-her-4",
+          "status": "gewonnen",
+          "gewinn_faktor": 3.0,
+          "kommentar": "EINWECHSLUNGS-BOOST: Codjo-Evora traf selbst nicht, wurde aber in Min 60 fuer Bischof ausgewechselt - Bischof traf in Min 67 zum 4:1. Tor von Bischof zaehlt fuer Codjo-Evora laut bet365-Regel."
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "3:1",
+        "endstand": "6:1",
+        "tore": [
+          {
+            "min": 2,
+            "team": "heim",
+            "spieler": "Olise",
+            "stand_danach": "1:0",
+            "notiz": "nach Codjo-Evora-Hackentrick/Backheel"
+          },
+          {
+            "min": 12,
+            "team": "heim",
+            "spieler": "Kimmich",
+            "stand_danach": "2:0"
+          },
+          {
+            "min": 22,
+            "team": "heim",
+            "spieler": "Pavlovic",
+            "stand_danach": "3:0",
+            "notiz": "Assist Kimmich"
+          },
+          {
+            "min": 45,
+            "team": "gast",
+            "spieler": "Sessa",
+            "stand_danach": "3:1",
+            "notiz": "Assist Groenning"
+          },
+          {
+            "min": 67,
+            "team": "heim",
+            "spieler": "Bischof",
+            "stand_danach": "4:1",
+            "notiz": "Assist Karl - Einwechslungs-Boost-Tor fuer Codjo-Evora (60. raus)"
+          },
+          {
+            "min": 82,
+            "team": "heim",
+            "spieler": "Pavlovic",
+            "stand_danach": "5:1",
+            "notiz": "Assist Olise"
+          },
+          {
+            "min": 91,
+            "team": "heim",
+            "spieler": "Pavlovic",
+            "stand_danach": "6:1",
+            "notiz": "90+1, Assist Brown - Hattrick fuer Pavlovic"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Bayern fuehrt durchgehend - keine Drehung."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": true,
+          "ueber_3_5": true,
+          "ueber_4_5": true,
+          "ueber_5_5": true,
+          "ueber_6_5": false,
+          "halbzeit_endstand": "Bayern/Bayern",
+          "kein_team_zu_null": true,
+          "hattrick": "Pavlovic (Bayern)"
+        },
+        "rotation_highlights": [
+          {
+            "team": "heim",
+            "spieler": "Bayern-XI",
+            "details": "Trotz 9 Ausfaellen (Kane, Musiala, Olise-Rueckkehr, Diaz, Neuer, Davies, Gnabry, Laimer, Saibari) deutliche Dominanz - Karl, Pavlovic, Bischof als junge Buehne."
+          }
+        ],
+        "einwechslungs_tor_highlights": [
+          {
+            "team": "heim",
+            "ein": "Bischof",
+            "aus": "Codjo-Evora",
+            "minute": 60,
+            "tor": true,
+            "tor_minute": 67,
+            "notiz": "Einwechslungs-Boost GREIFT: Bischof traf in Min 67 fuer den in Min 60 ausgewechselten Codjo-Evora - Tipp bay-her-4 gewonnen."
+          }
+        ],
+        "auffaellige_patterns": [
+          "Bayern-Gala trotz halben Kader (9 Ausfaelle) - Pavlovic-Hattrick + Codjo-Evora-Backheel-Assist beim 1:0. Einwechslungs-Boost-Trigger lief beim Codjo-Evora-Tipp (bay-her-4) - exakt die CLAUDE.md-Volume-Backup-Stuermer-Logik, die HR2 Backup-Pflicht erzwingt, zahlt sich erstmals aus. Hertha-Form-Welle gestoppt, 2.BL-Spitzenreiter zerfaellt gegen rotierte Bayern."
+        ]
+      }
+    },
+    {
+      "id": "2026-12-01-int-gen",
+      "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+      "heim": "Inter Mailand",
+      "gast": "Genoa CFC",
+      "anstoss": "2026-12-01T21:00:00+01:00",
+      "stadion": "San Siro, Mailand",
+      "saison_kontext": {
+        "parallel_heim": "Serie A Rennen + UEFA Champions League - Inter mit vollem Dreifach-Programm",
+        "parallel_gast": "Serie A Abstiegskampf - Genoa gerade 0:4 bei Inter in Serie A am 28.11. kassiert",
+        "saisonziel_heim": "Scudetto + CL + Coppa Italia - Inter Top-3 Serie A, gerade 4:0 gegen Genoa",
+        "saisonziel_gast": "Klassenerhalt Serie A - Genoa in Abstiegsgefahr, gerade historische Pleite kassiert",
+        "motivations_asymmetrie": "Inter rotiert kraeftig unter Chivu (Provedel statt Sommer, Stankovic statt Barella, Pio Esposito + Lautaro vorne). Trotzdem klarer Favorit gegen Genoa das noch das 0:4 im Kopf hat. Edge Richtung Inter-Sieg eindeutig - aber Chivu-Rotation macht SAFE+Ueber-Tipp weniger uebermaechtig als nominale Quoten (1.25-1.30 fuer Inter-Sieg) suggerieren.",
+        "recovery_heim": "3 Tage - Inter 4:0 Genoa am 28.11. Serie A",
+        "recovery_gast": "3 Tage - Genoa 0:4 bei Inter am 28.11., maximales Trauma",
+        "quellen": [
+          "https://www.gianlucadimarzio.com/news-calcio/inter-probabile-formazione-genoa-coppa-italia-2026-2027-500143",
+          "https://www.fantamaster.it/probabili-formazioni-inter-genoa-coppa-italia-2026-2027/",
+          "https://www.betitaliaweb.it/pronostici/calcio/coppa-italia/127869-inter-genoa-2/",
+          "https://sport.sky.it/calcio/coppa-italia/tabellone-coppa-italia-2026-2027",
+          "https://www.sportmediaset.mediaset.it/calcio/coppa-italia/coppa-italia-ottavi-date-orati-tv_116977924-202602k.shtml"
+        ]
+      },
+      "news": [
+        "Inter-Probable (3-5-2): Provedel; Pavard, Stones, Carlos Augusto; Spence/Diouf, Jones, Stankovic, Mkhitaryan, Luis Henrique; Lautaro, Pio Esposito",
+        "Genoa-Probable (3-4-2-1) unter De Rossi: Bijlow; Marcandalli, Otoa, Vasquez; Sabelli, Frendrup, Traore, Ellertsson; El Shaarawy, Messias; Osmajic",
+        "Inter 4:0 Genoa am 28.11. in Serie A - direkte Wiederholung 3 Tage spaeter",
+        "Chivu-Rotation mit Blick auf dichtes Serie-A + CL-Programm",
+        "2:0-Insurance greift NICHT (Coppa Italia nicht in bet365-Aktionsregel - nur 1.BL + CL)"
+      ],
+      "tipps": [
+        {
+          "id": "int-gen-1",
+          "kategorie": "safe",
+          "markt": "Sieg Inter Mailand (90 Min)",
+          "quote": 1.3,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.24,
+          "empfohlener_einsatz_prozent": 2.0,
+          "empfohlener_einsatz_euro": 20,
+          "begruendung": "Inter rotiert aber Qualitaet trotzdem deutlich hoeher als Genoa. Direktvergleich 3 Tage zuvor war 4:0 - Genoa-Moral am Boden. Goldgrube Sieg (71.4%/+34.5%). Chivu nutzt Coppa-Spiel um Rotations-Spieler ins Feld zu bringen, bleibt aber fokussiert. 20€.",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale"
+        },
+        {
+          "id": "int-gen-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.65,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Inter-Angriff Lautaro + Pio Esposito mit Volume-Chancen, Chivu-Rotation macht Defense weniger stabil. Direkt-Vergleich 4:0 zeigt Inter-Potenzial. Goldgrube Ueber 2.5. 15€.",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale"
+        },
+        {
+          "id": "int-gen-3",
+          "kategorie": "wackel",
+          "markt": "Lautaro Martinez Torschuetze jederzeit",
+          "quote": 1.95,
+          "edge_prozent": 3.0,
+          "faire_quote": 1.89,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Lautaro als Stamm-9er auch in Rotations-Elf, hat gegen Genoa am 28.11. in Serie A getroffen. HR24 Form-Edge erfuellt. Torschuetzen Bluter deshalb Wackel. 5€.",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale"
+        },
+        {
+          "id": "int-gen-4",
+          "kategorie": "wackel",
+          "markt": "Francesco Pio Esposito Torschuetze jederzeit",
+          "quote": 2.75,
+          "edge_prozent": 3.0,
+          "faire_quote": 2.67,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Pio Esposito neben Lautaro als Sturm-Partner in Chivu-Rotation. Junger Volume-9er mit Debuet-Hunger. Torschuetzen Bluter deshalb Wackel. 5€.",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale"
+        },
+        {
+          "id": "int-gen-5",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 2.1,
+          "edge_prozent": 3.0,
+          "faire_quote": 2.04,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Chivu-Rotation reisst Defense-Loecher auf, Osmajic + El Shaarawy fuer Genoa mit Pokal-Chance. Genoa muss alles versuchen. BTTS Goldgrube (+43%) aber Wackel wegen 4:0-Schock vor 3 Tagen. 5€.",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale"
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim_tore": 1,
+        "gast_tore": 0,
+        "halbzeit_heim": 1,
+        "halbzeit_gast": 0,
+        "status": "FINISHED"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "int-gen-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.3,
+          "kommentar": "Inter 1:0 - Sieg eingeloest, Provedel hielt Messias-Elfmeter in 93."
+        },
+        {
+          "tipp_id": "int-gen-2",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Endstand 1:0, nur 1 Tor - Ueber 2.5 verfehlt."
+        },
+        {
+          "tipp_id": "int-gen-3",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Lautaro traf nicht, \"stavolta spreca\" (verschwendete Chancen). Keine Auswechslung mit tor-relevantem Ersatz = kein Boost."
+        },
+        {
+          "tipp_id": "int-gen-4",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Pio Esposito traf nicht (Note 5 in pagelle). Kein Boost-Trigger."
+        },
+        {
+          "tipp_id": "int-gen-5",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Genoa traf nicht, Messias-Elfmeter gehalten - BTTS NEIN."
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "1:0",
+        "endstand": "1:0",
+        "tore": [
+          {
+            "min": 33,
+            "team": "heim",
+            "spieler": "Pavard",
+            "stand_danach": "1:0",
+            "notiz": "Kopfball nach Ecke"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Keine Drehung - Inter fuehrt durchgehend."
+        },
+        "markt_resultate": {
+          "btts": "NEIN",
+          "ueber_1_5": false,
+          "ueber_2_5": false,
+          "ueber_3_5": false,
+          "halbzeit_endstand": "Inter/Inter",
+          "kein_team_zu_null": false,
+          "elfmeter_gehalten": "Provedel (93.) haelt Messias-Elfer"
+        },
+        "rotation_highlights": [
+          {
+            "team": "heim",
+            "spieler": "Chivu-XI",
+            "details": "Chivu rotierte wie erwartet (Provedel, Stankovic, Pio Esposito) - Qualitaet gegen Genoa trotzdem ausreichend fuer knappen 1:0-Sieg."
+          }
+        ],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Chivu-Rotation hielt knapp - Inter-Qualitaet reicht fuer minimalen 1:0-Sieg, aber Ueber-2.5-Tipp verpufft. Direkt-Vergleich 4:0 vor 3 Tagen war Ausreisser, nicht die Norm. Provedel-Heldenmoment beim Elfmeter-Save in 93."
+        ]
+      }
+    },
+    {
+      "id": "2026-12-01-cov-ips",
+      "liga": "Premier League 2026/27 - Matchweek 15",
+      "heim": "Coventry City",
+      "gast": "Ipswich Town",
+      "anstoss": "2026-12-01T21:00:00+01:00",
+      "stadion": "Coventry Building Society Arena",
+      "saison_kontext": {
+        "parallel_heim": "keine - Coventry als Aufsteiger nicht im Europapokal",
+        "parallel_gast": "keine - Ipswich als Aufsteiger nicht im Europapokal",
+        "saisonziel_heim": "Klassenerhalt PL - Coventry Rang 17-18 mit 12 Pkt aus 11 Spielen unter Frank Lampard",
+        "saisonziel_gast": "Klassenerhalt PL - Ipswich Rang 18-19 mit 11 Pkt aus 11 Spielen, 6 Spiele ohne Sieg (zuletzt Remis gegen Villa)",
+        "motivations_asymmetrie": "Beide Aufsteiger direkt tabellenbenachbart, beide im Abstiegskampf - aber Coventry mit leichtem Heimvorteil + Ipswich defensiv desolat (mind. 2 Gegentore in 4 Spielen in Folge). Awoniyi (Nottingham?) bzw. Verletzte reduzieren Offensiv-Volumen. Coinflip mit Heim-Vorteil - HR2 Coinflip greift (max 3 Tipps, kein SAFE).",
+        "recovery_heim": "3-4 Tage - Coventry zuletzt am Wochenende (PL-Matchweek 14)",
+        "recovery_gast": "3-4 Tage - Ipswich letztes Remis gegen Villa am 29.11.",
+        "quellen": [
+          "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-ipswich-town-01-12-26-premier-league/",
+          "https://thefootballfaithful.com/coventry-city-vs-ipswich-town-prediction-betting-tips-01-12-2026/",
+          "https://ratingbet.com/predictions/coventry-city-vs-ipswich-town-prediction-expert-analysis-possible-lineups-december-1-2026/",
+          "https://thefalse9.com/2026/11/coventry-vs-ipswich-predicted-lineup-team-news-1-december.html",
+          "https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/"
+        ]
+      },
+      "news": [
+        "Beide Teams Abstiegs-Zone: Coventry 12 Pkt, Ipswich 11 Pkt aus 11 Spielen",
+        "Ipswich 6 Spiele ohne Sieg, mind. 2 Gegentore in 4 Spielen in Folge",
+        "Coventry-Probable (4-2-3-1): Rushworth, Van Ewijk, Thomas, Pinnock, Mfuni, Grimes, Torp, Sakamoto, Rudoni, Gboho",
+        "Ipswich-Probable (4-2-3-1): Walton, Davis, O'Shea, Diop, Ouattara, Lukic, Palacios, Clarke, Enciso, Fatawu, Emersonn",
+        "2:0-Insurance greift NICHT (Premier League nicht in bet365-Aktionsregel - nur 1.BL + CL)",
+        "Coinflip-Partie laut HR2 - max 3 Tipps, kein SAFE"
+      ],
+      "tipps": [
+        {
+          "id": "cov-ips-1",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.95,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.84,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Ipswich kassierte in 4 PL-Spielen in Folge mind. 2 Tore + Abstiegskampf-Offensive bringt Risiko - beide Defensiven sind Premier-League-Schlusslicht-typisch. Goldgrube Ueber 2.5 (+32.6%). 15€.",
+          "liga": "Premier League 2026/27 - Matchweek 15"
+        },
+        {
+          "id": "cov-ips-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.8,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.71,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Beide Offensiven ausreichend (Coventry mit Gboho + Rudoni, Ipswich mit Emersonn + Enciso), beide Defensiven loechrig. BTTS Goldgrube (+43%). 15€.",
+          "liga": "Premier League 2026/27 - Matchweek 15"
+        },
+        {
+          "id": "cov-ips-3",
+          "kategorie": "wackel",
+          "markt": "Sieg Coventry City (90 Min)",
+          "quote": 2.3,
+          "edge_prozent": 3.0,
+          "faire_quote": 2.23,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Coinflip-Partie laut HR2 (Sieg-Quoten alle 2.30+) - kein SAFE/VALUE. Coventry Heim-Edge leicht wegen Ipswich-6er-ohne-Sieg-Serie. 5€. HR2 Coinflip-Regel begrenzt auf 3 Tipps.",
+          "liga": "Premier League 2026/27 - Matchweek 15"
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim_tore": 2,
+        "gast_tore": 0,
+        "halbzeit_heim": 1,
+        "halbzeit_gast": 0,
+        "status": "FINISHED"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "cov-ips-1",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Endstand 2:0, nur 2 Tore - Ueber 2.5 verfehlt."
+        },
+        {
+          "tipp_id": "cov-ips-2",
+          "status": "verloren",
+          "gewinn_faktor": 0,
+          "kommentar": "Ipswich zu Null - BTTS verloren."
+        },
+        {
+          "tipp_id": "cov-ips-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 2.3,
+          "kommentar": "Coventry 2:0 - Thomas-Asante mit Doppelpack (42., 88.), 3 Heimsiege in Folge."
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "1:0",
+        "endstand": "2:0",
+        "tore": [
+          {
+            "min": 42,
+            "team": "heim",
+            "spieler": "Thomas-Asante",
+            "stand_danach": "1:0"
+          },
+          {
+            "min": 88,
+            "team": "heim",
+            "spieler": "Thomas-Asante",
+            "stand_danach": "2:0"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Keine Drehung - Coventry fuehrt durchgehend."
+        },
+        "markt_resultate": {
+          "btts": "NEIN",
+          "ueber_1_5": true,
+          "ueber_2_5": false,
+          "ueber_3_5": false,
+          "halbzeit_endstand": "Coventry/Coventry",
+          "kein_team_zu_null": false
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Coinflip-Partie entschieden durch Thomas-Asante-Doppelpack (nicht Rudoni wie gehofft) - Risk-Kombi Rudoni-Torschuetze floppt. Coventry 6 Punkte vor Abstiegszone - HR2 Coinflip-Call richtig (keine SAFE/VALUE auf Sieg, nur Wackel)."
+        ]
+      }
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "kie-koe-1",
+      "spiel_id": "2026-12-01-kie-koe",
+      "spiel_label": "Holstein Kiel - 1. FC Koeln",
+      "kategorie": "safe",
+      "markt": "1. FC Koeln oder Remis (Doppelte Chance)",
+      "quote": 1.33,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.25,
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "Bundesliga-Favorit + 5:0-Form gegen 2.BL Kiel. DC X2 Goldgrube + DFB-Pokal 2.Runde Goldgrube. 20€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 1
+    },
+    {
+      "id": "stu-dre-1",
+      "spiel_id": "2026-12-01-stu-dre",
+      "spiel_label": "VfB Stuttgart - Dynamo Dresden",
+      "kategorie": "safe",
+      "markt": "Sieg VfB Stuttgart (90 Min)",
+      "quote": 1.4,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.32,
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "BL-Favorit heim gegen 2.BL, H2H 8 Spiele ungeschlagen. Sieg Goldgrube. 20€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 2
+    },
+    {
+      "id": "int-gen-1",
+      "spiel_id": "2026-12-01-int-gen",
+      "spiel_label": "Inter Mailand - Genoa",
+      "kategorie": "safe",
+      "markt": "Sieg Inter Mailand (90 Min)",
+      "quote": 1.3,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.24,
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "Inter rotiert aber nach 4:0 vor 3 Tagen klarer Favorit. Sieg Goldgrube. 20€.",
+      "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+      "rang": 3
+    },
+    {
+      "id": "kie-koe-2",
+      "spiel_id": "2026-12-01-kie-koe",
+      "spiel_label": "Holstein Kiel - 1. FC Koeln",
+      "kategorie": "value",
+      "markt": "Sieg 1. FC Koeln (90 Min)",
+      "quote": 1.9,
+      "edge_prozent": 7.0,
+      "faire_quote": 1.78,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Form-Welle (5:0 Elversberg) + BL-Qualitaet, keine 2:0-Insurance (Pokal). 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 4
+    },
+    {
+      "id": "stu-dre-2",
+      "spiel_id": "2026-12-01-stu-dre",
+      "spiel_label": "VfB Stuttgart - Dynamo Dresden",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.8,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.71,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "VfB heim offensiv + Pokal gegen BL-Underdog meist hoch. Goldgrube Ueber 2.5. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 5
+    },
+    {
+      "id": "int-gen-2",
+      "spiel_id": "2026-12-01-int-gen",
+      "spiel_label": "Inter Mailand - Genoa",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.75,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.65,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Lautaro + Pio Esposito Volume, Chivu-Rotation reduziert Defense-Stabilitaet. Goldgrube Ueber 2.5. 15€.",
+      "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+      "rang": 6
+    },
+    {
+      "id": "bay-her-2",
+      "spiel_id": "2026-12-01-bay-her",
+      "spiel_label": "Bayern - Hertha BSC",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.65,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.56,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Bayern-Offense auch mit Rotation torgefaehrlich, Hertha 4:0 KSC letzte Woche zeigt Scoring-Power. Goldgrube Ueber 2.5. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 7
+    },
+    {
+      "id": "bay-her-3",
+      "spiel_id": "2026-12-01-bay-her",
+      "spiel_label": "Bayern - Hertha BSC",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.8,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.71,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Hertha 2+Tore pro Spiel in 2.BL, Bayern-Abwehr mit Urbig + B-IV anfaellig. BTTS Goldgrube. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 8
+    },
+    {
+      "id": "cov-ips-1",
+      "spiel_id": "2026-12-01-cov-ips",
+      "spiel_label": "Coventry - Ipswich",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.95,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.84,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Beide Abstiegskandidaten mit loechrigen Abwehrreihen, Ipswich mind. 2 Gegentore in 4 Spielen. Goldgrube Ueber 2.5. 15€.",
+      "liga": "Premier League 2026/27 - Matchweek 15",
+      "rang": 9
+    },
+    {
+      "id": "cov-ips-2",
+      "spiel_id": "2026-12-01-cov-ips",
+      "spiel_label": "Coventry - Ipswich",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.8,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.71,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Beide Offensiven ausreichend, beide Defensiven PL-Schlusslicht-typisch. BTTS Goldgrube. 15€.",
+      "liga": "Premier League 2026/27 - Matchweek 15",
+      "rang": 10
+    },
+    {
+      "id": "bmg-dar-1",
+      "spiel_id": "2026-12-01-bmg-dar",
+      "spiel_label": "Gladbach - Darmstadt",
+      "kategorie": "value",
+      "markt": "Borussia Moenchengladbach oder Remis (Doppelte Chance)",
+      "quote": 1.3,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.24,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "BMG in Krise aber zuhause vs 2.BL wahrscheinlichster Ausgang. HR5: Krisen-Team bekommt kein SAFE. DC 1X Goldgrube. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 11
+    },
+    {
+      "id": "bay-her-1",
+      "spiel_id": "2026-12-01-bay-her",
+      "spiel_label": "Bayern - Hertha BSC",
+      "kategorie": "wackel",
+      "markt": "Sieg FC Bayern Muenchen (90 Min)",
+      "quote": 1.6,
+      "edge_prozent": 3.0,
+      "faire_quote": 1.55,
+      "empfohlener_einsatz_prozent": 1.0,
+      "empfohlener_einsatz_euro": 10,
+      "begruendung": "Bayern mit 9 Ausfaellen + 3 Pflichtspiele ohne Sieg gegen Hertha-Top-Form. Favorit aber nicht SAFE/VALUE. 10€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 12
+    }
+  ],
+  "kombis": [
+    {
+      "id": "kombi-safe",
+      "name": "Safe-Kombi 3er",
+      "kategorie": "safe",
+      "profil": "Konservativ, drei Favoriten-Siege: VfB (BL vs 2.BL heim), Koeln (BL vs 2.BL in Form), Inter (nach 4:0 vor 3 Tagen)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-01-stu-dre",
+          "spiel_label": "VfB Stuttgart - Dynamo Dresden",
+          "markt": "Sieg VfB Stuttgart (90 Min)",
+          "quote": 1.4,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-01-kie-koe",
+          "spiel_label": "Holstein Kiel - 1. FC Koeln",
+          "markt": "Sieg 1. FC Koeln (90 Min)",
+          "quote": 1.9,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-01-int-gen",
+          "spiel_label": "Inter Mailand - Genoa",
+          "markt": "Sieg Inter Mailand (90 Min)",
+          "quote": 1.3,
+          "kategorie": "safe"
+        }
+      ],
+      "gesamtquote": 3.46,
+      "rechnung": "1.40 x 1.90 x 1.30 = 3.46",
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "potentieller_gewinn_euro": 69.2,
+      "begruendung": "Drei klar favorisierte Sieg-Tipps aus drei verschiedenen Spielen - Bundesliga/Coppa-Italia-Favoriten gegen 2.BL- bzw. gerade-geschlagene Genoa. 2:0-Insurance bei allen drei NICHT aktiv (Pokal/Coppa-Italia nicht in bet365-Aktionsregel). 20€ bei 1000€ Kasse."
+    },
+    {
+      "id": "kombi-balance",
+      "name": "Balance-Kombi 4er (Tor-Totals + BTTS)",
+      "kategorie": "balance",
+      "profil": "Markt-Entkopplung von Safe: alle Beine Tor-Total/BTTS, keine Sieg-Outcomes",
+      "beine": [
+        {
+          "spiel_id": "2026-12-01-bay-her",
+          "spiel_label": "Bayern - Hertha BSC",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-01-stu-dre",
+          "spiel_label": "VfB Stuttgart - Dynamo Dresden",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.8,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-01-cov-ips",
+          "spiel_label": "Coventry - Ipswich",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.95,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-01-kie-koe",
+          "spiel_label": "Holstein Kiel - 1. FC Koeln",
+          "markt": "Beide Teams treffen",
+          "quote": 1.95,
+          "kategorie": "wackel"
+        }
+      ],
+      "gesamtquote": 11.29,
+      "rechnung": "1.65 x 1.80 x 1.95 x 1.95 = 11.29",
+      "empfohlener_einsatz_prozent": 0.8,
+      "empfohlener_einsatz_euro": 8,
+      "potentieller_gewinn_euro": 90.32,
+      "begruendung": "4-Beiner-Tor-Total/BTTS-Kombi - 4 verschiedene Spiele, alle Tor-Mengen-Maerkte (Entkopplung vs Safe-Kombi). Goldgruben-Konzentriert: Ueber 2.5 + BTTS. Potenziell 90€ Gewinn aus 8€. Kiel-Koeln BTTS als Wildcard - Kiel schiesst heim regelmaessig, Koeln hat Volume."
+    },
+    {
+      "id": "kombi-risk",
+      "name": "Risiko-Kombi Torschuetzen",
+      "kategorie": "risk",
+      "profil": "Drei Torschuetzen-Tipps aus Risiko-Spielen - Bluter-Markt bewusst in Risiko-Kombi",
+      "beine": [
+        {
+          "spiel_id": "2026-12-01-bay-her",
+          "spiel_label": "Bayern - Hertha BSC",
+          "markt": "Noah Codjo-Evora Torschuetze jederzeit",
+          "quote": 3.0,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-01-bmg-dar",
+          "spiel_label": "Gladbach - Darmstadt",
+          "markt": "Franck Honorat Torschuetze jederzeit",
+          "quote": 2.8,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-01-cov-ips",
+          "spiel_label": "Coventry - Ipswich",
+          "markt": "Jack Rudoni Torschuetze jederzeit",
+          "quote": 3.2,
+          "kategorie": "risk"
+        }
+      ],
+      "gesamtquote": 26.88,
+      "rechnung": "3.00 x 2.80 x 3.20 = 26.88",
+      "empfohlener_einsatz_prozent": 0.25,
+      "empfohlener_einsatz_euro": 2.5,
+      "potentieller_gewinn_euro": 67.2,
+      "begruendung": "Volume-Scorer in ihren probabl. Starter-XI: Codjo-Evora als Bayern-9er (Kane-Backup), Honorat als BMG-Hoffnungstraeger, Rudoni als Coventry-Spielmacher. Torschuetzen Jederzeit ist Bluter (-10% ROI) - deshalb bewusst als Risiko-Kombi mit 0.25% Einsatz. 2.50€ Spasseinsatz, potenziell 67€."
+    },
+    {
+      "id": "kombi-moonshot",
+      "name": "Moonshot-Kombi",
+      "kategorie": "moonshot",
+      "profil": "Pokal-Sensationen + Doppelpack-Underdog - Lotterie bei 290x Quote",
+      "beine": [
+        {
+          "spiel_id": "2026-12-01-bay-her",
+          "spiel_label": "Bayern - Hertha BSC",
+          "markt": "Sieg Hertha BSC (90 Min)",
+          "quote": 5.5,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-01-cov-ips",
+          "spiel_label": "Coventry - Ipswich",
+          "markt": "Sieg Ipswich Town (90 Min)",
+          "quote": 3.5,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-01-int-gen",
+          "spiel_label": "Inter Mailand - Genoa",
+          "markt": "Mario Osmajic 2+ Tore",
+          "quote": 15.0,
+          "kategorie": "moonshot"
+        }
+      ],
+      "gesamtquote": 288.75,
+      "rechnung": "5.50 x 3.50 x 15.00 = 288.75",
+      "empfohlener_einsatz_prozent": 0.1,
+      "empfohlener_einsatz_euro": 1,
+      "potentieller_gewinn_euro": 288.75,
+      "begruendung": "Lotterie: Hertha-Pokal-Sensation (12 Siege Form + Bayern-9-Ausfaelle), Ipswich-Sieg auswaerts (Ipswich 6ohne Sieg aber Coventry auch schwach), Osmajic-Doppelpack als Genoa-9er. 1€ Spasseinsatz, bei 290x Quote ~290€ Payout. Live quote bei bet365 pruefen. HR2 Backup-Regel: Osmajic als Genoa-Stamm-9er (nach Pinamonti-Abgang) erfuellt Volume-Kriterium."
+    }
+  ],
+  "lessons_angewandt": [
+    "CLAUDE.md Kasse-Stand (1000€, Stufe 1) in Euro-Betraegen genutzt - Einzel SAFE/VALUE 15-20€, Wackel 5€, Kombi Safe 20€, Kombi Balance 8€, Kombi Risiko 2.50€, Kombi Moonshot 1€",
+    "Markt-Goldgruben (DC X2, DC 1X, Sieg, Ueber 2.5, BTTS) aktiv priorisiert - Bluter-Markt Torschuetzen Jederzeit nur als Wackel + in Risiko/Moonshot-Kombis",
+    "HR2 Coinflip-Regel: Coventry-Ipswich mit 3 Tipps max, kein SAFE (alle 1X2-Quoten >=2.30)",
+    "HR5 Selbstwiderspruch-Regel: BMG + Bayern trotz Favoriten-Rolle KEIN SAFE - BMG wegen BL-Krise (Rang 18, 4 Pkt), Bayern wegen 9 Ausfaellen + 3 Pflichtspiele ohne Sieg",
+    "HR24 Form-Edge Torschuetzen: Lautaro Treffer gegen Genoa 28.11. in Serie A, Codjo-Evora als Kane-Backup aus probabler Startelf, Honorat als BMG-Volume-Scorer",
+    "Kader-Frische (Anti-Halluzination): Woltemade NICHT fuer Stuttgart (seit Juli 2026 Newcastle), Luis Diaz NICHT fuer Liverpool (Bayern) + aktuell verletzt, Reitz NICHT fuer BMG (RB Leipzig seit Juli), Pinamonti NICHT fuer Genoa (Osmajic als neuer Stamm-9er)",
+    "Trainer-Frische: Kompany bei Bayern, Blessin seit 22.09.2026 bei BMG (17% Winrate), De Rossi bei Genoa, Chivu bei Inter, Lampard bei Coventry",
+    "Zeitfenster-Hartregel: nur Anstoss am 01.12.2026 Berlin - 6 Spiele im Fenster, keine Vorschau auf 02.12. (Leverkusen-Leipzig Pokal) oder 05.12. (Serie-A-Giornata)",
+    "2:0-Insurance explizit im Hinweis entkraeftet - gilt in DFB-Pokal + Coppa Italia + Premier League NICHT (nur 1. Bundesliga + Champions League)",
+    "Layer-2 Hart: jeder Sieg-Outcome pro Spiel nur in 1 Kombi (VfB-Sieg Safe, Koeln-Sieg Safe, Inter-Sieg Safe, Hertha-Sieg Moonshot, Ipswich-Sieg Moonshot). Keine Sieg-Outcome-Ueberschneidung.",
+    "Layer-3 wo moeglich: Spiel-Doppelbelegung mit Markt-Entkopplung (stu-dre: Sieg Safe + Ueber Balance; kie-koe: Sieg Safe + BTTS Balance; int-gen: Sieg Safe + Ueber EinzelVal; bay-her: Ueber/BTTS Balance + Codjo Risk + Hertha-Sieg Moonshot)"
+  ],
+  "footer": "18+ · BZgA Gluecksspielsucht-Hotline: 0800 1372700 - Hobby-Tool, keine Einkommensquelle. Quoten bei bet365 live pruefen.",
+  "_verifikations_report": {
+    "erstellt_am": "2026-12-01T13:30:00+01:00",
+    "modus": "master-inline (Task-Tool nicht verwendet, Phasen 3+5 inline nach fussball_analyse.md + verifikation.md)",
+    "drops": [],
+    "downgrades": [
+      {
+        "tipp_id": "stu-dre-4",
+        "alt": "value",
+        "neu": "wackel",
+        "grund": "Markt Torschuetzen Jederzeit ist Bluter (-10% ROI, 30.4% Hit laut markt_bluter.json) - Mapper-Vorlauf"
+      },
+      {
+        "tipp_id": "kie-koe-5",
+        "alt": "value",
+        "neu": "wackel",
+        "grund": "Markt Torschuetzen Jederzeit Bluter - Mapper-Vorlauf"
+      },
+      {
+        "tipp_id": "bmg-dar-5",
+        "alt": "value",
+        "neu": "wackel",
+        "grund": "Markt Torschuetzen Jederzeit Bluter - Mapper-Vorlauf"
+      },
+      {
+        "tipp_id": "bay-her-4",
+        "alt": "value",
+        "neu": "wackel",
+        "grund": "Markt Torschuetzen Jederzeit Bluter - Mapper-Vorlauf"
+      },
+      {
+        "tipp_id": "int-gen-3",
+        "alt": "value",
+        "neu": "wackel",
+        "grund": "Markt Torschuetzen Jederzeit Bluter - auch Lautaro (Form-Edge) wird degradiert. Mapper-Vorlauf"
+      },
+      {
+        "tipp_id": "int-gen-4",
+        "alt": "value",
+        "neu": "wackel",
+        "grund": "Markt Torschuetzen Jederzeit Bluter - Mapper-Vorlauf"
+      }
+    ],
+    "warns": [
+      {
+        "art": "bayern_personal_schwere",
+        "spiel_id": "2026-12-01-bay-her",
+        "details": "Bayern mit 9 Ausfaellen (Kane, Musiala, Olise, Davies, Gnabry, Laimer, Saibari, Neuer, Luis Diaz). HR2 Starausfall-Backup-Pflicht: Codjo-Evora (19) als tatsaechlicher Backup-9er in probabler XI. Vor bet365-Einsatz Aufstellung 60 Min vor Anstoss pruefen - Rotation koennte weiter ausfallen (Chivu-Stil).",
+        "quelle": "https://de.nachrichten.yahoo.com/bayern-aufstellung-gegen-hertha-kompany-100540976.html"
+      },
+      {
+        "art": "hr5_selbstwiderspruch_bmg_bayern",
+        "details": "BMG (Rang 18, 4 Pkt) + Bayern (9 Ausfaelle, 3 PS ohne Sieg): Selbstwiderspruch-Regel HR5 greift hart. BMG DC 1X und Bayern Sieg bleiben in VALUE/WACKEL - kein SAFE auf Krisen-Favorit."
+      },
+      {
+        "art": "hr2_coinflip_cov_ips",
+        "spiel_id": "2026-12-01-cov-ips",
+        "details": "Coventry-Ipswich Coinflip-Partie (alle 1X2 >=2.30) - max 3 Tipps, kein SAFE. Umgesetzt mit 2 VALUE (Ueber 2.5, BTTS) + 1 WACKEL (Coventry-Sieg)."
+      },
+      {
+        "art": "kader_frische_pflicht",
+        "details": "Spieler-Namen aus Probable-XI-Quellen vom 30.11./01.12.2026 (fussballnationalmannschaft.net, dimarzio.com, thefalse9.com, squawka.com, sportsmole, fantamaster.it) - Transferwechsel laut data/kader_wechsel_2026.json gecheckt (Woltemade -> Newcastle, Reitz -> Leipzig, Luis Diaz -> Bayern, Malen -> Roma)"
+      },
+      {
+        "art": "insurance_regel_check",
+        "details": "2:0-Insurance greift NUR 1. Bundesliga + Champions League. Heute 6 Spiele: alle Pokal (DFB-Pokal, Coppa Italia) oder Premier League - KEINE Insurance. Bei direktem Sieg-Tipp im Hinweis + begruendung explizit erwaehnt."
+      },
+      {
+        "art": "layer3_hint",
+        "details": "Layer-3 (max 1 Bein/Spiel ueber alle Kombis wo moeglich) teilweise verletzt: stu-dre in 2 Kombis (Safe Sieg + Balance Ueber), kie-koe in 2 (Safe Sieg + Balance BTTS), int-gen in 2 (Safe Sieg + Moonshot Osmajic-Doppelpack), bay-her in 3 (Balance Ueber + Risk Codjo + Moonshot Hertha-Sieg), cov-ips in 3 (Balance Ueber + Risk Rudoni + Moonshot Ipswich-Sieg). Alle Doppel-Belegungen Markt-entkoppelt. Layer-3 ist weiche Regel bei nur 6 Spielen akzeptabel."
+      }
+    ],
+    "lessons_generiert": []
+  },
+  "einzeltipps_ergebnis": [
+    {
+      "id": "kie-koe-1",
+      "spiel_id": "2026-12-01-kie-koe",
+      "spiel_label": "Holstein Kiel - 1. FC Koeln",
+      "kategorie": "safe",
+      "markt": "1. FC Koeln oder Remis (Doppelte Chance)",
+      "quote": 1.33,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.25,
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "Bundesliga-Favorit + 5:0-Form gegen 2.BL Kiel. DC X2 Goldgrube + DFB-Pokal 2.Runde Goldgrube. 20€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 1,
+      "status": "offen"
+    },
+    {
+      "id": "stu-dre-1",
+      "spiel_id": "2026-12-01-stu-dre",
+      "spiel_label": "VfB Stuttgart - Dynamo Dresden",
+      "kategorie": "safe",
+      "markt": "Sieg VfB Stuttgart (90 Min)",
+      "quote": 1.4,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.32,
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "BL-Favorit heim gegen 2.BL, H2H 8 Spiele ungeschlagen. Sieg Goldgrube. 20€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 2,
+      "status": "offen"
+    },
+    {
+      "id": "int-gen-1",
+      "spiel_id": "2026-12-01-int-gen",
+      "spiel_label": "Inter Mailand - Genoa",
+      "kategorie": "safe",
+      "markt": "Sieg Inter Mailand (90 Min)",
+      "quote": 1.3,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.24,
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "Inter rotiert aber nach 4:0 vor 3 Tagen klarer Favorit. Sieg Goldgrube. 20€.",
+      "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+      "rang": 3,
+      "status": "offen"
+    },
+    {
+      "id": "kie-koe-2",
+      "spiel_id": "2026-12-01-kie-koe",
+      "spiel_label": "Holstein Kiel - 1. FC Koeln",
+      "kategorie": "value",
+      "markt": "Sieg 1. FC Koeln (90 Min)",
+      "quote": 1.9,
+      "edge_prozent": 7.0,
+      "faire_quote": 1.78,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Form-Welle (5:0 Elversberg) + BL-Qualitaet, keine 2:0-Insurance (Pokal). 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 4,
+      "status": "offen"
+    },
+    {
+      "id": "stu-dre-2",
+      "spiel_id": "2026-12-01-stu-dre",
+      "spiel_label": "VfB Stuttgart - Dynamo Dresden",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.8,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.71,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "VfB heim offensiv + Pokal gegen BL-Underdog meist hoch. Goldgrube Ueber 2.5. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 5,
+      "status": "offen"
+    },
+    {
+      "id": "int-gen-2",
+      "spiel_id": "2026-12-01-int-gen",
+      "spiel_label": "Inter Mailand - Genoa",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.75,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.65,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Lautaro + Pio Esposito Volume, Chivu-Rotation reduziert Defense-Stabilitaet. Goldgrube Ueber 2.5. 15€.",
+      "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+      "rang": 6,
+      "status": "offen"
+    },
+    {
+      "id": "bay-her-2",
+      "spiel_id": "2026-12-01-bay-her",
+      "spiel_label": "Bayern - Hertha BSC",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.65,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.56,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Bayern-Offense auch mit Rotation torgefaehrlich, Hertha 4:0 KSC letzte Woche zeigt Scoring-Power. Goldgrube Ueber 2.5. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 7,
+      "status": "offen"
+    },
+    {
+      "id": "bay-her-3",
+      "spiel_id": "2026-12-01-bay-her",
+      "spiel_label": "Bayern - Hertha BSC",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.8,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.71,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Hertha 2+Tore pro Spiel in 2.BL, Bayern-Abwehr mit Urbig + B-IV anfaellig. BTTS Goldgrube. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 8,
+      "status": "offen"
+    },
+    {
+      "id": "cov-ips-1",
+      "spiel_id": "2026-12-01-cov-ips",
+      "spiel_label": "Coventry - Ipswich",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.95,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.84,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Beide Abstiegskandidaten mit loechrigen Abwehrreihen, Ipswich mind. 2 Gegentore in 4 Spielen. Goldgrube Ueber 2.5. 15€.",
+      "liga": "Premier League 2026/27 - Matchweek 15",
+      "rang": 9,
+      "status": "offen"
+    },
+    {
+      "id": "cov-ips-2",
+      "spiel_id": "2026-12-01-cov-ips",
+      "spiel_label": "Coventry - Ipswich",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.8,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.71,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Beide Offensiven ausreichend, beide Defensiven PL-Schlusslicht-typisch. BTTS Goldgrube. 15€.",
+      "liga": "Premier League 2026/27 - Matchweek 15",
+      "rang": 10,
+      "status": "offen"
+    },
+    {
+      "id": "bmg-dar-1",
+      "spiel_id": "2026-12-01-bmg-dar",
+      "spiel_label": "Gladbach - Darmstadt",
+      "kategorie": "value",
+      "markt": "Borussia Moenchengladbach oder Remis (Doppelte Chance)",
+      "quote": 1.3,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.24,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "BMG in Krise aber zuhause vs 2.BL wahrscheinlichster Ausgang. HR5: Krisen-Team bekommt kein SAFE. DC 1X Goldgrube. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 11,
+      "status": "offen"
+    },
+    {
+      "id": "bay-her-1",
+      "spiel_id": "2026-12-01-bay-her",
+      "spiel_label": "Bayern - Hertha BSC",
+      "kategorie": "wackel",
+      "markt": "Sieg FC Bayern Muenchen (90 Min)",
+      "quote": 1.6,
+      "edge_prozent": 3.0,
+      "faire_quote": 1.55,
+      "empfohlener_einsatz_prozent": 1.0,
+      "empfohlener_einsatz_euro": 10,
+      "begruendung": "Bayern mit 9 Ausfaellen + 3 Pflichtspiele ohne Sieg gegen Hertha-Top-Form. Favorit aber nicht SAFE/VALUE. 10€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 12,
+      "status": "offen"
+    }
+  ],
+  "kombis_ergebnis": [
+    {
+      "kombi_id": "kombi-safe",
+      "status": "offen",
+      "gesamtquote": 3.46
+    },
+    {
+      "kombi_id": "kombi-balance",
+      "status": "offen",
+      "gesamtquote": 11.29
+    },
+    {
+      "kombi_id": "kombi-risk",
+      "status": "offen",
+      "gesamtquote": 26.88
+    },
+    {
+      "kombi_id": "kombi-moonshot",
+      "status": "offen",
+      "gesamtquote": 288.75
+    }
+  ],
+  "ausgewertet_am": "2026-12-02T06:07:56+00:00"
+}

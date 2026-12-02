@@ -4390,7 +4390,39 @@
       "kategorie": "Trainer-Zuordnungs-Fehler Dossier - Atalanta Sarri nicht Palladino (8b-8h)",
       "lesson": "Dossier 30.11.2026 Lecce-Atalanta schrieb 'Atalanta unter Palladino noch nicht in Tritt' - FALSCH, Atalanta-Trainer ist seit 2026-07 Maurizio Sarri (vgl. kader_wechsel_2026.json trainer_2026_27). Palladino trainiert seit 2026-09-16 Bologna. Der Dossier-Fehler kam nicht aus kader_wechsel (die Datei war korrekt), sondern aus dem Generierungs-Prompt der Watchdog-Routine, die Sarri nicht aus der Datei zog. Konsequenz: Pre-Match-Narrative werden durch veraltete Trainer-Annahmen falsch gewichtet (Palladino-Stil =/= Sarri-Stil). Massnahme: Routine muss vor saison_kontext trainer_2026_27 pro Verein gegenchecken, nicht nur bei Torschuetzen. Fuer Auswertung hier ohne Folge - Atalanta gewann regulaer 2:1.",
       "bezug_spiel_id": "2026-11-30-lec-ata"
+    },
+    {
+      "datum": "2026-12-01",
+      "kategorie": "Pokal-Sensationen 2.BL-Doppelschlag Kiel+Darmstadt (8a-8b)",
+      "lesson": "Zwei Zweitligisten (Holstein Kiel 5:2 vs Koeln, Darmstadt 2:1 in Gladbach) warfen BL-Vereine aus dem DFB-Pokal-Achtelfinale 01.12.2026. Fuer die Safe-Kombi traf das KO-Bein Koeln-Sieg. Konsequenz: BL-gegen-2.BL in Pokal-K.O.-Runden ist kein Auto-Favorit-Edge mehr - Form des 2.BL-Teams (Kiel 0 Gegentore in 2 Pokal-Runden, Darmstadt Richter+Vukotic+Smit-Front) muss schwerer gewichtet werden. Auf Sieg-Tipps gegen formstarke 2.BL-Gastgeber: max VALUE, nie SAFE - selbst wenn Favorit Bundesligist ist.",
+      "bezug_spiel_id": "2026-12-01-kie-koe",
+      "kategorien_kombi": "8a-korrelation (Koeln-Sieg war Kombi-Safe-Bein) + 8b-knapper-Verlust (2.BL-Underdog-Edge ignoriert)",
+      "empfehlung": "Pokal-K.O. 2.BL-Heim gegen BL-Favorit: BL-Sieg nie SAFE, max VALUE. 2.BL-Heim mit 0-Gegentore-Pokal-Lauf = DC X2 Konsens."
+    },
+    {
+      "datum": "2026-12-01",
+      "kategorie": "Einwechslungs-Boost Codjo-Evora->Bischof - 1. nachweislicher Ertrag (8i)",
+      "lesson": "Bay-her-4 'Codjo-Evora Torschuetze jederzeit' @ 3.0 gewonnen durch bet365-Einwechslungs-Boost: Codjo-Evora Starter, in Min 60 fuer Bischof ausgewechselt, Bischof traf Min 67 zum 4:1. Das ist das erste belegte Boost-Tor in der Statistik 2026/27 - validiert die HR2-Backup-Volume-Logik. Die Risk-Kombi (Codjo+Honorat+Rudoni) scheiterte aber an Honorat (als Einwechsler kein Boost - er war selbst der Ersatz) und Rudoni (Thomas-Asante traf fuer Coventry). Konsequenz: Volume-Backup-9er aus Startelf, die ausgewechselt werden koennten UND ein hochwertiger Kader-Vertreter nachkommt, bleiben in Torschuetzen-Tipps aktive Priorisierung. Honorat & andere EINWECHSLER taugen NICHT fuer den Boost - Tipp auf einen Startelf-Spieler ist Voraussetzung.",
+      "bezug_spiel_id": "2026-12-01-bay-her",
+      "kategorien_kombi": "8i-einwechslungs-boost-trigger ohne Tipp -> MIT TIPP gewonnen; HR2-Validation",
+      "empfehlung": "Torschuetzen-Tipps nur auf Startelf-Spieler mit hochwertigem Backup-Risiko. NIE auf Spieler, die erst ab Minute 60+ eingewechselt werden (dann kein Boost moeglich). Codjo-Evora-Typ (U19-Debuetant in Startelf, wird fruh gewechselt wenn Bischof+Karl spielreif) = Idealprofil."
+    },
+    {
+      "datum": "2026-12-01",
+      "kategorie": "HR5 Krisen-Favorit Selbstwiderspruch - BMG-Downgrade zahlte sich halb aus (8e)",
+      "lesson": "BMG (Rang 18, 4 Pkt) + Bayern (9 Ausfaelle, 3 Pflichtspiele ohne Sieg) wurden korrekt auf max VALUE/WACKEL herabgestuft. Resultat: Bayern-Sieg GEWONNEN (Favorit zahlt trotz Rotation), BMG-Sieg + DC 1X VERLOREN (2.BL-Darmstadt siegt). HR5-Call war bei beiden Spielen richtig - BMG war selbst DC 1X nicht Safe. Konsequenz: BMG bleibt SAFE-tabu bis Blessin-Wendepunkt (Trend-Signal: 2+ BL-Siege in Folge). Krisen-Mannschaften mit Rang-18-Niveau sind auch gegen 2.BL im Pokal nur Coinflip - DC-Favoriten-Call trotz Goldgrube DC 1X nicht ausreichend.",
+      "bezug_spiel_id": "2026-12-01-bmg-dar",
+      "kategorien_kombi": "8e-kategorie-reality: Krisen-Favoriten-Hitrate unter 50%",
+      "empfehlung": "Krisen-Clubs (<=5 Pkt aus 10+ Spielen): ab Rang 17 keine DC/Sieg-Tipps mehr, nur Marktentkopplung (Unter 3.5, BTTS falls defensiv-krise, Torschuetze Backup-9er falls Volume vorhanden)."
+    },
+    {
+      "datum": "2026-12-01",
+      "kategorie": "Buelter nicht Koeln-Startelf trotz Begruendungs-Annahme (8b-Kader-Frische)",
+      "lesson": "Tipp kie-koe-5 'Marius Buelter Torschuetze jederzeit' ging VERLOREN, weil Buelter laut Ligainsider-Startelf-Quelle gar NICHT in der Koeln-Startelf stand (vorn Kainz/Ache/Maina). Die Tipp-Begruendung hatte 'Buelter Stamm-9er Koeln (bzw. im Starter-XI laut Aufstellung 01.12.)' angenommen. Konsequenz: fuer Torschuetzen-Tipps gilt die Aufstellungs-Quelle muss <=60 Min vor Anstoss geprueft werden, nicht aus einem Vor-Dossier abgeschrieben. Ligainsider / kicker.de Startelf-Ticker sind Pflicht-Live-Quellen. Fehler aus 22.08. (Adeyemi-BVB) reproduziert sich in abgeschwaechter Form (Startelf- statt Kader-Fehler).",
+      "bezug_spiel_id": "2026-12-01-kie-koe",
+      "kategorien_kombi": "8b-knapper-Verlust durch Startelf-Annahme + Anti-Adeyemi-Guardrail-Erweiterung",
+      "empfehlung": "Torschuetzen-Tipp strikt an Aufstellungs-Ticker koppeln (ligainsider.de/kicker.de T-60-Minuten-Elf). Begruendung MUSS Quelle + Startelf-Zitat enthalten, sonst Mapper-Downgrade auf wackel."
     }
   ],
-  "stand": "2026-11-29"
+  "stand": "2026-12-02 (Auswertung 2026-12-01)"
 }
