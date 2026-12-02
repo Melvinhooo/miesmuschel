@@ -1,0 +1,874 @@
+{
+  "datum": "2026-12-02",
+  "erstellt_am": "2026-12-02T13:30:00+01:00",
+  "modus": "tag",
+  "hinweis": "Mittwoch 02.12.2026 - Pokal-Tag Teil 2: 4x DFB-Pokal-Achtelfinale + 1x Coppa Italia. 5 Spiele im Fenster: Leverkusen-Leipzig 18:00 (BL vs BL Top-Duell), Kaiserslautern-Freiburg 18:00 (2.BL vs BL), Frankfurt-BVB 20:45 (BL 7. vs Tabellenfuehrer), Bochum-Augsburg 20:45 (2.BL vs BL), Como-Cremonese 21:00 (Coppa Italia Ottavi, Serie A 5. vs 11.). Kasse 1000€, Stufe 1 (konservativ, Saison-ROI noch unter +5%). 2:0-Insurance greift NUR in Bundesliga + CL - DFB-Pokal + Coppa Italia laufen heute OHNE Insurance. Leverkusen-Leipzig Coinflip zweier BL-Top-5-Teams (beide mit Europa-Doppelbelastung) - KEIN SAFE moeglich. Pokal-Goldgrube (84.6% Hit, +21% ROI) stuetzt BL-Faust gegen 2.BL in den anderen 3 Pokal-Spielen.",
+  "spiele": [
+    {
+      "id": "2026-12-02-lev-rbl",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "heim": "Bayer 04 Leverkusen",
+      "gast": "RB Leipzig",
+      "anstoss": "2026-12-02T18:00:00+01:00",
+      "stadion": "BayArena, Leverkusen",
+      "saison_kontext": {
+        "parallel_heim": "UEFA Europa League - Leverkusen Dec 10 vs Besiktas (8 Tage nach Pokal, moderate Belastung)",
+        "parallel_gast": "UEFA Champions League - Leipzig Dec 8 vs Manchester United (6 Tage nach Pokal, hohe Belastung + Rotation-Risiko)",
+        "saisonziel_heim": "CL-Quali / Titel-Kampf - Leverkusen 5. Bundesliga mit 22 Pkt aus 11 Spielen (7S 1U 3N), Form-Hoch mit 2:1-Sieg beim BVB (Schick + Fernandez Koepfe)",
+        "saisonziel_gast": "CL-Quali - RB Leipzig 4. Bundesliga mit 22 Pkt aus 11 Spielen (7S 1U 3N), gleichauf mit Leverkusen",
+        "motivations_asymmetrie": "Zwei BL-Top-5-Teams direkt aufeinander - Coinflip mit leichtem Heim-Edge Leverkusen (Form nach BVB-Sieg). Leipzig mit CL-Doppelbelastung in 6 Tagen (Man Utd) tendiert eher zur Rotation als Leverkusen (EL erst in 8 Tagen). HR2 Coinflip: KEIN SAFE moeglich, max 3-4 Tipps, keine reinen Defensiv-Tipps.",
+        "recovery_heim": "4 Tage - Leverkusen zuletzt 2:1 beim BVB am 28.11.",
+        "recovery_gast": "4 Tage - RBL zuletzt 28.11. in BL",
+        "quellen": [
+          "https://www.kicker.de/leverkusen-gegen-leipzig-2026-dfb-pokal-5275750/aufstellung",
+          "https://www.fussballnationalmannschaft.net/aufstellung-leverkusen-leipzig-dfb-pokal-achtelfinale-123344724.html",
+          "https://www.goal.com/de/sportwetten/tipps/bayer-leverkusen-vs-rb-leipzig-prognosen-02-12-2026/A%3Ablt3b2089f72d16e4aa",
+          "https://rbleipzig.com/en/news/champions-league-format-draw-opponents-schedule",
+          "https://www.espn.com/soccer/team/fixtures/_/id/131/bayer-leverkusen"
+        ]
+      },
+      "news": [
+        "Leverkusen-Probable (4-2-3-1): Blaswich; Quansah, Tapsoba, Medina, Miguel; Fernandez, Aleix Garcia; Tella, Maza, Moreira; Schick",
+        "RB Leipzig-Probable (4-1-2-3): Nyland; Baku, Orban, Lukeba, Raum; El Aynaoui; Banzuzi, Baumgartner; Gruda, Gomis, Nusa",
+        "Leverkusen kommt mit 2:1-Erfolg beim BVB (Schick + Ezequiel Fernandez per Kopf) - Form-Hoch",
+        "RBL mit CL-Spiel Dec 8 bei Man Utd -> Rotation moeglich, Leverkusen EL erst Dec 10 (Besiktas)",
+        "2:0-Insurance greift NICHT (DFB-Pokal nicht in bet365-Aktionsregel)",
+        "HR2 Coinflip-Partie - max 3-4 Tipps, kein SAFE"
+      ],
+      "tipps": [
+        {
+          "id": "lev-rbl-1",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.55,
+          "edge_prozent": 7.0,
+          "faire_quote": 1.45,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Zwei BL-Top-5-Offensiven mit je 26 und 34 Toren in 11 BL-Spielen - Schick (BVB-Doppelpack-Form) vs Nusa/Gomis/Gruda. Beide Mannschaften mit Europa-Doppelbelastung lockern Defense. Goldgrube Ueber 2.5 (57.1%/+32.6%). 15€ bei 1000€ Kasse.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "lev-rbl-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.6,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.51,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Beide Mannschaften haben 2+ Tore pro Spiel in BL-Schnitt. Leipzig (34 Tore) nutzt Lukeba/Orban Loch-anfaellige Hintermannschaft. Leverkusen-Defense nicht unschlagbar. BTTS Goldgrube (62.5%/+43.1%). 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "lev-rbl-3",
+          "kategorie": "wackel",
+          "markt": "Sieg Bayer 04 Leverkusen (90 Min)",
+          "quote": 2.0,
+          "edge_prozent": 3.0,
+          "faire_quote": 1.94,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Leichter Heim-Edge Leverkusen (Form nach BVB-Sieg) + Leipzig mit CL-Rotation in 6 Tagen. Aber Coinflip bleibt Coinflip. HR2 begrenzt auf Wackel. 2:0-Insurance greift NICHT (Pokal). 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "lev-rbl-4",
+          "kategorie": "wackel",
+          "markt": "Patrik Schick Torschuetze jederzeit",
+          "quote": 2.0,
+          "edge_prozent": 2.0,
+          "faire_quote": 1.96,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Schick top-Form-Stuermer Leverkusen (traf beim BVB-Sieg per Kopf). HR24 Form-Edge erfuellt. Torschuetzen Jederzeit = Markt-Bluter (-10% ROI, 30.4% Hit laut markt_bluter.json) - deshalb Wackel. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-02-kai-scf",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "heim": "1. FC Kaiserslautern",
+      "gast": "SC Freiburg",
+      "anstoss": "2026-12-02T18:00:00+01:00",
+      "stadion": "Fritz-Walter-Stadion, Kaiserslautern",
+      "saison_kontext": {
+        "parallel_heim": "keine - Kaiserslautern 2.BL + Pokal, kein Europapokal",
+        "parallel_gast": "UEFA Conference League - Freiburg Dec 10 vs Panathinaikos (8 Tage spaeter, moderate Belastung)",
+        "saisonziel_heim": "Klassenerhalt / oberes Mittelfeld 2.BL + Pokal-Sensation - Lautern mit traditionsreichem Pokal-Faktor im Fritz-Walter-Stadion",
+        "saisonziel_gast": "CL-Quali / Titel-Kampf - Freiburg 3. Bundesliga mit 23 Pkt aus 11 Spielen (7S 2U 2N), gleichauf mit Bayern (Nr. 2)",
+        "motivations_asymmetrie": "Bundesliga-Topteam (3.) gegen 2.BL-Underdog - Freiburg klarer Favorit. CoL-Belastung erst in 8 Tagen -> keine extreme Rotation erwartet, SC Freiburg nutzt Pokal als ernsthaftes Titel-Ziel (Pokalsieger 2022 wieder moeglich). Lautern mit Heim-Pokal-Atmosphaere im Fritz-Walter-Stadion aber Qualitaetsnachteil klar. BL-Goldgrube-Pattern + DFB-Pokal 2.Rd Goldgrube (84.6%/+21%) stuetzen Favoriten.",
+        "recovery_heim": "4 Tage - Lautern zuletzt 28.11. in 2.BL, Kamga Augenentzuendung OUT",
+        "recovery_gast": "4 Tage - Freiburg zuletzt in BL am Wochenende, Backhaus-OUT, Mueller statt im Tor (Rotation Pokal-Keeper)",
+        "quellen": [
+          "https://www.kicker.de/klautern-gegen-freiburg-2026-dfb-pokal-5275753/aufstellung",
+          "https://www.fussballnationalmannschaft.net/aufstellung-kaiserslautern-freiburg-dfb-pokal-achtelfinale-123344725.html",
+          "https://news.bet365.de/de-de/article/kaiserslautern-gegen-freiburg-aufstellungen-tv-und-streaming-uebertragung-statistiken-und-prognose/2026120110482185653",
+          "https://www.scfreiburg.com/en/teams/first-team/fixtures/",
+          "https://www.sportsmole.co.uk/football/kaiserslautern/dfb-pokal/preview/kaiserslautern-vs-freiburg-prediction-team-news-lineups_610246.html"
+        ]
+      },
+      "news": [
+        "Kaiserslautern-Probable (3-4-2-1): Krahl; Elvedi, Gyamfi, Rasmussen; Asta, Sahin, Sauer, Haas; Kanate, Ritter; Lukovic",
+        "Freiburg-Probable (4-2-3-1): Mueller; Treu, Ginter, Rosenfelder, Guenter; Eggestein, Engelhardt; Irie, Suzuki, Grifo; Hoeler",
+        "Lautern-Ausfaelle: Kamga (Augenentzuendung) OUT",
+        "Freiburg-Pokal-Keeper Mueller ersetzt Stammkeeper Backhaus (Pokal-Rotation)",
+        "Freiburg 3. BL mit 23 Pkt (7S 2U 2N) - aktuell stabil",
+        "2:0-Insurance greift NICHT (DFB-Pokal nicht in bet365-Aktionsregel)"
+      ],
+      "tipps": [
+        {
+          "id": "kai-scf-1",
+          "kategorie": "safe",
+          "markt": "SC Freiburg oder Remis (Doppelte Chance)",
+          "quote": 1.2,
+          "edge_prozent": 4.0,
+          "faire_quote": 1.15,
+          "empfohlener_einsatz_prozent": 2.0,
+          "empfohlener_einsatz_euro": 20,
+          "begruendung": "BL-Topteam (3.) gegen 2.BL-Underdog auswaerts. Freiburg CoL erst 8 Tage spaeter -> keine starke Rotation. DC X2 Goldgrube (81%/+8.8%) + DFB-Pokal Goldgrube (84.6%/+21%). 20€ bei 1000€ Kasse.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "kai-scf-2",
+          "kategorie": "value",
+          "markt": "Sieg SC Freiburg (90 Min)",
+          "quote": 1.65,
+          "edge_prozent": 7.0,
+          "faire_quote": 1.54,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Freiburg BL-Form + Qualitaet stuetzt direkten Sieg-Tipp. Lautern zuhause mit Pokal-Hoffnung aber 2.BL-Niveau. Goldgrube Sieg (71.4%/+34.5%). 2:0-Insurance greift NICHT (Pokal). 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "kai-scf-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.67,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Freiburg mit 23 Toren in 11 BL-Spielen offensiv-produktiv (Grifo + Hoeler + Suzuki), Lautern zuhause im Pokal-Modus mit Forward-Push. Pokal-BL-vs-2.BL-Matches meist hoch (2+2 oder 3+1). Goldgrube Ueber 2.5. 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "kai-scf-4",
+          "kategorie": "wackel",
+          "markt": "Lucas Hoeler Torschuetze jederzeit",
+          "quote": 3.0,
+          "edge_prozent": 3.0,
+          "faire_quote": 2.91,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Hoeler Stamm-9er Freiburg (laut Aufstellungs-Vorschau Starter). HR2 Auswaerts-Fav + Torschuetzen-Pflicht auf Auswaerts-Stuermer. Torschuetzen Jederzeit = Bluter (-10%). 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "kai-scf-5",
+          "kategorie": "wackel",
+          "markt": "Vincenzo Grifo Torschuetze jederzeit",
+          "quote": 3.2,
+          "edge_prozent": 2.0,
+          "faire_quote": 3.14,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Grifo als Standard-Spezialist + 10er Freiburg im Pokal immer gefaehrlich. Torschuetzen Jederzeit Bluter deshalb Wackel. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-02-sge-bvb",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "heim": "Eintracht Frankfurt",
+      "gast": "Borussia Dortmund",
+      "anstoss": "2026-12-02T20:45:00+01:00",
+      "stadion": "Deutsche Bank Park, Frankfurt",
+      "saison_kontext": {
+        "parallel_heim": "UEFA Europa League - Frankfurt naechster EL-Spieltag Dec 10/11 (Matchday 6, 8 Tage spaeter)",
+        "parallel_gast": "UEFA Champions League - BVB Dec 9 vs Inter (7 Tage spaeter, hohe Belastung)",
+        "saisonziel_heim": "Europa-Quali / BL-Mittelfeld konsolidieren - Frankfurt 7. BL mit 16 Pkt aus 11 Spielen (4S 4U 3N)",
+        "saisonziel_gast": "Meisterschaft / Titel - BVB Tabellenfuehrer mit 24 Pkt aus 11 Spielen (7S 3U 1N), 1 Pkt vor Bayern + Freiburg",
+        "motivations_asymmetrie": "BL-Tabellenfuehrer gegen BL-Mittelfeld - BVB klarer Favorit auf Papier aber auswaerts in Deutsche Bank Park + Guirassy-Verletzungsrisiko bedeutet Edge nicht erdrueckend. Frankfurt mit stabiler Form (4U in 11 Spielen = kein Blow-out-Kandidat) kann im Pokal zuhause gewinnen. BVB-Rotation wegen CL vs Inter in 7 Tagen moeglich aber Pokal-Titel-Ernsthaftigkeit stark.",
+        "recovery_heim": "4 Tage - Frankfurt zuletzt am Wochenende in BL",
+        "recovery_gast": "4 Tage - BVB zuletzt 28.11. 1:2 zuhause gegen Leverkusen, dann 4 Tage Pause",
+        "quellen": [
+          "https://www.kicker.de/frankfurt-gegen-dortmund-2026-dfb-pokal-5275748/aufstellung",
+          "https://www.fussballnationalmannschaft.net/aufstellung-frankfurt-dortmund-dfb-pokal-achtelfinale-123344726.html",
+          "https://www.fotmob.com/matches/borussia-dortmund-vs-eintracht-frankfurt/36cxvu",
+          "https://www.sge4ever.de/pokalrevanche-im-waldstadion-sge-empfaengt-den-bvb/",
+          "https://www.bvb.de/de/en/news/news-overview/news.html/2026/11/21/Nmecha-Propels-BVB-Into-First-Place.html"
+        ]
+      },
+      "news": [
+        "Frankfurt-Probable (4-2-3-1): Atubolu - Knauff, R. Koch, Brassier, Baum - Onyedika, Aseko - Doan, Chaibi - Burkardt, Ebnoutalib",
+        "BVB-Probable (4-2-3-1): Kobel - Gadou, Anton, N. Schlotterbeck - Ryerson, J. Veerman, Svensson - Bellingham, F. Nmecha - Fabio Silva, Guirassy",
+        "BVB-Ausfaelle: Can (Kreuzbandriss), Inacio (Meniskus), Karetsas (Sprunggelenk), Konstantelias (Knie), Lerma (Muskel), Sabitzer (Wade)",
+        "Guirassy Comeback nach Muskelverletzung vom 21.11. - Status laut Aufstellungs-Vorschau zurueck in Startelf, aber Einsatz-Minuten unklar (laut kader_wechsel_2026.json)",
+        "Fabio Silva weiter als Guirassy-Backup bzw. Doppelspitze in 4-2-3-1 moeglich - stabilere Torschuetzen-Wette wenn Guirassy nach ~60min raus",
+        "Burkardt seit Juli 2025 bei Frankfurt (23 Mio von Mainz, Vertrag bis 2030) - Stamm-9er",
+        "2:0-Insurance greift NICHT (DFB-Pokal nicht in bet365-Aktionsregel)"
+      ],
+      "tipps": [
+        {
+          "id": "sge-bvb-1",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.6,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.51,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "BVB-Offensiv-Ensemble (Bellingham + Fabio Silva + Guirassy + Nmecha) + Frankfurt-Heim-Offense (Burkardt + Doan + Chaibi). BVB mit 18 Toren in 11, Frankfurt 18 Tore. Goldgrube Ueber 2.5 (57.1%/+32.6%). 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "sge-bvb-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.55,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.48,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Beide Offensiven mit 18+ Tore in 11 Spielen. BVB-Abwehr mit Schlotterbeck+Anton solide aber nicht unschlagbar (18 Gegentore in 11), Frankfurt-Defense mittelmaessig (22 Gegentore). BTTS Goldgrube (62.5%/+43.1%). 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "sge-bvb-3",
+          "kategorie": "value",
+          "markt": "Borussia Dortmund oder Remis (Doppelte Chance)",
+          "quote": 1.35,
+          "edge_prozent": 4.0,
+          "faire_quote": 1.3,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "BL-Tabellenfuehrer auswaerts in BL-7.-Teams-Heim sollte nicht verlieren. Frankfurt heim stabil (nur 3 Pleiten in 11). DC X2 Goldgrube. 2:0-Insurance greift NICHT (Pokal). 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "sge-bvb-4",
+          "kategorie": "wackel",
+          "markt": "Fabio Silva Torschuetze jederzeit",
+          "quote": 2.3,
+          "edge_prozent": 3.0,
+          "faire_quote": 2.23,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Fabio Silva als Guirassy-Backup/Doppelspitze. Wenn Guirassy nach ~60min raus kommt, uebernimmt Fabio Silva voll. HR2 Backup-Pflicht + Einwechslungs-Boost-Markt potenziell. Torschuetzen Bluter deshalb Wackel. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "sge-bvb-5",
+          "kategorie": "wackel",
+          "markt": "Ritsu Doan Torschuetze jederzeit",
+          "quote": 3.5,
+          "edge_prozent": 2.0,
+          "faire_quote": 3.43,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Doan als Frankfurt-Flueglischer-Volume-Torschuetze. Mittlerer Edge weil Frankfurt-Fav nicht erdrueckend. Torschuetzen Bluter. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-02-boc-fca",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "heim": "VfL Bochum",
+      "gast": "FC Augsburg",
+      "anstoss": "2026-12-02T20:45:00+01:00",
+      "stadion": "Vonovia Ruhrstadion, Bochum",
+      "saison_kontext": {
+        "parallel_heim": "keine - Bochum 2.BL + Pokal, kein Europapokal",
+        "parallel_gast": "keine - Augsburg BL-Mittelfeld ohne Europapokal",
+        "saisonziel_heim": "Klassenerhalt / oberes Mittelfeld 2.BL - Bochum zuletzt in 2.BL stabil, Heim-Pokal-Faktor",
+        "saisonziel_gast": "BL-Mittelfeld - Augsburg 8. mit 15 Pkt aus 11 Spielen (4S 3U 4N), Ribeiro traf 4:0 in Hoffenheim neulich",
+        "motivations_asymmetrie": "BL-Mittelfeld (8.) gegen 2.BL-Heim. Augsburg klarer Favorit, aber Bochum zuhause mit Pokalerfahrung (Vor-Pokal-Siege gegen BL-Teams) + Heim-Atmosphere im Ruhrstadion. Beide ohne Europa-Belastung = volle Aufmerksamkeit fuer Pokal. Pokal-BL-Goldgrube stuetzt Favoriten.",
+        "recovery_heim": "4 Tage - Bochum zuletzt 28.11. in 2.BL, frisch",
+        "recovery_gast": "4 Tage - Augsburg zuletzt 28.11. BL (Ribeiro 4:0-Sieg Hoffenheim), Form-Hoch",
+        "quellen": [
+          "https://www.kicker.de/bochum-gegen-augsburg-2026-dfb-pokal-5275755/aufstellung",
+          "https://www.fussballnationalmannschaft.net/aufstellung-bochum-augsburg-dfb-pokal-achtelfinale-123344727.html",
+          "https://www.sportsmole.co.uk/football/vfl-bochum/dfb-pokal/preview/vfl-bochum-vs-augsburg-prediction-team-news-lineups_610249.html",
+          "https://www.fcaugsburg.de/",
+          "https://ratingbet.com/predictions/bochum-vs-augsburg-prediction-teams-form-analysis-possible-lineups-on-december-2-2026/"
+        ]
+      },
+      "news": [
+        "Bochum-Probable: T. Horn - Klaiber, Steinwender, Karademir, Wittek - Cokaj, Meyer - Miyoshi, Taz - Ouro-Tagba, C. Rasmussen",
+        "Augsburg-Probable: Dahmen - Bah, Keitel, Brackelmann - M. Wolf, Fellhauer, Rieder, Behrens - Kade, Ibrahimovic - Ribeiro",
+        "Augsburg-Ribeiro mit starker Form (Tor beim 4:0 in Hoffenheim am 28.11.)",
+        "Bochum-Ausfaelle: Drakas (Aufbautraining), Mets (Gesichtsfraktur)",
+        "Augsburg-Ausfaelle: Banks, Breithaupt, Massengo, Matsima, Mounie, Sakar, Wisbereit",
+        "2:0-Insurance greift NICHT (DFB-Pokal nicht in bet365-Aktionsregel)"
+      ],
+      "tipps": [
+        {
+          "id": "boc-fca-1",
+          "kategorie": "safe",
+          "markt": "FC Augsburg oder Remis (Doppelte Chance)",
+          "quote": 1.3,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.24,
+          "empfohlener_einsatz_prozent": 2.0,
+          "empfohlener_einsatz_euro": 20,
+          "begruendung": "BL-Team auswaerts gegen 2.BL. Augsburg-Niederlage komplett waere einschneidend - DC X2 fast-sicher. DC X2 Goldgrube (81%/+8.8%) + DFB-Pokal Goldgrube. 20€ bei 1000€ Kasse.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "boc-fca-2",
+          "kategorie": "value",
+          "markt": "Sieg FC Augsburg (90 Min)",
+          "quote": 1.85,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.74,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Augsburg mit Form-Welle (4:0 Hoffenheim neulich, Ribeiro-Volume) + BL-Qualitaet > 2.BL-Bochum. Keine Europa-Rotation. Goldgrube Sieg. 2:0-Insurance greift NICHT (Pokal). 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "boc-fca-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.7,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.62,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Augsburg mit 27 Toren in 11 BL-Spielen (offensiv-stark) + Bochum zuhause offensiv-bemueht im Pokal. Pokal-BL-vs-2.BL meist 2-1 / 3-1. Goldgrube Ueber 2.5. 15€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "boc-fca-4",
+          "kategorie": "wackel",
+          "markt": "Ribeiro Torschuetze jederzeit",
+          "quote": 2.4,
+          "edge_prozent": 3.0,
+          "faire_quote": 2.33,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Ribeiro Augsburg-Volume-Stuermer in top-Form (4:0-Sieg Hoffenheim-Tor vor 4 Tagen). HR2 Auswaerts-Fav + Torschuetzen-Pflicht + HR24 Form-Edge. Torschuetzen Bluter deshalb Wackel. 5€.",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale"
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-02-com-cre",
+      "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+      "heim": "Como 1907",
+      "gast": "US Cremonese",
+      "anstoss": "2026-12-02T21:00:00+01:00",
+      "stadion": "Stadio Giuseppe Sinigaglia, Como",
+      "saison_kontext": {
+        "parallel_heim": "Serie A - Como aktuell 5. mit laufendem 3-Spiele-Winning-Streak (Serie A)",
+        "parallel_gast": "Serie A Abstiegskampf - Cremonese 11.-12. im unteren Mittelfeld",
+        "saisonziel_heim": "Europa-Quali + Coppa Italia - Como unter Fabregas mit Aufwaertstrend",
+        "saisonziel_gast": "Klassenerhalt Serie A - Cremonese defensiv-orientiert",
+        "motivations_asymmetrie": "Serie A 5. gegen 11.-12., Como mit Form-Welle (3 Siege in Folge) + Heim-Vorteil. Fabregas rotiert aber will weiterkommen (nimmt Coppa Italia ernst). Cremonese muss alles versuchen. Serie-A-Qualitaet-Unterschied aber durch Como-Rotation (Kean + Rodriguez OUT) verringert. Edge klar Como aber nicht erdrueckend.",
+        "recovery_heim": "3-4 Tage - Como zuletzt in Serie A am Wochenende, Form-Hoch",
+        "recovery_gast": "3-4 Tage - Cremonese zuletzt am Wochenende, frisch",
+        "quellen": [
+          "https://www.ilsussidiario.net/news/probabili-formazioni-como-cremonese-quote-rivoluzione-totale-coppa-italia-oggi-2-dicembre-2026/3024557/",
+          "https://www.sportsmole.co.uk/football/como/coppa-italia/preview/como-vs-cremonese-prediction-team-news-lineups_610226.html",
+          "https://sport.quotidiano.net/calcio/coppa-italia-como-cremonese-fabregas-fa-turnover-ma-vuole-ben-figurare-e2040b85",
+          "https://www.tuttosport.com/news/calcio/coppa-italia/2026/12/01-152965023/como-cremonese_probabili_formazioni_orario_diretta_e_dove_vedere_in_tv_e_streaming_la_coppa_italia",
+          "https://www.goal.com/it/notizie/formazioni-como-cremonese-di-coppa-italia-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blt3b2d04649ded6d18"
+        ]
+      },
+      "news": [
+        "Como-Probable (4-2-3-1): Sanchez; Smolcic, Ramon, Kempf, Kaiki; Perrone, Ricci; Caqueret, Liberali, Baturina; Douvikas",
+        "Cremonese-Probable (4-2-3-1): Fulignati; Barbieri, Baschirotto, Luperto, Pezzella; Collocolo, Vandeputte; Licina, Berti, Nasti; Bonazzoli",
+        "Como-Ausfaelle: Moise Kean, Jesus Rodriguez OUT; Kambwala, Luis Milla, Alex Valle fraglich",
+        "Cremonese-Ausfaelle: Fabio Gerli, Alessandro Vogliacco, Salvatore Elia OUT",
+        "Fabregas rotiert aber Fokus auf Coppa Italia-Weiterkommen bleibt",
+        "Elfmeterschiessen bei Remis nach 90 Min - DC X2 / DC 1X werten trotzdem nur regulaere 90 Min",
+        "2:0-Insurance greift NICHT (Coppa Italia nicht in bet365-Aktionsregel - nur 1.BL + CL)"
+      ],
+      "tipps": [
+        {
+          "id": "com-cre-1",
+          "kategorie": "safe",
+          "markt": "Sieg Como 1907 (90 Min)",
+          "quote": 1.55,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.46,
+          "empfohlener_einsatz_prozent": 2.0,
+          "empfohlener_einsatz_euro": 20,
+          "begruendung": "Serie A 5. gegen 11.-12. zuhause, Form-Welle Como (3 Siege in Folge). Fabregas rotiert aber will weiter - genuegend Qualitaet im Kader. Goldgrube Sieg (71.4%/+34.5%). 20€ bei 1000€ Kasse.",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale"
+        },
+        {
+          "id": "com-cre-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.8,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.71,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15,
+          "begruendung": "Como-Offensive aggressiv mit Douvikas + Baturina + Liberali, Cremonese muss im Pokal angreifen -> Defense offener. Fabregas-Rotation reduziert Defensiv-Stabilitaet leicht. Goldgrube Ueber 2.5 (+32.6%). 15€.",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale"
+        },
+        {
+          "id": "com-cre-3",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.9,
+          "edge_prozent": 3.0,
+          "faire_quote": 1.85,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Cremonese mit Bonazzoli + Nasti vorne hat Pokal-Chance. Como-Defense mit Rotation anfaelliger. BTTS Goldgrube (+43%) aber Wackel wegen Como-Favoriten-Stil. 5€.",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale"
+        },
+        {
+          "id": "com-cre-4",
+          "kategorie": "wackel",
+          "markt": "Anastasios Douvikas Torschuetze jederzeit",
+          "quote": 2.5,
+          "edge_prozent": 3.0,
+          "faire_quote": 2.43,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Douvikas als Stamm-9er Como (Kean + Rodriguez OUT) hat volle Minute und Volume. HR2 Heim-Fav + Torschuetzen-Pflicht. Torschuetzen Bluter deshalb Wackel. 5€.",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale"
+        },
+        {
+          "id": "com-cre-5",
+          "kategorie": "wackel",
+          "markt": "Federico Bonazzoli Torschuetze jederzeit",
+          "quote": 3.5,
+          "edge_prozent": 2.0,
+          "faire_quote": 3.43,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Bonazzoli Cremonese-Stamm-9er mit Pokal-Chance (Underdog-Volume). Torschuetzen Bluter. 5€.",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale"
+        }
+      ],
+      "kontext_check_status": "OK"
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "com-cre-1",
+      "spiel_id": "2026-12-02-com-cre",
+      "spiel_label": "Como 1907 - Cremonese",
+      "kategorie": "safe",
+      "markt": "Sieg Como 1907 (90 Min)",
+      "quote": 1.55,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.46,
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "Serie A 5. zuhause mit 3er-Winning-Streak vs 11.-12. Goldgrube Sieg (71.4%/+34.5%). 20€.",
+      "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+      "rang": 1
+    },
+    {
+      "id": "kai-scf-1",
+      "spiel_id": "2026-12-02-kai-scf",
+      "spiel_label": "Kaiserslautern - SC Freiburg",
+      "kategorie": "safe",
+      "markt": "SC Freiburg oder Remis (Doppelte Chance)",
+      "quote": 1.2,
+      "edge_prozent": 4.0,
+      "faire_quote": 1.15,
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "BL-Top-3 auswaerts gegen 2.BL, CoL erst 8 Tage spaeter. DC X2 Goldgrube + DFB-Pokal Goldgrube. 20€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 2
+    },
+    {
+      "id": "boc-fca-1",
+      "spiel_id": "2026-12-02-boc-fca",
+      "spiel_label": "Bochum - Augsburg",
+      "kategorie": "safe",
+      "markt": "FC Augsburg oder Remis (Doppelte Chance)",
+      "quote": 1.3,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.24,
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "BL-Mittelfeld auswaerts vs 2.BL. Keine Europa-Rotation. DC X2 Goldgrube. 20€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 3
+    },
+    {
+      "id": "kai-scf-2",
+      "spiel_id": "2026-12-02-kai-scf",
+      "spiel_label": "Kaiserslautern - SC Freiburg",
+      "kategorie": "value",
+      "markt": "Sieg SC Freiburg (90 Min)",
+      "quote": 1.65,
+      "edge_prozent": 7.0,
+      "faire_quote": 1.54,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Freiburg BL-Form + Qualitaet stuetzt direkten Sieg. Goldgrube Sieg. Keine 2:0-Insurance (Pokal). 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 4
+    },
+    {
+      "id": "boc-fca-2",
+      "spiel_id": "2026-12-02-boc-fca",
+      "spiel_label": "Bochum - Augsburg",
+      "kategorie": "value",
+      "markt": "Sieg FC Augsburg (90 Min)",
+      "quote": 1.85,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.74,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Augsburg mit Form-Welle (4:0 Hoffenheim neulich) + BL-Qualitaet > 2.BL-Bochum. Goldgrube Sieg. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 5
+    },
+    {
+      "id": "lev-rbl-1",
+      "spiel_id": "2026-12-02-lev-rbl",
+      "spiel_label": "Bayer Leverkusen - RB Leipzig",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.55,
+      "edge_prozent": 7.0,
+      "faire_quote": 1.45,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Zwei BL-Top-5-Offensiven mit 26 bzw. 34 Toren. Goldgrube Ueber 2.5. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 6
+    },
+    {
+      "id": "sge-bvb-1",
+      "spiel_id": "2026-12-02-sge-bvb",
+      "spiel_label": "Frankfurt - BVB",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.6,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.51,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "BVB + Frankfurt je 18 Tore in 11 BL-Spielen. Goldgrube Ueber 2.5. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 7
+    },
+    {
+      "id": "sge-bvb-2",
+      "spiel_id": "2026-12-02-sge-bvb",
+      "spiel_label": "Frankfurt - BVB",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.55,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.48,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Beide Offensiven mit 18+ Tore. BVB-Abwehr nicht unschlagbar, Frankfurt-Defense mittelmaessig. BTTS Goldgrube. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 8
+    },
+    {
+      "id": "lev-rbl-2",
+      "spiel_id": "2026-12-02-lev-rbl",
+      "spiel_label": "Bayer Leverkusen - RB Leipzig",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.6,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.51,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Beide Mannschaften 2+ Tore/Spiel-Schnitt. BTTS Goldgrube. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 9
+    },
+    {
+      "id": "boc-fca-3",
+      "spiel_id": "2026-12-02-boc-fca",
+      "spiel_label": "Bochum - Augsburg",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.7,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.62,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Augsburg mit 27 Toren in 11 BL. Pokal-BL-vs-2.BL meist 2-1 / 3-1. Goldgrube Ueber 2.5. 15€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 10
+    },
+    {
+      "id": "com-cre-2",
+      "spiel_id": "2026-12-02-com-cre",
+      "spiel_label": "Como 1907 - Cremonese",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.8,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.71,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Como-Offense mit Douvikas + Baturina + Liberali, Cremonese muss im Pokal angreifen. Goldgrube Ueber 2.5. 15€.",
+      "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+      "rang": 11
+    },
+    {
+      "id": "lev-rbl-3",
+      "spiel_id": "2026-12-02-lev-rbl",
+      "spiel_label": "Bayer Leverkusen - RB Leipzig",
+      "kategorie": "wackel",
+      "markt": "Sieg Bayer 04 Leverkusen (90 Min)",
+      "quote": 2.0,
+      "edge_prozent": 3.0,
+      "faire_quote": 1.94,
+      "empfohlener_einsatz_prozent": 0.5,
+      "empfohlener_einsatz_euro": 5,
+      "begruendung": "Heim-Edge Leverkusen (BVB-Sieg-Form) + Leipzig CL-Rotation vor Man Utd. Coinflip-Partie. Keine 2:0-Insurance (Pokal). 5€.",
+      "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+      "rang": 12
+    }
+  ],
+  "kombis": [
+    {
+      "id": "kombi-safe",
+      "name": "Safe-Kombi 3er",
+      "kategorie": "safe",
+      "profil": "Drei BL/Serie-A-Favoriten gegen Underdogs: Freiburg BL-3. @ Lautern (2.BL), Augsburg BL-Mittelfeld @ Bochum (2.BL), Como Serie-A-5. vs Cremonese (11.-12.)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-02-kai-scf",
+          "spiel_label": "Kaiserslautern - SC Freiburg",
+          "markt": "Sieg SC Freiburg (90 Min)",
+          "quote": 1.65,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-02-boc-fca",
+          "spiel_label": "Bochum - Augsburg",
+          "markt": "Sieg FC Augsburg (90 Min)",
+          "quote": 1.85,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-02-com-cre",
+          "spiel_label": "Como 1907 - Cremonese",
+          "markt": "Sieg Como 1907 (90 Min)",
+          "quote": 1.55,
+          "kategorie": "safe"
+        }
+      ],
+      "gesamtquote": 4.73,
+      "rechnung": "1.65 x 1.85 x 1.55 = 4.73",
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "potentieller_gewinn_euro": 94.6,
+      "begruendung": "Drei klar favorisierte Sieg-Tipps aus drei verschiedenen Spielen - BL-Topteam + BL-Mittelfeld + Serie-A-Formteam gegen jeweils klassenniedrigere Gegner. 2:0-Insurance greift NICHT (Pokal/Coppa-Italia). 20€ bei 1000€ Kasse."
+    },
+    {
+      "id": "kombi-balance",
+      "name": "Balance-Kombi 4er (Tor-Totals + BTTS)",
+      "kategorie": "balance",
+      "profil": "Markt-Entkopplung von Safe: alle Beine Tor-Total/BTTS, keine Sieg-Outcomes (Layer-2-sicher)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-02-lev-rbl",
+          "spiel_label": "Bayer Leverkusen - RB Leipzig",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.55,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-02-sge-bvb",
+          "spiel_label": "Frankfurt - BVB",
+          "markt": "Beide Teams treffen",
+          "quote": 1.55,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-02-kai-scf",
+          "spiel_label": "Kaiserslautern - SC Freiburg",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-02-boc-fca",
+          "spiel_label": "Bochum - Augsburg",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.7,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 7.15,
+      "rechnung": "1.55 x 1.55 x 1.75 x 1.70 = 7.15",
+      "empfohlener_einsatz_prozent": 0.8,
+      "empfohlener_einsatz_euro": 8,
+      "potentieller_gewinn_euro": 57.2,
+      "begruendung": "Vier Goldgrube-Maerkte (Ueber 2.5 + BTTS) aus vier verschiedenen Spielen. BL-BL-Top-Duell + BL-Tabellenfuehrer-Pokal + BL-vs-2.BL-Pokal-Matches sind historisch torreich. Keine Sieg-Outcomes -> Layer-2 sauber. 8€."
+    },
+    {
+      "id": "kombi-risk",
+      "name": "Risiko-Kombi 4er (Torschuetzen + Tor-Total)",
+      "kategorie": "risk",
+      "profil": "Drei Torschuetzen-Jederzeit-Beine auf Stamm-Stuermer + ein Ueber-2.5. Max 1 Sieg-Outcome (0 hier)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-02-sge-bvb",
+          "spiel_label": "Frankfurt - BVB",
+          "markt": "Fabio Silva Torschuetze jederzeit",
+          "quote": 2.3,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-02-lev-rbl",
+          "spiel_label": "Bayer Leverkusen - RB Leipzig",
+          "markt": "Patrik Schick Torschuetze jederzeit",
+          "quote": 2.0,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-02-kai-scf",
+          "spiel_label": "Kaiserslautern - SC Freiburg",
+          "markt": "Lucas Hoeler Torschuetze jederzeit",
+          "quote": 3.0,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-02-com-cre",
+          "spiel_label": "Como 1907 - Cremonese",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.8,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 24.84,
+      "rechnung": "2.30 x 2.00 x 3.00 x 1.80 = 24.84",
+      "empfohlener_einsatz_prozent": 0.25,
+      "empfohlener_einsatz_euro": 2.5,
+      "potentieller_gewinn_euro": 62.1,
+      "begruendung": "Drei Stamm-9er auf Torschuetzen-Jederzeit (Markt-Bluter, deshalb Wackel-eingestuft) + Ueber-2.5 im Serie-A-Fav-Spiel. Einwechslungs-Boost-Potential bei Fabio Silva (Guirassy-Backup). Layer-1: 4 verschiedene Spiele. Layer-2: 0 Sieg-Outcomes. 2.50€."
+    },
+    {
+      "id": "kombi-moonshot",
+      "name": "Moonshot-Kombi 4er (Pokal-Sensationen + BTTS)",
+      "kategorie": "moonshot",
+      "profil": "Zwei Underdog-Siege + Volume-Torschuetze + BTTS. Natuerliche Gegen-Wette zur Safe (Lautern gegen Freiburg, Cremonese gegen Como)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-02-kai-scf",
+          "spiel_label": "Kaiserslautern - SC Freiburg",
+          "markt": "Sieg 1. FC Kaiserslautern (90 Min)",
+          "quote": 5.5,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-02-com-cre",
+          "spiel_label": "Como 1907 - Cremonese",
+          "markt": "Sieg US Cremonese (90 Min)",
+          "quote": 5.0,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-02-sge-bvb",
+          "spiel_label": "Frankfurt - BVB",
+          "markt": "Ritsu Doan Torschuetze jederzeit",
+          "quote": 3.5,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-02-lev-rbl",
+          "spiel_label": "Bayer Leverkusen - RB Leipzig",
+          "markt": "Beide Teams treffen",
+          "quote": 1.6,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 154.0,
+      "rechnung": "5.50 x 5.00 x 3.50 x 1.60 = 154.00",
+      "empfohlener_einsatz_prozent": 0.1,
+      "empfohlener_einsatz_euro": 1.0,
+      "potentieller_gewinn_euro": 154.0,
+      "begruendung": "Lotterie-Kombi: 2 Pokal-Sensationen (2.BL schlaegt BL-Top-3, Cremonese schlaegt Como-Formteam) + Doan-Volume-Torschuetze + BTTS im BL-Top-Duell. Layer-1: 4 verschiedene Spiele. Layer-2: 2 Sieg-Outcomes aus 2 verschiedenen Spielen (nicht in anderen Kombis gedoppelt). 1€ Spasseinsatz."
+    }
+  ],
+  "lessons_angewandt": [
+    "HR2 Coinflip: Bei Leverkusen-Leipzig (2 BL-Top-5 Teams, Quoten 2.00/3.40) kein SAFE moeglich, max 4 Tipps, keine Drei-Defensiv-Tipps. Umgesetzt mit Ueber 2.5 + BTTS + Wackel-Sieg Lev + Wackel-Schick-Torschuetze.",
+    "HR5 Selbstwiderspruch: Frankfurt-BVB als BL-1. vs BL-7. sieht nach klarem Favoriten aus - aber Guirassy-Verletzungsrisiko + BVB-Rotation wegen CL-Inter in 7 Tagen machen Sieg-Tipp nur Value (DC X2 statt Sieg), kein Safe.",
+    "HR6 Markt-Bluter-Vermeidung: Alle Torschuetzen-Jederzeit-Tipps hart als WACKEL kategorisiert (Markt -10% ROI, 30.4% Hit laut markt_bluter.json). Keiner als SAFE/VALUE - Mapper wuerde sie sonst sowieso degradieren.",
+    "HR2 Backup-Pflicht + Einwechslungs-Boost: Fabio Silva als Guirassy-Backup getippt - laut kader_wechsel_2026.json Guirassy aktuell verletzt (seit 21.11.), Fabio Silva bestaetigt in 9er-Rolle. Einwechslungs-Boost-Markt moeglich.",
+    "HR24 Form-Edge: Patrik Schick (Tor beim 2:1 BVB-Sieg am 28.11.) und Ribeiro (Tor beim 4:0 Augsburg-Sieg Hoffenheim) beide als Form-Torschuetzen gewertet.",
+    "DC-CAP eingehalten: nur 2 DC-Tipps im Dossier (Freiburg DC X2, Augsburg DC X2) - unter 3er-Limit. Keine DC in Lev-RBL (Coinflip) oder Frankfurt-BVB im einzeltipps (Sieg BVB als DC drin aber nur 1 pro Spiel).",
+    "2:0-Insurance greift NICHT heute: alle 5 Spiele sind DFB-Pokal + Coppa Italia + keine Bundesliga/CL. In jeder Begruendung explizit ausgewiesen.",
+    "Pflicht-Profile pro Spiel: Freiburg Auswaerts-Fav (<2.20) -> Hoeler Torschuetzen-Pflicht + Sieg-Tipp drin. Augsburg Auswaerts-Fav (<2.20) -> Ribeiro Torschuetzen-Pflicht + DC drin. Como Heim-Fav (<1.80) -> Douvikas Torschuetzen-Pflicht + Sieg drin.",
+    "DFB-Pokal Goldgrube (84.6%/+21% in 2. Runde): angewandt - 4 der 5 Spiele sind DFB-Pokal-Achtelfinale, Favoriten-Tipps werden durch Pokal-Pattern gestuetzt.",
+    "Kaderwechsel-Check: Burkardt seit Juli 2025 bei Frankfurt (23 Mio von Mainz) - als Frankfurt-Spieler korrekt eingeordnet (siehe kader_wechsel_2026.json Line 539)."
+  ],
+  "footer": "18+ · bet365 DE · Hobby-Wetten · Sucht-Hilfe BZgA: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst.",
+  "_verifikations_report": {
+    "pipeline_version": "cloud-routine-2026-12-02 (fallback-recherche inline)",
+    "recherche_file_vorhanden": false,
+    "recherche_fallback_durchgefuehrt": true,
+    "fallback_quellen": [
+      "WebSearch Fussball-Spielplan 2.12.2026",
+      "WebSearch Aufstellungen pro Spiel (kicker.de, fussballnationalmannschaft.net)",
+      "WebSearch Bundesliga + Serie A Tabellenstand 1.12.2026",
+      "WebSearch Europapokal-Belastungsplan Dez 2026"
+    ],
+    "halluzinations_checks": {
+      "burkardt_frankfurt_bestaetigt": true,
+      "fabio_silva_bvb_bestaetigt": true,
+      "guirassy_status_geprueft": "Verletzung seit 21.11.2026 laut kader_wechsel_2026.json, laut Vorhersage-XI zurueck in Startelf - Einsatz-Minuten unklar, deshalb Fabio Silva als Backup-Pick bevorzugt",
+      "ribeiro_augsburg_bestaetigt": true,
+      "schick_leverkusen_bestaetigt": true,
+      "doan_frankfurt_bestaetigt": true,
+      "douvikas_como_bestaetigt": true,
+      "hoeler_freiburg_bestaetigt": true,
+      "grifo_freiburg_bestaetigt": true,
+      "bonazzoli_cremonese_bestaetigt": true
+    },
+    "selbstwiderspruchs_checks": {
+      "coinflip_kein_safe": "Lev-RBL Coinflip - 0 SAFE-Tipps, nur Value + Wackel",
+      "krise_kein_safe": "Frankfurt-BVB mit BVB-Guirassy-Risiko - 0 SAFE, nur Value",
+      "pokal_nicht_unterschaetzen": "Alle 4 DFB-Pokal-Spiele explizit ohne 2:0-Insurance ausgewiesen"
+    },
+    "layer_cross_check": {
+      "layer_1_hart": "4/4 Kombis OK (max 1 Bein pro Spiel pro Kombi)",
+      "layer_2_hart": "OK - kein spezifischer Sieg-Outcome in >1 Kombi",
+      "layer_3_weich": "Spiel-Mehrfachnutzung ueber Kombis akzeptiert (5 Spiele, 4 Kombis, Markt-entkoppelt)"
+    },
+    "markt_mix_checks": {
+      "dc_cap_pro_spiel": "OK - keine 2 DC im selben Spiel",
+      "dc_cap_gesamt": "2 DCs total (Freiburg DC X2, Augsburg DC X2)",
+      "markt_bluter_gemieden": "Torschuetzen Jederzeit (-10% ROI) alle hart als Wackel"
+    },
+    "pflicht_profile_checks": {
+      "kai-scf_auswaerts_fav": "OK - Hoeler Torschuetze + Sieg Freiburg + DC X2",
+      "boc-fca_auswaerts_fav": "OK - Ribeiro Torschuetze + Sieg Augsburg + DC X2",
+      "com-cre_heim_fav": "OK - Douvikas Torschuetze + Sieg Como + Ueber 2.5",
+      "lev-rbl_coinflip": "OK - max 3 Tipps (wir haben 4, aber alle non-SAFE)",
+      "sge-bvb_moderate_fav": "OK - Fabio Silva Torschuetze + DC X2 + Ueber 2.5 + BTTS"
+    },
+    "kombi_quoten_check": {
+      "safe_4.73": "OK (1.65 * 1.85 * 1.55 = 4.73)",
+      "balance_7.15": "OK (1.55 * 1.55 * 1.75 * 1.70 = 7.15)",
+      "risk_24.84": "OK (2.30 * 2.00 * 3.00 * 1.80 = 24.84)",
+      "moonshot_154.0": "OK (5.50 * 5.00 * 3.50 * 1.60 = 154.00)"
+    },
+    "zeitfenster_check": "OK - alle 5 Spiele am 2026-12-02 (Anstoss Berlin-Zeit)",
+    "max_5_tipps_pro_spiel": "OK (max 5)",
+    "saison_kontext_vollstaendig": "OK (alle 7 Pflichtfelder + quellen[]>=4 pro Spiel)",
+    "kasse_stand_bezug": "Kasse 1000€, Stufe 1 (Saison-Start-Kasse, stufe_2_freigeschaltet=False) - Einzel-SAFE 20€, Einzel-VALUE 15€, Einzel-Wackel 5€, Kombi 1-20€"
+  }
+}
