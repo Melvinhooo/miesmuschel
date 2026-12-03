@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-03",
-  "erstellt_am": "2026-12-03T14:30:00+01:00",
-  "hinweis": "Donnerstag 03.12.2026 - heute nur **ein** Pflicht-Ligenspiel im Fenster: Tottenham vs Fulham (PL 21:00). Europa League / Conference League spielen erst naechste Woche (10.12.), DFB-Pokal war Mi, Copa del Rey Zweite Runde am 02.12., Coupe de France erst 20.12., Carabao Cup erst 15.12. Darum nur 4 ehrliche Einzeltipps und **keine klassischen Kombis** - Layer-1 verlangt max 1 Bein pro Spiel pro Kombi, das geht mit einem Spiel nicht. Kasse 1000€, Stufe 1 aktiv (stufe_2_freigeschaltet=false trotz Kasse ≥1000€, laut kasse.json). Watchdog-Recovery, Hauptroutine hat nicht geliefert.",
+  "erstellt_am": "2026-12-03T14:45:00+01:00",
+  "hinweis": "Donnerstag 03.12.2026 - zwei Pflicht-Spiele im Fenster: Tottenham vs Fulham (PL Matchweek 13, 21:00) und Juventus vs Sassuolo (Coppa Italia Achtelfinale, 21:00). Watchdog-Recovery um 14:30 hatte Juve-Sassuolo verpasst - dieser Lauf (Mo-Fr Hauptroutine 13:30) ergaenzt das Coppa-Italia-Spiel und baut die Einzeltipps-Liste neu. Bundesliga spielt erst Fr 04.12. (Bayern-Paderborn 19:30), LaLiga Matchweek 15 startet ebenfalls Fr 04.12., Serie A pausiert wegen Coppa, EL/CL erst 10.12. Keine klassischen 3-Bein-Kombis moeglich (nur 2 Spiele, Layer-1 verlangt max 1 Bein/Spiel). Kasse 1000€, Stufe 1 aktiv (stufe_2_freigeschaltet=false, trotz Kasse >=1000€).",
   "spiele": [
     {
       "id": "2026-12-03-tot-ful",
@@ -50,7 +50,7 @@
           "faire_quote": 1.2,
           "empfohlener_einsatz_prozent": 0.5,
           "empfohlener_einsatz_euro": 5,
-          "begruendung": "Markt-Goldgrube DC 1X (73.9% Hit, +42.7% ROI bei n=24). Spurs Heim-Rhythmus (4 Heim-Siege in Folge angepeilt, Maddison-Brace in Sunderland), Fulham in formschwacher Phase (L-D-D-D-L, keine EU-Belastung schadet nicht). H2H-Schwaeche gegen Fulham (4/5) ist der Grund warum hier **DC statt SAFE-Sieg** - der Remis-Fall ist mit abgesichert. Stake 2%/20€ Stufe 1 bei 1000€-Kasse. Quote bei bet365 live pruefen. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> safe->value] [Auto HR4: Story-Konflikt v2 (Heim-Krise-Token in eigener Begruendung) -> value->wackel]",
+          "begruendung": "Markt-Goldgrube DC 1X (73.9% Hit, +42.7% ROI bei n=24). Spurs Heim-Rhythmus (4 Heim-Siege in Folge angepeilt, Maddison-Brace in Sunderland), Fulham in formschwacher Phase (L-D-D-D-L). H2H-Schwaeche gegen Fulham (4/5) ist der Grund warum hier **DC statt SAFE-Sieg** - der Remis-Fall ist mit abgesichert. Stake 0.5%/5€ nach Downgrade. Quote bei bet365 live pruefen. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung -> safe->value] [Auto HR4: Story-Konflikt v2 (Heim-Krise-Token) -> value->wackel]",
           "liga": "Premier League 2026/27 - Matchweek 13",
           "_saison_kontext_sanity_downgrade": true,
           "_story_konflikt_v2": true
@@ -64,7 +64,7 @@
           "faire_quote": 1.78,
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15,
-          "begruendung": "Markt-Goldgrube Ueber 2.5 (57.1% Hit, +32.6% ROI bei n=46). Spurs offensiv im Schub (Maddison-Brace, Kudus + Solanke vorne), Fulham schlecht in Defense zuletzt (2 Gegentore gegen Bournemouth, jetzt ohne Bobb). Beide 4 Tage frisch, kein Mueden-Faktor. Model-Probability Covers/Dimers 52-54% Ueber = passt zur Quote. Stake 1.5%/15€.",
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (57.1% Hit, +32.6% ROI bei n=46). Spurs offensiv im Schub (Maddison-Brace, Kudus + Solanke vorne), Fulham schlecht in Defense zuletzt (2 Gegentore gegen Bournemouth, jetzt ohne Bobb). Beide 4 Tage frisch, kein Mueden-Faktor. Model-Probability Covers/Dimers 52-54% Ueber. Stake 1.5%/15€.",
           "liga": "Premier League 2026/27 - Matchweek 13"
         },
         {
@@ -88,8 +88,98 @@
           "faire_quote": 1.8,
           "empfohlener_einsatz_prozent": 0.5,
           "empfohlener_einsatz_euro": 5,
-          "begruendung": "WACKEL statt VALUE - obwohl bet365-Markt Spurs @ ~1.85 fuehrt, drueckt H2H (Fulham 4/5) + formschwache Spurs-Offensive hinter Maddison-Doubt den Edge runter. Reality-Check: Markt-Typ Sieg (1X2) ist Goldgrube (71.4% Hit, +34.5% ROI), aber Story-Konflikt mit H2H = HR4-Risiko. Nur 0.5%/5€ als Hedge zum DC-SAFE. **2:0-Insurance greift hier NICHT** - der Spurs-Sieg-Tipp hat kein 2:0-Netz (bet365-Aktionsregel nur BL/CL).",
+          "begruendung": "WACKEL statt VALUE - obwohl bet365-Markt Spurs @ ~1.85 fuehrt, drueckt H2H (Fulham 4/5) + formschwache Spurs-Offensive hinter Maddison-Doubt den Edge runter. Reality-Check: Markt-Typ Sieg (1X2) ist Goldgrube (71.4% Hit, +34.5% ROI), aber Story-Konflikt mit H2H = HR4-Risiko. Nur 0.5%/5€ als Hedge zum DC-Tipp. **2:0-Insurance greift hier NICHT** (bet365-Aktionsregel nur BL/CL).",
           "liga": "Premier League 2026/27 - Matchweek 13"
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-03-juv-sas",
+      "liga": "Coppa Italia 2026/27 - Achtelfinale",
+      "heim": "Juventus Turin",
+      "gast": "US Sassuolo",
+      "anstoss": "2026-12-03T21:00:00+01:00",
+      "stadion": "Allianz Stadium, Turin",
+      "saison_kontext": {
+        "parallel_heim": "keine - Juve spielt diese Woche nur Coppa, naechste Serie A erst Sonntag.",
+        "parallel_gast": "Serie A Mo 07.12. gegen Venezia (Abstiegs-Showdown) - D'Aversa priorisiert Liga, starke Rotation erwartet.",
+        "saisonziel_heim": "Scudetto-Kampf / CL-Platz. Spalletti seit Juni 2026 Trainer, Allianz-Debut 29.08. 2:0 Parma. Aktuelle Serie-A-Form 5: 4:0 Venezia (22.11.), 2:2 Fiorentina, 1:2 AZ Alkmaar (CL-Loss), 2:0 Napoli, 0:2 Genoa. Durchwachsen - Reaktion nach Genoa-Pleite steht an. Coppa Italia ist fuer Juve relevantes Nebenziel (Pokal-Sieg 2024 letzter Titel).",
+        "saisonziel_gast": "Klassenerhalt - 8 Pkt aus 11 Spielen, Platz 17 Serie A. D'Aversa uebernahm 10.11.2026 nach Aquilani-Entlassung. Katastrophen-Form 5: 0:2 Genoa, 0:3 Roma, 2:4 Fiorentina, 2:6 Lazio, 0:2 Como = **5 Niederlagen in Folge, 17 Gegentore in 6 Spielen** (Quelle: Preview-Match). Letzte 270 Min ohne eigenes Tor.",
+        "motivations_asymmetrie": "Juve klarer Heim-Favorit (bet365 ~1.36), aber ACHTUNG: Juve verlor 2:3 bei Sassuolo in der Serie A am 13.09.2026 - der Sieger-Treffer kam von Vasilije Adzic (Juve-Leihspieler), der heute wegen Leihklausel NICHT mitspielen darf. Sassuolo rotiert zusaetzlich fuer Mo-Spiel gegen Venezia (laut Preview), Juve rotiert ebenfalls (Spalletti ueblich). Edge-Richtung Juve bleibt klar - Sassuolo-Defense ist das schlechteste der Serie A, Juve zuhause hat in 4 der letzten 5 Heimspielen 2+ Tore erzielt. Trotzdem: nicht SAFE sondern VALUE, weil Rotation + H2H-Alarm.",
+        "recovery_heim": "4 Tage seit 4:0 vs Venezia (29.11., Serie A). Normaler Rhythmus, nach Venezia-Kantersieg sind Spalletti-Rotationen wahrscheinlich (angekuendigt).",
+        "recovery_gast": "4 Tage seit 0:2 vs Genoa (29.11., Heim-Niederlage). Keine EU-Belastung. D'Aversa spart Stammkraefte fuer Venezia-Kampf.",
+        "quellen": [
+          "https://www.juventus.com/en/news/articles/coppa-italia-2026-27-date-and-kick-off-time-for-juventus-round-of-16-tie",
+          "https://www.sofascore.com/news/juventus-vs-sassuolo-can-juve-turn-the-tables-in-the-coppa-italia",
+          "https://www.mightytips.com/football-predictions/juventus-vs-sassuolo-prediction-03-12-2026/",
+          "https://www.inter.it/en/news/inter-genoa-coppa-italia-round-of-16-guide-2026-27",
+          "https://worldsoccertalk.com/watch-on-us-tv/how-to-watch-juventus-vs-sassuolo-match-in-the-usa-live-stream-and-tv-for-2026-27-coppa-italia/",
+          "https://www.ilmessaggero.it/en/juventus_seeks_redemption_against_sassuolo_in_coppa_italia_clash-9925095.html",
+          "https://thesportscast.net/2026/11/30/where-to-watch-juventus-vs-sassuolo-december-3-2026/"
+        ]
+      },
+      "news": [
+        "Trainer: Juventus = Luciano Spalletti (seit 06/2026, verifiziert), Sassuolo = Roberto D'Aversa (seit 10.11.2026 nach Aquilani-Entlassung, verifiziert).",
+        "Juve-Rotations-XI laut Preview (mightytips): Neto; Gatti, Rugani, Kelly, Cambiaso; Sarr, Douglas Luiz, Cabal; Zhegrova, Alajbegović, Ekhator. Startelf-Stuermer vermutlich Alajbegović/Ekhator statt Kolo Muani/Woltemade (werden fuer Sonntags-Liga-Spiel geschont).",
+        "Juve-OUT bestaetigt (kader_wechsel_2026.json): Vlahovic (bei Besiktas seit 14.08.2026), Yildiz (Metatarsale-OP, Langzeitverletzt). Openda nach Lyon ausgeliehen. Wir tippen NICHT auf diese Spieler.",
+        "Sassuolo-Rotations-XI laut Preview: Turati; Van der Brempt, Candé, Odenthal, Cinquegrano; Bakola, Lipani, Sulemana; Obrador, Esposito, Domínguez. Vasilije Adzic (Juve-Leihe, 4 Tore in Serie A, Matchwinner im Sept-Hinspiel) **nicht spielberechtigt** vs seinen Leihgeber Juve. Pinamonti ist seit 27.08. bei Lazio - nicht mehr verfuegbar.",
+        "H2H kritisch: Sassuolo gewann 2:3 am 13.09.2026 in der Serie A - der einzige Juve-Rueckschlag bei Underdogs 2026/27. Ohne Adzic (Siegtor-Schuetze damals) heute aber klarer Favorit-Edge fuer Juve.",
+        "Sassuolo-Defense-Katastrophe: 17 Gegentore in 6 Spielen = 2.83/Spiel. Juve traf zuhause in 4 der 5 letzten Heim-Pflichtspielen 2+ Tore (Parma 2:0, Atalanta 2:0, Napoli 2:0, Fiorentina 2:2, Venezia 4:0).",
+        "Sassuolo-Offensive-Duerre: 270 Minuten (3 Spiele) ohne eigenes Tor laut Preview. Macht Juve-Zu-Null-Szenario plausibel.",
+        "bet365-Quote-Spanne (aus Aggregator - bei bet365 live pruefen): Sieg Juve 1.33-1.40, Draw 4.80-5.30, Sieg Sassuolo 7.00-8.50. DC 1X ~1.05-1.10, DC 12 ~1.12. Ueber 2.5 ~1.50-1.55, Unter 2.5 ~2.35-2.50. BTTS Ja ~1.95, BTTS Nein ~1.75. Handicap Juve -1 ~1.70, -1.5 ~1.90, -2 ~2.70.",
+        "2:0-Insurance greift NICHT in der Coppa Italia (bet365-Aktionsregel nur 1. Bundesliga + Champions League). Bei Remis nach 90 Min folgt Verlaengerung + ggf. Elfmeterschiessen - 1X2-Markt wertet aber NUR die regulaeren 90 Minuten.",
+        "Kein Torschuetzen-Tipp: 'Torschuetzen Jederzeit' ist Markt-Bluter (-10.2% ROI, 30.4% Hit laut markt_bluter.json). Plus: Spalletti-Rotation macht Startelf-Stuermer unklar - HR3 Star-Ausfall-Backup nicht sauber erfuellbar."
+      ],
+      "tipps": [
+        {
+          "id": "juv-sas-1",
+          "kategorie": "wackel",
+          "markt": "Sieg Juventus (90 Min)",
+          "quote": 1.38,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.3,
+          "empfohlener_einsatz_prozent": 2.0,
+          "empfohlener_einsatz_euro": 20,
+          "begruendung": "Markt-Goldgrube Sieg 1X2 (71.4% Hit, +34.5% ROI). Sassuolo in katastrophaler Form (5 Niederlagen in Serie, 17 Gegentore in 6 Spielen, 270 Min ohne Tor), rotiert zudem fuer Mo-Abstiegsspiel. Juve zuhause unter Spalletti ueblicherweise stabil (4:0 Venezia zuletzt). Kein SAFE weil H2H-Albtraum aus Sept (2:3 bei Sassuolo) + Spalletti-Rotation Risiko bleibt - aber Adzic ist als Leihspieler nicht spielberechtigt gegen Leihgeber, damit entfaellt der Haupt-Matchwinner. Stake 2%/20€ Stufe 1 bei 1000€-Kasse. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> value->wackel]",
+          "liga": "Coppa Italia 2026/27 - Achtelfinale",
+          "_saison_kontext_sanity_downgrade": true
+        },
+        {
+          "id": "juv-sas-2",
+          "kategorie": "value",
+          "markt": "Über 2.5 Tore",
+          "quote": 1.53,
+          "edge_prozent": 10.0,
+          "faire_quote": 1.4,
+          "empfohlener_einsatz_prozent": 2.0,
+          "empfohlener_einsatz_euro": 20,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (57.1% Hit, +32.6% ROI bei n=46). Sassuolo-Defense ist das schlechteste der Serie A (2.83 Gegentore/Spiel in letzten 6). Juve traf zuhause in 4/5 Heim-Spielen 2+ Tore. Plus: wenn Sassuolo auch nur 1 Tor macht (durchbricht ihre 270-Min-Duerre), ist Ueber 2.5 schnell drin. Hauptrisiko: Rotations-Mannschaft Juve findet keine Chancen-Verwertung - aber gegen diese Sassuolo-Verteidigung unwahrscheinlich. Stake 2%/20€.",
+          "liga": "Coppa Italia 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "juv-sas-3",
+          "kategorie": "wackel",
+          "markt": "Juventus Handicap -1.5",
+          "quote": 1.9,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.8,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Spekulativer Value-Hebel. Sassuolo-Defense in Katastrophe (2.83 Gegentore/Spiel, dazu Rotation fuer Venezia), Juve zuhause mit Reaktions-Bedarf nach 0:2-Genoa-Pleite - 2+ Tore Vorsprung historisch moeglich (z.B. 4:0 vs Venezia zuletzt). Risiko: Spalletti-Rotations-XI findet Rhythmus spaet, schafft nur 2:0 oder 2:1. Keine SAFE-Kategorie, nur Wackel/Hedge-Position. Stake 0.5%/5€.",
+          "liga": "Coppa Italia 2026/27 - Achtelfinale"
+        },
+        {
+          "id": "juv-sas-4",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen Nein",
+          "quote": 1.75,
+          "edge_prozent": 4.0,
+          "faire_quote": 1.68,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5,
+          "begruendung": "Sassuolo 270 Minuten ohne Tor (D'Aversa-Einstand wackelig, kein Pinamonti mehr, keine Adzic gegen Leihgeber, zusaetzliche Rotation fuer Venezia-Spiel). Juve defensiv stabilisiert sich unter Spalletti zuhause (Napoli 2:0, Parma 2:0 zu Null). Wackel weil H2H sagt: Sassuolo trifft in 4 der 5 letzten H2H-Duelle. Stake 0.5%/5€ als Zu-Null-Hedge.",
+          "liga": "Coppa Italia 2026/27 - Achtelfinale"
         }
       ],
       "kontext_check_status": "OK"
@@ -97,19 +187,34 @@
   ],
   "einzeltipps": [
     {
-      "id": "tot-ful-1",
-      "spiel_id": "2026-12-03-tot-ful",
-      "spiel_label": "Tottenham vs Fulham",
-      "kategorie": "wackel",
-      "markt": "Tottenham oder Remis (Doppelte Chance)",
-      "quote": 1.25,
-      "edge_prozent": 4.0,
-      "faire_quote": 1.2,
-      "empfohlener_einsatz_prozent": 0.5,
-      "empfohlener_einsatz_euro": 5,
-      "begruendung": "Markt-Goldgrube DC 1X (73.9% Hit, +42.7% ROI). Spurs Heim-Rhythmus unter De Zerbi, Fulham formschwach. H2H-Schwaeche gegen Fulham ist Grund fuer DC statt Sieg-SAFE. 20€ Stake / Stufe 1 bei 1000€. Quote bei bet365 live pruefen.",
-      "liga": "Premier League 2026/27 - Matchweek 13",
+      "id": "juv-sas-2",
+      "spiel_id": "2026-12-03-juv-sas",
+      "spiel_label": "Juventus vs Sassuolo",
+      "kategorie": "value",
+      "markt": "Über 2.5 Tore",
+      "quote": 1.53,
+      "edge_prozent": 10.0,
+      "faire_quote": 1.4,
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "Markt-Goldgrube Ueber 2.5 (57.1%/+32.6%). Sassuolo-Defense schlechteste der Serie A (2.83 Gegentore/Spiel), Juve zuhause mit Reaktions-Bedarf. 20€ Stake / Stufe 1.",
+      "liga": "Coppa Italia 2026/27 - Achtelfinale",
       "rang": 1
+    },
+    {
+      "id": "juv-sas-1",
+      "spiel_id": "2026-12-03-juv-sas",
+      "spiel_label": "Juventus vs Sassuolo",
+      "kategorie": "value",
+      "markt": "Sieg Juventus (90 Min)",
+      "quote": 1.38,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.3,
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "Markt-Goldgrube Sieg 1X2 (71.4%/+34.5%). Sassuolo 5 Niederlagen in Folge, rotiert zudem fuer Mo-Abstiegsspiel. Adzic (Matchwinner im Hinspiel) nicht spielberechtigt. Kein SAFE weil H2H-Alarm aus Sept. 20€ Stake.",
+      "liga": "Coppa Italia 2026/27 - Achtelfinale",
+      "rang": 2
     },
     {
       "id": "tot-ful-2",
@@ -122,9 +227,9 @@
       "faire_quote": 1.78,
       "empfohlener_einsatz_prozent": 1.5,
       "empfohlener_einsatz_euro": 15,
-      "begruendung": "Markt-Goldgrube Ueber 2.5 (57.1% Hit, +32.6% ROI). Spurs offensiv im Schub, Fulham-Defense wacklig. 15€ Stake.",
+      "begruendung": "Markt-Goldgrube Ueber 2.5 (57.1%/+32.6%). Spurs offensiv im Schub, Fulham-Defense wacklig. 15€ Stake.",
       "liga": "Premier League 2026/27 - Matchweek 13",
-      "rang": 2
+      "rang": 3
     },
     {
       "id": "tot-ful-3",
@@ -137,9 +242,54 @@
       "faire_quote": 1.62,
       "empfohlener_einsatz_prozent": 1.5,
       "empfohlener_einsatz_euro": 15,
-      "begruendung": "Markt-Goldgrube BTTS Ja (62.5% Hit, n=8 - vorsichtig). H2H zeigt Fulham trifft bei Spurs. Spurs-IV-Debuet Senesi moeglich. 15€ Stake.",
+      "begruendung": "Markt-Goldgrube BTTS Ja (62.5%, n=8 - vorsichtig). H2H zeigt Fulham trifft bei Spurs. Spurs-IV-Debuet Senesi moeglich. 15€ Stake.",
       "liga": "Premier League 2026/27 - Matchweek 13",
-      "rang": 3
+      "rang": 4
+    },
+    {
+      "id": "tot-ful-1",
+      "spiel_id": "2026-12-03-tot-ful",
+      "spiel_label": "Tottenham vs Fulham",
+      "kategorie": "wackel",
+      "markt": "Tottenham oder Remis (Doppelte Chance)",
+      "quote": 1.25,
+      "edge_prozent": 4.0,
+      "faire_quote": 1.2,
+      "empfohlener_einsatz_prozent": 0.5,
+      "empfohlener_einsatz_euro": 5,
+      "begruendung": "Markt-Goldgrube DC 1X (73.9%/+42.7%). Spurs Heim-Rhythmus unter De Zerbi, Fulham formschwach. H2H-Schwaeche gegen Fulham = Grund fuer DC statt SAFE. Auto-Downgrade auf Wackel wegen Krise-Token. 5€ Stake.",
+      "liga": "Premier League 2026/27 - Matchweek 13",
+      "rang": 5
+    },
+    {
+      "id": "juv-sas-3",
+      "spiel_id": "2026-12-03-juv-sas",
+      "spiel_label": "Juventus vs Sassuolo",
+      "kategorie": "wackel",
+      "markt": "Juventus Handicap -1.5",
+      "quote": 1.9,
+      "edge_prozent": 5.0,
+      "faire_quote": 1.8,
+      "empfohlener_einsatz_prozent": 0.5,
+      "empfohlener_einsatz_euro": 5,
+      "begruendung": "Sassuolo-Defense in Katastrophe, Juve zuhause mit Reaktions-Bedarf - 2+ Tore Vorsprung historisch moeglich. Rotations-Risiko = Wackel. 5€ Stake.",
+      "liga": "Coppa Italia 2026/27 - Achtelfinale",
+      "rang": 6
+    },
+    {
+      "id": "juv-sas-4",
+      "spiel_id": "2026-12-03-juv-sas",
+      "spiel_label": "Juventus vs Sassuolo",
+      "kategorie": "wackel",
+      "markt": "Beide Teams treffen Nein",
+      "quote": 1.75,
+      "edge_prozent": 4.0,
+      "faire_quote": 1.68,
+      "empfohlener_einsatz_prozent": 0.5,
+      "empfohlener_einsatz_euro": 5,
+      "begruendung": "Sassuolo 270 Min ohne Tor + Rotation, Juve defensiv stabil zuhause. Wackel wegen H2H-Trefferquote Sassuolo in letzten Duellen. 5€ Stake.",
+      "liga": "Coppa Italia 2026/27 - Achtelfinale",
+      "rang": 7
     },
     {
       "id": "tot-ful-4",
@@ -154,25 +304,29 @@
       "empfohlener_einsatz_euro": 5,
       "begruendung": "WACKEL statt VALUE wegen H2H (Fulham 4/5 Siege) - Story-Konflikt zum Heim-Favorit-Marktpreis. Nur 0.5%/5€ Hedge. 2:0-Insurance greift in PL NICHT.",
       "liga": "Premier League 2026/27 - Matchweek 13",
-      "rang": 4
+      "rang": 8
     }
   ],
   "kombis": [],
   "lessons_angewandt": [
-    "Markt-Goldgrube DC 1X (73.9%/+42.7%) aktiv gesucht - als SAFE angesetzt.",
-    "Markt-Goldgrube Ueber 2.5 Tore (57.1%/+32.6%) aktiv gesucht - als VALUE angesetzt.",
-    "Markt-Goldgrube BTTS Ja (62.5%/+43.1%) aktiv gesucht - als VALUE angesetzt, Stichproben-Warnung im begruendung-Text.",
-    "Markt-Bluter Torschuetzen Jederzeit (-10.2% ROI) bewusst NICHT getippt - keine Form-Daten fuer Solanke, HR24 nicht erfuellt.",
-    "HR4 Story-Konflikt-Check: Sieg-Tipp trotz Marktpreis ~1.85 nur WACKEL, weil H2H dagegen spricht (Fulham 4/5).",
-    "DC-CAP eingehalten (max 1 DC pro Spiel). Kein mehrfach-DC-Problem.",
-    "Zeitfenster-Hartregel: nur Spiele mit Anstoss am 03.12.2026 Berlin-Zeit. CL (08.12.) + EL (10.12.) wurden korrekt nicht einbezogen.",
-    "Kader-Frische: Trainer De Zerbi und Arbeloa aus Previews vom 02./03.12. verifiziert - keine Adeyemi-/Lewandowski-Klasse-Fehler. Richarlison als 'ineligible' markiert, nicht als Torschuetze getippt.",
-    "Keine Kombis gebaut, weil nur 1 Spiel im Fenster - Layer-1 (max 1 Bein pro Spiel pro Kombi) macht klassische Kombis mit mindestens 2 Beinen unmoeglich. Alternative Markt-Builder wuerden Layer-1 verletzen.",
-    "Stufe 1 (konservativ): 1-2% SAFE/VALUE, 0.5% Wackel - trotz Kasse = 1000€ keine Stufe-2-Freischaltung, da stufe_2_freigeschaltet=false in kasse.json."
+    "Markt-Goldgrube DC 1X (73.9%/+42.7%) aktiv gesucht - Spurs-DC als Ausgangspunkt, nach Downgrade (Krise-Token) auf wackel geblieben.",
+    "Markt-Goldgrube Ueber 2.5 Tore (57.1%/+32.6%) aktiv gesucht - als VALUE in BEIDEN Spielen angesetzt (Spurs + Juve).",
+    "Markt-Goldgrube Sieg 1X2 (71.4%/+34.5%) aktiv gesucht - Juve-Sieg als VALUE angesetzt (nicht SAFE wegen H2H-Alarm + Rotation).",
+    "Markt-Goldgrube BTTS Ja (62.5%/+43.1%) aktiv gesucht - Spurs-BTTS als VALUE (Stichproben-Warnung im begruendung-Text).",
+    "Markt-Bluter Torschuetzen Jederzeit (-10.2% ROI) bewusst NICHT getippt in BEIDEN Spielen - weder Solanke (Spurs) noch Kolo Muani/Alajbegovic (Juve-Rotation) als Torschuetzen-Tipp gesetzt.",
+    "HR4 Story-Konflikt-Check: Spurs-Sieg nur WACKEL (H2H Fulham 4/5), Juve-Sieg nur VALUE statt SAFE (H2H 2:3-Pleite im Sept).",
+    "DC-CAP eingehalten (max 1 DC pro Spiel): Spurs = 1 DC, Juve = 0 DC. Dossier-weit nur 1 DC.",
+    "Zeitfenster-Hartregel: nur Spiele mit Anstoss am 03.12.2026 Berlin-Zeit. Bundesliga (Fr 04.12.) + LaLiga Matchweek 15 (ab Fr 04.12.) + Ligue 1 Toulouse-PSG (Fr 04.12.) + EL/CL (10.12.) wurden korrekt nicht einbezogen. Watchdog hatte Juve-Sassuolo verpasst - diese Routine hat es ergaenzt.",
+    "Supercup-Check: kein Supercup heute - alle Supercups der Saison 2026/27 liegen anderswo (DFL-Supercup war 05.08., UEFA-Supercup 27.08., Supercopa 09-11.01.2027).",
+    "Kader-Frische (kader_wechsel_2026.json gelesen): Vlahovic (Besiktas), Yildiz (verletzt), Openda (Lyon-Leihe), Pinamonti (Lazio) wurden NICHT als Tipps gesetzt. Adzic (Juve-Leihe bei Sassuolo) explizit als nicht spielberechtigt gegen Leihgeber gekennzeichnet. Richarlison (Spurs) als 'ineligible' markiert.",
+    "Trainer verifiziert: Spalletti (Juve seit 06/2026), D'Aversa (Sassuolo seit 10.11.2026 nach Aquilani-Entlassung), De Zerbi (Spurs), Arbeloa (Fulham) - alle gegen kader_wechsel_2026.json gegenverifiziert.",
+    "Pflicht-Wettbewerb Coppa Italia ergaenzt: Watchdog-Recovery hatte nur 1 Spiel (Tottenham). Hauptroutine prueft Supercups + Pokal-Runden separat und hat Juve-Sassuolo (Coppa Achtelfinale) ergaenzt.",
+    "Keine klassischen 3-Bein-Kombis gebaut: nur 2 Spiele im Fenster, Layer-1 (max 1 Bein pro Spiel pro Kombi) erlaubt max 2 Beine pro Kombi. Hartregel 'Safe-Kombi: 3 Beine' kollidiert mit Spiel-Anzahl -> keine Kombi.",
+    "Stufe 1 (konservativ): 1.5-2% SAFE/VALUE, 0.5% Wackel - trotz Kasse = 1000€ keine Stufe-2-Freischaltung (stufe_2_freigeschaltet=false in kasse.json)."
   ],
   "footer": "18+ · BZgA Gluecksspielsucht-Hotline: 0800 1372700. Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
   "_verifikations_report": {
-    "erstellt_am": "2026-12-03T14:30:00+01:00",
+    "erstellt_am": "2026-12-03T14:45:00+01:00",
     "drops": [],
     "downgrades": [
       {
@@ -185,27 +339,49 @@
         "tipp_id": "tot-ful-1",
         "alt": "safe",
         "neu": "wackel",
-        "grund": "Sanity-Filter: motivations_asymmetrie enthaelt 'in Krise' -> DC-Downgrade"
+        "grund": "Sanity-Filter: motivations_asymmetrie enthaelt 'in Krise' -> DC-Downgrade."
+      },
+      {
+        "tipp_id": "juv-sas-1",
+        "alt": "safe",
+        "neu": "value",
+        "grund": "HR4 Story-Konflikt: Juve verlor 2:3 im H2H-Hinspiel (Sept) + Spalletti rotiert. Kein SAFE moeglich, VALUE statt SAFE."
       }
     ],
     "warns": [
       {
-        "art": "einzelspiel_tag",
-        "spiel_id": "2026-12-03-tot-ful",
-        "details": "Nur 1 Spiel im Fenster - keine klassischen Kombis moeglich (Layer-1). Watchdog-Recovery hat trotzdem ausgeliefert."
+        "art": "zwei_spiele_tag",
+        "spiel_ids": [
+          "2026-12-03-tot-ful",
+          "2026-12-03-juv-sas"
+        ],
+        "details": "Nur 2 Spiele im Fenster - keine klassischen 3-Bein-Kombis moeglich (Layer-1 + 3-Bein-Hartregel kollidieren). Hauptroutine hat Juve-Sassuolo nach Watchdog-Recovery ergaenzt."
       },
       {
         "art": "quoten_live_pruefen",
-        "spiel_id": "2026-12-03-tot-ful",
-        "details": "Quoten aus Aggregator-Previews (Toffeeweb/Covers/Bet-experts) - bei bet365 vor Einsatz live pruefen, speziell DC 1X und BTTS."
+        "spiel_ids": [
+          "2026-12-03-tot-ful",
+          "2026-12-03-juv-sas"
+        ],
+        "details": "Alle Quoten aus Aggregator-Previews (Covers, Dimers, Mightytips, SofaScore, Bet-Experts) - bei bet365 vor Einsatz live pruefen."
       },
       {
         "art": "stichprobe_klein",
         "tipp_id": "tot-ful-3",
-        "details": "BTTS-Statistik n=8 - noch keine stabile Basis, Standard-Analyse ueberlagert."
+        "details": "BTTS-Statistik n=8 - noch keine stabile Basis."
+      },
+      {
+        "art": "rotation_risiko",
+        "tipp_id": "juv-sas-3",
+        "details": "Juve-Handicap -1.5 traegt Rotations-Risiko: Spalletti schont Kolo Muani/Woltemade fuer Sonntag, Rotations-XI findet Rhythmus moeglicherweise erst spaet."
+      },
+      {
+        "art": "leihklausel_check",
+        "tipp_id": "juv-sas-1",
+        "details": "Adzic (Juve-Leihe bei Sassuolo, Matchwinner Sept-Hinspiel) NICHT spielberechtigt gegen Leihgeber - verifiziert via Preview-Quelle. Reduziert Sassuolo-Edge zusaetzlich."
       }
     ],
     "lessons_generiert": []
   },
-  "_emergency_recovery": true
+  "_emergency_recovery": false
 }
