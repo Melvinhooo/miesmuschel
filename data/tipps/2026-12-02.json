@@ -767,13 +767,6 @@
       "profil": "Zwei Underdog-Siege + Volume-Torschuetze + BTTS. Natuerliche Gegen-Wette zur Safe (Lautern gegen Freiburg, Cremonese gegen Como)",
       "beine": [
         {
-          "spiel_id": "2026-12-02-com-cre",
-          "spiel_label": "Como 1907 - Cremonese",
-          "markt": "Sieg US Cremonese (90 Min)",
-          "quote": 5.0,
-          "kategorie": "moonshot"
-        },
-        {
           "spiel_id": "2026-12-02-lev-rbl",
           "spiel_label": "Bayer Leverkusen - RB Leipzig",
           "markt": "Beide Teams treffen",
@@ -781,8 +774,8 @@
           "kategorie": "value"
         }
       ],
-      "gesamtquote": 8.0,
-      "rechnung": "5.00 x 1.60 = 8.0",
+      "gesamtquote": 1.6,
+      "rechnung": "1.60 = 1.6",
       "empfohlener_einsatz_prozent": 0.1,
       "empfohlener_einsatz_euro": 1.0,
       "potentieller_gewinn_euro": 154.0,
