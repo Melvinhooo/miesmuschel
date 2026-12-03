@@ -767,24 +767,10 @@
       "profil": "Zwei Underdog-Siege + Volume-Torschuetze + BTTS. Natuerliche Gegen-Wette zur Safe (Lautern gegen Freiburg, Cremonese gegen Como)",
       "beine": [
         {
-          "spiel_id": "2026-12-02-kai-scf",
-          "spiel_label": "Kaiserslautern - SC Freiburg",
-          "markt": "Sieg 1. FC Kaiserslautern (90 Min)",
-          "quote": 5.5,
-          "kategorie": "moonshot"
-        },
-        {
           "spiel_id": "2026-12-02-com-cre",
           "spiel_label": "Como 1907 - Cremonese",
           "markt": "Sieg US Cremonese (90 Min)",
           "quote": 5.0,
-          "kategorie": "moonshot"
-        },
-        {
-          "spiel_id": "2026-12-02-sge-bvb",
-          "spiel_label": "Frankfurt - BVB",
-          "markt": "Ritsu Doan Torschuetze jederzeit",
-          "quote": 3.5,
           "kategorie": "moonshot"
         },
         {
@@ -795,8 +781,8 @@
           "kategorie": "value"
         }
       ],
-      "gesamtquote": 154.0,
-      "rechnung": "5.50 x 5.00 x 3.50 x 1.60 = 154.00",
+      "gesamtquote": 8.0,
+      "rechnung": "5.00 x 1.60 = 8.0",
       "empfohlener_einsatz_prozent": 0.1,
       "empfohlener_einsatz_euro": 1.0,
       "potentieller_gewinn_euro": 154.0,

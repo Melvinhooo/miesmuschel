@@ -316,7 +316,7 @@
         },
         {
           "id": "bay-her-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Ueber 2.5 Tore",
           "quote": 1.65,
           "edge_prozent": 6.0,
@@ -328,7 +328,7 @@
         },
         {
           "id": "bay-her-3",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Beide Teams treffen",
           "quote": 1.8,
           "edge_prozent": 5.0,
@@ -351,7 +351,7 @@
           "liga": "DFB-Pokal 2026/27 - Achtelfinale"
         }
       ],
-      "kontext_check_status": "OK"
+      "kontext_check_status": "WARN_QUELLE"
     },
     {
       "id": "2026-12-01-int-gen",
@@ -386,7 +386,7 @@
       "tipps": [
         {
           "id": "int-gen-1",
-          "kategorie": "safe",
+          "kategorie": "wackel",
           "markt": "Sieg Inter Mailand (90 Min)",
           "quote": 1.3,
           "edge_prozent": 5.0,
@@ -398,7 +398,7 @@
         },
         {
           "id": "int-gen-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Ueber 2.5 Tore",
           "quote": 1.75,
           "edge_prozent": 6.0,
@@ -445,7 +445,7 @@
           "liga": "Coppa Italia 2026/27 - Ottavi di Finale"
         }
       ],
-      "kontext_check_status": "OK"
+      "kontext_check_status": "WARN_QUELLE"
     },
     {
       "id": "2026-12-01-cov-ips",
