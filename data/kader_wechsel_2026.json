@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-02 (Auswertung 2026-12-01)",
+  "stand": "2026-12-03 (Auswertung 2026-12-02)",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -722,9 +722,9 @@
       "spieler": "Younes Ebnoutalib",
       "verein": "Eintracht Frankfurt",
       "rolle": "Sturm (Volume-Neuner, 20 Jahre)",
-      "hinweis": "Hattrick am 1. Spieltag 2026/27 gegen Union Berlin (3:3, 10./11./67.). Drittschnellstes Doppelpack an einem Bundesliga-Eroeffnungstag (Opta). Ab jetzt aktiv als Frankfurt-Torschuetze scoutbar. Update 17.10.2026: Erneut Matchwinner (77' zum 1:0 Fra-Koe nach Aseko-Vorlage, erster SGE-Zu-Null-Sieg 2026/27). Volume-Backup-Rolle unter Huetter bestaetigt.",
-      "quelle": "https://www.bundesliga.com/en/bundesliga/news/younes-ebnoutalib-hat-trick-eintracht-frankfurt-germany-jurgen-klopp-38883",
-      "stand": "2026-10-17"
+      "hinweis": "Hattrick am 1. Spieltag 2026/27 gegen Union Berlin (3:3, 10./11./67.). Drittschnellstes Doppelpack an einem Bundesliga-Eroeffnungstag (Opta). Update 17.10.2026: Erneut Matchwinner (77' zum 1:0 Fra-Koe nach Aseko-Vorlage, erster SGE-Zu-Null-Sieg 2026/27). Update 02.12.2026: Hattrick im DFB-Pokal-Achtelfinale 5:2 gegen BVB (Tore 67./81./94., offenbar als Einwechselspieler) - zweiter Hattrick der Saison. Volume-Backup-9er-Rolle unter Huetter weiter bestaetigt, aktiv als Boost-9er-Kandidat fuer Frankfurt-Heimspiele.",
+      "quelle": "https://www.beinsports.com/en-us/soccer/dfb-pokal/articles/eintracht-frankfurt-5-2-borussia-dortmund-ebnoutalib-hat-trick-seals-cup-upset-2026-12-02",
+      "stand": "2026-12-02"
     },
     {
       "spieler": "Noah Atubolu",

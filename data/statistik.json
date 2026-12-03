@@ -1,5 +1,5 @@
 {
-  "letzte_berechnung": "2026-12-02T07:07:19+00:00",
+  "letzte_berechnung": "2026-12-03T06:15:20+00:00",
   "gesamt": {
     "tipps": 251,
     "gewonnen": 154,
@@ -2828,6 +2828,291 @@
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-02",
+      "gesamt": {
+        "tipps": 12,
+        "gewonnen": 9,
+        "verloren": 3,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 12.0,
+        "netto": 14.0,
+        "trefferquote": 75.0,
+        "roi_prozent": 116.7
+      },
+      "spiele": [
+        {
+          "id": "2026-12-02-lev-rbl",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+          "heim": "Bayer 04 Leverkusen",
+          "gast": "RB Leipzig",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.55,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.55,
+              "kommentar": "Ueber 2.5 Tore: 6 Tore nach 90 Min (3:3) - klar gewonnen."
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.6,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.6,
+              "kommentar": "BTTS JA: Leverkusen (Schick 17.) + Leipzig (Nusa 36., weitere) - beide trafen in 90 Min."
+            },
+            {
+              "markt": "Sieg Bayer 04 Leverkusen (90 Min)",
+              "quote": 2.0,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Sieg Leverkusen (90 Min): 3:3 Remis nach 90 Min, Leipzig gewann erst in Verlaengerung 5:4. Keine 2:0-Insurance (DFB-Pokal nicht in bet365-Aktionsregel)."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-kai-scf",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+          "heim": "1. FC Kaiserslautern",
+          "gast": "SC Freiburg",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "SC Freiburg oder Remis (Doppelte Chance)",
+              "quote": 1.2,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.2,
+              "kommentar": "DC X2 (Freiburg oder Remis): Freiburg gewann 2:1 - DC gewonnen."
+            },
+            {
+              "markt": "Sieg SC Freiburg (90 Min)",
+              "quote": 1.65,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.65,
+              "kommentar": "Sieg Freiburg (90 Min): 1:2 nach 90 Min - klar gewonnen."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-sge-bvb",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+          "heim": "Eintracht Frankfurt",
+          "gast": "Borussia Dortmund",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.6,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.6,
+              "kommentar": "Ueber 2.5 Tore: 7 Tore (5:2) - klar gewonnen."
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.55,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.55,
+              "kommentar": "BTTS JA: Frankfurt (Burkardt 15., Ebnoutalib 67./81./94., Chaibi 92.) + BVB (Fabio Silva 52., Nmecha 86.) - beide trafen."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-boc-fca",
+          "liga": "DFB-Pokal 2026/27 - Achtelfinale",
+          "heim": "VfL Bochum",
+          "gast": "FC Augsburg",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "FC Augsburg oder Remis (Doppelte Chance)",
+              "quote": 1.3,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.3,
+              "kommentar": "DC X2 (Augsburg oder Remis): Augsburg gewann 2:1 - DC gewonnen."
+            },
+            {
+              "markt": "Sieg FC Augsburg (90 Min)",
+              "quote": 1.85,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.85,
+              "kommentar": "Sieg Augsburg (90 Min): 1:2 nach 90 Min durch Gregoritsch 54. und Rieder-Elfer 88. - gewonnen."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.7,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.7,
+              "kommentar": "Ueber 2.5 Tore: 3 Tore (Miyoshi 14., Gregoritsch 54., Rieder 88.) - gewonnen (aberkanntes Hofmann-Tor nicht relevant)."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-com-cre",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+          "heim": "Como 1907",
+          "gast": "US Cremonese",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Como 1907 (90 Min)",
+              "quote": 1.55,
+              "kategorie": "safe",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Sieg Como: 0:2 verloren - Cremonese (Serie B) schlaegt Serie-A-5. im Pokal."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.8,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Ueber 2.5 Tore: nur 2 Tore (Fellipe Jack 70., Berti 88.) - verloren."
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe-Kombi 3er",
+          "kategorie": "safe",
+          "gesamtquote": 4.73,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg SC Freiburg (90 Min)",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg FC Augsburg (90 Min)",
+              "quote": 1.85,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Como 1907 (90 Min)",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi 4er (Tor-Totals + BTTS)",
+          "kategorie": "balance",
+          "gesamtquote": 7.15,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.7,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko-Kombi 4er (Torschuetzen + Tor-Total)",
+          "kategorie": "risk",
+          "gesamtquote": 24.84,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Fabio Silva Torschuetze jederzeit",
+              "quote": 2.3,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Patrik Schick Torschuetze jederzeit",
+              "quote": 2.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Lucas Hoeler Torschuetze jederzeit",
+              "quote": 3.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.8,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Moonshot-Kombi 4er (Pokal-Sensationen + BTTS)",
+          "kategorie": "moonshot",
+          "gesamtquote": 154.0,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg 1. FC Kaiserslautern (90 Min)",
+              "quote": 5.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg US Cremonese (90 Min)",
+              "quote": 5.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ritsu Doan Torschuetze jederzeit",
+              "quote": 3.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.6,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-01",
       "gesamt": {
