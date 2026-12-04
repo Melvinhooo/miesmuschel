@@ -4455,7 +4455,39 @@ window.__MIESMUSCHEL_LESSONS = {
       "bezug_spiel_id": "2026-12-02-sge-bvb",
       "kategorien_kombi": "8i-einwechslungs-boost-trigger ohne Tipp + Volume-Backup-9er-Scouting-Luecke",
       "empfehlung": "Ebnoutalib (Frankfurt) + Kofane (Leverkusen, traf 113. Pokal gegen Leipzig in Verlaengerung) + Matanovic (Freiburg, Kopfball-Backup, traf 71. gegen KL) als 'Boost-9er-Pool' in Tipps-Preview fuer alle drei Vereine aktiv listen."
+    },
+    {
+      "datum": "2026-12-03",
+      "bezug_spiel_id": "2026-12-03-tot-ful",
+      "kategorie": "HR12-03-1 De-Zerbi-Rotation vor Nord-London-Derby (8h Rotations-Pattern)",
+      "kategorien_kombi": "8h-rotation + parallel_heim-Schaerfung",
+      "lesson": "Tottenham 1:1 Fulham (03.12.) - De Zerbi liess Maddison, Solanke und Kudus (1.HZ) aus der Startelf fuer Nord-London-Derby am Sonntag (Arsenal). Dossier-saison_kontext.parallel_heim: 'keine - Tottenham hat diese Woche nur Premier League' - das stimmt formal, verpasst aber den Derby-Kontext. Ergebnis: Spurs beenden 6-Spiele-Ungeschlagen-Lauf (!). H2H-Warnung ('Fulham 4/5') traf nicht ein, aber Rotation kostete trotzdem 2 Punkte. DC 1X (Goldgrube) hielt @ 1.25 - Remis-Absicherung hat ihren Job getan.",
+      "empfehlung": "parallel_heim/parallel_gast um Derby-Wochenenden erweitern: 'Arsenal/Chelsea/Tottenham/ManUtd/ManCity/Liverpool haben am folgenden Wochenende Nord-/London-/North-West-Derby' = Derby-Rotations-Signal. Spurs-Sieg-Quoten vor Derby-Woche NICHT als SAFE/VALUE setzen, DC-Variante oder BTTS-/Ueber-Tore-Markt priorisieren."
+    },
+    {
+      "datum": "2026-12-03",
+      "bezug_spiel_id": null,
+      "kategorie": "HR12-03-2 DC-1X-Goldgrube bleibt stabil (8c Markt-Cluster)",
+      "kategorien_kombi": "8c-markt-cluster Goldgrube",
+      "lesson": "DC 1X Spurs-oder-Remis (@ 1.25, 03.12.) GEWONNEN via 1-1-Remis. DC 1X-Statistik vor heute: 73.9% Hit / +42.7% ROI / n=24. Jetzt n=25, Hitrate > 72%. Pattern: wenn Heim-Favorit (~1.75-1.90) auf formschwachen aber zaehen Gast trifft, ist DC 1X zuverlaessige Goldgrube - Remis-Faelle werden abgesichert, Direkt-Sieg-Edge-Erosion (hier durch De-Zerbi-Rotation) wird kompensiert.",
+      "empfehlung": "DC 1X bleibt aktive Goldgrube-Prioritaet in Tipps-Routinen. Markt-Regel: wenn Heim-Favorit-Quote 1.70-1.95 UND Gast formstarker-als-Tabelle oder H2H-Historie knifflig -> DC 1X als primaerer Tipp (nicht direkter Sieg), auch bei nur 3-5% Edge."
+    },
+    {
+      "datum": "2026-12-03",
+      "bezug_spiel_id": "2026-12-03-juv-sas",
+      "kategorie": "HR12-03-3 Rotations-Prognose unzuverlaessig ohne Trainer-Zitat (8h)",
+      "kategorien_kombi": "8h-rotation-Prognose-Reality-Check",
+      "lesson": "Juve 2:1 Sassuolo (03.12., Coppa-Ottavi): Preview (mightytips) + Dossier-news sagten 'Kolo Muani wird fuer So-Liga-Spiel geschont, Alajbegovic/Ekhator vorne'. REALITAET: Kolo Muani spielte und traf vom Elfmeter zum 2:1. Rotations-Prognose falsch. Konsequenz fuer saison_kontext: Preview-basierte Rotations-Behauptungen ('Kolo Muani rotiert') sind Spekulation, nicht Fakt. Ueber-2.5-Tipp (+1.53) griff trotzdem, Juve-Sieg (+1.38) ebenso. BTTS-Nein (-5€) ging schief wegen Cabal-OG = Sassuolo-Tor fuer BTTS-Wertung.",
+      "empfehlung": "In saison_kontext.parallel_* nur Rotations-Aussagen mit Trainer-Zitat oder offizieller Pressekonferenz-Quelle als Fakt werten. Ohne Zitat: 'Rotation moeglich, Risiko fuer Starter-Prognose'. BTTS-Nein-Tipps: Immer vermerken, dass Eigentore fuer BTTS zaehlen - gegen Defense-Katastrophen-Teams (Sassuolo 2.83 Gegentore/Spiel) bleibt BTTS-Nein kein echter Edge, egal wie trocken die Offensive."
+    },
+    {
+      "datum": "2026-12-03",
+      "bezug_spiel_id": "2026-12-03-tot-ful",
+      "kategorie": "HR12-03-4 Lucas Bergvall als Spurs-Volume-Mittelfeld-Scorer (8i Einwechslungs-Boost-Pool)",
+      "kategorien_kombi": "8i-einwechslungs-boost-pool + Spurs-Rotations-Woche-Scouting",
+      "lesson": "Bergvall erzielte den Spurs-Ausgleich zum 1:1 gegen Fulham - abgefaelschter Schuss. In De-Zerbi-Rotations-Spielen (vor Derby-Wochenende) ist Bergvall einer der konstantesten Starter und uebernimmt die Progression, wenn Maddison fehlt. Torschuetzen-Tipp lag heute nicht drauf (Markt-Bluter-Vermeidung), aber als Boost-Pool-Kandidat ist er fuer kuenftige Spurs-Rotations-Heimspiele aktiv zu scouten. Einwechslungs-Boost im Sinne der CLAUDE.md-Regel: Kudus kam erst zur HZ rein, hatte aber keinen Torschuetzen-Tipp drauf (Markt-Bluter) - kein Boost-Tipp-Gewinn verpasst.",
+      "empfehlung": "Spurs-Volume-Boost-Pool-Eintraege in Tipps-Routine aktiv listen: Bergvall + Solanke + Kudus + Williams-Barnett + Gallagher. Bei naechster Spurs-Rotations-Woche (Erkennbar via neuem Derby-Kontext-Feld) Bergvall-Torschuetzen-Tipp als VALUE-Kandidat pruefen, Quote typisch 4.00-5.00."
     }
   ],
-  "stand": "2026-12-02 (Auswertung 2026-12-01)"
+  "stand": "2026-12-04 (Auswertung 2026-12-03)"
 };

@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-12-03T06:15:20+00:00",
+  "letzte_berechnung": "2026-12-04T06:12:30+00:00",
   "gesamt": {
     "tipps": 251,
     "gewonnen": 154,
@@ -13,15 +13,15 @@ window.__MIESMUSCHEL_STAT = {
     "roi_prozent": 35.5
   },
   "letzte_30_tage": {
-    "tipps": 91,
-    "gewonnen": 47,
-    "verloren": 38,
+    "tipps": 79,
+    "gewonnen": 40,
+    "verloren": 33,
     "push": 0,
     "offen": 6,
-    "einsatz": 85.0,
-    "netto": 22.05,
-    "trefferquote": 55.3,
-    "roi_prozent": 25.9
+    "einsatz": 73.0,
+    "netto": 21.59,
+    "trefferquote": 54.8,
+    "roi_prozent": 29.6
   },
   "letzte_90_tage": {
     "tipps": 251,
@@ -2829,6 +2829,105 @@ window.__MIESMUSCHEL_STAT = {
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-03",
+      "gesamt": {
+        "tipps": 8,
+        "gewonnen": 4,
+        "verloren": 4,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 8.0,
+        "netto": 5.91,
+        "trefferquote": 50.0,
+        "roi_prozent": 73.9
+      },
+      "spiele": [
+        {
+          "id": "2026-12-03-tot-ful",
+          "liga": "Premier League 2026/27 - Matchweek 13",
+          "heim": "Tottenham Hotspur",
+          "gast": "Fulham FC",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Tottenham oder Remis (Doppelte Chance)",
+              "quote": 1.25,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.25,
+              "kommentar": "DC 1X: Endstand 1:1 Remis -> Fall 'Tottenham oder Remis' erfuellt. Goldgrube DC 1X bleibt zuverlaessig (@ 1.25)."
+            },
+            {
+              "markt": "Über 2.5 Tore",
+              "quote": 1.9,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Ueber 2.5 Tore: nur 2 Tore (1:1) nach 90 Min. VERLOREN."
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.75,
+              "kommentar": "BTTS Ja: Muniz (Fulham) + Bergvall (Tottenham) - beide trafen. GEWONNEN."
+            },
+            {
+              "markt": "Sieg Tottenham (90 Min)",
+              "quote": 1.85,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Sieg Tottenham 90 Min: 1:1 Remis. 2:0-Insurance greift in PL nicht (nur BL/CL, siehe CLAUDE.md). VERLOREN."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-juv-sas",
+          "liga": "Coppa Italia 2026/27 - Achtelfinale",
+          "heim": "Juventus Turin",
+          "gast": "US Sassuolo",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Juventus (90 Min)",
+              "quote": 1.38,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.38,
+              "kommentar": "Sieg Juventus 90 Min: 2:1 (Douglas Luiz 11., Kolo Muani ~43. Elfmeter). Juve vor Pause fuehrend, haelt Sieg durch. GEWONNEN."
+            },
+            {
+              "markt": "Über 2.5 Tore",
+              "quote": 1.53,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.53,
+              "kommentar": "Ueber 2.5 Tore: 3 Tore (2+1) nach 90 Min. GEWONNEN."
+            },
+            {
+              "markt": "Juventus Handicap -1.5",
+              "quote": 1.9,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Handicap Juve -1.5: Juve gewann nur mit 1 Tor Unterschied (2:1). VERLOREN - Rotations-XI bekam kein drittes Tor."
+            },
+            {
+              "markt": "Beide Teams treffen Nein",
+              "quote": 1.75,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "BTTS Nein: Sassuolo traf 1x (Eigentor Juan Cabal zaehlt als Sassuolo-Tor fuer BTTS-Wertung). VERLOREN."
+            }
+          ]
+        }
+      ],
+      "kombis": []
+    },
     {
       "datum": "2026-12-02",
       "gesamt": {
