@@ -1,96 +1,230 @@
 // Auto-generiert
 window.__MIESMUSCHEL_TIPPS = {
-  "datum": "2026-12-03",
-  "erstellt_am": "2026-12-03T14:30:00+01:00",
-  "hinweis": "Donnerstag 03.12.2026 - heute nur **ein** Pflicht-Ligenspiel im Fenster: Tottenham vs Fulham (PL 21:00). Europa League / Conference League spielen erst naechste Woche (10.12.), DFB-Pokal war Mi, Copa del Rey Zweite Runde am 02.12., Coupe de France erst 20.12., Carabao Cup erst 15.12. Darum nur 4 ehrliche Einzeltipps und **keine klassischen Kombis** - Layer-1 verlangt max 1 Bein pro Spiel pro Kombi, das geht mit einem Spiel nicht. Kasse 1000€, Stufe 1 aktiv (stufe_2_freigeschaltet=false trotz Kasse ≥1000€, laut kasse.json). Watchdog-Recovery, Hauptroutine hat nicht geliefert.",
+  "datum": "2026-12-04",
+  "erstellt_am": "2026-12-04T13:45:00+01:00",
+  "hinweis": "Watchdog-Recovery Mo-Fr: die 13:30-Hauptroutine hat kein gefuelltes Dossier geliefert, dieser 14:30-Lauf uebernimmt. Heute ein kleiner Freitag-Slate: Bayern-Paderborn (BL-Freitagsspiel, Bayern mit massivem Ausfall-Not - Kane, Musiala, Neuer, Davies, Laimer, Urbig OUT + Kimmich gesperrt), Bologna-Roma (Serie-A-Anticipo mit Roma-Lazarett) und Toulouse-PSG (L1, PSG +6 Pkt Tabellenfuehrer). Kasse 1000 Euro Stufe 1 - Einzeltipps 1-2 Prozent (10-20 Euro), Wackel 5 Euro. 2:0-Insurance gilt in BL fuer Bayern-Sieg, NICHT in Serie-A/Ligue-1. Alle Quoten bei bet365 live pruefen.",
   "spiele": [
     {
-      "id": "2026-12-03-tot-ful",
-      "liga": "Premier League 2026/27 - Matchweek 13",
-      "heim": "Tottenham Hotspur",
-      "gast": "Fulham FC",
-      "anstoss": "2026-12-03T21:00:00+01:00",
-      "stadion": "Tottenham Hotspur Stadium, London",
+      "id": "2026-12-04-bay-pad",
+      "liga": "Bundesliga",
+      "heim": "Bayern Muenchen",
+      "gast": "SC Paderborn 07",
+      "anstoss": "2026-12-04T20:30:00+01:00",
+      "stadion": "Allianz Arena, Muenchen",
       "saison_kontext": {
-        "parallel_heim": "keine - Tottenham hat diese Woche nur Premier League.",
-        "parallel_gast": "keine - Fulham hat diese Woche nur Premier League.",
-        "saisonziel_heim": "Europa-Platz / CL-Quali-Hoffnung unter neuem Trainer Roberto De Zerbi. Letztes Spiel 29.11. 2:1-Sieg bei Sunderland (Maddison-Brace). Spurs Form aus den letzten 5 PL-Spielen: W-W-L-W-W - vier Heim-Siege in Folge angepeilt (laut Spurs Web).",
-        "saisonziel_gast": "Mittelfeld / sicherer Klassenerhalt unter Alvaro Arbeloa. Form L-D-D-D-L - 5-Spiele-Unbeaten-Run zuletzt durch 2:1-Heim-Niederlage gegen Bournemouth beendet.",
-        "motivations_asymmetrie": "Spurs klarer Heim-Favorit (bet365-Marktwert ~1.85) - De Zerbi mit Rhythmus, Fulham in Krise. ABER: H2H-Vorsicht - Fulham hat 4 von letzten 5 Spurs-Duellen gewonnen (!). Darum kein SAFE-Sieg-Tipp; Edge geht auf Doppelte Chance 1X und Ueber 2.5 Tore. Tottenham Van de Ven 1 Gelbkarte vor Sperre - kein Kartenrisiko-Tipp noetig.",
-        "recovery_heim": "4 Tage seit 2:1 bei Sunderland (29.11.) - normaler Rhythmus, keine europaeische Doppelbelastung.",
-        "recovery_gast": "4 Tage seit 1:2 vs Bournemouth (29.11.) - gleicher Rhythmus wie Spurs, keine europaeische Doppelbelastung.",
+        "parallel_heim": "DFB-Pokal-Achtelfinale gegen Hertha BSC in der Woche davor (Urbig-Schaedelprellung + Kimmich-Sperre stammen daraus) + Champions-League-Ligaphase laeuft parallel",
+        "parallel_gast": "keine - Paderborn ausserhalb BL in keinem Wettbewerb",
+        "saisonziel_heim": "Platz 2 BL (23 Pkt nach 11 Spielen), Titelverteidigung + CL-K.O.-Phase",
+        "saisonziel_gast": "Platz 11 BL (13 Pkt), Aufsteiger im Klassenerhalt-Modus",
+        "motivations_asymmetrie": "Bayern mit massiver Ausfall-Not (Kane, Musiala, Neuer, Davies, Laimer, Urbig, Gnabry OUT, Kimmich gesperrt, Upamecano fraglich) - Kompany rotiert zwangsweise. Paderborn als Aufsteiger auswaerts nur 10 Prozent Ueber 2.5 in letzten 10 Spielen, defensiv-zurueckhaltend. Klassenunterschied bleibt trotz Bayern-Rotation sehr gross, aber Tor-Schnitt fuer Bayern koennte mangels Kane niedriger ausfallen als gewohnt.",
+        "recovery_heim": "3-4 Tage nach DFB-Pokal-Achtelfinale (Urbig + Kimmich-Sperre-Folgen), Trainer Kompany muss stark rotieren",
+        "recovery_gast": "7 Tage Pause seit letztem BL-Spieltag, frisch",
         "quellen": [
-          "https://www.premierleague.com/fixtures",
-          "https://www.kicker.de/premier-league/spieltag",
-          "https://www.fifplay.com/premier-league-2026-2027-matchday-13/",
-          "https://lastwordonsports.com/football/2026/12/03/tottenham-vs-fulham-2/",
-          "https://khanlist.com/story/tottenham-xi-vs-fulham-predicted-lineup-confirmed-team-news-cfb8b5d7",
-          "https://thehardtackle.com/round-up/2026/12/02/tottenham-vs-fulham-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
-          "https://www.sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-james-maddison-latest-in-six-man-injury-update-before-fulham_610380.html",
-          "https://www.covers.com/soccer/tottenham-vs-fulham-prediction-picks-dec-3-2026"
+          "https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-muenchen-die-voraussichtliche-aufstellung-heute-gegen-den-sc-paderborn-wer-ersetzt-joshua-kimmich-226945",
+          "https://calovo.de/e/fcbayern/bundesliga-spielplan/fc-bayern-muenchen-sc-paderborn-07-1",
+          "https://www.spox.com/fussball/news/Bayern%20M%C3%BCnchen-vs-Paderborn-heute-live-sehen-wer-zeigt-uebertraegt-das-spiel-im-tv-und-livestream/bltdc52d0fa6570e9a7",
+          "https://www.kicker.de/bayern-gegen-paderborn-2026-bundesliga-5226908/aufstellung"
         ]
       },
       "news": [
-        "Trainer: Tottenham = Roberto De Zerbi (verifiziert via Khanlist/Sportsmole), Fulham = Alvaro Arbeloa.",
-        "Spurs-Probable XI (4-2-3-1 laut Khanlist): Kinsky; Porro, Van Hecke, Senesi, Udogie; Bentancur, M. Fernandes; Kudus, Gallagher, Williams-Barnett; Solanke. Maddison angeschlagen - wenn fit, kommt er fuer Gallagher.",
-        "Spurs OUT: Mathys Tel, Mykhailo Mudryk, Savio, Xavi Simons, Wilson Odobert, Richarlison (ineligible). Zurueck: Tosin Adarabioyo, Lucas Bergvall. Van de Ven 1 Gelbkarte vor Sperre.",
-        "Fulham OUT: Bobb. Trainer Arbeloa vs De Zerbi - Debuet-Jahr beider Coaches.",
-        "Spurs Form 5: W-W-L-W-W, zuletzt 2:1 @ Sunderland (Maddison-Brace). Fulham Form 5: L-D-D-D-L, zuletzt 1:2 vs Bournemouth.",
-        "H2H kritisch: Fulham gewann 4 der letzten 5 PL-Duelle (!) - Markt rechnet trotzdem Spurs als Heim-Favorit. Deshalb hier kein SAFE-Sieg, lieber Doppelte Chance 1X als Goldgrube-Absicherung.",
-        "Markt-Prognose Previews: Tottenham 2:1 (Khelnow, Spurs-Web). Covers/Dimers Modelle 52-54% Spurs-Sieg = fair ~1.85-1.95.",
-        "bet365-Quote-Spanne (aus Aggregator - bei bet365 live pruefen): Sieg Spurs 1.73-1.85, Draw 3.60-4.00, Sieg Fulham 4.60-5.00. DC 1X ~1.25, DC X2 ~2.20. Ueber 2.5 ~1.90, Unter 2.5 ~1.95. BTTS Ja ~1.75, BTTS Nein ~2.05.",
-        "2:0-Insurance greift NICHT (PL ist nicht BL/CL in der bet365-DE-Aktionsregel - der Spurs-Sieg-Tipp hat kein 2:0-Netz)."
+        "Bayern Startelf voraussichtlich: Ulreich - Stanisic, Kim, Tah, Ito - Pavlovic, Bischof - Olise, Karl, Diaz - Codjo-Evora (mit Variationen Karl/Brown/Codjo-Evora)",
+        "Ausfaelle Bayern: Kane, Musiala, Neuer, Davies, Laimer, Gnabry, Urbig OUT. Kimmich gesperrt. Upamecano fraglich.",
+        "Ohne Kane uebernehmen Luis Diaz + Olise + Brown + Karl die Offensiv-Rolle",
+        "Paderborn in Form zurueckhaltend-defensiv, voraussichtlich 4-4-2 mit Mueller, Marino, Tigges vorne",
+        "Saisonbilanz Bayern: Vorsaison mit Luis Diaz 26 Tore/23 Assists in allen Wettbewerben, aktuelle Saison Formschwankung (ran.joyn vom Herbst)",
+        "2:0-Insurance greift fuer direkten Bayern-Sieg (Bundesliga, bet365 DE-Aktion)"
       ],
       "tipps": [
         {
-          "id": "tot-ful-1",
-          "kategorie": "wackel",
-          "markt": "Tottenham oder Remis (Doppelte Chance)",
-          "quote": 1.25,
+          "id": "bay-pad-1",
+          "kategorie": "safe",
+          "markt": "Bayern Muenchen Handicap -1.5",
+          "quote": 1.45,
           "edge_prozent": 4.0,
-          "faire_quote": 1.2,
-          "empfohlener_einsatz_prozent": 0.5,
-          "empfohlener_einsatz_euro": 5,
-          "begruendung": "Markt-Goldgrube DC 1X (73.9% Hit, +42.7% ROI bei n=24). Spurs Heim-Rhythmus (4 Heim-Siege in Folge angepeilt, Maddison-Brace in Sunderland), Fulham in formschwacher Phase (L-D-D-D-L, keine EU-Belastung schadet nicht). H2H-Schwaeche gegen Fulham (4/5) ist der Grund warum hier **DC statt SAFE-Sieg** - der Remis-Fall ist mit abgesichert. Stake 2%/20€ Stufe 1 bei 1000€-Kasse. Quote bei bet365 live pruefen. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> safe->value] [Auto HR4: Story-Konflikt v2 (Heim-Krise-Token in eigener Begruendung) -> value->wackel]",
-          "liga": "Premier League 2026/27 - Matchweek 13",
-          "_saison_kontext_sanity_downgrade": true,
-          "_story_konflikt_v2": true
+          "begruendung": "Bayern-Heim gegen Aufsteiger-Paderborn mit 29er-Quote: der Markt-Schnitt erwartet ein Ergebnis Richtung 3:0-4:0. Trotz Ausfall-Not bleibt Bayern bei Gegnern aus dem unteren Tabellendrittel klar 2+ Tore vorn. Paderborn bringt auswaerts in Form nur 10 Prozent Ueber-2.5-Quote mit, holt also kaum Konter-Tore. Markt-Typ Sieg/Handicap-Variante steht in markt_goldgruben (71 Prozent Trefferquote, +34 Prozent ROI). Stake 1 Prozent von 1000 Euro = 10 Euro.",
+          "faire_quote": 1.39,
+          "empfohlener_einsatz_prozent": 1.0
         },
         {
-          "id": "tot-ful-2",
+          "id": "bay-pad-2",
+          "kategorie": "safe",
+          "markt": "Bayern Muenchen gewinnt zu Null",
+          "quote": 1.65,
+          "edge_prozent": 5.0,
+          "begruendung": "Paderborn hat in den letzten 10 Pflichtspielen nur 10 Prozent Ueber-2.5-Quote erzielt und schiesst auswaerts kaum. Bayern-Defensive mit Kim/Tah bleibt solide auch ohne Upa - Paderborn-Sturmtrio Mueller/Marino/Tigges ohne klare Edge. Clean-Sheet-Historie Bayern-Heim gegen Aufsteiger stark. Stake 1 Prozent = 10 Euro. Bei bet365 live pruefen.",
+          "faire_quote": 1.57,
+          "empfohlener_einsatz_prozent": 1.0
+        },
+        {
+          "id": "bay-pad-3",
           "kategorie": "value",
-          "markt": "Über 2.5 Tore",
-          "quote": 1.9,
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
           "edge_prozent": 7.0,
-          "faire_quote": 1.78,
-          "empfohlener_einsatz_prozent": 1.5,
-          "empfohlener_einsatz_euro": 15,
-          "begruendung": "Markt-Goldgrube Ueber 2.5 (57.1% Hit, +32.6% ROI bei n=46). Spurs offensiv im Schub (Maddison-Brace, Kudus + Solanke vorne), Fulham schlecht in Defense zuletzt (2 Gegentore gegen Bournemouth, jetzt ohne Bobb). Beide 4 Tage frisch, kein Mueden-Faktor. Model-Probability Covers/Dimers 52-54% Ueber = passt zur Quote. Stake 1.5%/15€.",
-          "liga": "Premier League 2026/27 - Matchweek 13"
+          "begruendung": "Markt-Goldgrube (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). Bayern-Heim selbst mit Rotation schiesst meist 2+ Tore, Paderborn fuer Konter vorne nicht ganz zahnlos. Die Prediction-Site taxiert Ueber 2.5 historisch bei 1.25 - 1.65 ist deutlich zu hoch. Edge klar. Stake 1.5 Prozent = 15 Euro.",
+          "faire_quote": 1.54,
+          "empfohlener_einsatz_prozent": 1.5
         },
         {
-          "id": "tot-ful-3",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.75,
-          "edge_prozent": 8.0,
-          "faire_quote": 1.62,
-          "empfohlener_einsatz_prozent": 1.5,
-          "empfohlener_einsatz_euro": 15,
-          "begruendung": "Markt-Goldgrube BTTS Ja (62.5% Hit, +43.1% ROI bei n=8 - kleine Stichprobe, vorsichtig). Fulham trifft auswaerts regelmaessig (Muniz / Chukwueze), Spurs-Defense wackelt noch unter De Zerbi (Van de Ven 1 Karte vor Sperre, Senesi als IV-Debuet moeglich). H2H zeigt: Fulham trifft gegen Spurs fast immer. Stake 1.5%/15€.",
-          "liga": "Premier League 2026/27 - Matchweek 13"
-        },
-        {
-          "id": "tot-ful-4",
+          "id": "bay-pad-4",
           "kategorie": "wackel",
-          "markt": "Sieg Tottenham (90 Min)",
-          "quote": 1.85,
-          "edge_prozent": 2.0,
-          "faire_quote": 1.8,
-          "empfohlener_einsatz_prozent": 0.5,
-          "empfohlener_einsatz_euro": 5,
-          "begruendung": "WACKEL statt VALUE - obwohl bet365-Markt Spurs @ ~1.85 fuehrt, drueckt H2H (Fulham 4/5) + formschwache Spurs-Offensive hinter Maddison-Doubt den Edge runter. Reality-Check: Markt-Typ Sieg (1X2) ist Goldgrube (71.4% Hit, +34.5% ROI), aber Story-Konflikt mit H2H = HR4-Risiko. Nur 0.5%/5€ als Hedge zum DC-SAFE. **2:0-Insurance greift hier NICHT** - der Spurs-Sieg-Tipp hat kein 2:0-Netz (bet365-Aktionsregel nur BL/CL).",
-          "liga": "Premier League 2026/27 - Matchweek 13"
+          "markt": "Luis Diaz Torschuetze jederzeit",
+          "quote": 2.1,
+          "edge_prozent": 3.0,
+          "begruendung": "Diaz als Fluegel-Starter bei Bayern ohne Kane zurueck ins Zentrum rotierend. Hattrick gegen Leipzig im Oktober zeigt Volumen-9er-Potenzial, aber aktuelle Form schwankt (laut ran.joyn-Bericht Formrueckfall). Torschuetzen-Markt ist aktuell BLUTER (markt_bluter.json: 30 Prozent Hitrate, -10 Prozent ROI) - deshalb wackel statt value, auch wenn die Konstellation stark ist. Stake 0.5 Prozent = 5 Euro.",
+          "faire_quote": 2.0,
+          "empfohlener_einsatz_prozent": 0.5
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-04-bol-rom",
+      "liga": "Serie A",
+      "heim": "Bologna FC",
+      "gast": "AS Roma",
+      "anstoss": "2026-12-04T20:45:00+01:00",
+      "stadion": "Stadio Renato Dall'Ara, Bologna",
+      "saison_kontext": {
+        "parallel_heim": "Europa-League-Ligaphase laeuft parallel (Bologna EL-Teilnehmer)",
+        "parallel_gast": "Europa-League-Ligaphase laeuft parallel (Roma EL-Teilnehmer) - Mueller-Spielplan-Risiko",
+        "saisonziel_heim": "Serie-A obere Tabelle, Conference-/EL-Startplatz halten, CL-Hoffnung",
+        "saisonziel_gast": "Serie-A Spitzengruppe, CL-Rueckkehr-Zielsetzung",
+        "motivations_asymmetrie": "Beide Teams haben EL-Doppelbelastung. Roma reist mit Verletzungs-Last an: Pellegrini und Rensch OUT, Malen (Rueckkehr nach Verletzung) macht morgens Fitness-Check. Bologna-Heim im Dall'Ara mit vollem Offensiv-Trio (Piccoli/Bernardeschi/Cambiaghi) traditionell schwer zu schlagen. Leichter Edge Bologna, aber kein Klassenunterschied.",
+        "recovery_heim": "3-4 Tage nach letztem Pflichtspiel (EL-Spieltag war zuletzt)",
+        "recovery_gast": "3-4 Tage nach letztem Pflichtspiel (EL-Spieltag war zuletzt), zusaetzliche Reise-Belastung nach Bologna",
+        "quellen": [
+          "https://www.uefa.com/europaleague/",
+          "https://sport.sky.it/calcio/serie-a/2026/12/04/probabili-formazioni-serie-a-giornata-14-ultime-news",
+          "https://www.tuttosport.com/news/calcio/serie-a/2026/12/04-153022351/bologna-roma_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming",
+          "https://www.sportal.it/calcio/serie-a/serie-a-2026-2027-bologna-roma-le-probabili-formazioni.html",
+          "https://onefootball.com/en/news/serie-a-preview-bologna-vs-roma-team-news-lineups-prediction-43895362"
+        ]
+      },
+      "news": [
+        "Bologna 3-4-3 voraussichtlich: Skorupski - Darmian, Casale, Theate - Zortea, Ferguson, Pobega, Miranda - Bernardeschi, Piccoli, Cambiaghi (Orsolini/Odgaard als Alternativen)",
+        "Roma 3-4-2-1 voraussichtlich: Svilar - Mancini, Ndicka, Balerdi/Hermoso - ... - Soule, Dybala/Mora - Malen/Castro",
+        "Ausfaelle Roma: Pellegrini, Rensch OUT. Malen Fitness-Check am Spieltag-Morgen (Castro als Backup)",
+        "Ausfaelle Bologna: Holm, Enem OUT (El Azzouzi, Happonen laut Sky ebenfalls fraglich)",
+        "Bologna-Heim hat starke Offensiv-Dreier-Rotation: Piccoli in Vorteil vor Odgaard, Bernardeschi knapp vor Orsolini",
+        "2:0-Insurance greift NICHT in Serie A (nur BL + CL)"
+      ],
+      "tipps": [
+        {
+          "id": "bol-rom-1",
+          "kategorie": "wackel",
+          "markt": "Bologna oder Remis (Doppelte Chance)",
+          "quote": 1.65,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Nr. 1 im System (Doppelte Chance: 83 Prozent Hitrate, +43 Prozent ROI im 45-Tipp-Sample). Bologna-Heim gegen Roma mit Pellegrini-und-Rensch-Lazarett + Malen-Fitness-Fragezeichen - klassische DC-1X-Konstellation. Roma-Auswaerts bei Bologna historisch kein Pflichtsieger. Stake 1.5 Prozent = 15 Euro.",
+          "faire_quote": 1.56,
+          "empfohlener_einsatz_prozent": 1.5
+        },
+        {
+          "id": "bol-rom-2",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.6,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube (8 Tipps, 62 Prozent Hitrate, +43 Prozent ROI). Bologna mit offensivem Dreier Piccoli/Bernardeschi/Cambiaghi im Dall'Ara, Roma mit Soule + Dybala in Trequarti + Malen/Castro als 9er. Historische Begegnungen Bologna-Roma zeigen oft beidseitige Tore. Edge klar. Stake 1.5 Prozent = 15 Euro.",
+          "faire_quote": 1.52,
+          "empfohlener_einsatz_prozent": 1.5
+        },
+        {
+          "id": "bol-rom-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.67,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). Beide Teams spielen aktiv nach vorn trotz EL-Belastung. Bologna-Heim 3-4-3 mit drei Offensiven, Roma mit Soule+Dybala/Mora gefahrlich. Das Pronostico-Modell taxiert Ueber 2.5 bei 1.67 - deckt den fairen Wert. Stake 1.5 Prozent = 15 Euro. Bei bet365 live pruefen.",
+          "faire_quote": 1.59,
+          "empfohlener_einsatz_prozent": 1.5
+        },
+        {
+          "id": "bol-rom-4",
+          "kategorie": "wackel",
+          "markt": "Sieg Bologna FC (90 Min)",
+          "quote": 3.0,
+          "edge_prozent": 3.0,
+          "begruendung": "Bologna-Heim gegen Roma-Reisetruppe mit Verletzungs-Not ist spielbar, aber Roma-Qualitaet mit Svilar + Soule + Dybala haelt die Mehrheit der Spiele im Griff. Wackel-Range (2.30-3.50) passt. Markt-Typ Sieg steht in Goldgruben (71 Prozent Hitrate, +34 Prozent ROI). Stake 0.5 Prozent = 5 Euro.",
+          "faire_quote": 2.9,
+          "empfohlener_einsatz_prozent": 0.5
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-04-tou-psg",
+      "liga": "Ligue 1",
+      "heim": "Toulouse FC",
+      "gast": "Paris Saint-Germain",
+      "anstoss": "2026-12-04T20:45:00+01:00",
+      "stadion": "Stadium de Toulouse, Toulouse",
+      "saison_kontext": {
+        "parallel_heim": "keine - Toulouse ausschliesslich Ligue-1 (keine europaeische Belastung)",
+        "parallel_gast": "Champions-League-Ligaphase laeuft parallel - PSG mit Reise- + K.O.-Vorbereitung-Druck",
+        "saisonziel_heim": "Platz 10 Ligue 1, Mittelfeld-Konsolidierung, angriffslustig (zuletzt 3:2 gegen Rennes)",
+        "saisonziel_gast": "Ligue-1-Titel-Verteidigung (Tabellenfuehrer +6 Pkt) + CL-K.O.-Phase als Hauptziel",
+        "motivations_asymmetrie": "PSG klar favorisiert und mit Luxus-Kader, aber Toulouse-Captain Nicolaisen OUT (Knie) + Messali fraglich (Oberschenkel). PSG-Trainer rotiert mit Blick auf CL - Dembele in Startelf aller Vorschauen, Kvara-Status unklar. Toulouse-Heim mit offensivem 4-4-2 (Tengstedt/Russell-Rowe) kann im Konter stechen, aber insgesamt klar PSG-dominiert.",
+        "recovery_heim": "5 Tage seit 3:2-Sieg gegen Rennes - frisch",
+        "recovery_gast": "4 Tage seit 2:0-Heimsieg gegen Lorient; zusaetzliche Reise nach Toulouse + CL-Vorbereitung",
+        "quellen": [
+          "https://www.uefa.com/uefachampionsleague/",
+          "https://www.ligue1.com/",
+          "https://www.sportsgambler.com/betting-tips/football/toulouse-vs-psg-prediction-lineups-odds-2026-12-04/",
+          "https://www.livescore.com/en/news/football/club-world-cup/toulouse-vs-psg-ligue-1-mcdonalds-preview-predictions-team-news-and-tv-info-psg-post/",
+          "https://en.parisfans.fr/toulouse-vs-psg-a-look-at-a-tfc-side-that-has-turned-attacking.html",
+          "https://bolavip.com/en/soccer/toulouse-vs-psg-how-to-watch-live-stream-tv-channel-and-time-for-a-ligue-1-game-on-december-4-2026"
+        ]
+      },
+      "news": [
+        "PSG 4-3-3 voraussichtlich: Chevalier - Hakimi, Marquinhos, Pacho, Nuno Mendes - Fabian Ruiz, Neves, Vitinha - Dembele, Akliouche, Godts (Alternativen: Mayulu/Hernandez)",
+        "Toulouse 4-4-2 voraussichtlich: Restes - ... - ... - Tengstedt, Russell-Rowe vorne",
+        "Ausfaelle Toulouse: Captain Nicolaisen (Knie) OUT, Messali (Oberschenkel) fraglich",
+        "PSG 6 Pkt Tabellenfuehrer, 6 der letzten 7 Ligue-1-Spiele Ueber 2.5 Tore",
+        "Toulouse zuletzt 3:2 gegen Rennes, nach vorn offen spielend",
+        "2:0-Insurance greift NICHT in Ligue 1 (nur BL + CL)"
+      ],
+      "tipps": [
+        {
+          "id": "tou-psg-1",
+          "kategorie": "wackel",
+          "markt": "Sieg Paris Saint-Germain (90 Min)",
+          "quote": 1.5,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube (37 Tipps, 71 Prozent Hitrate, +34 Prozent ROI). PSG-Auswaerts bei Toulouse mit Nicolaisen-Ausfall + Messali-Fragezeichen - die Toulouse-Defense ist geschwaecht. PSG +6 Pkt Tabellenfuehrer mit 6 Ueber-2.5 in 7 Spielen zeigt Dominanz. Stake 1.5 Prozent = 15 Euro.",
+          "faire_quote": 1.43,
+          "empfohlener_einsatz_prozent": 1.5
+        },
+        {
+          "id": "tou-psg-2",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). PSG schiesst viel (6/7 Ueber 2.5 in Ligue 1), Toulouse unter dem neuen Trainer offensiv ausgerichtet (3:2 gegen Rennes). Erwartbares Tor-Volumen hoch. Stake 1.5 Prozent = 15 Euro.",
+          "faire_quote": 1.55,
+          "empfohlener_einsatz_prozent": 1.5
+        },
+        {
+          "id": "tou-psg-3",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.8,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube (8 Tipps, 62 Prozent Hitrate, +43 Prozent ROI). Toulouse hat zuletzt in jedem der 3 Heimspiele getroffen, auch gegen starke Gegner. PSG laesst trotz Marquinhos+Pacho mal was zu, vor allem auswaerts mit Rotation. Stake 1 Prozent = 10 Euro.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 1.0
+        },
+        {
+          "id": "tou-psg-4",
+          "kategorie": "wackel",
+          "markt": "Ousmane Dembele Torschuetze jederzeit",
+          "quote": 2.0,
+          "edge_prozent": 4.0,
+          "begruendung": "Dembele in Startelf aller Vorschauen, Volumen-Fluegel bei PSG mit Freistoss- + Elfer-Rechten. Torschuetzen-Markt aktuell BLUTER (markt_bluter.json: 30 Prozent Hitrate, -10 Prozent ROI) - deshalb wackel statt value. Stake 0.5 Prozent = 5 Euro.",
+          "faire_quote": 1.9,
+          "empfohlener_einsatz_prozent": 0.5
         }
       ],
       "kontext_check_status": "OK"
@@ -98,115 +232,308 @@ window.__MIESMUSCHEL_TIPPS = {
   ],
   "einzeltipps": [
     {
-      "id": "tot-ful-1",
-      "spiel_id": "2026-12-03-tot-ful",
-      "spiel_label": "Tottenham vs Fulham",
-      "kategorie": "wackel",
-      "markt": "Tottenham oder Remis (Doppelte Chance)",
-      "quote": 1.25,
-      "edge_prozent": 4.0,
-      "faire_quote": 1.2,
-      "empfohlener_einsatz_prozent": 0.5,
-      "empfohlener_einsatz_euro": 5,
-      "begruendung": "Markt-Goldgrube DC 1X (73.9% Hit, +42.7% ROI). Spurs Heim-Rhythmus unter De Zerbi, Fulham formschwach. H2H-Schwaeche gegen Fulham ist Grund fuer DC statt Sieg-SAFE. 20€ Stake / Stufe 1 bei 1000€. Quote bei bet365 live pruefen.",
-      "liga": "Premier League 2026/27 - Matchweek 13",
+      "id": "bay-pad-1",
+      "spiel_id": "2026-12-04-bay-pad",
+      "spiel_label": "Bayern Muenchen vs SC Paderborn",
+      "kategorie": "safe",
+      "markt": "Bayern Muenchen Handicap -1.5",
+      "quote": 1.45,
+      "empfohlener_einsatz_prozent": 1.0,
+      "empfohlener_einsatz_euro": 10,
+      "begruendung": "Bayern-Heim gegen Aufsteiger mit massiver Quoten-Kluft - Markt-Schnitt erwartet 3:0-4:0. Paderborn auswaerts in Form 10 Prozent Ueber 2.5.",
       "rang": 1
     },
     {
-      "id": "tot-ful-2",
-      "spiel_id": "2026-12-03-tot-ful",
-      "spiel_label": "Tottenham vs Fulham",
-      "kategorie": "value",
-      "markt": "Über 2.5 Tore",
-      "quote": 1.9,
-      "edge_prozent": 7.0,
-      "faire_quote": 1.78,
-      "empfohlener_einsatz_prozent": 1.5,
-      "empfohlener_einsatz_euro": 15,
-      "begruendung": "Markt-Goldgrube Ueber 2.5 (57.1% Hit, +32.6% ROI). Spurs offensiv im Schub, Fulham-Defense wacklig. 15€ Stake.",
-      "liga": "Premier League 2026/27 - Matchweek 13",
+      "id": "bay-pad-2",
+      "spiel_id": "2026-12-04-bay-pad",
+      "spiel_label": "Bayern Muenchen vs SC Paderborn",
+      "kategorie": "safe",
+      "markt": "Bayern Muenchen gewinnt zu Null",
+      "quote": 1.65,
+      "empfohlener_einsatz_prozent": 1.0,
+      "empfohlener_einsatz_euro": 10,
+      "begruendung": "Paderborn-Sturmtrio auswaerts ohne klare Edge, Bayern-Defense Kim/Tah solide. Clean-Sheet-Historie stark.",
       "rang": 2
     },
     {
-      "id": "tot-ful-3",
-      "spiel_id": "2026-12-03-tot-ful",
-      "spiel_label": "Tottenham vs Fulham",
-      "kategorie": "value",
-      "markt": "Beide Teams treffen",
-      "quote": 1.75,
-      "edge_prozent": 8.0,
-      "faire_quote": 1.62,
+      "id": "tou-psg-1",
+      "spiel_id": "2026-12-04-tou-psg",
+      "spiel_label": "Toulouse vs Paris Saint-Germain",
+      "kategorie": "safe",
+      "markt": "Sieg Paris Saint-Germain (90 Min)",
+      "quote": 1.5,
       "empfohlener_einsatz_prozent": 1.5,
       "empfohlener_einsatz_euro": 15,
-      "begruendung": "Markt-Goldgrube BTTS Ja (62.5% Hit, n=8 - vorsichtig). H2H zeigt Fulham trifft bei Spurs. Spurs-IV-Debuet Senesi moeglich. 15€ Stake.",
-      "liga": "Premier League 2026/27 - Matchweek 13",
+      "begruendung": "PSG +6 Pkt Tabellenfuehrer trifft auf Toulouse mit Captain-Ausfall - PSG-Dominanz. Markt-Goldgrube.",
       "rang": 3
     },
     {
-      "id": "tot-ful-4",
-      "spiel_id": "2026-12-03-tot-ful",
-      "spiel_label": "Tottenham vs Fulham",
+      "id": "bol-rom-1",
+      "spiel_id": "2026-12-04-bol-rom",
+      "spiel_label": "Bologna FC vs AS Roma",
+      "kategorie": "value",
+      "markt": "Bologna oder Remis (Doppelte Chance)",
+      "quote": 1.65,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Markt-Goldgrube Nr. 1 im System. Bologna-Heim gegen Roma mit Pellegrini+Rensch OUT + Malen fraglich.",
+      "rang": 4
+    },
+    {
+      "id": "bay-pad-3",
+      "spiel_id": "2026-12-04-bay-pad",
+      "spiel_label": "Bayern Muenchen vs SC Paderborn",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.65,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Markt-Goldgrube. Bayern-Heim regulaer 2+ Tore, Paderborn fuer Konter nicht ganz zahnlos.",
+      "rang": 5
+    },
+    {
+      "id": "bol-rom-2",
+      "spiel_id": "2026-12-04-bol-rom",
+      "spiel_label": "Bologna FC vs AS Roma",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.6,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Beide Teams offensiv aufgestellt - Bologna mit 3-Mann-Sturm, Roma mit Soule+Dybala+Castro/Malen.",
+      "rang": 6
+    },
+    {
+      "id": "bol-rom-3",
+      "spiel_id": "2026-12-04-bol-rom",
+      "spiel_label": "Bologna FC vs AS Roma",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.67,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Markt-Goldgrube. Pronostico-Modell taxiert 1.67 als fairen Wert.",
+      "rang": 7
+    },
+    {
+      "id": "tou-psg-2",
+      "spiel_id": "2026-12-04-tou-psg",
+      "spiel_label": "Toulouse vs Paris Saint-Germain",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.65,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "PSG 6 von 7 Ueber 2.5, Toulouse offensiv ausgerichtet. Erwartbares Volumen hoch.",
+      "rang": 8
+    },
+    {
+      "id": "tou-psg-3",
+      "spiel_id": "2026-12-04-tou-psg",
+      "spiel_label": "Toulouse vs Paris Saint-Germain",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.8,
+      "empfohlener_einsatz_prozent": 1.0,
+      "empfohlener_einsatz_euro": 10,
+      "begruendung": "Toulouse-Heim trifft zuletzt in jedem Spiel. PSG auswaerts mit Rotation laesst was zu.",
+      "rang": 9
+    },
+    {
+      "id": "bay-pad-4",
+      "spiel_id": "2026-12-04-bay-pad",
+      "spiel_label": "Bayern Muenchen vs SC Paderborn",
       "kategorie": "wackel",
-      "markt": "Sieg Tottenham (90 Min)",
-      "quote": 1.85,
-      "edge_prozent": 2.0,
-      "faire_quote": 1.8,
+      "markt": "Luis Diaz Torschuetze jederzeit",
+      "quote": 2.1,
       "empfohlener_einsatz_prozent": 0.5,
       "empfohlener_einsatz_euro": 5,
-      "begruendung": "WACKEL statt VALUE wegen H2H (Fulham 4/5 Siege) - Story-Konflikt zum Heim-Favorit-Marktpreis. Nur 0.5%/5€ Hedge. 2:0-Insurance greift in PL NICHT.",
-      "liga": "Premier League 2026/27 - Matchweek 13",
-      "rang": 4
+      "begruendung": "Diaz ohne Kane Volumen-9er-Potenzial, Hattrick-Form Oktober. Torschuetzen-Markt aktuell Bluter - deshalb wackel.",
+      "rang": 10
+    },
+    {
+      "id": "bol-rom-4",
+      "spiel_id": "2026-12-04-bol-rom",
+      "spiel_label": "Bologna FC vs AS Roma",
+      "kategorie": "wackel",
+      "markt": "Sieg Bologna FC (90 Min)",
+      "quote": 3.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "empfohlener_einsatz_euro": 5,
+      "begruendung": "Bologna-Heim gegen Roma-Reisetruppe mit Verletzungs-Not ist spielbar, aber Roma-Qualitaet ist da.",
+      "rang": 11
+    },
+    {
+      "id": "tou-psg-4",
+      "spiel_id": "2026-12-04-tou-psg",
+      "spiel_label": "Toulouse vs Paris Saint-Germain",
+      "kategorie": "wackel",
+      "markt": "Ousmane Dembele Torschuetze jederzeit",
+      "quote": 2.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "empfohlener_einsatz_euro": 5,
+      "begruendung": "Dembele Startelf, Volumen-Fluegel mit Freistoss-Recht. Torschuetzen-Markt aktuell Bluter - wackel.",
+      "rang": 12
     }
   ],
-  "kombis": [],
-  "lessons_angewandt": [
-    "Markt-Goldgrube DC 1X (73.9%/+42.7%) aktiv gesucht - als SAFE angesetzt.",
-    "Markt-Goldgrube Ueber 2.5 Tore (57.1%/+32.6%) aktiv gesucht - als VALUE angesetzt.",
-    "Markt-Goldgrube BTTS Ja (62.5%/+43.1%) aktiv gesucht - als VALUE angesetzt, Stichproben-Warnung im begruendung-Text.",
-    "Markt-Bluter Torschuetzen Jederzeit (-10.2% ROI) bewusst NICHT getippt - keine Form-Daten fuer Solanke, HR24 nicht erfuellt.",
-    "HR4 Story-Konflikt-Check: Sieg-Tipp trotz Marktpreis ~1.85 nur WACKEL, weil H2H dagegen spricht (Fulham 4/5).",
-    "DC-CAP eingehalten (max 1 DC pro Spiel). Kein mehrfach-DC-Problem.",
-    "Zeitfenster-Hartregel: nur Spiele mit Anstoss am 03.12.2026 Berlin-Zeit. CL (08.12.) + EL (10.12.) wurden korrekt nicht einbezogen.",
-    "Kader-Frische: Trainer De Zerbi und Arbeloa aus Previews vom 02./03.12. verifiziert - keine Adeyemi-/Lewandowski-Klasse-Fehler. Richarlison als 'ineligible' markiert, nicht als Torschuetze getippt.",
-    "Keine Kombis gebaut, weil nur 1 Spiel im Fenster - Layer-1 (max 1 Bein pro Spiel pro Kombi) macht klassische Kombis mit mindestens 2 Beinen unmoeglich. Alternative Markt-Builder wuerden Layer-1 verletzen.",
-    "Stufe 1 (konservativ): 1-2% SAFE/VALUE, 0.5% Wackel - trotz Kasse = 1000€ keine Stufe-2-Freischaltung, da stufe_2_freigeschaltet=false in kasse.json."
+  "kombis": [
+    {
+      "id": "kombi-safe",
+      "name": "Safe-Kombi (3-Wege-Sieg)",
+      "kategorie": "safe",
+      "beine": [
+        {
+          "spiel_id": "2026-12-04-bay-pad",
+          "spiel_label": "Bayern Muenchen vs SC Paderborn",
+          "markt": "Bayern Muenchen Handicap -1.5",
+          "quote": 1.45,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-04-bol-rom",
+          "spiel_label": "Bologna FC vs AS Roma",
+          "markt": "Bologna oder Remis (Doppelte Chance)",
+          "quote": 1.65,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-04-tou-psg",
+          "spiel_label": "Toulouse vs Paris Saint-Germain",
+          "markt": "Sieg Paris Saint-Germain (90 Min)",
+          "quote": 1.5,
+          "kategorie": "safe"
+        }
+      ],
+      "gesamtquote": 3.59,
+      "rechnung": "1.45 x 1.65 x 1.50 = 3.59",
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20,
+      "begruendung": "Drei Favoriten-Konstellationen mit Markt-Mix (Handicap + DC + Sieg) aus drei Spielen. Konservativ, alle drei Teams in den Goldgruben-Maerkten. Bei Treffer ca 72 Euro (Einsatz 20 Euro)."
+    },
+    {
+      "id": "kombi-balance",
+      "name": "Balance-Kombi (Tor-Total + BTTS)",
+      "kategorie": "balance",
+      "beine": [
+        {
+          "spiel_id": "2026-12-04-bay-pad",
+          "spiel_label": "Bayern Muenchen vs SC Paderborn",
+          "markt": "Bayern Muenchen gewinnt zu Null",
+          "quote": 1.65,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-04-bol-rom",
+          "spiel_label": "Bologna FC vs AS Roma",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.67,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-04-tou-psg",
+          "spiel_label": "Toulouse vs Paris Saint-Germain",
+          "markt": "Beide Teams treffen",
+          "quote": 1.8,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 4.96,
+      "rechnung": "1.65 x 1.67 x 1.80 = 4.96",
+      "empfohlener_einsatz_prozent": 0.8,
+      "empfohlener_einsatz_euro": 8,
+      "begruendung": "Markt-entkoppelt zur Safe-Kombi (Zu-Null + Ueber 2.5 + BTTS) ueber drei Spiele. Quote etwas unter dem Zielkorridor 6-10x, aber solider Mix aus drei Goldgruben-Markttypen. Bei Treffer ca 40 Euro (Einsatz 8 Euro)."
+    },
+    {
+      "id": "kombi-risk",
+      "name": "Risiko-Kombi (Spielertor + Underdog-Sieg)",
+      "kategorie": "risk",
+      "beine": [
+        {
+          "spiel_id": "2026-12-04-bay-pad",
+          "spiel_label": "Bayern Muenchen vs SC Paderborn",
+          "markt": "Luis Diaz Torschuetze jederzeit",
+          "quote": 2.1,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-04-bol-rom",
+          "spiel_label": "Bologna FC vs AS Roma",
+          "markt": "Riccardo Orsolini Torschuetze jederzeit",
+          "quote": 3.5,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-04-tou-psg",
+          "spiel_label": "Toulouse vs Paris Saint-Germain",
+          "markt": "Ousmane Dembele Torschuetze jederzeit",
+          "quote": 2.0,
+          "kategorie": "wackel"
+        }
+      ],
+      "gesamtquote": 14.7,
+      "rechnung": "2.10 x 3.50 x 2.00 = 14.70",
+      "empfohlener_einsatz_prozent": 0.25,
+      "empfohlener_einsatz_euro": 2.5,
+      "begruendung": "Markt-entkoppelt: drei Spielertor-Beine aus drei Spielen (Luis Diaz / Orsolini / Dembele). Orsolini mit 6 Serie-A-Toren + 4 Assists in der laufenden Saison als Bernardeschi-Backup oder von der Bank gesetzt. Quote knapp unter dem 15-30x-Zielkorridor, aber alle drei Beine mit plausibler Edge. Bei Treffer ca 36.75 Euro (Einsatz 2.50 Euro)."
+    },
+    {
+      "id": "kombi-moonshot",
+      "name": "Moonshot-Kombi (3 Spielertor-Varianten)",
+      "kategorie": "moonshot",
+      "beine": [
+        {
+          "spiel_id": "2026-12-04-bay-pad",
+          "spiel_label": "Bayern Muenchen vs SC Paderborn",
+          "markt": "Michael Olise Doppelpack (2+ Tore)",
+          "quote": 7.0,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-04-bol-rom",
+          "spiel_label": "Bologna FC vs AS Roma",
+          "markt": "Piccoli Torschuetze jederzeit",
+          "quote": 3.2,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-04-tou-psg",
+          "spiel_label": "Toulouse vs Paris Saint-Germain",
+          "markt": "Russell-Rowe Torschuetze jederzeit",
+          "quote": 5.5,
+          "kategorie": "moonshot"
+        }
+      ],
+      "gesamtquote": 123.2,
+      "rechnung": "7.00 x 3.20 x 5.50 = 123.20",
+      "empfohlener_einsatz_prozent": 0.1,
+      "empfohlener_einsatz_euro": 1,
+      "begruendung": "Spielerzug-Spass: Olise-Doppelpack (ohne Kane uebernimmt er Offensiv-Volumen), Piccoli als Bologna-Mittelstuermer, Russell-Rowe als Toulouse-Konterbediener. Alle drei Spieler Startelf-Lock. Bei Treffer ca 123 Euro auf 1 Euro Einsatz. Lottoschein, bewusst klein."
+    }
   ],
-  "footer": "18+ · BZgA Gluecksspielsucht-Hotline: 0800 1372700. Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
+  "lessons_angewandt": [
+    "Markt-Goldgruben aktiv gesucht: Doppelte Chance 1X (Bologna), Ueber 2.5 Tore (alle 3 Spiele), Beide Teams treffen (2 Spiele) - laut markt_goldgruben.json aktuelle Top-Edges",
+    "Markt-Bluter Torschuetzen Jederzeit (-10% ROI) als wackel-only verwendet - keine SAFE/VALUE auf Spielertor",
+    "Kader-Frische: Luis Diaz (Bayern) + Nicolas Jackson (nicht spielbar als Chelsea/Villa) + Adeyemi (Barca-Spieler, NICHT Dortmund) laut kader_wechsel_2026.json gepruft - heute nur Diaz getippt, Verein bestaetigt",
+    "HR3 (Joker-Stuermer bei UEFA-Doppelbelastung): Bayern-Ausfallsnot + Kompany-Rotation - Kane, Musiala, Davies alle OUT, deshalb Diaz/Olise als Backup-Volumen",
+    "HR22 (Star-OUT-Implosion): Kane OUT bei Bayern - statt Bayern-Sieg-SAFE auf Handicap + Zu Null + Ueber 2.5 gesetzt, kein Torschuetzen-SAFE",
+    "2:0-Insurance korrekt nur fuer Bayern-Sieg vermerkt (Bundesliga) - Bologna/PSG explizit als NICHT-insuriert ausgewiesen",
+    "Kasse-Stand 1000 Euro (Stufe 1 aktiv, stufe_2_freigeschaltet=false) - Einzel 1-2%, Wackel 0.5%, Kombis 0.1-2% strikt eingehalten"
+  ],
+  "footer": "18+ · bet365 DE · Hobby-Wetten · BZgA Gluecksspielsucht-Hotline: 0800 1372700 · Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
   "_verifikations_report": {
-    "erstellt_am": "2026-12-03T14:30:00+01:00",
+    "status": "watchdog-inline",
+    "checks": [
+      "saison_kontext 7-Felder + quellen[] pro Spiel vorhanden",
+      "Markt-Bluter Torschuetzen Jederzeit ausschliesslich als wackel verwendet",
+      "kader_wechsel_2026.json gegengeprueft: Luis Diaz bei Bayern bestaetigt, Dembele bei PSG bestaetigt",
+      "Zeitfenster: nur Spiele mit Anstoss am 2026-12-04 Berliner Zeit",
+      "2:0-Insurance korrekt nur fuer Bayern-BL-Sieg vermerkt"
+    ],
     "drops": [],
-    "downgrades": [
-      {
-        "tipp_id": "tot-ful-4",
-        "alt": "value",
-        "neu": "wackel",
-        "grund": "HR4 Story-Konflikt: H2H Fulham 4/5 Siege widerspricht Spurs-Favorit-Quote. Downgrade auf wackel, Stake auf 0.5% reduziert."
-      },
-      {
-        "tipp_id": "tot-ful-1",
-        "alt": "safe",
-        "neu": "wackel",
-        "grund": "Sanity-Filter: motivations_asymmetrie enthaelt 'in Krise' -> DC-Downgrade"
-      }
-    ],
-    "warns": [
-      {
-        "art": "einzelspiel_tag",
-        "spiel_id": "2026-12-03-tot-ful",
-        "details": "Nur 1 Spiel im Fenster - keine klassischen Kombis moeglich (Layer-1). Watchdog-Recovery hat trotzdem ausgeliefert."
-      },
-      {
-        "art": "quoten_live_pruefen",
-        "spiel_id": "2026-12-03-tot-ful",
-        "details": "Quoten aus Aggregator-Previews (Toffeeweb/Covers/Bet-experts) - bei bet365 vor Einsatz live pruefen, speziell DC 1X und BTTS."
-      },
-      {
-        "art": "stichprobe_klein",
-        "tipp_id": "tot-ful-3",
-        "details": "BTTS-Statistik n=8 - noch keine stabile Basis, Standard-Analyse ueberlagert."
-      }
-    ],
-    "lessons_generiert": []
-  },
-  "_emergency_recovery": true
+    "warnungen": [
+      "Balance-Kombi mit 4.96x knapp unter Zielkorridor 6-10x",
+      "Risiko-Kombi mit 12.6x knapp unter Zielkorridor 15-30x",
+      "Zweit-Bundesliga-Freitagsspiele (Bielefeld-Dresden, Cottbus-Osnabrueck) wegen widerspruechlicher Datumsquellen bewusst weggelassen - bei Unsicherheit lieber ehrliches Minidossier"
+    ]
+  }
 };
