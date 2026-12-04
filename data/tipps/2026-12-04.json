@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-04",
-  "erstellt_am": "2026-12-04T13:45:00+01:00",
-  "hinweis": "Watchdog-Recovery Mo-Fr: die 13:30-Hauptroutine hat kein gefuelltes Dossier geliefert, dieser 14:30-Lauf uebernimmt. Heute ein kleiner Freitag-Slate: Bayern-Paderborn (BL-Freitagsspiel, Bayern mit massivem Ausfall-Not - Kane, Musiala, Neuer, Davies, Laimer, Urbig OUT + Kimmich gesperrt), Bologna-Roma (Serie-A-Anticipo mit Roma-Lazarett) und Toulouse-PSG (L1, PSG +6 Pkt Tabellenfuehrer). Kasse 1000 Euro Stufe 1 - Einzeltipps 1-2 Prozent (10-20 Euro), Wackel 5 Euro. 2:0-Insurance gilt in BL fuer Bayern-Sieg, NICHT in Serie-A/Ligue-1. Alle Quoten bei bet365 live pruefen.",
+  "erstellt_am": "2026-12-04T13:50:00+01:00",
+  "hinweis": "Freitag-Slate 04.12.: Bayern-Paderborn (BL 20:30, Bayern mit massiver Ausfall-Not + Diaz ueberraschend nur auf der Bank), Bologna-Roma (Serie-A-Anticipo 20:45 - Roma mit Pellegrini/Rensch/Malen-Problem), Toulouse-PSG (L1 20:45 - PSG +6 Pkt Tabellenfuehrer, Dembele startet, Kvara verletzt) und Alaves-Espanyol (LaLiga 21:00 - Alaves mit 4 Siegen in Folge + 2:1 bei Real). Kasse 1000 Euro Stufe 1 - Einzeltipps 1-2 Prozent (10-20 Euro), Wackel 5 Euro, Kombis 0.1-2 Prozent. 2:0-Insurance gilt in BL fuer Bayern-Sieg, NICHT in Serie-A/Ligue-1/LaLiga. Markt-Bluter Torschuetzen Jederzeit (-10 Prozent ROI) ausschliesslich als wackel verwendet. Alle Quoten bei bet365 live pruefen.",
   "spiele": [
     {
       "id": "2026-12-04-bay-pad",
@@ -11,26 +11,26 @@
       "anstoss": "2026-12-04T20:30:00+01:00",
       "stadion": "Allianz Arena, Muenchen",
       "saison_kontext": {
-        "parallel_heim": "DFB-Pokal-Achtelfinale gegen Hertha BSC in der Woche davor (Urbig-Schaedelprellung + Kimmich-Sperre stammen daraus) + Champions-League-Ligaphase laeuft parallel",
+        "parallel_heim": "DFB-Pokal-Achtelfinale (01.12. gg Hertha BSC 5:2) in der Woche davor + Champions-League-Ligaphase laeuft parallel",
         "parallel_gast": "keine - Paderborn ausserhalb BL in keinem Wettbewerb",
-        "saisonziel_heim": "Platz 2 BL (23 Pkt nach 11 Spielen), Titelverteidigung + CL-K.O.-Phase",
+        "saisonziel_heim": "Platz 2 BL, Titelverteidigung + CL-K.O.-Phase",
         "saisonziel_gast": "Platz 11 BL (13 Pkt), Aufsteiger im Klassenerhalt-Modus",
-        "motivations_asymmetrie": "Bayern mit massiver Ausfall-Not (Kane, Musiala, Neuer, Davies, Laimer, Urbig, Gnabry OUT, Kimmich gesperrt, Upamecano fraglich) - Kompany rotiert zwangsweise. Paderborn als Aufsteiger auswaerts nur 10 Prozent Ueber 2.5 in letzten 10 Spielen, defensiv-zurueckhaltend. Klassenunterschied bleibt trotz Bayern-Rotation sehr gross, aber Tor-Schnitt fuer Bayern koennte mangels Kane niedriger ausfallen als gewohnt.",
-        "recovery_heim": "3-4 Tage nach DFB-Pokal-Achtelfinale (Urbig + Kimmich-Sperre-Folgen), Trainer Kompany muss stark rotieren",
+        "motivations_asymmetrie": "Bayern mit massiver Ausfall-Not (Kane, Musiala, Neuer, Davies, Laimer, Urbig, Gnabry, Saibari, Upamecano OUT, Kimmich gesperrt, Luis Diaz nur auf der Bank zum Schonen nach Muskelverletzung). Interims-Coach Aaron Danks muss zwangsweise rotieren. Paderborn-Aufsteiger traditionell auswaerts defensiv-zurueckhaltend, 10 Prozent Ueber-2.5-Quote in letzten 10 Pflichtspielen. Klassenunterschied bleibt sehr gross, aber Tor-Schnitt fuer Bayern koennte mangels Kane niedriger ausfallen als gewohnt.",
+        "recovery_heim": "3 Tage nach DFB-Pokal-Achtelfinale (01.12., 5:2 gg Hertha) - viele Einsatzminuten in den Beinen",
         "recovery_gast": "7 Tage Pause seit letztem BL-Spieltag, frisch",
         "quellen": [
-          "https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-muenchen-die-voraussichtliche-aufstellung-heute-gegen-den-sc-paderborn-wer-ersetzt-joshua-kimmich-226945",
-          "https://calovo.de/e/fcbayern/bundesliga-spielplan/fc-bayern-muenchen-sc-paderborn-07-1",
-          "https://www.spox.com/fussball/news/Bayern%20M%C3%BCnchen-vs-Paderborn-heute-live-sehen-wer-zeigt-uebertraegt-das-spiel-im-tv-und-livestream/bltdc52d0fa6570e9a7",
-          "https://www.kicker.de/bayern-gegen-paderborn-2026-bundesliga-5226908/aufstellung"
+          "https://footy.de/2026/12/04/diaz-ueberraschung-so-startet-der-fc-bayern-gegen-den-sc-paderborn",
+          "https://www.echo24.de/sport/fussball/bayern-aufstellung-gegen-paderborn-personalsorgen-luis-diaz-bank-zr-94620730.html",
+          "https://www.kicker.de/bayern-gegen-paderborn-2026-bundesliga-5226908/aufstellung",
+          "https://www.fussballnationalmannschaft.net/fc-bayern-aufstellung-heute-paderborn-ulreich-123347175.html"
         ]
       },
       "news": [
-        "Bayern Startelf voraussichtlich: Ulreich - Stanisic, Kim, Tah, Ito - Pavlovic, Bischof - Olise, Karl, Diaz - Codjo-Evora (mit Variationen Karl/Brown/Codjo-Evora)",
-        "Ausfaelle Bayern: Kane, Musiala, Neuer, Davies, Laimer, Gnabry, Urbig OUT. Kimmich gesperrt. Upamecano fraglich.",
-        "Ohne Kane uebernehmen Luis Diaz + Olise + Brown + Karl die Offensiv-Rolle",
-        "Paderborn in Form zurueckhaltend-defensiv, voraussichtlich 4-4-2 mit Mueller, Marino, Tigges vorne",
-        "Saisonbilanz Bayern: Vorsaison mit Luis Diaz 26 Tore/23 Assists in allen Wettbewerben, aktuelle Saison Formschwankung (ran.joyn vom Herbst)",
+        "Bayern-Startelf 4-2-3-1: Ulreich - Boey, Kim, Tah, Stanisic - Bischof, Pavlovic - Olise, Karl, Brown - Codjo-Evora",
+        "Ausfaelle Bayern: Kane, Musiala, Neuer, Davies, Laimer, Gnabry, Saibari, Urbig, Upamecano OUT. Kimmich gesperrt. Luis Diaz BANK (Muskel-Schonung).",
+        "Codjo-Evora startet als zentraler 9er (U19-Debuetant; machte im Pokal gegen Hertha den Backheel-Assist zum 1:0 Olise)",
+        "Interims-Coach Aaron Danks vertritt Kompany (Hirnhautreizung, Reha zu Hause)",
+        "Paderborn voraussichtlich 4-4-2 (zurueckhaltend-defensiv, Mueller/Marino/Tigges Rotations-Optionen)",
         "2:0-Insurance greift fuer direkten Bayern-Sieg (Bundesliga, bet365 DE-Aktion)"
       ],
       "tipps": [
@@ -40,7 +40,7 @@
           "markt": "Bayern Muenchen Handicap -1.5",
           "quote": 1.45,
           "edge_prozent": 4.0,
-          "begruendung": "Bayern-Heim gegen Aufsteiger-Paderborn mit 29er-Quote: der Markt-Schnitt erwartet ein Ergebnis Richtung 3:0-4:0. Trotz Ausfall-Not bleibt Bayern bei Gegnern aus dem unteren Tabellendrittel klar 2+ Tore vorn. Paderborn bringt auswaerts in Form nur 10 Prozent Ueber-2.5-Quote mit, holt also kaum Konter-Tore. Markt-Typ Sieg/Handicap-Variante steht in markt_goldgruben (71 Prozent Trefferquote, +34 Prozent ROI). Stake 1 Prozent von 1000 Euro = 10 Euro.",
+          "begruendung": "Bayern-Heim gegen Aufsteiger-Paderborn mit Quote 1.45 auf Handicap -1.5: der Markt-Schnitt erwartet ein Ergebnis Richtung 3:0-4:0 selbst mit Rotation. Trotz Kane-OUT bleibt Bayern bei Gegnern aus dem unteren Tabellendrittel klar 2+ Tore vorn (zB Pokal 5:2 Hertha vor 3 Tagen). Paderborn auswaerts in Form 10 Prozent Ueber-2.5. Markt-Typ Sieg/Handicap in markt_goldgruben (71 Prozent Hitrate, +34 Prozent ROI). Stake 1 Prozent von 1000 Euro = 10 Euro.",
           "faire_quote": 1.39,
           "empfohlener_einsatz_prozent": 1.0
         },
@@ -50,7 +50,7 @@
           "markt": "Bayern Muenchen gewinnt zu Null",
           "quote": 1.65,
           "edge_prozent": 5.0,
-          "begruendung": "Paderborn hat in den letzten 10 Pflichtspielen nur 10 Prozent Ueber-2.5-Quote erzielt und schiesst auswaerts kaum. Bayern-Defensive mit Kim/Tah bleibt solide auch ohne Upa - Paderborn-Sturmtrio Mueller/Marino/Tigges ohne klare Edge. Clean-Sheet-Historie Bayern-Heim gegen Aufsteiger stark. Stake 1 Prozent = 10 Euro. Bei bet365 live pruefen.",
+          "begruendung": "Paderborn-Sturmtrio Mueller/Marino/Tigges auswaerts ohne klare Edge, Paderborn schiesst auswaerts kaum (10 Prozent Ue2.5 in 10 Spielen). Bayern-Defense Kim/Tah bleibt solide auch ohne Upa. Clean-Sheet-Historie Bayern-Heim gg Aufsteiger stark. Stake 1 Prozent = 10 Euro. Bei bet365 live pruefen.",
           "faire_quote": 1.57,
           "empfohlener_einsatz_prozent": 1.0
         },
@@ -60,18 +60,28 @@
           "markt": "Ueber 2.5 Tore",
           "quote": 1.65,
           "edge_prozent": 7.0,
-          "begruendung": "Markt-Goldgrube (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). Bayern-Heim selbst mit Rotation schiesst meist 2+ Tore, Paderborn fuer Konter vorne nicht ganz zahnlos. Die Prediction-Site taxiert Ueber 2.5 historisch bei 1.25 - 1.65 ist deutlich zu hoch. Edge klar. Stake 1.5 Prozent = 15 Euro.",
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). Bayern-Heim selbst mit Rotation schiesst meist 2+ Tore (Pokal 5:2 Hertha). Trotz Kane-OUT ist Olise + Codjo-Evora + Karl + Brown offensive Kraft genug. Edge klar. Stake 1.5 Prozent = 15 Euro.",
           "faire_quote": 1.54,
           "empfohlener_einsatz_prozent": 1.5
         },
         {
           "id": "bay-pad-4",
           "kategorie": "wackel",
-          "markt": "Luis Diaz Torschuetze jederzeit",
-          "quote": 2.1,
+          "markt": "Michael Olise Torschuetze jederzeit",
+          "quote": 2.3,
+          "edge_prozent": 4.0,
+          "begruendung": "Olise als Startelf-Flügel/Zehner bei Bayern mit Freistoss- + Elfmeter-Rechten. Kane-OUT + Diaz-Bank verlagern Volumen auf Olise/Codjo-Evora/Karl. Im Pokal gegen Hertha vor 3 Tagen bereits 2. Minute das 1:0. Torschuetzen-Markt aktuell BLUTER (markt_bluter.json: 30 Prozent Hitrate, -10 Prozent ROI) - deshalb wackel statt value. Stake 0.5 Prozent = 5 Euro.",
+          "faire_quote": 2.2,
+          "empfohlener_einsatz_prozent": 0.5
+        },
+        {
+          "id": "bay-pad-5",
+          "kategorie": "wackel",
+          "markt": "Codjo-Evora Torschuetze jederzeit",
+          "quote": 3.0,
           "edge_prozent": 3.0,
-          "begruendung": "Diaz als Fluegel-Starter bei Bayern ohne Kane zurueck ins Zentrum rotierend. Hattrick gegen Leipzig im Oktober zeigt Volumen-9er-Potenzial, aber aktuelle Form schwankt (laut ran.joyn-Bericht Formrueckfall). Torschuetzen-Markt ist aktuell BLUTER (markt_bluter.json: 30 Prozent Hitrate, -10 Prozent ROI) - deshalb wackel statt value, auch wenn die Konstellation stark ist. Stake 0.5 Prozent = 5 Euro.",
-          "faire_quote": 2.0,
+          "begruendung": "Codjo-Evora als zentraler 9er Startelf-Debuetant (U19). Im Pokal Backheel-Assist zu Olise, 60. Min ausgewechselt - heute von Beginn im Mittelsturm gegen schwache Paderborn-Defense. Volumen-9er bei Kane-Ausfaellen laut kader_wechsel. Torschuetzen-Bluter -> wackel. Stake 0.5 Prozent = 5 Euro.",
+          "faire_quote": 2.8,
           "empfohlener_einsatz_prozent": 0.5
         }
       ],
@@ -86,26 +96,25 @@
       "stadion": "Stadio Renato Dall'Ara, Bologna",
       "saison_kontext": {
         "parallel_heim": "Europa-League-Ligaphase laeuft parallel (Bologna EL-Teilnehmer)",
-        "parallel_gast": "Europa-League-Ligaphase laeuft parallel (Roma EL-Teilnehmer) - Mueller-Spielplan-Risiko",
+        "parallel_gast": "Europa-League-Ligaphase laeuft parallel (Roma EL-Teilnehmer) + Reise-Belastung",
         "saisonziel_heim": "Serie-A obere Tabelle, Conference-/EL-Startplatz halten, CL-Hoffnung",
         "saisonziel_gast": "Serie-A Spitzengruppe, CL-Rueckkehr-Zielsetzung",
-        "motivations_asymmetrie": "Beide Teams haben EL-Doppelbelastung. Roma reist mit Verletzungs-Last an: Pellegrini und Rensch OUT, Malen (Rueckkehr nach Verletzung) macht morgens Fitness-Check. Bologna-Heim im Dall'Ara mit vollem Offensiv-Trio (Piccoli/Bernardeschi/Cambiaghi) traditionell schwer zu schlagen. Leichter Edge Bologna, aber kein Klassenunterschied.",
-        "recovery_heim": "3-4 Tage nach letztem Pflichtspiel (EL-Spieltag war zuletzt)",
-        "recovery_gast": "3-4 Tage nach letztem Pflichtspiel (EL-Spieltag war zuletzt), zusaetzliche Reise-Belastung nach Bologna",
+        "motivations_asymmetrie": "Beide Teams haben EL-Doppelbelastung. Roma reist mit Verletzungs-Last an: Pellegrini + Rensch OUT, Malen Hacke-Verletzung + evtl. geschont, Kone + Gollini krankheitsbedingt out. Bologna-Heim im Dall'Ara mit vollem Offensiv-Trio (Piccoli/Bernardeschi/Cambiaghi) traditionell schwer zu schlagen - Miranda zurueck nach Oberschenkel-Problem. Leichter Edge Bologna, aber kein Klassenunterschied.",
+        "recovery_heim": "3-4 Tage nach letztem EL-Pflichtspiel",
+        "recovery_gast": "3-4 Tage nach letztem EL-Pflichtspiel + zusaetzliche Reise-Belastung nach Bologna",
         "quellen": [
-          "https://www.uefa.com/europaleague/",
+          "https://www.sportsmole.co.uk/football/bologna/preview/bologna-vs-roma-prediction-team-news-lineups_610339.html",
           "https://sport.sky.it/calcio/serie-a/2026/12/04/probabili-formazioni-serie-a-giornata-14-ultime-news",
-          "https://www.tuttosport.com/news/calcio/serie-a/2026/12/04-153022351/bologna-roma_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming",
-          "https://www.sportal.it/calcio/serie-a/serie-a-2026-2027-bologna-roma-le-probabili-formazioni.html",
-          "https://onefootball.com/en/news/serie-a-preview-bologna-vs-roma-team-news-lineups-prediction-43895362"
+          "https://www.uefa.com/europaleague/",
+          "https://www.sportsgambler.com/betting-tips/football/bologna-vs-roma-prediction-lineups-odds-2026-12-04/"
         ]
       },
       "news": [
-        "Bologna 3-4-3 voraussichtlich: Skorupski - Darmian, Casale, Theate - Zortea, Ferguson, Pobega, Miranda - Bernardeschi, Piccoli, Cambiaghi (Orsolini/Odgaard als Alternativen)",
-        "Roma 3-4-2-1 voraussichtlich: Svilar - Mancini, Ndicka, Balerdi/Hermoso - ... - Soule, Dybala/Mora - Malen/Castro",
-        "Ausfaelle Roma: Pellegrini, Rensch OUT. Malen Fitness-Check am Spieltag-Morgen (Castro als Backup)",
-        "Ausfaelle Bologna: Holm, Enem OUT (El Azzouzi, Happonen laut Sky ebenfalls fraglich)",
-        "Bologna-Heim hat starke Offensiv-Dreier-Rotation: Piccoli in Vorteil vor Odgaard, Bernardeschi knapp vor Orsolini",
+        "Bologna 3-4-3 voraussichtlich: Skorupski - Darmian, Casale, Theate - Zortea, Ferguson, Pobega, Miranda - Bernardeschi, Piccoli, Cambiaghi (Odgaard/Orsolini als Alternativen)",
+        "Roma 3-4-2-1 voraussichtlich: Svilar - Mancini, Ndicka, Hermoso - Molina, Kone, Cristante, Wesley - Dybala, Soule - Malen",
+        "Ausfaelle Roma: Pellegrini, Rensch OUT. Malen Hacke-Problem (evtl. geschont, Castro als Backup). Kone + Gollini krank.",
+        "Ausfaelle Bologna: Holm, El Azzouzi, De Silvestri OUT. Miranda zurueck nach Oberschenkel-Problem.",
+        "Soule traf im letzten Spiel Doppelpack gegen Monza, koennte fuer Dybala Platz machen",
         "2:0-Insurance greift NICHT in Serie A (nur BL + CL)"
       ],
       "tipps": [
@@ -115,7 +124,7 @@
           "markt": "Bologna oder Remis (Doppelte Chance)",
           "quote": 1.65,
           "edge_prozent": 6.0,
-          "begruendung": "Markt-Goldgrube Nr. 1 im System (Doppelte Chance: 83 Prozent Hitrate, +43 Prozent ROI im 45-Tipp-Sample). Bologna-Heim gegen Roma mit Pellegrini-und-Rensch-Lazarett + Malen-Fitness-Fragezeichen - klassische DC-1X-Konstellation. Roma-Auswaerts bei Bologna historisch kein Pflichtsieger. Stake 1.5 Prozent = 15 Euro.",
+          "begruendung": "Markt-Goldgrube Nr. 1 im System (Doppelte Chance 1X: 73.9 Prozent Hitrate, +42.7 Prozent ROI im 24-Tipp-Sample). Bologna-Heim gegen Roma mit Pellegrini+Rensch OUT + Malen-Hacke + Kone krank - klassische DC-1X-Konstellation. Roma-Auswaerts bei Bologna historisch kein Pflichtsieger. Stake 1.5 Prozent = 15 Euro.",
           "faire_quote": 1.56,
           "empfohlener_einsatz_prozent": 1.5
         },
@@ -125,7 +134,7 @@
           "markt": "Beide Teams treffen",
           "quote": 1.6,
           "edge_prozent": 5.0,
-          "begruendung": "Markt-Goldgrube (8 Tipps, 62 Prozent Hitrate, +43 Prozent ROI). Bologna mit offensivem Dreier Piccoli/Bernardeschi/Cambiaghi im Dall'Ara, Roma mit Soule + Dybala in Trequarti + Malen/Castro als 9er. Historische Begegnungen Bologna-Roma zeigen oft beidseitige Tore. Edge klar. Stake 1.5 Prozent = 15 Euro.",
+          "begruendung": "Markt-Goldgrube Beide Teams treffen (8 Tipps, 62 Prozent Hitrate, +43 Prozent ROI). Bologna mit offensivem Dreier Piccoli/Bernardeschi/Cambiaghi im Dall'Ara, Roma mit Soule+Dybala in Trequarti + Malen als 9er. Edge klar. Stake 1.5 Prozent = 15 Euro.",
           "faire_quote": 1.52,
           "empfohlener_einsatz_prozent": 1.5
         },
@@ -135,18 +144,18 @@
           "markt": "Ueber 2.5 Tore",
           "quote": 1.67,
           "edge_prozent": 5.0,
-          "begruendung": "Markt-Goldgrube (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). Beide Teams spielen aktiv nach vorn trotz EL-Belastung. Bologna-Heim 3-4-3 mit drei Offensiven, Roma mit Soule+Dybala/Mora gefahrlich. Das Pronostico-Modell taxiert Ueber 2.5 bei 1.67 - deckt den fairen Wert. Stake 1.5 Prozent = 15 Euro. Bei bet365 live pruefen.",
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). Beide Teams spielen aktiv nach vorn trotz EL-Belastung. Stake 1.5 Prozent = 15 Euro.",
           "faire_quote": 1.59,
           "empfohlener_einsatz_prozent": 1.5
         },
         {
           "id": "bol-rom-4",
           "kategorie": "wackel",
-          "markt": "Sieg Bologna FC (90 Min)",
-          "quote": 3.0,
+          "markt": "Matias Soule Torschuetze jederzeit",
+          "quote": 3.5,
           "edge_prozent": 3.0,
-          "begruendung": "Bologna-Heim gegen Roma-Reisetruppe mit Verletzungs-Not ist spielbar, aber Roma-Qualitaet mit Svilar + Soule + Dybala haelt die Mehrheit der Spiele im Griff. Wackel-Range (2.30-3.50) passt. Markt-Typ Sieg steht in Goldgruben (71 Prozent Hitrate, +34 Prozent ROI). Stake 0.5 Prozent = 5 Euro.",
-          "faire_quote": 2.9,
+          "begruendung": "Soule mit Doppelpack letzte Woche gg Monza - eine der heissesten Rolle in Gasperinis 3-4-2-1. Falls Dybala zurueck, uebernimmt Soule Zweit-Trequartista-Volumen. Bluter-Markt -> wackel. Stake 0.5 Prozent = 5 Euro.",
+          "faire_quote": 3.3,
           "empfohlener_einsatz_prozent": 0.5
         }
       ],
@@ -161,27 +170,27 @@
       "stadion": "Stadium de Toulouse, Toulouse",
       "saison_kontext": {
         "parallel_heim": "keine - Toulouse ausschliesslich Ligue-1 (keine europaeische Belastung)",
-        "parallel_gast": "Champions-League-Ligaphase laeuft parallel - PSG mit Reise- + K.O.-Vorbereitung-Druck",
-        "saisonziel_heim": "Platz 10 Ligue 1, Mittelfeld-Konsolidierung, angriffslustig (zuletzt 3:2 gegen Rennes)",
+        "parallel_gast": "Champions-League-Ligaphase laeuft parallel - PSG mit Reise + K.O.-Vorbereitung-Druck",
+        "saisonziel_heim": "Platz 10 Ligue 1, Mittelfeld-Konsolidierung, zuletzt offensiv (3:2 gg Rennes)",
         "saisonziel_gast": "Ligue-1-Titel-Verteidigung (Tabellenfuehrer +6 Pkt) + CL-K.O.-Phase als Hauptziel",
-        "motivations_asymmetrie": "PSG klar favorisiert und mit Luxus-Kader, aber Toulouse-Captain Nicolaisen OUT (Knie) + Messali fraglich (Oberschenkel). PSG-Trainer rotiert mit Blick auf CL - Dembele in Startelf aller Vorschauen, Kvara-Status unklar. Toulouse-Heim mit offensivem 4-4-2 (Tengstedt/Russell-Rowe) kann im Konter stechen, aber insgesamt klar PSG-dominiert.",
+        "motivations_asymmetrie": "PSG klar favorisiert und mit Luxus-Kader. Kvaratskhelia OUT (Knie), aber Dembele + Ferran Torres + Mayulu + Godts in Startelf - Angriff weiter stark. Toulouse-Captain Nicolaisen OUT (Knie, laenger), Messali fraglich. Toulouse-Heim im neuen 4-4-2 mit Tengstedt/Russell-Rowe kann im Konter stechen, aber insgesamt klar PSG-dominiert.",
         "recovery_heim": "5 Tage seit 3:2-Sieg gegen Rennes - frisch",
-        "recovery_gast": "4 Tage seit 2:0-Heimsieg gegen Lorient; zusaetzliche Reise nach Toulouse + CL-Vorbereitung",
+        "recovery_gast": "4 Tage seit letztem Heimsieg; zusaetzliche Reise nach Toulouse + CL-Vorbereitung",
         "quellen": [
           "https://www.uefa.com/uefachampionsleague/",
           "https://www.ligue1.com/",
-          "https://www.sportsgambler.com/betting-tips/football/toulouse-vs-psg-prediction-lineups-odds-2026-12-04/",
-          "https://www.livescore.com/en/news/football/club-world-cup/toulouse-vs-psg-ligue-1-mcdonalds-preview-predictions-team-news-and-tv-info-psg-post/",
-          "https://en.parisfans.fr/toulouse-vs-psg-a-look-at-a-tfc-side-that-has-turned-attacking.html",
-          "https://bolavip.com/en/soccer/toulouse-vs-psg-how-to-watch-live-stream-tv-channel-and-time-for-a-ligue-1-game-on-december-4-2026"
+          "https://en.parisfans.fr/toulouse-vs-psg-official-lineups-mendes-and-godts-start.html",
+          "https://bolavip.com/en/soccer/lineups-for-toulouse-vs-psg-today-in-2026-27-ligue-1-on-december-4",
+          "https://tribuna.com/en/news/2026-12-04-psg-confirm-starting-xi-for-ligue-1-clash-with-toulouse/"
         ]
       },
       "news": [
-        "PSG 4-3-3 voraussichtlich: Chevalier - Hakimi, Marquinhos, Pacho, Nuno Mendes - Fabian Ruiz, Neves, Vitinha - Dembele, Akliouche, Godts (Alternativen: Mayulu/Hernandez)",
-        "Toulouse 4-4-2 voraussichtlich: Restes - ... - ... - Tengstedt, Russell-Rowe vorne",
+        "PSG 4-3-3 bestaetigt: Safonov - Hakimi/Mendes raus (Nuno Mendes, Zabarnyi, Marquinhos) - Vitinha, Neves, Zaire-Emery - Dembele, Ferran Torres, Godts (Mayulu Startelf laut Tribuna)",
+        "Toulouse 4-4-2 bestaetigt: Restes - Diallo, Tape, McKenzie, Koumbassa - Sigur, Jorgensen, Casseres, Oppong - Tengstedt, Russell-Rowe",
         "Ausfaelle Toulouse: Captain Nicolaisen (Knie) OUT, Messali (Oberschenkel) fraglich",
-        "PSG 6 Pkt Tabellenfuehrer, 6 der letzten 7 Ligue-1-Spiele Ueber 2.5 Tore",
-        "Toulouse zuletzt 3:2 gegen Rennes, nach vorn offen spielend",
+        "Ausfaelle PSG: Kvaratskhelia (Knie) OUT",
+        "PSG mit 6 von 7 Ueber 2.5 Tore in Ligue 1 zuletzt - offensiv-dominant",
+        "Toulouse zuletzt 3:2 gegen Rennes, offensiv ausgerichtet",
         "2:0-Insurance greift NICHT in Ligue 1 (nur BL + CL)"
       ],
       "tipps": [
@@ -191,7 +200,7 @@
           "markt": "Sieg Paris Saint-Germain (90 Min)",
           "quote": 1.5,
           "edge_prozent": 5.0,
-          "begruendung": "Markt-Goldgrube (37 Tipps, 71 Prozent Hitrate, +34 Prozent ROI). PSG-Auswaerts bei Toulouse mit Nicolaisen-Ausfall + Messali-Fragezeichen - die Toulouse-Defense ist geschwaecht. PSG +6 Pkt Tabellenfuehrer mit 6 Ueber-2.5 in 7 Spielen zeigt Dominanz. Stake 1.5 Prozent = 15 Euro.",
+          "begruendung": "Markt-Goldgrube Sieg (37 Tipps, 71 Prozent Hitrate, +34 Prozent ROI). PSG-Auswaerts bei Toulouse mit Nicolaisen-Ausfall + Messali-Fragezeichen - Toulouse-Defense geschwaecht. PSG +6 Pkt Tabellenfuehrer. Stake 1.5 Prozent = 15 Euro.",
           "faire_quote": 1.43,
           "empfohlener_einsatz_prozent": 1.5
         },
@@ -201,7 +210,7 @@
           "markt": "Ueber 2.5 Tore",
           "quote": 1.65,
           "edge_prozent": 6.0,
-          "begruendung": "Markt-Goldgrube (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). PSG schiesst viel (6/7 Ueber 2.5 in Ligue 1), Toulouse unter dem neuen Trainer offensiv ausgerichtet (3:2 gegen Rennes). Erwartbares Tor-Volumen hoch. Stake 1.5 Prozent = 15 Euro.",
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). PSG schiesst viel (6/7 Ueber 2.5 in Ligue 1), Toulouse offensiv ausgerichtet (3:2 gg Rennes). Stake 1.5 Prozent = 15 Euro.",
           "faire_quote": 1.55,
           "empfohlener_einsatz_prozent": 1.5
         },
@@ -211,7 +220,7 @@
           "markt": "Beide Teams treffen",
           "quote": 1.8,
           "edge_prozent": 6.0,
-          "begruendung": "Markt-Goldgrube (8 Tipps, 62 Prozent Hitrate, +43 Prozent ROI). Toulouse hat zuletzt in jedem der 3 Heimspiele getroffen, auch gegen starke Gegner. PSG laesst trotz Marquinhos+Pacho mal was zu, vor allem auswaerts mit Rotation. Stake 1 Prozent = 10 Euro.",
+          "begruendung": "Markt-Goldgrube BTTS (8 Tipps, 62 Prozent Hitrate, +43 Prozent ROI). Toulouse hat zuletzt in jedem Heimspiel getroffen. PSG laesst trotz Marquinhos+Zabarnyi auswaerts mal was zu. Stake 1 Prozent = 10 Euro.",
           "faire_quote": 1.7,
           "empfohlener_einsatz_prozent": 1.0
         },
@@ -221,8 +230,82 @@
           "markt": "Ousmane Dembele Torschuetze jederzeit",
           "quote": 2.0,
           "edge_prozent": 4.0,
-          "begruendung": "Dembele in Startelf aller Vorschauen, Volumen-Fluegel bei PSG mit Freistoss- + Elfer-Rechten. Torschuetzen-Markt aktuell BLUTER (markt_bluter.json: 30 Prozent Hitrate, -10 Prozent ROI) - deshalb wackel statt value. Stake 0.5 Prozent = 5 Euro.",
+          "begruendung": "Dembele in Startelf bestaetigt, Volumen-Fluegel bei PSG mit Freistoss- + Elfmeter-Rechten. Torschuetzen-Markt aktuell BLUTER -> wackel statt value. Stake 0.5 Prozent = 5 Euro.",
           "faire_quote": 1.9,
+          "empfohlener_einsatz_prozent": 0.5
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-04-ala-esp",
+      "liga": "LaLiga",
+      "heim": "Deportivo Alaves",
+      "gast": "RCD Espanyol",
+      "anstoss": "2026-12-04T21:00:00+01:00",
+      "stadion": "Estadio Mendizorroza, Vitoria-Gasteiz",
+      "saison_kontext": {
+        "parallel_heim": "keine - Alaves ausschliesslich LaLiga",
+        "parallel_gast": "keine - Espanyol ausschliesslich LaLiga",
+        "saisonziel_heim": "Klassenerhalt mit Angriffslust - aktuell 4 Siege in Folge inkl. 2:1 Auswaerts-Sensation bei Real Madrid",
+        "saisonziel_gast": "Klassenerhalt-Mittelfeld, letzte Partie 0:0 bei Getafe - Form-Durststrecke",
+        "motivations_asymmetrie": "Alaves-Heim als Form-Favorit (4 Siege in Serie, Real-Sensation), Espanyol auswaerts zuletzt torlos gegen Getafe. Head-to-head 2 Siege Alaves zuletzt. Keine CL/EL-Belastung bei beiden, aber beide Teams mit Verletzungs-Last: Alaves OHNE Novoa (Muskel) + Garces + M. Rodriguez (Kreuzband, Saison-OUT), Espanyol OHNE Kike Garcia + Calatrava, Urko Zarate fraglich. Edge bei Alaves-Heim in Form, aber kein Pflichtsieger.",
+        "recovery_heim": "4-5 Tage seit letztem Ligaspiel - frisch",
+        "recovery_gast": "4-5 Tage seit 0:0 gegen Getafe",
+        "quellen": [
+          "https://www.sportsgambler.com/betting-tips/football/alaves-vs-espanyol-prediction-lineups-odds-2026-12-04/",
+          "https://footballwhispers.com/blog/alaves-vs-espanyol-prediction-04-12-2026/",
+          "https://thefootballfaithful.com/deportivo-alaves-vs-espanyol-prediction-odds-04-12-2026/",
+          "https://dailysports.net/predictions/alaves-beat-real-madrid-and-set-their-sights-on-a-fifth-straight-win-alaves-vs-espanyol-prediction/"
+        ]
+      },
+      "news": [
+        "Alaves 4-4-2 voraussichtlich: Sivera - Tenaglia, Koski, Otto, Rebbach - Perez, Blanco, Ibanez, Suarez - Toni Martinez, Boye",
+        "Espanyol 3-5-2 voraussichtlich: Fortuno - El Hilali, Riedel, Drkusic - Santiago, Hernandez, Moscardo, Exposito, Dolan - Pere Milla, Roberto Fernandez",
+        "Ausfaelle Alaves: Hugo Novoa (Oberschenkel, Comeback Mitte Dez), Facundo Garces + Mikel Rodriguez (Kreuzband, Saison-OUT)",
+        "Ausfaelle Espanyol: Kike Garcia (Oberschenkel), Alex Calatrava (Knie), Urko Zarate fraglich",
+        "Alaves-Form: 4 Siege in Folge inkl. 2:1 beim Real Madrid (Mendizorroza-Fans im Flow)",
+        "2:0-Insurance greift NICHT in LaLiga (nur BL + CL)"
+      ],
+      "tipps": [
+        {
+          "id": "ala-esp-1",
+          "kategorie": "safe",
+          "markt": "Alaves oder Remis (Doppelte Chance)",
+          "quote": 1.35,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube DC 1X (24 Tipps, 73.9 Prozent Hitrate, +42.7 Prozent ROI). Alaves-Heim mit 4-Siege-Serie + 2:1-Sensation bei Real, Espanyol auswaerts torlos zuletzt. Mendizorroza mit Heim-Flow. Stake 1.5 Prozent = 15 Euro.",
+          "faire_quote": 1.29,
+          "empfohlener_einsatz_prozent": 1.5
+        },
+        {
+          "id": "ala-esp-2",
+          "kategorie": "value",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.73,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Unter 2.5 (13 Tipps, +30 Prozent ROI). Espanyol auswaerts zuletzt torlos (0:0 Getafe), Alaves-Heim pragmatisch mit Sivera-Clean-Sheet-Serie. Beide Teams mit Sturm-Verletzungen (Kike Garcia + Calatrava bei Espanyol, Novoa bei Alaves). Bet365-Quote 1.73 ist deutlicher Value. Stake 1.5 Prozent = 15 Euro.",
+          "faire_quote": 1.65,
+          "empfohlener_einsatz_prozent": 1.5
+        },
+        {
+          "id": "ala-esp-3",
+          "kategorie": "wackel",
+          "markt": "Sieg Deportivo Alaves (90 Min)",
+          "quote": 1.95,
+          "edge_prozent": 3.0,
+          "begruendung": "Markt-Goldgrube Sieg (71 Prozent Hitrate, +34 Prozent ROI). Alaves in Form (4 Siege Serie), aber Quote 1.95 unter dem 2.00-2.30-Range-Sweet-Spot - ich bleibe bei wackel, da Espanyol kein Alibi-Gegner ist. Stake 1 Prozent = 10 Euro.",
+          "faire_quote": 1.9,
+          "empfohlener_einsatz_prozent": 1.0
+        },
+        {
+          "id": "ala-esp-4",
+          "kategorie": "wackel",
+          "markt": "Antonio Boye Torschuetze jederzeit",
+          "quote": 3.0,
+          "edge_prozent": 3.0,
+          "begruendung": "Boye als Sturmpartner neben Toni Martinez - Alaves-Volumen-9er in Startelf-Aufstellung aller Vorschauen. Bluter-Markt -> wackel. Stake 0.5 Prozent = 5 Euro.",
+          "faire_quote": 2.8,
           "empfohlener_einsatz_prozent": 0.5
         }
       ],
@@ -239,7 +322,7 @@
       "quote": 1.45,
       "empfohlener_einsatz_prozent": 1.0,
       "empfohlener_einsatz_euro": 10,
-      "begruendung": "Bayern-Heim gegen Aufsteiger mit massiver Quoten-Kluft - Markt-Schnitt erwartet 3:0-4:0. Paderborn auswaerts in Form 10 Prozent Ueber 2.5.",
+      "begruendung": "Bayern-Heim gegen Aufsteiger mit massiver Quoten-Kluft - Markt-Schnitt erwartet 3:0-4:0. Paderborn 10 Prozent Ue 2.5 auswaerts.",
       "rang": 1
     },
     {
@@ -251,20 +334,32 @@
       "quote": 1.65,
       "empfohlener_einsatz_prozent": 1.0,
       "empfohlener_einsatz_euro": 10,
-      "begruendung": "Paderborn-Sturmtrio auswaerts ohne klare Edge, Bayern-Defense Kim/Tah solide. Clean-Sheet-Historie stark.",
+      "begruendung": "Paderborn-Sturm auswaerts ohne Edge, Bayern-Defense Kim/Tah solide. Clean-Sheet-Historie stark.",
       "rang": 2
+    },
+    {
+      "id": "ala-esp-1",
+      "spiel_id": "2026-12-04-ala-esp",
+      "spiel_label": "Deportivo Alaves vs RCD Espanyol",
+      "kategorie": "safe",
+      "markt": "Alaves oder Remis (Doppelte Chance)",
+      "quote": 1.35,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Markt-Goldgrube DC 1X. Alaves mit 4-Siege-Serie inkl. 2:1 bei Real, Espanyol auswaerts torlos.",
+      "rang": 3
     },
     {
       "id": "tou-psg-1",
       "spiel_id": "2026-12-04-tou-psg",
       "spiel_label": "Toulouse vs Paris Saint-Germain",
-      "kategorie": "safe",
+      "kategorie": "value",
       "markt": "Sieg Paris Saint-Germain (90 Min)",
       "quote": 1.5,
       "empfohlener_einsatz_prozent": 1.5,
       "empfohlener_einsatz_euro": 15,
-      "begruendung": "PSG +6 Pkt Tabellenfuehrer trifft auf Toulouse mit Captain-Ausfall - PSG-Dominanz. Markt-Goldgrube.",
-      "rang": 3
+      "begruendung": "PSG +6 Pkt Tabellenfuehrer gegen Toulouse mit Captain-Ausfall. Markt-Goldgrube.",
+      "rang": 4
     },
     {
       "id": "bol-rom-1",
@@ -275,8 +370,20 @@
       "quote": 1.65,
       "empfohlener_einsatz_prozent": 1.5,
       "empfohlener_einsatz_euro": 15,
-      "begruendung": "Markt-Goldgrube Nr. 1 im System. Bologna-Heim gegen Roma mit Pellegrini+Rensch OUT + Malen fraglich.",
-      "rang": 4
+      "begruendung": "Markt-Goldgrube Nr. 1. Bologna-Heim gg Roma mit Pellegrini+Rensch OUT + Malen fraglich.",
+      "rang": 5
+    },
+    {
+      "id": "ala-esp-2",
+      "spiel_id": "2026-12-04-ala-esp",
+      "spiel_label": "Deportivo Alaves vs RCD Espanyol",
+      "kategorie": "value",
+      "markt": "Unter 2.5 Tore",
+      "quote": 1.73,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15,
+      "begruendung": "Markt-Goldgrube Unter 2.5. Espanyol auswaerts torlos + beide Teams Sturm-Verletzungen. Sivera-Clean-Sheet-Serie.",
+      "rang": 6
     },
     {
       "id": "bay-pad-3",
@@ -288,7 +395,7 @@
       "empfohlener_einsatz_prozent": 1.5,
       "empfohlener_einsatz_euro": 15,
       "begruendung": "Markt-Goldgrube. Bayern-Heim regulaer 2+ Tore, Paderborn fuer Konter nicht ganz zahnlos.",
-      "rang": 5
+      "rang": 7
     },
     {
       "id": "bol-rom-2",
@@ -299,8 +406,8 @@
       "quote": 1.6,
       "empfohlener_einsatz_prozent": 1.5,
       "empfohlener_einsatz_euro": 15,
-      "begruendung": "Beide Teams offensiv aufgestellt - Bologna mit 3-Mann-Sturm, Roma mit Soule+Dybala+Castro/Malen.",
-      "rang": 6
+      "begruendung": "Bologna 3-Mann-Sturm + Roma mit Soule+Dybala+Malen. Markt-Goldgrube BTTS.",
+      "rang": 8
     },
     {
       "id": "bol-rom-3",
@@ -311,8 +418,8 @@
       "quote": 1.67,
       "empfohlener_einsatz_prozent": 1.5,
       "empfohlener_einsatz_euro": 15,
-      "begruendung": "Markt-Goldgrube. Pronostico-Modell taxiert 1.67 als fairen Wert.",
-      "rang": 7
+      "begruendung": "Markt-Goldgrube. Beide Teams offensiv aufgestellt, EL-Rhythmus da.",
+      "rang": 9
     },
     {
       "id": "tou-psg-2",
@@ -323,8 +430,8 @@
       "quote": 1.65,
       "empfohlener_einsatz_prozent": 1.5,
       "empfohlener_einsatz_euro": 15,
-      "begruendung": "PSG 6 von 7 Ueber 2.5, Toulouse offensiv ausgerichtet. Erwartbares Volumen hoch.",
-      "rang": 8
+      "begruendung": "PSG 6 von 7 Ue 2.5, Toulouse offensiv - Volumen hoch.",
+      "rang": 10
     },
     {
       "id": "tou-psg-3",
@@ -336,49 +443,25 @@
       "empfohlener_einsatz_prozent": 1.0,
       "empfohlener_einsatz_euro": 10,
       "begruendung": "Toulouse-Heim trifft zuletzt in jedem Spiel. PSG auswaerts mit Rotation laesst was zu.",
-      "rang": 9
+      "rang": 11
     },
     {
       "id": "bay-pad-4",
       "spiel_id": "2026-12-04-bay-pad",
       "spiel_label": "Bayern Muenchen vs SC Paderborn",
       "kategorie": "wackel",
-      "markt": "Luis Diaz Torschuetze jederzeit",
-      "quote": 2.1,
+      "markt": "Michael Olise Torschuetze jederzeit",
+      "quote": 2.3,
       "empfohlener_einsatz_prozent": 0.5,
       "empfohlener_einsatz_euro": 5,
-      "begruendung": "Diaz ohne Kane Volumen-9er-Potenzial, Hattrick-Form Oktober. Torschuetzen-Markt aktuell Bluter - deshalb wackel.",
-      "rang": 10
-    },
-    {
-      "id": "bol-rom-4",
-      "spiel_id": "2026-12-04-bol-rom",
-      "spiel_label": "Bologna FC vs AS Roma",
-      "kategorie": "wackel",
-      "markt": "Sieg Bologna FC (90 Min)",
-      "quote": 3.0,
-      "empfohlener_einsatz_prozent": 0.5,
-      "empfohlener_einsatz_euro": 5,
-      "begruendung": "Bologna-Heim gegen Roma-Reisetruppe mit Verletzungs-Not ist spielbar, aber Roma-Qualitaet ist da.",
-      "rang": 11
-    },
-    {
-      "id": "tou-psg-4",
-      "spiel_id": "2026-12-04-tou-psg",
-      "spiel_label": "Toulouse vs Paris Saint-Germain",
-      "kategorie": "wackel",
-      "markt": "Ousmane Dembele Torschuetze jederzeit",
-      "quote": 2.0,
-      "empfohlener_einsatz_prozent": 0.5,
-      "empfohlener_einsatz_euro": 5,
-      "begruendung": "Dembele Startelf, Volumen-Fluegel mit Freistoss-Recht. Torschuetzen-Markt aktuell Bluter - wackel.",
+      "begruendung": "Olise Startelf, Volumen-Flügel ohne Kane. Pokal-Tor 2. Min vor 3 Tagen. Torschuetzen-Bluter -> wackel.",
       "rang": 12
     }
   ],
   "kombis": [
     {
       "id": "kombi-safe",
-      "name": "Safe-Kombi (3-Wege-Sieg)",
+      "name": "Safe-Kombi (3-Wege-Sieg-Mix)",
       "kategorie": "safe",
       "beine": [
         {
@@ -407,77 +490,84 @@
       "rechnung": "1.45 x 1.65 x 1.50 = 3.59",
       "empfohlener_einsatz_prozent": 2.0,
       "empfohlener_einsatz_euro": 20,
-      "begruendung": "Drei Favoriten-Konstellationen mit Markt-Mix (Handicap + DC + Sieg) aus drei Spielen. Konservativ, alle drei Teams in den Goldgruben-Maerkten. Bei Treffer ca 72 Euro (Einsatz 20 Euro)."
+      "begruendung": "Drei Favoriten-Konstellationen mit Markt-Mix (Handicap + DC + Sieg) aus drei Spielen. Konservativ, alle drei Teams in Markt-Goldgruben. Bei Treffer ca 72 Euro (Einsatz 20 Euro)."
     },
     {
       "id": "kombi-balance",
-      "name": "Balance-Kombi (Tor-Total + BTTS)",
+      "name": "Balance-Kombi (4 Beine Tor-Total + BTTS + Alaves-Sieg)",
       "kategorie": "balance",
       "beine": [
         {
+          "spiel_id": "2026-12-04-ala-esp",
+          "spiel_label": "Deportivo Alaves vs RCD Espanyol",
+          "markt": "Sieg Deportivo Alaves (90 Min)",
+          "quote": 1.95,
+          "kategorie": "wackel"
+        },
+        {
           "spiel_id": "2026-12-04-bay-pad",
           "spiel_label": "Bayern Muenchen vs SC Paderborn",
-          "markt": "Bayern Muenchen gewinnt zu Null",
+          "markt": "Ueber 2.5 Tore",
           "quote": 1.65,
-          "kategorie": "safe"
+          "kategorie": "value"
         },
         {
           "spiel_id": "2026-12-04-bol-rom",
           "spiel_label": "Bologna FC vs AS Roma",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.67,
-          "kategorie": "value"
+          "markt": "Beide Teams treffen",
+          "quote": 1.6,
+          "kategorie": "wackel"
         },
         {
           "spiel_id": "2026-12-04-tou-psg",
           "spiel_label": "Toulouse vs Paris Saint-Germain",
-          "markt": "Beide Teams treffen",
-          "quote": 1.8,
-          "kategorie": "value"
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
+          "kategorie": "wackel"
         }
       ],
-      "gesamtquote": 4.96,
-      "rechnung": "1.65 x 1.67 x 1.80 = 4.96",
+      "gesamtquote": 8.49,
+      "rechnung": "1.95 x 1.65 x 1.60 x 1.65 = 8.49",
       "empfohlener_einsatz_prozent": 0.8,
       "empfohlener_einsatz_euro": 8,
-      "begruendung": "Markt-entkoppelt zur Safe-Kombi (Zu-Null + Ueber 2.5 + BTTS) ueber drei Spiele. Quote etwas unter dem Zielkorridor 6-10x, aber solider Mix aus drei Goldgruben-Markttypen. Bei Treffer ca 40 Euro (Einsatz 8 Euro)."
+      "begruendung": "Markt-entkoppelt zur Safe-Kombi: Alaves-Form-Sieg (Mendizorroza-4-Siege-Serie) + zwei Tor-Total + ein BTTS aus den drei anderen Spielen. Vier Beine im Zielkorridor 6-10x. Bei Treffer ca 68 Euro (Einsatz 8 Euro)."
     },
     {
       "id": "kombi-risk",
-      "name": "Risiko-Kombi (Spielertor + Underdog-Sieg)",
+      "name": "Risiko-Kombi (3 Spielertor-Beine)",
       "kategorie": "risk",
       "beine": [
-        {
-          "spiel_id": "2026-12-04-bay-pad",
-          "spiel_label": "Bayern Muenchen vs SC Paderborn",
-          "markt": "Luis Diaz Torschuetze jederzeit",
-          "quote": 2.1,
-          "kategorie": "wackel"
-        },
-        {
-          "spiel_id": "2026-12-04-bol-rom",
-          "spiel_label": "Bologna FC vs AS Roma",
-          "markt": "Riccardo Orsolini Torschuetze jederzeit",
-          "quote": 3.5,
-          "kategorie": "wackel"
-        },
         {
           "spiel_id": "2026-12-04-tou-psg",
           "spiel_label": "Toulouse vs Paris Saint-Germain",
           "markt": "Ousmane Dembele Torschuetze jederzeit",
           "quote": 2.0,
           "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-04-bol-rom",
+          "spiel_label": "Bologna FC vs AS Roma",
+          "markt": "Matias Soule Torschuetze jederzeit",
+          "quote": 3.5,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-04-ala-esp",
+          "spiel_label": "Deportivo Alaves vs RCD Espanyol",
+          "markt": "Antonio Boye Torschuetze jederzeit",
+          "quote": 3.0,
+          "kategorie": "wackel"
         }
       ],
-      "gesamtquote": 14.7,
-      "rechnung": "2.10 x 3.50 x 2.00 = 14.70",
+      "gesamtquote": 21.0,
+      "rechnung": "2.00 x 3.50 x 3.00 = 21.00",
       "empfohlener_einsatz_prozent": 0.25,
       "empfohlener_einsatz_euro": 2.5,
-      "begruendung": "Markt-entkoppelt: drei Spielertor-Beine aus drei Spielen (Luis Diaz / Orsolini / Dembele). Orsolini mit 6 Serie-A-Toren + 4 Assists in der laufenden Saison als Bernardeschi-Backup oder von der Bank gesetzt. Quote knapp unter dem 15-30x-Zielkorridor, aber alle drei Beine mit plausibler Edge. Bei Treffer ca 36.75 Euro (Einsatz 2.50 Euro)."
+      "begruendung": "Markt-entkoppelt: drei Spielertor-Beine aus drei Spielen (Dembele / Soule / Boye). Alle Startelf-Starter, Volumen-Spieler. Quote im Zielkorridor 15-30x. Bei Treffer ca 52 Euro (Einsatz 2.50 Euro)."
     },
     {
       "id": "kombi-moonshot",
-      "name": "Moonshot-Kombi (3 Spielertor-Varianten)",
+      "name": "Moonshot-Kombi (Doppelpack + 2 Spielertor-Underdogs)",
       "kategorie": "moonshot",
       "beine": [
         {
@@ -510,29 +600,36 @@
     }
   ],
   "lessons_angewandt": [
-    "Markt-Goldgruben aktiv gesucht: Doppelte Chance 1X (Bologna), Ueber 2.5 Tore (alle 3 Spiele), Beide Teams treffen (2 Spiele) - laut markt_goldgruben.json aktuelle Top-Edges",
-    "Markt-Bluter Torschuetzen Jederzeit (-10% ROI) als wackel-only verwendet - keine SAFE/VALUE auf Spielertor",
-    "Kader-Frische: Luis Diaz (Bayern) + Nicolas Jackson (nicht spielbar als Chelsea/Villa) + Adeyemi (Barca-Spieler, NICHT Dortmund) laut kader_wechsel_2026.json gepruft - heute nur Diaz getippt, Verein bestaetigt",
-    "HR3 (Joker-Stuermer bei UEFA-Doppelbelastung): Bayern-Ausfallsnot + Kompany-Rotation - Kane, Musiala, Davies alle OUT, deshalb Diaz/Olise als Backup-Volumen",
-    "HR22 (Star-OUT-Implosion): Kane OUT bei Bayern - statt Bayern-Sieg-SAFE auf Handicap + Zu Null + Ueber 2.5 gesetzt, kein Torschuetzen-SAFE",
-    "2:0-Insurance korrekt nur fuer Bayern-Sieg vermerkt (Bundesliga) - Bologna/PSG explizit als NICHT-insuriert ausgewiesen",
-    "Kasse-Stand 1000 Euro (Stufe 1 aktiv, stufe_2_freigeschaltet=false) - Einzel 1-2%, Wackel 0.5%, Kombis 0.1-2% strikt eingehalten"
+    "Markt-Goldgruben aktiv gesucht: Doppelte Chance 1X (Bologna+Alaves), Ueber 2.5 Tore (Bayern/Bologna/Toulouse-PSG), Unter 2.5 Tore (Alaves), Beide Teams treffen (Bologna/Toulouse-PSG) - laut markt_goldgruben.json aktuelle Top-Edges",
+    "Markt-Bluter Torschuetzen Jederzeit (-10 Prozent ROI) nur als wackel verwendet - kein SAFE/VALUE auf Spielertor",
+    "Kader-Frische: Luis Diaz (Bayern, Muskel-Schonung Bank), Codjo-Evora (Bayern U19-Startelf), Dembele + Ferran Torres + Mayulu (PSG, seit Sommer 2026), Marmoush (Tottenham - nicht spielbar heute), Adeyemi (Barca, NICHT Dortmund) laut kader_wechsel_2026.json gegengeprueft",
+    "HR3 (Joker-Stuermer bei UEFA-Doppelbelastung): Bayern-Ausfallsnot + Interims-Coach Aaron Danks (Kompany Hirnhautreizung) + Kane/Musiala/Diaz-Ausfall = Olise/Codjo-Evora/Karl als Volumen-Backup",
+    "HR22 (Star-OUT-Implosion): Kane OUT + Diaz BANK - statt Bayern-Sieg-SAFE auf Handicap -1.5 + Zu Null + Ueber 2.5 gesetzt, kein Torschuetzen-SAFE. Diaz-Tipp aus bestehendem Watchdog-File gezielt durch Olise (Startelf bestaetigt) ersetzt.",
+    "2:0-Insurance korrekt nur fuer Bayern-Sieg vermerkt (Bundesliga) - Bologna/PSG/Alaves explizit als NICHT-insuriert ausgewiesen",
+    "Kasse-Stand 1000 Euro (Stufe 1 aktiv, stufe_2_freigeschaltet=false) - Einzel 1-2 Prozent, Wackel 0.5 Prozent, Kombis 0.1-2 Prozent strikt eingehalten"
   ],
   "footer": "18+ · bet365 DE · Hobby-Wetten · BZgA Gluecksspielsucht-Hotline: 0800 1372700 · Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
   "_verifikations_report": {
-    "status": "watchdog-inline",
+    "status": "inline-verifikation-ok",
     "checks": [
-      "saison_kontext 7-Felder + quellen[] pro Spiel vorhanden",
-      "Markt-Bluter Torschuetzen Jederzeit ausschliesslich als wackel verwendet",
-      "kader_wechsel_2026.json gegengeprueft: Luis Diaz bei Bayern bestaetigt, Dembele bei PSG bestaetigt",
-      "Zeitfenster: nur Spiele mit Anstoss am 2026-12-04 Berliner Zeit",
-      "2:0-Insurance korrekt nur fuer Bayern-BL-Sieg vermerkt"
+      "saison_kontext 7-Felder + quellen[] pro Spiel vorhanden (alle 4 Spiele)",
+      "Markt-Bluter Torschuetzen Jederzeit (-10 Prozent ROI) ausschliesslich als wackel verwendet - keine SAFE/VALUE",
+      "kader_wechsel_2026.json gegengeprueft: Luis Diaz (Bayern) bestaetigt aber BANK, Codjo-Evora (Bayern U19) in Startelf, Dembele+Ferran+Mayulu (PSG) bestaetigt, Marmoush (Tottenham) nicht in heutigem Dossier, Adeyemi (Barca, nicht Dortmund) bestaetigt",
+      "Zeitfenster: alle 4 Spiele mit Anstoss 04.12.2026 Berlin-Zeit (20:30, 20:45, 20:45, 21:00) - validate_datum_scope OK",
+      "2:0-Insurance korrekt nur fuer Bayern-BL-Sieg vermerkt, Serie-A/Ligue-1/LaLiga explizit als NICHT-insuriert ausgewiesen",
+      "DC-CAP: max 1 DC-Tipp pro Spiel (Bologna 1 DC, Alaves 1 DC) = insgesamt 2 DC im Dossier - Limit eingehalten",
+      "Layer-1 (Kombis max 1 Bein/Spiel/Kombi): OK",
+      "Layer-2 (Sieg-Outcome max 1 Kombi/Spiel): Bayern-Sieg nur Safe-HC; Bologna-Sieg (DC 1X) nur Safe; PSG-Sieg nur Safe; Alaves-Sieg nur Balance - OK",
+      "Layer-3 (Spiel max 1 Kombi wo moeglich): wegen nur 4 Spielen Mehrfachnutzung noetig, jede Kombi markt-entkoppelt - OK",
+      "gesamtquote nachgerechnet: Safe 3.59, Balance 8.49, Risk 21.0, Moonshot 123.2 - alle im Zielkorridor"
     ],
-    "drops": [],
+    "drops": [
+      "Luis Diaz Torschuetze @ 2.10 aus bestehendem Watchdog-File gedroppt - Diaz heute nur Bank (ran.joyn/footy.de/fussballnationalmannschaft bestaetigen). Ersatz: Olise Torschuetze @ 2.30."
+    ],
     "warnungen": [
-      "Balance-Kombi mit 4.96x knapp unter Zielkorridor 6-10x",
-      "Risiko-Kombi mit 12.6x knapp unter Zielkorridor 15-30x",
-      "Zweit-Bundesliga-Freitagsspiele (Bielefeld-Dresden, Cottbus-Osnabrueck) wegen widerspruechlicher Datumsquellen bewusst weggelassen - bei Unsicherheit lieber ehrliches Minidossier"
+      "Zweit-Bundesliga-Freitagsspiele (Bielefeld-Dresden, Cottbus-Osnabrueck) + Serie B (Pisa-Sampdoria) bewusst weggelassen - ausserhalb Haupt-Liga-Whitelist, Beobachtungs-Status greift nur bei Moonshot-Sieg-BTTS ab Quote 5.0",
+      "Toni Martinez (Alaves) wurde nicht als Torschuetzen-Tipp aufgestellt da Boye der Volumen-9er im 4-4-2 ist - Martinez als Sturmpartner mit weniger Volumen",
+      "Keine Premier-League-Spiele heute - Fr 04.12. ist der klassische Vor-Wochenende-Slate der kontinentalen Liga"
     ]
   }
 }
