@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-12-04T06:12:30+00:00",
+  "letzte_berechnung": "2026-12-05T06:15:17+00:00",
   "gesamt": {
     "tipps": 251,
     "gewonnen": 154,
@@ -2829,6 +2829,270 @@ window.__MIESMUSCHEL_STAT = {
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-04",
+      "gesamt": {
+        "tipps": 12,
+        "gewonnen": 5,
+        "verloren": 7,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 12.0,
+        "netto": 8.45,
+        "trefferquote": 41.7,
+        "roi_prozent": 70.4
+      },
+      "spiele": [
+        {
+          "id": "2026-12-04-bay-pad",
+          "liga": "Bundesliga",
+          "heim": "Bayern Muenchen",
+          "gast": "SC Paderborn 07",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Bayern Muenchen Handicap -1.5",
+              "quote": 1.45,
+              "kategorie": "safe",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Bayern HC -1.5 benoetigt 2+ Tore Differenz. Endstand 1:0 - nicht erreicht."
+            },
+            {
+              "markt": "Bayern Muenchen gewinnt zu Null",
+              "quote": 1.65,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.65,
+              "kommentar": "Bayern 1:0 gewinnt zu Null - Paderborn ohne Tor, Ulreich-Paraden entscheidend."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.65,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Ueber 2.5 Tore: nur 1 Tor (Olise 11.). Verloren."
+            },
+            {
+              "markt": "Michael Olise Torschuetze jederzeit",
+              "quote": 2.3,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 2.3,
+              "kommentar": "Olise trifft in 11. Minute (einziges Spiel-Tor). GEWONNEN."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-bol-rom",
+          "liga": "Serie A",
+          "heim": "Bologna FC",
+          "gast": "AS Roma",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Bologna oder Remis (Doppelte Chance)",
+              "quote": 1.65,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.65,
+              "kommentar": "Bologna gewinnt 1:0 - Doppelte Chance 1X GEWONNEN."
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.6,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Beide Teams treffen: Roma ohne Tor (Malen-Elfer verschossen). Verloren."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.67,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Ueber 2.5 Tore: nur 1 Tor. Verloren."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-tou-psg",
+          "liga": "Ligue 1",
+          "heim": "Toulouse FC",
+          "gast": "Paris Saint-Germain",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Paris Saint-Germain (90 Min)",
+              "quote": 1.5,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.5,
+              "kommentar": "PSG gewinnt 0:2 auswaerts. Sieg-Tipp GEWONNEN."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.65,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Ueber 2.5 Tore: genau 2 Tore - Grenze knapp verfehlt."
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.8,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Beide Teams treffen: Toulouse ohne Tor. Verloren."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-ala-esp",
+          "liga": "LaLiga",
+          "heim": "Deportivo Alaves",
+          "gast": "RCD Espanyol",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Alaves oder Remis (Doppelte Chance)",
+              "quote": 1.35,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.35,
+              "kommentar": "Alaves oder Remis (DC 1X): Endstand 2:2 = Remis. GEWONNEN."
+            },
+            {
+              "markt": "Unter 2.5 Tore",
+              "quote": 1.73,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Unter 2.5 Tore: 4 Tore gefallen. Deutlich verloren."
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe-Kombi (3-Wege-Sieg-Mix)",
+          "kategorie": "safe",
+          "gesamtquote": 3.59,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Bayern Muenchen Handicap -1.5",
+              "quote": 1.45,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Bologna oder Remis (Doppelte Chance)",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Paris Saint-Germain (90 Min)",
+              "quote": 1.5,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi (4 Beine Tor-Total + BTTS + Alaves-Sieg)",
+          "kategorie": "balance",
+          "gesamtquote": 8.49,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Deportivo Alaves (90 Min)",
+              "quote": 1.95,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.6,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko-Kombi (3 Spielertor-Beine)",
+          "kategorie": "risk",
+          "gesamtquote": 21.0,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Ousmane Dembele Torschuetze jederzeit",
+              "quote": 2.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Matias Soule Torschuetze jederzeit",
+              "quote": 3.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Antonio Boye Torschuetze jederzeit",
+              "quote": 3.0,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Moonshot-Kombi (Doppelpack + 2 Spielertor-Underdogs)",
+          "kategorie": "moonshot",
+          "gesamtquote": 123.2,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Michael Olise Doppelpack (2+ Tore)",
+              "quote": 7.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Piccoli Torschuetze jederzeit",
+              "quote": 3.2,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Russell-Rowe Torschuetze jederzeit",
+              "quote": 5.5,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-03",
       "gesamt": {
