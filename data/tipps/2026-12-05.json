@@ -98,25 +98,27 @@
       "tipps": [
         {
           "id": "lev-bmg-1",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Doppelte Chance 1X (Leverkusen oder Remis)",
           "quote": 1.18,
           "edge_prozent": 6.0,
-          "begruendung": "DC-1X Markt-Goldgrube (73.9% Hit / +42.7% ROI, n=24, Freitag 2/2). Leverkusen zuhause als Dritter gegen Tabellenletzten verliert fast nie. Faire Quote ~1.11, Quote 1.18 ergibt sauberen SAFE. Stufe-1-Einsatz 1.5% = 15€.",
+          "begruendung": "DC-1X Markt-Goldgrube (73.9% Hit / +42.7% ROI, n=24, Freitag 2/2). Leverkusen zuhause als Dritter gegen Tabellenletzten verliert fast nie. Faire Quote ~1.11, Quote 1.18 ergibt sauberen SAFE. Stufe-1-Einsatz 1.5% = 15€. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> safe->value]",
           "faire_quote": 1.11,
           "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0
+          "einsatz_euro": 15.0,
+          "_saison_kontext_sanity_downgrade": true
         },
         {
           "id": "lev-bmg-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Sieg Bayer Leverkusen (90 Min)",
           "quote": 1.5,
           "edge_prozent": 8.0,
-          "begruendung": "Klassen- und Formunterschied klar, 2:0-Insurance gilt (Bundesliga). Gladbach-Krise + Heimstaerke Lev. HR2 nicht verletzt (Gast in Krise, nicht Heim). Faire ~1.39. 1.5% = 15€.",
+          "begruendung": "Klassen- und Formunterschied klar, 2:0-Insurance gilt (Bundesliga). Gladbach-Krise + Heimstaerke Lev. HR2 nicht verletzt (Gast in Krise, nicht Heim). Faire ~1.39. 1.5% = 15€. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> value->wackel]",
           "faire_quote": 1.39,
           "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0
+          "einsatz_euro": 15.0,
+          "_saison_kontext_sanity_downgrade": true
         },
         {
           "id": "lev-bmg-3",
@@ -356,14 +358,15 @@
         },
         {
           "id": "fra-wer-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Doppelte Chance X2 (Bremen oder Remis)",
           "quote": 2.1,
           "edge_prozent": 6.0,
-          "begruendung": "DC-X2 Goldgrube (77.8% / +9.4%). Bremen tabellarisch vorn, Fra mit CL-Mittwoch im Kopf. Underdog-DC mit Mittel-Edge. Faire ~1.98. 1% = 10€.",
+          "begruendung": "DC-X2 Goldgrube (77.8% / +9.4%). Bremen tabellarisch vorn, Fra mit CL-Mittwoch im Kopf. Underdog-DC mit Mittel-Edge. Faire ~1.98. 1% = 10€. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> value->wackel]",
           "faire_quote": 1.98,
           "empfohlener_einsatz_prozent": 1.0,
-          "einsatz_euro": 10.0
+          "einsatz_euro": 10.0,
+          "_saison_kontext_sanity_downgrade": true
         },
         {
           "id": "fra-wer-3",
@@ -542,7 +545,7 @@
       "tipps": [
         {
           "id": "nap-lec-1",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Doppelte Chance 1X (Napoli oder Remis)",
           "quote": 1.18,
           "edge_prozent": 5.0,
@@ -553,7 +556,7 @@
         },
         {
           "id": "nap-lec-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Sieg Napoli (90 Min)",
           "quote": 1.5,
           "edge_prozent": 6.0,
@@ -574,7 +577,7 @@
           "einsatz_euro": 5.0
         }
       ],
-      "kontext_check_status": "OK"
+      "kontext_check_status": "WARN_QUELLE"
     },
     {
       "id": "2026-12-05-fro-int",
@@ -601,7 +604,7 @@
       "tipps": [
         {
           "id": "fro-int-1",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Beide Teams treffen",
           "quote": 1.75,
           "edge_prozent": 7.0,
@@ -612,7 +615,7 @@
         },
         {
           "id": "fro-int-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Doppelte Chance X2 (Inter oder Remis)",
           "quote": 1.25,
           "edge_prozent": 4.0,
@@ -633,7 +636,7 @@
           "einsatz_euro": 5.0
         }
       ],
-      "kontext_check_status": "OK"
+      "kontext_check_status": "WARN_QUELLE"
     }
   ],
   "einzeltipps": [
@@ -649,7 +652,8 @@
       "faire_quote": 1.14,
       "begruendung": "DC-1X Markt-Goldgrube (73.9% Hit, +42.7% ROI, n=24 + Fr 2/2). Leipzig Form S S S S U vs Mainz V V V V S + Mainz Conference-Mittwoch im Nacken. 2:0-Insurance greift zusaetzlich beim direkten Sieg - DC mit Hedge noch sicherer. Stufe 1 (Kasse 1000€): 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "einsatz_euro": 15.0
+      "einsatz_euro": 15.0,
+      "rang": 1
     },
     {
       "id": "lev-bmg-1",
@@ -663,7 +667,8 @@
       "faire_quote": 1.11,
       "begruendung": "DC-1X Markt-Goldgrube. Leverkusen (Rang 3-5, 22 Pkt, 3 Siege in Serie) zuhause gegen Gladbach (Rang 18, 4 Pkt laut Lesson 02.12.) verliert statistisch fast nie. 2:0-Insurance (Bundesliga) ist Zusatz-Hedge. Stufe 1: 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "einsatz_euro": 15.0
+      "einsatz_euro": 15.0,
+      "rang": 2
     },
     {
       "id": "sfr-tsg-1",
@@ -677,7 +682,8 @@
       "faire_quote": 1.18,
       "begruendung": "DC-1X Goldgrube. Freiburg Form V S S S U, Platz 3-4, zuhause eine der stabilsten Adressen der Liga. Hoffenheim auf Rang 15 wechselhaft (S V S V V). Freiburgs EL-Rotation nach Donnerstag-MD5 zieht SAFE-Sieg weg, DC-1X bleibt jedoch stabil. Stufe 1: 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "einsatz_euro": 15.0
+      "einsatz_euro": 15.0,
+      "rang": 3
     },
     {
       "id": "lev-bmg-2",
@@ -691,7 +697,8 @@
       "faire_quote": 1.39,
       "begruendung": "Klassen- und Formunterschied klar (3 Siege in Serie vs Tabellenletzter, 4 Pkt). 2:0-Insurance greift zusaetzlich. HR2 nicht verletzt (Gast in Krise, nicht Heim). Stufe 1: 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "einsatz_euro": 15.0
+      "einsatz_euro": 15.0,
+      "rang": 4
     },
     {
       "id": "che-liv-1",
@@ -705,7 +712,8 @@
       "faire_quote": 1.87,
       "begruendung": "H2H-Edge klar (Chelsea unbesiegt in letzten 3 PL-Duellen mit Liverpool) + Liverpool mit CL-Mittwoch im Kopf (4 Tage spaeter) + Stamford-Bridge-Topspiel-Flair. DC-1X Markt-Goldgrube. Stufe 1: 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "einsatz_euro": 15.0
+      "einsatz_euro": 15.0,
+      "rang": 5
     },
     {
       "id": "fra-wer-1",
@@ -719,7 +727,8 @@
       "faire_quote": 1.45,
       "begruendung": "Beide Teams offensiv-orientiert, Frankfurt zuhause mit CL-Rotations-Mentalitaet oft offen (Lessons 02.12.: 5:2 vs BVB im Pokal). BTTS Markt-Goldgrube (62.5% / +43.1%). Stufe 1: 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "einsatz_euro": 15.0
+      "einsatz_euro": 15.0,
+      "rang": 6
     },
     {
       "id": "fro-int-1",
@@ -733,7 +742,8 @@
       "faire_quote": 1.63,
       "begruendung": "Inter-Auswaerts-Defense in Krise (7 Gegentore in letzten 2 Auswaertsspielen laut Preview), Frosinone-Heim-Saison stark (Rang 6, 23 Pkt). Inter mit CL-Mittwoch im Nacken. BTTS Markt-Goldgrube. 1% = 10€.",
       "empfohlener_einsatz_prozent": 1.0,
-      "einsatz_euro": 10.0
+      "einsatz_euro": 10.0,
+      "rang": 7
     },
     {
       "id": "rbl-mai-2",
@@ -747,7 +757,8 @@
       "faire_quote": 1.45,
       "begruendung": "Klassen-Edge + Form-Edge (S S S S U vs V V V V S). 2:0-Insurance (Bundesliga). Keine englische Woche fuer Leipzig. 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "einsatz_euro": 15.0
+      "einsatz_euro": 15.0,
+      "rang": 8
     },
     {
       "id": "bre-mci-1",
@@ -761,7 +772,8 @@
       "faire_quote": 1.41,
       "begruendung": "Brentford-Heim trifft fast immer, City offensiv-stark auch mit Rotation. BTTS Markt-Goldgrube. City mit CL-Mittwoch im Kopf - Guardiola rotiert gern. 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "einsatz_euro": 15.0
+      "einsatz_euro": 15.0,
+      "rang": 9
     },
     {
       "id": "nap-lec-2",
@@ -775,7 +787,8 @@
       "faire_quote": 1.41,
       "begruendung": "Klassen-Edge klar, Napoli (69% Win-Chance laut Preview) gegen Lecce (poor form + injury-hit). KEINE 2:0-Insurance (Serie A). 1% = 10€.",
       "empfohlener_einsatz_prozent": 1.0,
-      "einsatz_euro": 10.0
+      "einsatz_euro": 10.0,
+      "rang": 10
     }
   ],
   "kombis": [

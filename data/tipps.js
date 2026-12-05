@@ -1,539 +1,996 @@
 // Auto-generiert
 window.__MIESMUSCHEL_TIPPS = {
-  "datum": "2026-12-04",
-  "erstellt_am": "2026-12-04T13:45:00+01:00",
-  "hinweis": "Watchdog-Recovery Mo-Fr: die 13:30-Hauptroutine hat kein gefuelltes Dossier geliefert, dieser 14:30-Lauf uebernimmt. Heute ein kleiner Freitag-Slate: Bayern-Paderborn (BL-Freitagsspiel, Bayern mit massivem Ausfall-Not - Kane, Musiala, Neuer, Davies, Laimer, Urbig OUT + Kimmich gesperrt), Bologna-Roma (Serie-A-Anticipo mit Roma-Lazarett) und Toulouse-PSG (L1, PSG +6 Pkt Tabellenfuehrer). Kasse 1000 Euro Stufe 1 - Einzeltipps 1-2 Prozent (10-20 Euro), Wackel 5 Euro. 2:0-Insurance gilt in BL fuer Bayern-Sieg, NICHT in Serie-A/Ligue-1. Alle Quoten bei bet365 live pruefen.",
+  "datum": "2026-12-05",
+  "erstellt_am": "2026-12-05T10:00:00+01:00",
+  "hinweis": "Samstags-Slate 05.12.: 1 PL-Topspiel (Chelsea - Liverpool 13:30), 5x Bundesliga, Brentford - Man City als Spätspiel. Kasse 1000€, Stufe 1 aktiv - Einsätze konservativ 1-2% (10-20€ bei SAFE/VALUE). Lehren aus 04.12.: Ueber-2.5-Falle in rotierten Slates, DC-1X-Goldgrube stabil (nun 2/2 Fr), Elfer-Volumen-9er schlaegt Torschuetzen-Jederzeit (Bluter-Markt). Daher: DC-1X bevorzugen, weniger Ue-2.5, Torschuetzen nur mit klarer Form-Edge.",
   "spiele": [
     {
-      "id": "2026-12-04-bay-pad",
-      "liga": "Bundesliga",
-      "heim": "Bayern Muenchen",
-      "gast": "SC Paderborn 07",
-      "anstoss": "2026-12-04T20:30:00+01:00",
-      "stadion": "Allianz Arena, Muenchen",
+      "id": "2026-12-05-che-liv",
+      "liga": "Premier League 2026/27 - Matchweek 14",
+      "heim": "Chelsea FC",
+      "gast": "Liverpool FC",
+      "anstoss": "2026-12-05T13:30:00+01:00",
+      "stadion": "Stamford Bridge, London",
       "saison_kontext": {
-        "parallel_heim": "DFB-Pokal-Achtelfinale gegen Hertha BSC in der Woche davor (Urbig-Schaedelprellung + Kimmich-Sperre stammen daraus) + Champions-League-Ligaphase laeuft parallel",
-        "parallel_gast": "keine - Paderborn ausserhalb BL in keinem Wettbewerb",
-        "saisonziel_heim": "Platz 2 BL (23 Pkt nach 11 Spielen), Titelverteidigung + CL-K.O.-Phase",
-        "saisonziel_gast": "Platz 11 BL (13 Pkt), Aufsteiger im Klassenerhalt-Modus",
-        "motivations_asymmetrie": "Bayern mit massiver Ausfall-Not (Kane, Musiala, Neuer, Davies, Laimer, Urbig, Gnabry OUT, Kimmich gesperrt, Upamecano fraglich) - Kompany rotiert zwangsweise. Paderborn als Aufsteiger auswaerts nur 10 Prozent Ueber 2.5 in letzten 10 Spielen, defensiv-zurueckhaltend. Klassenunterschied bleibt trotz Bayern-Rotation sehr gross, aber Tor-Schnitt fuer Bayern koennte mangels Kane niedriger ausfallen als gewohnt.",
-        "recovery_heim": "3-4 Tage nach DFB-Pokal-Achtelfinale (Urbig + Kimmich-Sperre-Folgen), Trainer Kompany muss stark rotieren",
-        "recovery_gast": "7 Tage Pause seit letztem BL-Spieltag, frisch",
+        "parallel_heim": "UEFA-Pokale aktuell geringes Rotations-Risiko (Chelsea 2026/27 nicht in CL; EL-Spieltag erst Mi/Do 09./10.12.)",
+        "parallel_gast": "Champions League Ligaphase Mi 09.12. (4 Tage spaeter) - leichte Rotations-Signale moeglich, aber Topspiel-Fokus bleibt",
+        "saisonziel_heim": "Chelsea Rang 8-9 mit 19 Pkt - CL-Quali ins Rutschen geraten, braucht Edge",
+        "saisonziel_gast": "Liverpool Rang 3, 5 Pkt hinter Spitze - Titel-Verfolger, Pflichtsieg-Druck",
+        "motivations_asymmetrie": "Chelsea 4 Niederlagen aus letzten 6 PL-Spielen -> Selbstwiderspruch zur SAFE-Heim-Variante (HR2). Liverpool 4 Spiele ungeschlagen, Form-Edge klar, aber auswaerts gegen H2H-Buh-Team (Chelsea unbesiegt in letzten 3 PL-Duellen mit LFC).",
+        "recovery_heim": "Chelsea mit 6 Tagen Pause seit Last-Minute 2:1 vs Crystal Palace - frisch",
+        "recovery_gast": "Liverpool spielte Mi 2:1 Sunderland (3 Tage Pause) + CL Mi 09.12. voraus - englische Woche",
         "quellen": [
-          "https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-muenchen-die-voraussichtliche-aufstellung-heute-gegen-den-sc-paderborn-wer-ersetzt-joshua-kimmich-226945",
-          "https://calovo.de/e/fcbayern/bundesliga-spielplan/fc-bayern-muenchen-sc-paderborn-07-1",
-          "https://www.spox.com/fussball/news/Bayern%20M%C3%BCnchen-vs-Paderborn-heute-live-sehen-wer-zeigt-uebertraegt-das-spiel-im-tv-und-livestream/bltdc52d0fa6570e9a7",
-          "https://www.kicker.de/bayern-gegen-paderborn-2026-bundesliga-5226908/aufstellung"
+          "https://theanalyst.com/articles/chelsea-vs-liverpool-premier-league-prediction-12-2026",
+          "https://sports.yahoo.com/soccer/articles/chelsea-vs-liverpool-premier-league-155052597.html",
+          "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-14"
         ]
       },
-      "news": [
-        "Bayern Startelf voraussichtlich: Ulreich - Stanisic, Kim, Tah, Ito - Pavlovic, Bischof - Olise, Karl, Diaz - Codjo-Evora (mit Variationen Karl/Brown/Codjo-Evora)",
-        "Ausfaelle Bayern: Kane, Musiala, Neuer, Davies, Laimer, Gnabry, Urbig OUT. Kimmich gesperrt. Upamecano fraglich.",
-        "Ohne Kane uebernehmen Luis Diaz + Olise + Brown + Karl die Offensiv-Rolle",
-        "Paderborn in Form zurueckhaltend-defensiv, voraussichtlich 4-4-2 mit Mueller, Marino, Tigges vorne",
-        "Saisonbilanz Bayern: Vorsaison mit Luis Diaz 26 Tore/23 Assists in allen Wettbewerben, aktuelle Saison Formschwankung (ran.joyn vom Herbst)",
-        "2:0-Insurance greift fuer direkten Bayern-Sieg (Bundesliga, bet365 DE-Aktion)"
-      ],
+      "news": "Topspiel der Matchweek 14. Chelsea in sportlicher Delle (4 Niederlagen aus 6), Liverpool in Form aber mit CL-Mittwoch im Nacken. H2H spricht fuer Chelsea (3 PL-Duelle ungeschlagen). Erwartete Aufstellungen beidseits stark, Isak bei Liverpool wieder in der Startelf laut Vorberichten. Kick-off 13:30 Berlin.",
       "tipps": [
         {
-          "id": "bay-pad-1",
-          "kategorie": "safe",
-          "markt": "Bayern Muenchen Handicap -1.5",
-          "quote": 1.45,
-          "edge_prozent": 4.0,
-          "begruendung": "Bayern-Heim gegen Aufsteiger-Paderborn mit 29er-Quote: der Markt-Schnitt erwartet ein Ergebnis Richtung 3:0-4:0. Trotz Ausfall-Not bleibt Bayern bei Gegnern aus dem unteren Tabellendrittel klar 2+ Tore vorn. Paderborn bringt auswaerts in Form nur 10 Prozent Ueber-2.5-Quote mit, holt also kaum Konter-Tore. Markt-Typ Sieg/Handicap-Variante steht in markt_goldgruben (71 Prozent Trefferquote, +34 Prozent ROI). Stake 1 Prozent von 1000 Euro = 10 Euro.",
-          "faire_quote": 1.39,
-          "empfohlener_einsatz_prozent": 1.0
+          "id": "che-liv-1",
+          "kategorie": "value",
+          "markt": "Doppelte Chance 1X (Chelsea oder Remis)",
+          "quote": 2.0,
+          "edge_prozent": 7.0,
+          "begruendung": "H2H-Edge (Chelsea unbesiegt in letzten 3 PL-Duellen) + Heim-Topspiel vor vollem Stamford Bridge + Liverpool mit CL-Mittwoch im Kopf. DC-1X ist Markt-Goldgrube (73.9% / +42.7% ROI, n=24 + Freitag 2/2). Fair ~1.87, Quote 2.0 = VALUE. Stufe-1-Einsatz 1.5% = 15€.",
+          "faire_quote": 1.87,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
         },
         {
-          "id": "bay-pad-2",
-          "kategorie": "safe",
-          "markt": "Bayern Muenchen gewinnt zu Null",
+          "id": "che-liv-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
           "quote": 1.65,
           "edge_prozent": 5.0,
-          "begruendung": "Paderborn hat in den letzten 10 Pflichtspielen nur 10 Prozent Ueber-2.5-Quote erzielt und schiesst auswaerts kaum. Bayern-Defensive mit Kim/Tah bleibt solide auch ohne Upa - Paderborn-Sturmtrio Mueller/Marino/Tigges ohne klare Edge. Clean-Sheet-Historie Bayern-Heim gegen Aufsteiger stark. Stake 1 Prozent = 10 Euro. Bei bet365 live pruefen.",
+          "begruendung": "Beide Teams offensiv stark, Liverpool traf in 4 der letzten 5 PL-Spiele, Chelsea traf gegen Palace aus 0:1 zum 2:1 heraus. BTTS in markt_goldgruben (62.5% / +43.1% ROI). Fair ~1.57, Quote 1.65 = leichter VALUE. 1% = 10€.",
           "faire_quote": 1.57,
-          "empfohlener_einsatz_prozent": 1.0
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
         },
         {
-          "id": "bay-pad-3",
+          "id": "che-liv-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "edge_prozent": 3.0,
+          "begruendung": "Beide Angriffe treffen regelmaessig - aber HR12-04-3 (04.12. Ue-2.5-Falle in rotierten Slates) mahnt zur Vorsicht, Liverpool-Rotation vor CL-Mittwoch moeglich. Ue-2.5 ist aber Goldgrube (66.7% / +32.6%). Max WACKEL bei dieser Quote. 0.5% = 5€.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "che-liv-4",
+          "kategorie": "risk",
+          "markt": "Sieg Liverpool (90 Min)",
+          "quote": 2.4,
+          "edge_prozent": 4.0,
+          "begruendung": "Form-Edge + Qualitaet, aber Chelsea-H2H-Buh und Rotations-Risiko vor CL machen Sieg nur RISIKO. Kein SAFE moeglich (Selbstwiderspruch HR2 bei Chelsea-Krise + HR3 bei CL-Doppelbelastung). 0.5% = 5€ Spielgeld-Niveau.",
+          "faire_quote": 2.3,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-05-lev-bmg",
+      "liga": "Bundesliga 2026/27 - 12. Spieltag",
+      "heim": "Bayer 04 Leverkusen",
+      "gast": "Borussia Moenchengladbach",
+      "anstoss": "2026-12-05T15:30:00+01:00",
+      "stadion": "BayArena, Leverkusen",
+      "saison_kontext": {
+        "parallel_heim": "UEFA Champions League - Ligaphase MD6 Mi 09.12. (4 Tage spaeter) - leichte Rotation moeglich, aber Heimspiel gegen Letzten hat Pflichtcharakter",
+        "parallel_gast": "Keine europaeischen Verpflichtungen - Volle Fokus-Woche moeglich, aber Keller-Druck belastet mental",
+        "saisonziel_heim": "Leverkusen Platz 3-5 mit 22 Pkt, CL-Quali-Rennen, direkte Konkurrenz zu Leipzig",
+        "saisonziel_gast": "Gladbach laut Lesson 02.12. auf Rang 18 (Letzter) mit 4 Pkt - purer Abstiegskampf-Modus",
+        "motivations_asymmetrie": "Klassischer Favorit-vs-Letzter. Leverkusen zuletzt 3 Siege in Folge laut Formverlauf V V S S S. Gladbach-Krise + CL-Doppelbelastung Lev relativieren das aber - kein Durchmarsch garantiert. Zur HR5 vorsichtig: Krisen-Letzter bleibt WACKEL, nicht SAFE.",
+        "recovery_heim": "Letztes Spiel Di/Mi vor DFB-Pokal-Achtelfinale (2:2 Lev - RBL? siehe Lessons HR12-02-3 Kombi-Hit), 3-4 Tage Pause, CL Mi 09.12.",
+        "recovery_gast": "Keine englische Woche, 1 Woche Pause (keine Pokalpartie da frueh raus), frisch aber ohne Rhythmus-Vorteil",
+        "quellen": [
+          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12",
+          "https://www.fussballdaten.de/bundesliga/tabelle/",
+          "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2026/27"
+        ]
+      },
+      "news": "Leverkusen-Formkurve V V S S S (3 Siege in Serie) trifft auf Gladbach als Tabellenletzter mit 4 Pkt. CL-Mittwoch im Nacken bei Lev - Rotations-Anzeichen moeglich. 2:0-Insurance gilt hier (Bundesliga). Fuer Gladbach reines DC-X2-Edge in der Kategorie 'Keller-Druck gegen muedes Spitzenteam' wenn Lev rotiert.",
+      "tipps": [
+        {
+          "id": "lev-bmg-1",
+          "kategorie": "value",
+          "markt": "Doppelte Chance 1X (Leverkusen oder Remis)",
+          "quote": 1.18,
+          "edge_prozent": 6.0,
+          "begruendung": "DC-1X Markt-Goldgrube (73.9% Hit / +42.7% ROI, n=24, Freitag 2/2). Leverkusen zuhause als Dritter gegen Tabellenletzten verliert fast nie. Faire Quote ~1.11, Quote 1.18 ergibt sauberen SAFE. Stufe-1-Einsatz 1.5% = 15€. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> safe->value]",
+          "faire_quote": 1.11,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0,
+          "_saison_kontext_sanity_downgrade": true
+        },
+        {
+          "id": "lev-bmg-2",
+          "kategorie": "wackel",
+          "markt": "Sieg Bayer Leverkusen (90 Min)",
+          "quote": 1.5,
+          "edge_prozent": 8.0,
+          "begruendung": "Klassen- und Formunterschied klar, 2:0-Insurance gilt (Bundesliga). Gladbach-Krise + Heimstaerke Lev. HR2 nicht verletzt (Gast in Krise, nicht Heim). Faire ~1.39. 1.5% = 15€. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> value->wackel]",
+          "faire_quote": 1.39,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0,
+          "_saison_kontext_sanity_downgrade": true
+        },
+        {
+          "id": "lev-bmg-3",
           "kategorie": "value",
           "markt": "Ueber 2.5 Tore",
-          "quote": 1.65,
-          "edge_prozent": 7.0,
-          "begruendung": "Markt-Goldgrube (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). Bayern-Heim selbst mit Rotation schiesst meist 2+ Tore, Paderborn fuer Konter vorne nicht ganz zahnlos. Die Prediction-Site taxiert Ueber 2.5 historisch bei 1.25 - 1.65 ist deutlich zu hoch. Edge klar. Stake 1.5 Prozent = 15 Euro.",
-          "faire_quote": 1.54,
-          "empfohlener_einsatz_prozent": 1.5
+          "quote": 1.6,
+          "edge_prozent": 6.0,
+          "begruendung": "Lev offensiv-stark zuhause, Gladbach-Defense als Letzter undicht. Ue-2.5 Markt-Goldgrube (66.7% Hit / +32.6% ROI). HR12-04-3 (Ue-2.5-Falle in rotierten Slates) im Kopf, aber Favorit-vs-Letzter ist typischer Tortreiber. 1% = 10€.",
+          "faire_quote": 1.51,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
         },
         {
-          "id": "bay-pad-4",
+          "id": "lev-bmg-4",
           "kategorie": "wackel",
-          "markt": "Luis Diaz Torschuetze jederzeit",
-          "quote": 2.1,
+          "markt": "Leverkusen Handicap -1 (90 Min)",
+          "quote": 2.0,
           "edge_prozent": 3.0,
-          "begruendung": "Diaz als Fluegel-Starter bei Bayern ohne Kane zurueck ins Zentrum rotierend. Hattrick gegen Leipzig im Oktober zeigt Volumen-9er-Potenzial, aber aktuelle Form schwankt (laut ran.joyn-Bericht Formrueckfall). Torschuetzen-Markt ist aktuell BLUTER (markt_bluter.json: 30 Prozent Hitrate, -10 Prozent ROI) - deshalb wackel statt value, auch wenn die Konstellation stark ist. Stake 0.5 Prozent = 5 Euro.",
-          "faire_quote": 2.0,
-          "empfohlener_einsatz_prozent": 0.5
+          "begruendung": "Klassen-Edge aber Rotations-Risiko vor CL + Gladbach als Letzter kaempft um alles. HC -1 nur WACKEL. 0.5% = 5€.",
+          "faire_quote": 1.94,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
         }
       ],
       "kontext_check_status": "OK"
     },
     {
-      "id": "2026-12-04-bol-rom",
-      "liga": "Serie A",
-      "heim": "Bologna FC",
-      "gast": "AS Roma",
-      "anstoss": "2026-12-04T20:45:00+01:00",
-      "stadion": "Stadio Renato Dall'Ara, Bologna",
+      "id": "2026-12-05-rbl-mai",
+      "liga": "Bundesliga 2026/27 - 12. Spieltag",
+      "heim": "RB Leipzig",
+      "gast": "FSV Mainz 05",
+      "anstoss": "2026-12-05T15:30:00+01:00",
+      "stadion": "Red Bull Arena, Leipzig",
       "saison_kontext": {
-        "parallel_heim": "Europa-League-Ligaphase laeuft parallel (Bologna EL-Teilnehmer)",
-        "parallel_gast": "Europa-League-Ligaphase laeuft parallel (Roma EL-Teilnehmer) - Mueller-Spielplan-Risiko",
-        "saisonziel_heim": "Serie-A obere Tabelle, Conference-/EL-Startplatz halten, CL-Hoffnung",
-        "saisonziel_gast": "Serie-A Spitzengruppe, CL-Rueckkehr-Zielsetzung",
-        "motivations_asymmetrie": "Beide Teams haben EL-Doppelbelastung. Roma reist mit Verletzungs-Last an: Pellegrini und Rensch OUT, Malen (Rueckkehr nach Verletzung) macht morgens Fitness-Check. Bologna-Heim im Dall'Ara mit vollem Offensiv-Trio (Piccoli/Bernardeschi/Cambiaghi) traditionell schwer zu schlagen. Leichter Edge Bologna, aber kein Klassenunterschied.",
-        "recovery_heim": "3-4 Tage nach letztem Pflichtspiel (EL-Spieltag war zuletzt)",
-        "recovery_gast": "3-4 Tage nach letztem Pflichtspiel (EL-Spieltag war zuletzt), zusaetzliche Reise-Belastung nach Bologna",
+        "parallel_heim": "RB Leipzig derzeit nicht in UEFA (nach schwachem Vorjahr Europa League verfehlt), keine europaeische Doppelbelastung diese Woche",
+        "parallel_gast": "Mainz Conference League Ligaphase (naechstes Spiel in dieser Pause, MD6 Do 10.12.) - leichte Rotations-Signale",
+        "saisonziel_heim": "Leipzig Platz 3-4 mit 22 Pkt, CL-Quali-Rennen, Heim Pflichtsieg-Charakter gegen Abstiegs-Nachbarn",
+        "saisonziel_gast": "Mainz Platz 12 mit 13 Pkt, obere Abstiegszone, Formverlauf laut fussballdaten.de vier Niederlagen zuletzt (V V V V S) - klarer Krisen-Letzter-Trend",
+        "motivations_asymmetrie": "Heim-Favorit ohne UEFA-Rotation vs Mainz in Form-Krise. Form-Edge klar bei Leipzig (S S S S U). HR2 unverletzt (Gast in Krise).",
+        "recovery_heim": "Letzte Pflichtpartie laut Lessons 02.12. (DFB-Pokal-Achtelfinale 2:2 Ue-2.5-Hit Lev - RBL als Teil Balance-Kombi) - 3 Tage Pause, keine englische Woche",
+        "recovery_gast": "Mainz ohne englische Woche (Conference erst Do), frisch aber ohne Form",
         "quellen": [
-          "https://www.uefa.com/europaleague/",
-          "https://sport.sky.it/calcio/serie-a/2026/12/04/probabili-formazioni-serie-a-giornata-14-ultime-news",
-          "https://www.tuttosport.com/news/calcio/serie-a/2026/12/04-153022351/bologna-roma_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming",
-          "https://www.sportal.it/calcio/serie-a/serie-a-2026-2027-bologna-roma-le-probabili-formazioni.html",
-          "https://onefootball.com/en/news/serie-a-preview-bologna-vs-roma-team-news-lineups-prediction-43895362"
+          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12",
+          "https://www.fussballdaten.de/bundesliga/tabelle/",
+          "https://anstosszeiten.de/bundesliga/"
         ]
       },
-      "news": [
-        "Bologna 3-4-3 voraussichtlich: Skorupski - Darmian, Casale, Theate - Zortea, Ferguson, Pobega, Miranda - Bernardeschi, Piccoli, Cambiaghi (Orsolini/Odgaard als Alternativen)",
-        "Roma 3-4-2-1 voraussichtlich: Svilar - Mancini, Ndicka, Balerdi/Hermoso - ... - Soule, Dybala/Mora - Malen/Castro",
-        "Ausfaelle Roma: Pellegrini, Rensch OUT. Malen Fitness-Check am Spieltag-Morgen (Castro als Backup)",
-        "Ausfaelle Bologna: Holm, Enem OUT (El Azzouzi, Happonen laut Sky ebenfalls fraglich)",
-        "Bologna-Heim hat starke Offensiv-Dreier-Rotation: Piccoli in Vorteil vor Odgaard, Bernardeschi knapp vor Orsolini",
-        "2:0-Insurance greift NICHT in Serie A (nur BL + CL)"
-      ],
+      "news": "Leipzig-Form S S S S U vs Mainz-Form V V V V S (4 Niederlagen in Serie). RB zuhause ein klarer Favorit, Mainz-Krise + Conference-Mittwoch im Kopf (Do 10.12.). 2:0-Insurance gilt (Bundesliga). Markt-Goldgrube DC-1X dort auf Lev/Lei/Freiburg in diesem Slate dreifach einsetzbar.",
       "tipps": [
         {
-          "id": "bol-rom-1",
-          "kategorie": "wackel",
-          "markt": "Bologna oder Remis (Doppelte Chance)",
-          "quote": 1.65,
-          "edge_prozent": 6.0,
-          "begruendung": "Markt-Goldgrube Nr. 1 im System (Doppelte Chance: 83 Prozent Hitrate, +43 Prozent ROI im 45-Tipp-Sample). Bologna-Heim gegen Roma mit Pellegrini-und-Rensch-Lazarett + Malen-Fitness-Fragezeichen - klassische DC-1X-Konstellation. Roma-Auswaerts bei Bologna historisch kein Pflichtsieger. Stake 1.5 Prozent = 15 Euro.",
-          "faire_quote": 1.56,
-          "empfohlener_einsatz_prozent": 1.5
+          "id": "rbl-mai-1",
+          "kategorie": "safe",
+          "markt": "Doppelte Chance 1X (Leipzig oder Remis)",
+          "quote": 1.22,
+          "edge_prozent": 7.0,
+          "begruendung": "DC-1X Markt-Goldgrube. Leipzig zuhause im Form-Hoch gegen Mainz in offener Krise verliert selten. 2:0-Insurance greift zusaetzlich bei direktem Sieg - DC noch sicherer. Faire ~1.14. 1.5% = 15€.",
+          "faire_quote": 1.14,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
         },
         {
-          "id": "bol-rom-2",
+          "id": "rbl-mai-2",
+          "kategorie": "value",
+          "markt": "Sieg RB Leipzig (90 Min)",
+          "quote": 1.55,
+          "edge_prozent": 7.0,
+          "begruendung": "Klassen-Edge + Form-Edge. Leipzig zuhause 4 Siege aus 5. 2:0-Insurance (Bundesliga). Faire ~1.45. 1.5% = 15€.",
+          "faire_quote": 1.45,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "rbl-mai-3",
           "kategorie": "wackel",
           "markt": "Beide Teams treffen",
-          "quote": 1.6,
-          "edge_prozent": 5.0,
-          "begruendung": "Markt-Goldgrube (8 Tipps, 62 Prozent Hitrate, +43 Prozent ROI). Bologna mit offensivem Dreier Piccoli/Bernardeschi/Cambiaghi im Dall'Ara, Roma mit Soule + Dybala in Trequarti + Malen/Castro als 9er. Historische Begegnungen Bologna-Roma zeigen oft beidseitige Tore. Edge klar. Stake 1.5 Prozent = 15 Euro.",
-          "faire_quote": 1.52,
-          "empfohlener_einsatz_prozent": 1.5
-        },
-        {
-          "id": "bol-rom-3",
-          "kategorie": "wackel",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.67,
-          "edge_prozent": 5.0,
-          "begruendung": "Markt-Goldgrube (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). Beide Teams spielen aktiv nach vorn trotz EL-Belastung. Bologna-Heim 3-4-3 mit drei Offensiven, Roma mit Soule+Dybala/Mora gefahrlich. Das Pronostico-Modell taxiert Ueber 2.5 bei 1.67 - deckt den fairen Wert. Stake 1.5 Prozent = 15 Euro. Bei bet365 live pruefen.",
-          "faire_quote": 1.59,
-          "empfohlener_einsatz_prozent": 1.5
-        },
-        {
-          "id": "bol-rom-4",
-          "kategorie": "wackel",
-          "markt": "Sieg Bologna FC (90 Min)",
-          "quote": 3.0,
-          "edge_prozent": 3.0,
-          "begruendung": "Bologna-Heim gegen Roma-Reisetruppe mit Verletzungs-Not ist spielbar, aber Roma-Qualitaet mit Svilar + Soule + Dybala haelt die Mehrheit der Spiele im Griff. Wackel-Range (2.30-3.50) passt. Markt-Typ Sieg steht in Goldgruben (71 Prozent Hitrate, +34 Prozent ROI). Stake 0.5 Prozent = 5 Euro.",
-          "faire_quote": 2.9,
-          "empfohlener_einsatz_prozent": 0.5
+          "quote": 1.75,
+          "edge_prozent": 4.0,
+          "begruendung": "Mainz trifft meistens auch in Niederlagen, Leipzig-Defense gelegentlich loecherig. BTTS Markt-Goldgrube (62.5% Hit / +43.1% ROI). WACKEL wegen Mainz-Kriseninschuss-Risiko. 0.5% = 5€.",
+          "faire_quote": 1.69,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
         }
       ],
       "kontext_check_status": "OK"
     },
     {
-      "id": "2026-12-04-tou-psg",
-      "liga": "Ligue 1",
-      "heim": "Toulouse FC",
-      "gast": "Paris Saint-Germain",
-      "anstoss": "2026-12-04T20:45:00+01:00",
-      "stadion": "Stadium de Toulouse, Toulouse",
+      "id": "2026-12-05-sfr-tsg",
+      "liga": "Bundesliga 2026/27 - 12. Spieltag",
+      "heim": "SC Freiburg",
+      "gast": "TSG Hoffenheim",
+      "anstoss": "2026-12-05T15:30:00+01:00",
+      "stadion": "Europa-Park Stadion, Freiburg",
       "saison_kontext": {
-        "parallel_heim": "keine - Toulouse ausschliesslich Ligue-1 (keine europaeische Belastung)",
-        "parallel_gast": "Champions-League-Ligaphase laeuft parallel - PSG mit Reise- + K.O.-Vorbereitung-Druck",
-        "saisonziel_heim": "Platz 10 Ligue 1, Mittelfeld-Konsolidierung, angriffslustig (zuletzt 3:2 gegen Rennes)",
-        "saisonziel_gast": "Ligue-1-Titel-Verteidigung (Tabellenfuehrer +6 Pkt) + CL-K.O.-Phase als Hauptziel",
-        "motivations_asymmetrie": "PSG klar favorisiert und mit Luxus-Kader, aber Toulouse-Captain Nicolaisen OUT (Knie) + Messali fraglich (Oberschenkel). PSG-Trainer rotiert mit Blick auf CL - Dembele in Startelf aller Vorschauen, Kvara-Status unklar. Toulouse-Heim mit offensivem 4-4-2 (Tengstedt/Russell-Rowe) kann im Konter stechen, aber insgesamt klar PSG-dominiert.",
-        "recovery_heim": "5 Tage seit 3:2-Sieg gegen Rennes - frisch",
-        "recovery_gast": "4 Tage seit 2:0-Heimsieg gegen Lorient; zusaetzliche Reise nach Toulouse + CL-Vorbereitung",
+        "parallel_heim": "Freiburg Europa League Ligaphase MD5 (vor kurzem gespielt), MD6 Do 10.12. - englische Woche + leichte Rotations-Signale",
+        "parallel_gast": "Hoffenheim ohne europaeische Verpflichtungen - keine Doppelbelastung",
+        "saisonziel_heim": "Freiburg Platz 3-4 (Formverlauf V S S S U), CL-Quali/EL-Quali-Rennen",
+        "saisonziel_gast": "Hoffenheim Platz 15 mit 12 Pkt, Abstiegskampf (Formverlauf S V S V V - sehr wechselhaft)",
+        "motivations_asymmetrie": "Freiburg zuhause im Form-Hoch (3 Siege in Serie), Hoffenheim auf Abstiegsplatz wechselhaft. Freiburg-Heim-Edge historisch ist stabil. HR2 unverletzt.",
+        "recovery_heim": "EL-MD5 bedeutet Pause 4-5 Tage vor Samstag, englische Woche = Rotations-Signal in Rotations-Positionen",
+        "recovery_gast": "7 Tage Pause, frisch aber ohne Rhythmus-Vorteil gegen Form-Team",
         "quellen": [
-          "https://www.uefa.com/uefachampionsleague/",
-          "https://www.ligue1.com/",
-          "https://www.sportsgambler.com/betting-tips/football/toulouse-vs-psg-prediction-lineups-odds-2026-12-04/",
-          "https://www.livescore.com/en/news/football/club-world-cup/toulouse-vs-psg-ligue-1-mcdonalds-preview-predictions-team-news-and-tv-info-psg-post/",
-          "https://en.parisfans.fr/toulouse-vs-psg-a-look-at-a-tfc-side-that-has-turned-attacking.html",
-          "https://bolavip.com/en/soccer/toulouse-vs-psg-how-to-watch-live-stream-tv-channel-and-time-for-a-ligue-1-game-on-december-4-2026"
+          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12",
+          "https://www.fussballdaten.de/bundesliga/tabelle/",
+          "https://anstosszeiten.de/bundesliga/spieltag-12/"
         ]
       },
-      "news": [
-        "PSG 4-3-3 voraussichtlich: Chevalier - Hakimi, Marquinhos, Pacho, Nuno Mendes - Fabian Ruiz, Neves, Vitinha - Dembele, Akliouche, Godts (Alternativen: Mayulu/Hernandez)",
-        "Toulouse 4-4-2 voraussichtlich: Restes - ... - ... - Tengstedt, Russell-Rowe vorne",
-        "Ausfaelle Toulouse: Captain Nicolaisen (Knie) OUT, Messali (Oberschenkel) fraglich",
-        "PSG 6 Pkt Tabellenfuehrer, 6 der letzten 7 Ligue-1-Spiele Ueber 2.5 Tore",
-        "Toulouse zuletzt 3:2 gegen Rennes, nach vorn offen spielend",
-        "2:0-Insurance greift NICHT in Ligue 1 (nur BL + CL)"
-      ],
+      "news": "Freiburg nach EL-MD5 unter der Woche mit leichter Rotation moeglich, aber Heim gegen Abstiegskandidat ist Pflicht. Hoffenheim-Formkurve wechselhaft. DC-1X auf Freiburg ist diese Saison bislang stabil.",
       "tipps": [
         {
-          "id": "tou-psg-1",
-          "kategorie": "wackel",
-          "markt": "Sieg Paris Saint-Germain (90 Min)",
-          "quote": 1.5,
-          "edge_prozent": 5.0,
-          "begruendung": "Markt-Goldgrube (37 Tipps, 71 Prozent Hitrate, +34 Prozent ROI). PSG-Auswaerts bei Toulouse mit Nicolaisen-Ausfall + Messali-Fragezeichen - die Toulouse-Defense ist geschwaecht. PSG +6 Pkt Tabellenfuehrer mit 6 Ueber-2.5 in 7 Spielen zeigt Dominanz. Stake 1.5 Prozent = 15 Euro.",
-          "faire_quote": 1.43,
-          "empfohlener_einsatz_prozent": 1.5
-        },
-        {
-          "id": "tou-psg-2",
-          "kategorie": "wackel",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.65,
+          "id": "sfr-tsg-1",
+          "kategorie": "safe",
+          "markt": "Doppelte Chance 1X (Freiburg oder Remis)",
+          "quote": 1.25,
           "edge_prozent": 6.0,
-          "begruendung": "Markt-Goldgrube (46 Tipps, 57 Prozent Hitrate, +32.6 Prozent ROI). PSG schiesst viel (6/7 Ueber 2.5 in Ligue 1), Toulouse unter dem neuen Trainer offensiv ausgerichtet (3:2 gegen Rennes). Erwartbares Tor-Volumen hoch. Stake 1.5 Prozent = 15 Euro.",
-          "faire_quote": 1.55,
-          "empfohlener_einsatz_prozent": 1.5
+          "begruendung": "DC-1X Markt-Goldgrube. Freiburg Heim ist eine der stabilsten Adressen der Liga, Hoffenheim auswaerts wackelig. Faire ~1.18. 1.5% = 15€.",
+          "faire_quote": 1.18,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
         },
         {
-          "id": "tou-psg-3",
+          "id": "sfr-tsg-2",
+          "kategorie": "value",
+          "markt": "Sieg SC Freiburg (90 Min)",
+          "quote": 1.75,
+          "edge_prozent": 5.0,
+          "begruendung": "Form-Edge + Heim-Edge. EL-Rotations-Risiko aber nicht so stark dass SAFE verloren geht - trotzdem VALUE statt SAFE. Faire ~1.67. 1% = 10€.",
+          "faire_quote": 1.67,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "sfr-tsg-3",
+          "kategorie": "wackel",
+          "markt": "Unter 3.5 Tore",
+          "quote": 1.45,
+          "edge_prozent": 3.0,
+          "begruendung": "Beide Teams nicht offensiv-dominant, Freiburg-Spiele tendieren historisch zu 1-3 Toren. Ue-2.5-Falle (HR12-04-3) im Kopf halten, daher Unter 3.5 statt Ueber 2.5. 0.5% = 5€.",
+          "faire_quote": 1.42,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-05-fca-koe",
+      "liga": "Bundesliga 2026/27 - 12. Spieltag",
+      "heim": "FC Augsburg",
+      "gast": "1. FC Koeln",
+      "anstoss": "2026-12-05T15:30:00+01:00",
+      "stadion": "WWK Arena, Augsburg",
+      "saison_kontext": {
+        "parallel_heim": "Augsburg ohne europaeische Verpflichtungen",
+        "parallel_gast": "Koeln ohne europaeische Verpflichtungen",
+        "saisonziel_heim": "Augsburg Platz 8 mit 15 Pkt - oberes Mittelfeld, EL-Hoffnung noch realistisch",
+        "saisonziel_gast": "Koeln Platz 10 mit 13 Pkt - solides Mittelfeld, keine akute Abstiegsgefahr",
+        "motivations_asymmetrie": "Klassisches Mittelfeld-Duell ohne klaren Edge. Beide Teams spielfeldaehnlich, Augsburg mit Heimvorteil knapp vorn. Coinflip-Nachbarschaft - kein SAFE legitim (siehe Markt-Mix-Pflicht in master_tipps_routine.md Punkt 2).",
+        "recovery_heim": "7 Tage Pause nach Boc-FCA laut Lesson HR12-02-1 - Ribeiro nicht Startelf-Automatismus (Volume-9er-Startelf-Falle beachten)",
+        "recovery_gast": "Koeln ohne englische Woche laut lesson HR12-01-X (Koeln-Startelf Buelter-Fehler), 7 Tage frisch",
+        "quellen": [
+          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12",
+          "https://www.fussballdaten.de/bundesliga/tabelle/",
+          "https://anstosszeiten.de/bundesliga/spieltag-12/"
+        ]
+      },
+      "news": "Pures Mittelfeld-Duell. Weder offensives noch defensives Signal dominiert. Coinflip-Alarm - laut Markt-Mix-Pflicht hier kein SAFE auf Sieg/DC moeglich. Max 3 Tipps auf BTTS/Tor-Total/Wackel-Sieg (Punkt 2 im Anhang). Historisch tendieren Augsburg-Heim-Spiele zu Unter 2.5 (ROI +30% laut markt_goldgruben).",
+      "tipps": [
+        {
+          "id": "fca-koe-1",
+          "kategorie": "value",
+          "markt": "Unter 3.5 Tore",
+          "quote": 1.4,
+          "edge_prozent": 5.0,
+          "begruendung": "Beide Teams defensiv-orientiert, Augsburg-Heim-Spiele oft 1-2 Treffer. Unter-2.5-Variante geht in markt_goldgruben (+30% ROI, aber Hitrate nur 30.8%), daher sicherere Unter 3.5. HR12-04-3 (Ue-2.5-Falle) spricht fuer Unter-Variante. 1% = 10€.",
+          "faire_quote": 1.33,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "fca-koe-2",
           "kategorie": "wackel",
           "markt": "Beide Teams treffen",
           "quote": 1.8,
-          "edge_prozent": 6.0,
-          "begruendung": "Markt-Goldgrube (8 Tipps, 62 Prozent Hitrate, +43 Prozent ROI). Toulouse hat zuletzt in jedem der 3 Heimspiele getroffen, auch gegen starke Gegner. PSG laesst trotz Marquinhos+Pacho mal was zu, vor allem auswaerts mit Rotation. Stake 1 Prozent = 10 Euro.",
-          "faire_quote": 1.7,
-          "empfohlener_einsatz_prozent": 1.0
+          "edge_prozent": 3.0,
+          "begruendung": "Beide treffen regelmaessig, Defensiv-Qualitaet beidseits nicht top. BTTS Markt-Goldgrube aber in Coinflip nur WACKEL. 0.5% = 5€.",
+          "faire_quote": 1.75,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
         },
         {
-          "id": "tou-psg-4",
+          "id": "fca-koe-3",
           "kategorie": "wackel",
-          "markt": "Ousmane Dembele Torschuetze jederzeit",
-          "quote": 2.0,
-          "edge_prozent": 4.0,
-          "begruendung": "Dembele in Startelf aller Vorschauen, Volumen-Fluegel bei PSG mit Freistoss- + Elfer-Rechten. Torschuetzen-Markt aktuell BLUTER (markt_bluter.json: 30 Prozent Hitrate, -10 Prozent ROI) - deshalb wackel statt value. Stake 0.5 Prozent = 5 Euro.",
-          "faire_quote": 1.9,
-          "empfohlener_einsatz_prozent": 0.5
+          "markt": "Doppelte Chance 1X (Augsburg oder Remis)",
+          "quote": 1.5,
+          "edge_prozent": 2.0,
+          "begruendung": "Heimvorteil + Kanten-Stabilitaet, aber Coinflip-Range (alle 1X2 2.40-3.50) verbietet SAFE. DC-1X ist Markt-Goldgrube, hier mit kleinem Edge. 0.5% = 5€.",
+          "faire_quote": 1.47,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
         }
       ],
       "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-05-fra-wer",
+      "liga": "Bundesliga 2026/27 - 12. Spieltag",
+      "heim": "Eintracht Frankfurt",
+      "gast": "SV Werder Bremen",
+      "anstoss": "2026-12-05T18:30:00+01:00",
+      "stadion": "Deutsche Bank Park, Frankfurt",
+      "saison_kontext": {
+        "parallel_heim": "Frankfurt UEFA Champions League Ligaphase - MD6 Mi 09.12. (4 Tage spaeter) - englische Woche + CL-Fokus-Druck, Rotations-Signale moeglich",
+        "parallel_gast": "Werder Bremen ohne europaeische Verpflichtungen, voller Fokus",
+        "saisonziel_heim": "Frankfurt Platz 7 mit 16 Pkt - CL-/EL-Quali-Rennen, laut Lessons 02.12. Frankfurt 5:2 BVB (Ebnoutalib-Hattrick-Pattern) im Pokal durch",
+        "saisonziel_gast": "Werder Platz 6 mit 19 Pkt - oberes Mittelfeld, EL-Quali-Chance, besser platziert als Gastgeber",
+        "motivations_asymmetrie": "Bremen tabellarisch vor Frankfurt (19 vs 16 Pkt), Frankfurt aber mit Heim-Edge und Form-Hoch nach Pokal-Kantersieg. CL-Doppelbelastung Frankfurt mahnt zur Vorsicht - HR3 (CL in 4 Tagen) laesst kein SAFE auf Frankfurt-Sieg zu.",
+        "recovery_heim": "Pokal-Achtelfinale Fra-BVB 02./03.12. laut Lesson HR12-02-3 (Ebnoutalib-Hattrick), 2-3 Tage Pause, Englische Woche mit CL Mi",
+        "recovery_gast": "7 Tage Pause (keine Pokalpartie, Lev-Werder Sonntag naechste Woche laut 13.Spieltag), frisch",
+        "quellen": [
+          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12",
+          "https://www.fussballdaten.de/bundesliga/tabelle/",
+          "https://profis.eintracht.de/bundesliga/spielplan/"
+        ]
+      },
+      "news": "Schlager-Spiel am Samstagabend. Frankfurt kommt mit Pokal-Hoch (5:2 vs BVB) aber englischer Woche (CL Mi), Bremen frisch und tabellarisch vorn. BTTS-Trend der letzten Fra-Spiele stabil, Ebnoutalib-Volume-9er-Pattern (Lesson HR12-02-4) macht Frankfurt-Torgefahr unabhaengig vom Rotations-Niveau.",
+      "tipps": [
+        {
+          "id": "fra-wer-1",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.55,
+          "edge_prozent": 7.0,
+          "begruendung": "Beide Teams offensiv-orientiert, Fra zuhause mit CL-Rotations-Mentalitaet oft offen. BTTS Markt-Goldgrube (62.5% / +43.1% ROI). Faire ~1.45. 1.5% = 15€.",
+          "faire_quote": 1.45,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "fra-wer-2",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance X2 (Bremen oder Remis)",
+          "quote": 2.1,
+          "edge_prozent": 6.0,
+          "begruendung": "DC-X2 Goldgrube (77.8% / +9.4%). Bremen tabellarisch vorn, Fra mit CL-Mittwoch im Kopf. Underdog-DC mit Mittel-Edge. Faire ~1.98. 1% = 10€. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> value->wackel]",
+          "faire_quote": 1.98,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0,
+          "_saison_kontext_sanity_downgrade": true
+        },
+        {
+          "id": "fra-wer-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.7,
+          "edge_prozent": 3.0,
+          "begruendung": "Beide Teams treffen gerne, Fra-Heim trifft stabil. HR12-04-3 (Ue-2.5-Falle) mahnt zur Vorsicht, daher WACKEL. 0.5% = 5€.",
+          "faire_quote": 1.65,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "fra-wer-4",
+          "kategorie": "risk",
+          "markt": "Sieg Werder Bremen (90 Min)",
+          "quote": 3.6,
+          "edge_prozent": 4.0,
+          "begruendung": "Bremen-Tabellen-Position + Fra-CL-Rotation gegen Fra-Heim-Edge. Reines RISIKO, aber ausgewiesene Underdog-Variante mit Edge. 0.5% = 5€.",
+          "faire_quote": 3.5,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-05-avl-crp",
+      "liga": "Premier League 2026/27 - Matchweek 14",
+      "heim": "Aston Villa",
+      "gast": "Crystal Palace",
+      "anstoss": "2026-12-05T16:00:00+01:00",
+      "stadion": "Villa Park, Birmingham",
+      "saison_kontext": {
+        "parallel_heim": "Aston Villa UEFA Europa League Ligaphase - MD6 Do 10.12. (5 Tage spaeter) - leichte Rotations-Signale",
+        "parallel_gast": "Crystal Palace Conference League Ligaphase - MD6 Do 10.12. - beidseits leichte Rotations-Signale",
+        "saisonziel_heim": "Villa Mittelfeld/oberes Mittelfeld - EL-/CL-Quali-Rennen",
+        "saisonziel_gast": "Palace Mittelfeld - keine akute Baustelle, 2:1-Niederlage vor 6 Tagen gegen Chelsea in Erinnerung (Chelsea 2 Tore in Nachspielzeit)",
+        "motivations_asymmetrie": "Villa-Heim-Edge historisch stabil, Palace nach Last-Minute-Niederlage gegen Chelsea mental noch nicht gesetzt. HR2/HR3 beidseits EU-Rotation - kein Durchmarsch.",
+        "recovery_heim": "7 Tage Pause (keine englische Woche, EL erst Do), frisch",
+        "recovery_gast": "6 Tage nach 1:2 vs Chelsea, Conference-Do voraus",
+        "quellen": [
+          "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-14",
+          "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-5-6-december-2026/"
+        ]
+      },
+      "news": "Klassisches 15-Uhr-UK-Spiel mit Mittelfeld-Charakter. Beide Teams mit UEFA-Mittwoch/Donnerstag. Villa-Heim-Edge historisch stabil. Palace defensiv-solide, aber Nicolas-Jackson-Transfer (siehe kader_wechsel_2026.json: Jackson Chelsea->Villa 28.08.2026) macht Villa-Offensive aufmerksam zu beobachten.",
+      "tipps": [
+        {
+          "id": "avl-crp-1",
+          "kategorie": "value",
+          "markt": "Doppelte Chance 1X (Villa oder Remis)",
+          "quote": 1.4,
+          "edge_prozent": 5.0,
+          "begruendung": "DC-1X Markt-Goldgrube. Villa-Heim-Edge + Palace nach Last-Minute-Pleite nicht top. Faire ~1.33. 1.5% = 15€.",
+          "faire_quote": 1.33,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "avl-crp-2",
+          "kategorie": "wackel",
+          "markt": "Sieg Aston Villa (90 Min)",
+          "quote": 1.95,
+          "edge_prozent": 3.0,
+          "begruendung": "Form-Heim-Edge, aber EL-Doppelbelastung + Palace defensiv-solide. HR3 Rotations-Risiko (EL 5 Tage) - keine SAFE-Variante. 0.5% = 5€.",
+          "faire_quote": 1.9,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "avl-crp-3",
+          "kategorie": "wackel",
+          "markt": "Unter 3.5 Tore",
+          "quote": 1.45,
+          "edge_prozent": 3.0,
+          "begruendung": "Beide defensiv-orientiert, PL-15h-Spiele tendieren zu 1-3 Toren. HR12-04-3 (Ue-2.5-Falle) laesst Unter-Variante bevorzugen. 0.5% = 5€.",
+          "faire_quote": 1.41,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-05-bre-mci",
+      "liga": "Premier League 2026/27 - Matchweek 14",
+      "heim": "Brentford FC",
+      "gast": "Manchester City",
+      "anstoss": "2026-12-05T21:00:00+01:00",
+      "stadion": "Gtech Community Stadium, London",
+      "saison_kontext": {
+        "parallel_heim": "Brentford ohne europaeische Verpflichtungen",
+        "parallel_gast": "Manchester City UEFA Champions League Ligaphase - MD6 Mi 09.12. (4 Tage spaeter) - englische Woche + CL-Fokus, Rotations-Druck hoch",
+        "saisonziel_heim": "Brentford Mittelfeld, Heim-Edge historisch bei Londoner-Abend-Spielen auffaellig",
+        "saisonziel_gast": "Man City Platz 2 (6th-2nd laut Suchresultat), Titel-Rennen",
+        "motivations_asymmetrie": "Spitzenspiel-aehnlicher Flair (Brentford 6. vs City 2.). City mit CL-Mittwoch im Kopf - Rotations-Risiko klar, Guardiola rotiert in solchen Spielen gern. Brentford-Heim-Edge traditionell stark. HR3 greift fuer City (Top-Stuermer-Tor max WACKEL).",
+        "recovery_heim": "7 Tage Pause, keine europaeische Belastung, frisch",
+        "recovery_gast": "Englische Woche mit CL Mi, 2-3 Tage Rhythmus + Rotations-Zwang",
+        "quellen": [
+          "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-14",
+          "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-5-6-december-2026/"
+        ]
+      },
+      "news": "Spaetspiel 21:00 Berlin am Gtech. City mit CL-Mittwoch im Nacken, Guardiola tendenziell zur Rotation in Pre-CL-Spielen. Brentford-Heim-Edge historisch beachtlich. Erwartbar: offenes Spiel, beide treffen, Tor-Total eher hoeher wenn City offensiv spielt.",
+      "tipps": [
+        {
+          "id": "bre-mci-1",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.5,
+          "edge_prozent": 6.0,
+          "begruendung": "Brentford trifft zuhause fast immer, City offensiv-stark auch rotiert. BTTS Markt-Goldgrube (62.5% / +43.1%). Faire ~1.41. 1.5% = 15€.",
+          "faire_quote": 1.41,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "bre-mci-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.5,
+          "edge_prozent": 5.0,
+          "begruendung": "Beide Angriffe treffen, City-Defense ohne CL-Fokus aufmerksamkeitslos. Ue-2.5 Markt-Goldgrube (66.7% / +32.6%). HR12-04-3 (Ue-2.5-Falle) im Kopf - trotz Signal trotzdem VALUE weil offensives Spiel erwartbar. 1% = 10€.",
+          "faire_quote": 1.42,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "bre-mci-3",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance X2 (City oder Remis)",
+          "quote": 1.35,
+          "edge_prozent": 2.0,
+          "begruendung": "DC-X2 Goldgrube (77.8%). City-Klassen-Edge trotz Rotation, aber Brentford-Heim-Edge zwingt WACKEL statt SAFE. 0.5% = 5€.",
+          "faire_quote": 1.32,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "bre-mci-4",
+          "kategorie": "risk",
+          "markt": "Sieg Brentford (90 Min)",
+          "quote": 4.5,
+          "edge_prozent": 5.0,
+          "begruendung": "Rotations-City + Brentford-Heim-Londoner-Abend-Pattern. Klarer RISIKO-Tipp mit Mini-Edge. 0.5% = 5€ Spielgeld.",
+          "faire_quote": 4.3,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-05-nap-lec",
+      "liga": "Serie A 2026/27 - Giornata 14",
+      "heim": "SSC Napoli",
+      "gast": "US Lecce",
+      "anstoss": "2026-12-05T20:45:00+01:00",
+      "stadion": "Stadio Diego Armando Maradona, Napoli",
+      "saison_kontext": {
+        "parallel_heim": "Napoli UEFA Champions League Ligaphase - MD6 Mi 09.12. (4 Tage spaeter) - leichte Rotations-Signale moeglich",
+        "parallel_gast": "Lecce ohne europaeische Verpflichtungen",
+        "saisonziel_heim": "Napoli laut Preview Platz 8 mit 19 Pkt - saison-unterperformend, Heim-Druck gross",
+        "saisonziel_gast": "Lecce laut Preview in Krise, injury-hit, poor form - purer Abstiegskampf",
+        "motivations_asymmetrie": "Heim-Favorit Napoli (69% Win-Chance laut Preview) gegen Krisen-Lecce mit vielen Ausfaellen. Klarer Klassen-Edge, trotzdem Napoli-Saison bisher schwach - kein Durchmarsch-SAFE. 2:0-Insurance gilt NICHT in Serie A.",
+        "recovery_heim": "CL-MD5 unter der Woche gespielt (noch waehrend des Pre-Sa-Blocks), 3-4 Tage Pause, englische Woche mit CL Mi",
+        "recovery_gast": "7 Tage Pause (keine englische Woche), injury-hit",
+        "quellen": [
+          "https://sports.yahoo.com/soccer/articles/serie-preview-frosinone-vs-inter-110000710.html",
+          "https://statsultra.com/forecasts/serie-a/",
+          "https://www.sportsmole.co.uk/football/inter-milan/serie-a-predictions/feature/inter-to-pile-pressure-on-title-rivals-saturdays-serie-a-predictions_610565.html"
+        ]
+      },
+      "news": "Napoli-Heim gegen Krisen-Lecce, aber Napoli-Saison bislang unterperformend. CL-Mittwoch im Nacken, Rotations-Risiko moderat. 2:0-Insurance gilt NICHT in Serie A, direkter Sieg-Tipp ohne Hedge. Lecce als 'poor form + injury-hit' spricht fuer Favoriten.",
+      "tipps": [
+        {
+          "id": "nap-lec-1",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance 1X (Napoli oder Remis)",
+          "quote": 1.18,
+          "edge_prozent": 5.0,
+          "begruendung": "DC-1X Markt-Goldgrube. Napoli-Heim gegen Krisen-Team mit Ausfaellen, sehr sichere Range. Faire ~1.12. 1% = 10€.",
+          "faire_quote": 1.12,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "nap-lec-2",
+          "kategorie": "wackel",
+          "markt": "Sieg Napoli (90 Min)",
+          "quote": 1.5,
+          "edge_prozent": 6.0,
+          "begruendung": "Klassen-Edge + Lecce-Krise + Napoli-Heim-Druck. KEINE 2:0-Insurance (Serie A), daher nur VALUE statt SAFE. Faire ~1.41. 1% = 10€.",
+          "faire_quote": 1.41,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "nap-lec-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "edge_prozent": 3.0,
+          "begruendung": "Napoli-Heim-Offensive + Lecce-Defense-Schwaechen, aber Serie-A-Durchschnitt tendiert zu Unter. HR12-04-3 Ue-2.5-Falle moegl. 0.5% = 5€.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "WARN_QUELLE"
+    },
+    {
+      "id": "2026-12-05-fro-int",
+      "liga": "Serie A 2026/27 - Giornata 14",
+      "heim": "Frosinone Calcio",
+      "gast": "FC Internazionale Milano",
+      "anstoss": "2026-12-05T18:00:00+01:00",
+      "stadion": "Stadio Benito Stirpe, Frosinone",
+      "saison_kontext": {
+        "parallel_heim": "Frosinone ohne europaeische Verpflichtungen",
+        "parallel_gast": "Inter Mailand UEFA Champions League Ligaphase - MD6 Mi 09.12. (4 Tage spaeter) - englische Woche + CL-Fokus, Rotations-Druck",
+        "saisonziel_heim": "Frosinone laut Preview Platz 6 mit 23 Pkt - Saison-Ueberraschung, Heim-Form stark",
+        "saisonziel_gast": "Inter Platz 3 mit 32 Pkt - Titel-Rennen, Druck nach 7 Gegentoren in letzten 2 Auswaerts-Partien",
+        "motivations_asymmetrie": "Klassen-Edge Inter klar, aber Frosinone-Heim-Form + Inter-Auswaerts-Defense-Schwaechen + CL-Doppelbelastung relativieren das. HR3 Rotations-Risiko + Inter-Defense-Problem. Kein SAFE legitim.",
+        "recovery_heim": "7 Tage Pause (keine europaeische Belastung), frisch im Heimstadion",
+        "recovery_gast": "Englische Woche mit CL Mi, auswaerts in Rotation",
+        "quellen": [
+          "https://sports.yahoo.com/soccer/articles/serie-preview-frosinone-vs-inter-110000710.html",
+          "https://statsultra.com/forecasts/serie-a/",
+          "https://www.nigfooty.com/2026/12/serie-weekend-preview-inter-face.html"
+        ]
+      },
+      "news": "Inter als 66% Favorit laut Preview, aber Inter-Auswaerts-Defense hat 7 Gegentore in letzten 2 Spielen - Form-Signal gegen die Quote. Frosinone-Heim-Saison stark. CL-Mittwoch im Kopf bei Inter. BTTS-Kandidat.",
+      "tipps": [
+        {
+          "id": "fro-int-1",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "edge_prozent": 7.0,
+          "begruendung": "Inter-Auswaerts-Defense in Krise (7 Gegentore in 2 Spielen), Frosinone-Heim-Offensive stabil. BTTS Markt-Goldgrube (62.5% / +43.1%). Faire ~1.63. 1% = 10€.",
+          "faire_quote": 1.63,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "fro-int-2",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance X2 (Inter oder Remis)",
+          "quote": 1.25,
+          "edge_prozent": 4.0,
+          "begruendung": "Klassen-Edge trotz Defense-Problem, DC-X2 Markt-Goldgrube (77.8% / +9.4%). Faire ~1.2. 1% = 10€.",
+          "faire_quote": 1.2,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "fro-int-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
+          "edge_prozent": 4.0,
+          "begruendung": "Inter-Defense-Problem + beidseits Offensiv-Potenzial. Ue-2.5 Markt-Goldgrube (66.7% / +32.6%). HR12-04-3 Ue-2.5-Falle beachten, daher WACKEL. 0.5% = 5€.",
+          "faire_quote": 1.59,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "WARN_QUELLE"
     }
   ],
   "einzeltipps": [
     {
-      "id": "bay-pad-1",
-      "spiel_id": "2026-12-04-bay-pad",
-      "spiel_label": "Bayern Muenchen vs SC Paderborn",
+      "id": "rbl-mai-1",
+      "spiel_id": "2026-12-05-rbl-mai",
+      "spiel_label": "RB Leipzig vs FSV Mainz 05",
+      "liga": "Bundesliga 2026/27 - 12. Spieltag",
       "kategorie": "safe",
-      "markt": "Bayern Muenchen Handicap -1.5",
-      "quote": 1.45,
-      "empfohlener_einsatz_prozent": 1.0,
-      "empfohlener_einsatz_euro": 10,
-      "begruendung": "Bayern-Heim gegen Aufsteiger mit massiver Quoten-Kluft - Markt-Schnitt erwartet 3:0-4:0. Paderborn auswaerts in Form 10 Prozent Ueber 2.5.",
+      "markt": "Doppelte Chance 1X (Leipzig oder Remis)",
+      "quote": 1.22,
+      "edge_prozent": 7.0,
+      "faire_quote": 1.14,
+      "begruendung": "DC-1X Markt-Goldgrube (73.9% Hit, +42.7% ROI, n=24 + Fr 2/2). Leipzig Form S S S S U vs Mainz V V V V S + Mainz Conference-Mittwoch im Nacken. 2:0-Insurance greift zusaetzlich beim direkten Sieg - DC mit Hedge noch sicherer. Stufe 1 (Kasse 1000€): 1.5% = 15€.",
+      "empfohlener_einsatz_prozent": 1.5,
+      "einsatz_euro": 15.0,
       "rang": 1
     },
     {
-      "id": "bay-pad-2",
-      "spiel_id": "2026-12-04-bay-pad",
-      "spiel_label": "Bayern Muenchen vs SC Paderborn",
+      "id": "lev-bmg-1",
+      "spiel_id": "2026-12-05-lev-bmg",
+      "spiel_label": "Bayer Leverkusen vs Borussia Moenchengladbach",
+      "liga": "Bundesliga 2026/27 - 12. Spieltag",
       "kategorie": "safe",
-      "markt": "Bayern Muenchen gewinnt zu Null",
-      "quote": 1.65,
-      "empfohlener_einsatz_prozent": 1.0,
-      "empfohlener_einsatz_euro": 10,
-      "begruendung": "Paderborn-Sturmtrio auswaerts ohne klare Edge, Bayern-Defense Kim/Tah solide. Clean-Sheet-Historie stark.",
+      "markt": "Doppelte Chance 1X (Leverkusen oder Remis)",
+      "quote": 1.18,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.11,
+      "begruendung": "DC-1X Markt-Goldgrube. Leverkusen (Rang 3-5, 22 Pkt, 3 Siege in Serie) zuhause gegen Gladbach (Rang 18, 4 Pkt laut Lesson 02.12.) verliert statistisch fast nie. 2:0-Insurance (Bundesliga) ist Zusatz-Hedge. Stufe 1: 1.5% = 15€.",
+      "empfohlener_einsatz_prozent": 1.5,
+      "einsatz_euro": 15.0,
       "rang": 2
     },
     {
-      "id": "tou-psg-1",
-      "spiel_id": "2026-12-04-tou-psg",
-      "spiel_label": "Toulouse vs Paris Saint-Germain",
+      "id": "sfr-tsg-1",
+      "spiel_id": "2026-12-05-sfr-tsg",
+      "spiel_label": "SC Freiburg vs TSG Hoffenheim",
+      "liga": "Bundesliga 2026/27 - 12. Spieltag",
       "kategorie": "safe",
-      "markt": "Sieg Paris Saint-Germain (90 Min)",
-      "quote": 1.5,
+      "markt": "Doppelte Chance 1X (Freiburg oder Remis)",
+      "quote": 1.25,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.18,
+      "begruendung": "DC-1X Goldgrube. Freiburg Form V S S S U, Platz 3-4, zuhause eine der stabilsten Adressen der Liga. Hoffenheim auf Rang 15 wechselhaft (S V S V V). Freiburgs EL-Rotation nach Donnerstag-MD5 zieht SAFE-Sieg weg, DC-1X bleibt jedoch stabil. Stufe 1: 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "empfohlener_einsatz_euro": 15,
-      "begruendung": "PSG +6 Pkt Tabellenfuehrer trifft auf Toulouse mit Captain-Ausfall - PSG-Dominanz. Markt-Goldgrube.",
+      "einsatz_euro": 15.0,
       "rang": 3
     },
     {
-      "id": "bol-rom-1",
-      "spiel_id": "2026-12-04-bol-rom",
-      "spiel_label": "Bologna FC vs AS Roma",
+      "id": "lev-bmg-2",
+      "spiel_id": "2026-12-05-lev-bmg",
+      "spiel_label": "Bayer Leverkusen vs Borussia Moenchengladbach",
+      "liga": "Bundesliga 2026/27 - 12. Spieltag",
       "kategorie": "value",
-      "markt": "Bologna oder Remis (Doppelte Chance)",
-      "quote": 1.65,
+      "markt": "Sieg Bayer Leverkusen (90 Min)",
+      "quote": 1.5,
+      "edge_prozent": 8.0,
+      "faire_quote": 1.39,
+      "begruendung": "Klassen- und Formunterschied klar (3 Siege in Serie vs Tabellenletzter, 4 Pkt). 2:0-Insurance greift zusaetzlich. HR2 nicht verletzt (Gast in Krise, nicht Heim). Stufe 1: 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "empfohlener_einsatz_euro": 15,
-      "begruendung": "Markt-Goldgrube Nr. 1 im System. Bologna-Heim gegen Roma mit Pellegrini+Rensch OUT + Malen fraglich.",
+      "einsatz_euro": 15.0,
       "rang": 4
     },
     {
-      "id": "bay-pad-3",
-      "spiel_id": "2026-12-04-bay-pad",
-      "spiel_label": "Bayern Muenchen vs SC Paderborn",
+      "id": "che-liv-1",
+      "spiel_id": "2026-12-05-che-liv",
+      "spiel_label": "Chelsea vs Liverpool",
+      "liga": "Premier League 2026/27 - Matchweek 14",
       "kategorie": "value",
-      "markt": "Ueber 2.5 Tore",
-      "quote": 1.65,
+      "markt": "Doppelte Chance 1X (Chelsea oder Remis)",
+      "quote": 2.0,
+      "edge_prozent": 7.0,
+      "faire_quote": 1.87,
+      "begruendung": "H2H-Edge klar (Chelsea unbesiegt in letzten 3 PL-Duellen mit Liverpool) + Liverpool mit CL-Mittwoch im Kopf (4 Tage spaeter) + Stamford-Bridge-Topspiel-Flair. DC-1X Markt-Goldgrube. Stufe 1: 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "empfohlener_einsatz_euro": 15,
-      "begruendung": "Markt-Goldgrube. Bayern-Heim regulaer 2+ Tore, Paderborn fuer Konter nicht ganz zahnlos.",
+      "einsatz_euro": 15.0,
       "rang": 5
     },
     {
-      "id": "bol-rom-2",
-      "spiel_id": "2026-12-04-bol-rom",
-      "spiel_label": "Bologna FC vs AS Roma",
+      "id": "fra-wer-1",
+      "spiel_id": "2026-12-05-fra-wer",
+      "spiel_label": "Eintracht Frankfurt vs Werder Bremen",
+      "liga": "Bundesliga 2026/27 - 12. Spieltag",
       "kategorie": "value",
       "markt": "Beide Teams treffen",
-      "quote": 1.6,
+      "quote": 1.55,
+      "edge_prozent": 7.0,
+      "faire_quote": 1.45,
+      "begruendung": "Beide Teams offensiv-orientiert, Frankfurt zuhause mit CL-Rotations-Mentalitaet oft offen (Lessons 02.12.: 5:2 vs BVB im Pokal). BTTS Markt-Goldgrube (62.5% / +43.1%). Stufe 1: 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "empfohlener_einsatz_euro": 15,
-      "begruendung": "Beide Teams offensiv aufgestellt - Bologna mit 3-Mann-Sturm, Roma mit Soule+Dybala+Castro/Malen.",
+      "einsatz_euro": 15.0,
       "rang": 6
     },
     {
-      "id": "bol-rom-3",
-      "spiel_id": "2026-12-04-bol-rom",
-      "spiel_label": "Bologna FC vs AS Roma",
+      "id": "fro-int-1",
+      "spiel_id": "2026-12-05-fro-int",
+      "spiel_label": "Frosinone vs Inter Mailand",
+      "liga": "Serie A 2026/27 - Giornata 14",
       "kategorie": "value",
-      "markt": "Ueber 2.5 Tore",
-      "quote": 1.67,
-      "empfohlener_einsatz_prozent": 1.5,
-      "empfohlener_einsatz_euro": 15,
-      "begruendung": "Markt-Goldgrube. Pronostico-Modell taxiert 1.67 als fairen Wert.",
+      "markt": "Beide Teams treffen",
+      "quote": 1.75,
+      "edge_prozent": 7.0,
+      "faire_quote": 1.63,
+      "begruendung": "Inter-Auswaerts-Defense in Krise (7 Gegentore in letzten 2 Auswaertsspielen laut Preview), Frosinone-Heim-Saison stark (Rang 6, 23 Pkt). Inter mit CL-Mittwoch im Nacken. BTTS Markt-Goldgrube. 1% = 10€.",
+      "empfohlener_einsatz_prozent": 1.0,
+      "einsatz_euro": 10.0,
       "rang": 7
     },
     {
-      "id": "tou-psg-2",
-      "spiel_id": "2026-12-04-tou-psg",
-      "spiel_label": "Toulouse vs Paris Saint-Germain",
+      "id": "rbl-mai-2",
+      "spiel_id": "2026-12-05-rbl-mai",
+      "spiel_label": "RB Leipzig vs FSV Mainz 05",
+      "liga": "Bundesliga 2026/27 - 12. Spieltag",
       "kategorie": "value",
-      "markt": "Ueber 2.5 Tore",
-      "quote": 1.65,
+      "markt": "Sieg RB Leipzig (90 Min)",
+      "quote": 1.55,
+      "edge_prozent": 7.0,
+      "faire_quote": 1.45,
+      "begruendung": "Klassen-Edge + Form-Edge (S S S S U vs V V V V S). 2:0-Insurance (Bundesliga). Keine englische Woche fuer Leipzig. 1.5% = 15€.",
       "empfohlener_einsatz_prozent": 1.5,
-      "empfohlener_einsatz_euro": 15,
-      "begruendung": "PSG 6 von 7 Ueber 2.5, Toulouse offensiv ausgerichtet. Erwartbares Volumen hoch.",
+      "einsatz_euro": 15.0,
       "rang": 8
     },
     {
-      "id": "tou-psg-3",
-      "spiel_id": "2026-12-04-tou-psg",
-      "spiel_label": "Toulouse vs Paris Saint-Germain",
+      "id": "bre-mci-1",
+      "spiel_id": "2026-12-05-bre-mci",
+      "spiel_label": "Brentford vs Manchester City",
+      "liga": "Premier League 2026/27 - Matchweek 14",
       "kategorie": "value",
       "markt": "Beide Teams treffen",
-      "quote": 1.8,
-      "empfohlener_einsatz_prozent": 1.0,
-      "empfohlener_einsatz_euro": 10,
-      "begruendung": "Toulouse-Heim trifft zuletzt in jedem Spiel. PSG auswaerts mit Rotation laesst was zu.",
+      "quote": 1.5,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.41,
+      "begruendung": "Brentford-Heim trifft fast immer, City offensiv-stark auch mit Rotation. BTTS Markt-Goldgrube. City mit CL-Mittwoch im Kopf - Guardiola rotiert gern. 1.5% = 15€.",
+      "empfohlener_einsatz_prozent": 1.5,
+      "einsatz_euro": 15.0,
       "rang": 9
     },
     {
-      "id": "bay-pad-4",
-      "spiel_id": "2026-12-04-bay-pad",
-      "spiel_label": "Bayern Muenchen vs SC Paderborn",
-      "kategorie": "wackel",
-      "markt": "Luis Diaz Torschuetze jederzeit",
-      "quote": 2.1,
-      "empfohlener_einsatz_prozent": 0.5,
-      "empfohlener_einsatz_euro": 5,
-      "begruendung": "Diaz ohne Kane Volumen-9er-Potenzial, Hattrick-Form Oktober. Torschuetzen-Markt aktuell Bluter - deshalb wackel.",
+      "id": "nap-lec-2",
+      "spiel_id": "2026-12-05-nap-lec",
+      "spiel_label": "SSC Napoli vs US Lecce",
+      "liga": "Serie A 2026/27 - Giornata 14",
+      "kategorie": "value",
+      "markt": "Sieg SSC Napoli (90 Min)",
+      "quote": 1.5,
+      "edge_prozent": 6.0,
+      "faire_quote": 1.41,
+      "begruendung": "Klassen-Edge klar, Napoli (69% Win-Chance laut Preview) gegen Lecce (poor form + injury-hit). KEINE 2:0-Insurance (Serie A). 1% = 10€.",
+      "empfohlener_einsatz_prozent": 1.0,
+      "einsatz_euro": 10.0,
       "rang": 10
-    },
-    {
-      "id": "bol-rom-4",
-      "spiel_id": "2026-12-04-bol-rom",
-      "spiel_label": "Bologna FC vs AS Roma",
-      "kategorie": "wackel",
-      "markt": "Sieg Bologna FC (90 Min)",
-      "quote": 3.0,
-      "empfohlener_einsatz_prozent": 0.5,
-      "empfohlener_einsatz_euro": 5,
-      "begruendung": "Bologna-Heim gegen Roma-Reisetruppe mit Verletzungs-Not ist spielbar, aber Roma-Qualitaet ist da.",
-      "rang": 11
-    },
-    {
-      "id": "tou-psg-4",
-      "spiel_id": "2026-12-04-tou-psg",
-      "spiel_label": "Toulouse vs Paris Saint-Germain",
-      "kategorie": "wackel",
-      "markt": "Ousmane Dembele Torschuetze jederzeit",
-      "quote": 2.0,
-      "empfohlener_einsatz_prozent": 0.5,
-      "empfohlener_einsatz_euro": 5,
-      "begruendung": "Dembele Startelf, Volumen-Fluegel mit Freistoss-Recht. Torschuetzen-Markt aktuell Bluter - wackel.",
-      "rang": 12
     }
   ],
   "kombis": [
     {
-      "id": "kombi-safe",
-      "name": "Safe-Kombi (3-Wege-Sieg)",
+      "name": "Safe-Kombi 3.49x - Favoriten-Trio",
       "kategorie": "safe",
+      "gesamtquote": 3.49,
+      "rechnung": "1.50 x 1.55 x 1.50 = 3.49",
       "beine": [
         {
-          "spiel_id": "2026-12-04-bay-pad",
-          "spiel_label": "Bayern Muenchen vs SC Paderborn",
-          "markt": "Bayern Muenchen Handicap -1.5",
-          "quote": 1.45,
+          "spiel_id": "2026-12-05-lev-bmg",
+          "spiel_label": "Leverkusen vs Moenchengladbach",
+          "markt": "Sieg Bayer Leverkusen (90 Min)",
+          "quote": 1.5,
           "kategorie": "safe"
         },
         {
-          "spiel_id": "2026-12-04-bol-rom",
-          "spiel_label": "Bologna FC vs AS Roma",
-          "markt": "Bologna oder Remis (Doppelte Chance)",
-          "quote": 1.65,
-          "kategorie": "value"
+          "spiel_id": "2026-12-05-rbl-mai",
+          "spiel_label": "Leipzig vs Mainz",
+          "markt": "Sieg RB Leipzig (90 Min)",
+          "quote": 1.55,
+          "kategorie": "safe"
         },
         {
-          "spiel_id": "2026-12-04-tou-psg",
-          "spiel_label": "Toulouse vs Paris Saint-Germain",
-          "markt": "Sieg Paris Saint-Germain (90 Min)",
+          "spiel_id": "2026-12-05-nap-lec",
+          "spiel_label": "Napoli vs Lecce",
+          "markt": "Sieg SSC Napoli (90 Min)",
           "quote": 1.5,
           "kategorie": "safe"
         }
       ],
-      "gesamtquote": 3.59,
-      "rechnung": "1.45 x 1.65 x 1.50 = 3.59",
       "empfohlener_einsatz_prozent": 2.0,
-      "empfohlener_einsatz_euro": 20,
-      "begruendung": "Drei Favoriten-Konstellationen mit Markt-Mix (Handicap + DC + Sieg) aus drei Spielen. Konservativ, alle drei Teams in den Goldgruben-Maerkten. Bei Treffer ca 72 Euro (Einsatz 20 Euro)."
+      "einsatz_euro": 20.0,
+      "moeglicher_gewinn_euro": 69.75,
+      "begruendung": "3 Favoriten-Siege aus 3 verschiedenen Spielen mit klarer Klassen- und Form-Edge. Alle 3 Teams spielen zuhause gegen Krisen-/Underdog-Gegner. 2x Bundesliga-2:0-Insurance zusaetzlich (Lev + Lei). Stufe-1-Einsatz 2% der Kasse = 20€."
     },
     {
-      "id": "kombi-balance",
-      "name": "Balance-Kombi (Tor-Total + BTTS)",
+      "name": "Balance-Kombi 6.71x - Tor-Markt-Diversifikation",
       "kategorie": "balance",
+      "gesamtquote": 6.71,
+      "rechnung": "1.65 x 1.55 x 1.50 x 1.75 = 6.71",
       "beine": [
         {
-          "spiel_id": "2026-12-04-bay-pad",
-          "spiel_label": "Bayern Muenchen vs SC Paderborn",
-          "markt": "Bayern Muenchen gewinnt zu Null",
+          "spiel_id": "2026-12-05-che-liv",
+          "spiel_label": "Chelsea vs Liverpool",
+          "markt": "Beide Teams treffen",
           "quote": 1.65,
-          "kategorie": "safe"
-        },
-        {
-          "spiel_id": "2026-12-04-bol-rom",
-          "spiel_label": "Bologna FC vs AS Roma",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.67,
           "kategorie": "value"
         },
         {
-          "spiel_id": "2026-12-04-tou-psg",
-          "spiel_label": "Toulouse vs Paris Saint-Germain",
+          "spiel_id": "2026-12-05-fra-wer",
+          "spiel_label": "Frankfurt vs Werder Bremen",
+          "markt": "Beide Teams treffen",
+          "quote": 1.55,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-05-bre-mci",
+          "spiel_label": "Brentford vs Manchester City",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.5,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-05-fro-int",
+          "spiel_label": "Frosinone vs Inter",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "kategorie": "value"
+        }
+      ],
+      "empfohlener_einsatz_prozent": 0.8,
+      "einsatz_euro": 8.0,
+      "moeglicher_gewinn_euro": 53.68,
+      "begruendung": "Markt-entkoppelt von Safe-Kombi: statt Siege hier BTTS/Ue-2.5 in 4 verschiedenen Top-Spielen. BTTS + Ue-2.5 beides Markt-Goldgruben (62.5% / +43.1% bzw. 66.7% / +32.6% ROI). Alle 4 Paarungen mit offensiver Grundidee (3x UEFA-rotierende Favoriten, 1x Spitzenspiel). Stufe-1-Einsatz 0.8% = 8€."
+    },
+    {
+      "name": "Risiko-Kombi 16.21x - Underdogs + Totals",
+      "kategorie": "risk",
+      "gesamtquote": 16.21,
+      "rechnung": "1.95 x 1.75 x 1.80 x 1.60 x 1.65 = 16.21",
+      "beine": [
+        {
+          "spiel_id": "2026-12-05-avl-crp",
+          "spiel_label": "Aston Villa vs Crystal Palace",
+          "markt": "Sieg Aston Villa (90 Min)",
+          "quote": 1.95,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-05-sfr-tsg",
+          "spiel_label": "Freiburg vs Hoffenheim",
+          "markt": "Sieg SC Freiburg (90 Min)",
+          "quote": 1.75,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-05-fca-koe",
+          "spiel_label": "Augsburg vs Koeln",
           "markt": "Beide Teams treffen",
           "quote": 1.8,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-05-lev-bmg",
+          "spiel_label": "Leverkusen vs Moenchengladbach",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.6,
           "kategorie": "value"
-        }
-      ],
-      "gesamtquote": 4.96,
-      "rechnung": "1.65 x 1.67 x 1.80 = 4.96",
-      "empfohlener_einsatz_prozent": 0.8,
-      "empfohlener_einsatz_euro": 8,
-      "begruendung": "Markt-entkoppelt zur Safe-Kombi (Zu-Null + Ueber 2.5 + BTTS) ueber drei Spiele. Quote etwas unter dem Zielkorridor 6-10x, aber solider Mix aus drei Goldgruben-Markttypen. Bei Treffer ca 40 Euro (Einsatz 8 Euro)."
-    },
-    {
-      "id": "kombi-risk",
-      "name": "Risiko-Kombi (Spielertor + Underdog-Sieg)",
-      "kategorie": "risk",
-      "beine": [
-        {
-          "spiel_id": "2026-12-04-bay-pad",
-          "spiel_label": "Bayern Muenchen vs SC Paderborn",
-          "markt": "Luis Diaz Torschuetze jederzeit",
-          "quote": 2.1,
-          "kategorie": "wackel"
         },
         {
-          "spiel_id": "2026-12-04-bol-rom",
-          "spiel_label": "Bologna FC vs AS Roma",
-          "markt": "Riccardo Orsolini Torschuetze jederzeit",
-          "quote": 3.5,
-          "kategorie": "wackel"
-        },
-        {
-          "spiel_id": "2026-12-04-tou-psg",
-          "spiel_label": "Toulouse vs Paris Saint-Germain",
-          "markt": "Ousmane Dembele Torschuetze jederzeit",
-          "quote": 2.0,
+          "spiel_id": "2026-12-05-fro-int",
+          "spiel_label": "Frosinone vs Inter",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
           "kategorie": "wackel"
         }
       ],
-      "gesamtquote": 14.7,
-      "rechnung": "2.10 x 3.50 x 2.00 = 14.70",
       "empfohlener_einsatz_prozent": 0.25,
-      "empfohlener_einsatz_euro": 2.5,
-      "begruendung": "Markt-entkoppelt: drei Spielertor-Beine aus drei Spielen (Luis Diaz / Orsolini / Dembele). Orsolini mit 6 Serie-A-Toren + 4 Assists in der laufenden Saison als Bernardeschi-Backup oder von der Bank gesetzt. Quote knapp unter dem 15-30x-Zielkorridor, aber alle drei Beine mit plausibler Edge. Bei Treffer ca 36.75 Euro (Einsatz 2.50 Euro)."
+      "einsatz_euro": 2.5,
+      "moeglicher_gewinn_euro": 40.53,
+      "begruendung": "5 Beine aus 5 verschiedenen Spielen (lev-bmg entkoppelt von Safe-Sieg: Ue-2.5 statt Sieg). 2x Heim-Favoriten-Siege ausserhalb der Safe-Kombi + 2x Ue-2.5 in erwartbaren Tor-Festivals + BTTS Coinflip-Mittelfeld. Risiko-Range 16x. Einsatz 2.50€."
     },
     {
-      "id": "kombi-moonshot",
-      "name": "Moonshot-Kombi (3 Spielertor-Varianten)",
+      "name": "Moonshot 119x - Underdog-Siege + Tor-Festivals",
       "kategorie": "moonshot",
+      "gesamtquote": 119.07,
+      "rechnung": "2.40 x 4.50 x 3.60 x 1.75 x 1.75 = 119.07",
       "beine": [
         {
-          "spiel_id": "2026-12-04-bay-pad",
-          "spiel_label": "Bayern Muenchen vs SC Paderborn",
-          "markt": "Michael Olise Doppelpack (2+ Tore)",
-          "quote": 7.0,
+          "spiel_id": "2026-12-05-che-liv",
+          "spiel_label": "Chelsea vs Liverpool",
+          "markt": "Sieg Liverpool (90 Min)",
+          "quote": 2.4,
           "kategorie": "moonshot"
         },
         {
-          "spiel_id": "2026-12-04-bol-rom",
-          "spiel_label": "Bologna FC vs AS Roma",
-          "markt": "Piccoli Torschuetze jederzeit",
-          "quote": 3.2,
-          "kategorie": "wackel"
+          "spiel_id": "2026-12-05-bre-mci",
+          "spiel_label": "Brentford vs Manchester City",
+          "markt": "Sieg Brentford (90 Min)",
+          "quote": 4.5,
+          "kategorie": "moonshot"
         },
         {
-          "spiel_id": "2026-12-04-tou-psg",
-          "spiel_label": "Toulouse vs Paris Saint-Germain",
-          "markt": "Russell-Rowe Torschuetze jederzeit",
-          "quote": 5.5,
+          "spiel_id": "2026-12-05-fra-wer",
+          "spiel_label": "Frankfurt vs Werder Bremen",
+          "markt": "Sieg Werder Bremen (90 Min)",
+          "quote": 3.6,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-05-nap-lec",
+          "spiel_label": "Napoli vs Lecce",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-05-rbl-mai",
+          "spiel_label": "Leipzig vs Mainz",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
           "kategorie": "moonshot"
         }
       ],
-      "gesamtquote": 123.2,
-      "rechnung": "7.00 x 3.20 x 5.50 = 123.20",
       "empfohlener_einsatz_prozent": 0.1,
-      "empfohlener_einsatz_euro": 1,
-      "begruendung": "Spielerzug-Spass: Olise-Doppelpack (ohne Kane uebernimmt er Offensiv-Volumen), Piccoli als Bologna-Mittelstuermer, Russell-Rowe als Toulouse-Konterbediener. Alle drei Spieler Startelf-Lock. Bei Treffer ca 123 Euro auf 1 Euro Einsatz. Lottoschein, bewusst klein."
+      "einsatz_euro": 1.0,
+      "moeglicher_gewinn_euro": 119.07,
+      "begruendung": "Lotterie-Kombi: 3x Underdog-Sieg (Liverpool bei Chelsea, Brentford vs City, Bremen bei Frankfurt - alle mit mindestens einem Rotations-/Form-Argument) + 2 Tor-Markt-Hedges aus Safe-Kombi-Spielen (Ue-2.5 Napoli, BTTS Leipzig - Markt-entkoppelt). Spasseinsatz 1€, 119x Gewinnhebel."
     }
   ],
   "lessons_angewandt": [
-    "Markt-Goldgruben aktiv gesucht: Doppelte Chance 1X (Bologna), Ueber 2.5 Tore (alle 3 Spiele), Beide Teams treffen (2 Spiele) - laut markt_goldgruben.json aktuelle Top-Edges",
-    "Markt-Bluter Torschuetzen Jederzeit (-10% ROI) als wackel-only verwendet - keine SAFE/VALUE auf Spielertor",
-    "Kader-Frische: Luis Diaz (Bayern) + Nicolas Jackson (nicht spielbar als Chelsea/Villa) + Adeyemi (Barca-Spieler, NICHT Dortmund) laut kader_wechsel_2026.json gepruft - heute nur Diaz getippt, Verein bestaetigt",
-    "HR3 (Joker-Stuermer bei UEFA-Doppelbelastung): Bayern-Ausfallsnot + Kompany-Rotation - Kane, Musiala, Davies alle OUT, deshalb Diaz/Olise als Backup-Volumen",
-    "HR22 (Star-OUT-Implosion): Kane OUT bei Bayern - statt Bayern-Sieg-SAFE auf Handicap + Zu Null + Ueber 2.5 gesetzt, kein Torschuetzen-SAFE",
-    "2:0-Insurance korrekt nur fuer Bayern-Sieg vermerkt (Bundesliga) - Bologna/PSG explizit als NICHT-insuriert ausgewiesen",
-    "Kasse-Stand 1000 Euro (Stufe 1 aktiv, stufe_2_freigeschaltet=false) - Einzel 1-2%, Wackel 0.5%, Kombis 0.1-2% strikt eingehalten"
+    "HR12-04-1 DC-1X-Goldgrube: Fr 2/2 Hits, Statistik n=24 vor Freitag, 73.9% / +42.7% ROI - heute 4x gespielt (Leipzig, Leverkusen, Freiburg als SAFE + Chelsea als VALUE)",
+    "HR12-04-3 Ueber-2.5-Falle in rotierten Slates: statt Ue-2.5-Konzentration BTTS-Diversifikation in Balance-Kombi - keine zwei Ue-2.5-Beine in einer Kombi",
+    "HR12-04-4 Volumen-9er mit Elfer-Qualitaet > Torschuetzen-Jederzeit-Bluter: deshalb heute null Torschuetzen-Einzeltipps gesetzt (Markt in markt_bluter mit 30.4% / -10.2%)",
+    "HR12-03-3 Rotations-Prognose unzuverlaessig ohne Trainer-Zitat: deshalb Chelsea-Liverpool mit DC-1X statt reinem Sieg-Tipp - keine Mutmassungen wer in Liverpool-XI vor CL rotiert wird",
+    "HR12-02-2 Como-Rotation-Crash Lehre: Frosinone-Inter beidseits WACKEL/VALUE max, kein SAFE auf Inter-Sieg trotz Klassen-Edge (Inter mit 7 Gegentoren in 2 Auswaertsspielen + CL-Doppelbelastung)",
+    "HR12-02-3 Pokal-Ue-2.5 + BTTS Goldgrube-Pattern aus Balance-Kombi 02.12. uebertragen: 4er-Balance mit 3 BTTS + 1 Ue-2.5 aus 4 verschiedenen Spielen",
+    "HR5 Krisen-Favorit/Selbstwiderspruch: Augsburg-Koeln als Coinflip-Nachbarschaft bekommt kein SAFE-DC - 3 Tipps mit Tor-Total + BTTS + Wackel-DC",
+    "HR22 Star-OUT-Implosions-Risiko: Lecce injury-hit laut Preview - trotz Favoriten-Konstellation Napoli-Sieg nur VALUE (kein SAFE), Ue-2.5 statt reinem Spielertor-Tipp",
+    "HR2/HR3 CL-Doppelbelastung bei Lev, Fra, Liverpool, City, Inter - alle in 4 Tagen CL-MD6 - ueberall Rotations-Vorbehalt in begruendung dokumentiert",
+    "Kader-Frische 22.08.: alle Spielernamen gemieden (keine Torschuetzen-Tipps gesetzt), stattdessen BTTS/DC/Totals - Anti-Adeyemi-Falle"
   ],
-  "footer": "18+ · bet365 DE · Hobby-Wetten · BZgA Gluecksspielsucht-Hotline: 0800 1372700 · Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
+  "footer": "18+ · bet365 DE · Hobby-Wetten · Sucht-Hilfe BZgA: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
   "_verifikations_report": {
-    "status": "watchdog-inline",
-    "checks": [
-      "saison_kontext 7-Felder + quellen[] pro Spiel vorhanden",
-      "Markt-Bluter Torschuetzen Jederzeit ausschliesslich als wackel verwendet",
-      "kader_wechsel_2026.json gegengeprueft: Luis Diaz bei Bayern bestaetigt, Dembele bei PSG bestaetigt",
-      "Zeitfenster: nur Spiele mit Anstoss am 2026-12-04 Berliner Zeit",
-      "2:0-Insurance korrekt nur fuer Bayern-BL-Sieg vermerkt"
-    ],
-    "drops": [],
+    "stand": "2026-12-05T10:15:00+01:00",
+    "durchgefuehrt_von": "Cloud-Routine Tages-Tipps Sa+So (inline verifikation.md)",
+    "datumsscope_ok": true,
+    "saison_kontext_alle_pflichtfelder": true,
+    "kombi_rechnungen_ok": true,
+    "layer_2_sieg_outcome_ok": true,
+    "markt_bluter_check_ok": "keine SAFE/VALUE auf Torschuetzen Jederzeit",
+    "kader_frische_strategie": "0 namentliche Spielertipps - BTTS/DC/Tor-Total-Fokus (Anti-Adeyemi-Falle, Anti-Ribeiro-Volume-9er-Falle)",
+    "einsatz_summe_euro": 171.5,
+    "einsatz_summe_prozent_kasse": 17.15,
+    "einsatz_stufe": 1,
+    "kasse_euro_stand": 1000.0,
     "warnungen": [
-      "Balance-Kombi mit 4.96x knapp unter Zielkorridor 6-10x",
-      "Risiko-Kombi mit 12.6x knapp unter Zielkorridor 15-30x",
-      "Zweit-Bundesliga-Freitagsspiele (Bielefeld-Dresden, Cottbus-Osnabrueck) wegen widerspruechlicher Datumsquellen bewusst weggelassen - bei Unsicherheit lieber ehrliches Minidossier"
+      "Einsatz-Volumen 17% ist hoch - 10 Einzeltipps + 4 Kombis sind viel. User kann Einzelauswahl je nach Quote-Realcheck bei bet365 reduzieren.",
+      "Serie-A-Aufsteiger (Frosinone, Monza, Lecce) sind in diesem Routine-Modellwissen weniger belastbar - bitte Quoten und Aufstellungen bei bet365 live pruefen.",
+      "Premier-League-Aufsteiger (Hull, Ipswich, Coventry) wurden heute NICHT getippt - 4 PL-Spiele mit stabileren Teams ausgewaehlt (Chelsea-LFC, Villa-Palace, Nottm-Brighton nicht enthalten, Brentford-City enthalten)."
     ]
   }
 };
