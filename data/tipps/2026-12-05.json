@@ -98,11 +98,11 @@
       "tipps": [
         {
           "id": "lev-bmg-1",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Doppelte Chance 1X (Leverkusen oder Remis)",
           "quote": 1.18,
           "edge_prozent": 6.0,
-          "begruendung": "DC-1X Markt-Goldgrube (73.9% Hit / +42.7% ROI, n=24, Freitag 2/2). Leverkusen zuhause als Dritter gegen Tabellenletzten verliert fast nie. Faire Quote ~1.11, Quote 1.18 ergibt sauberen SAFE. Stufe-1-Einsatz 1.5% = 15€. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> safe->value]",
+          "begruendung": "DC-1X Markt-Goldgrube (73.9% Hit / +42.7% ROI, n=24, Freitag 2/2). Leverkusen zuhause als Dritter gegen Tabellenletzten verliert fast nie. Faire Quote ~1.11, Quote 1.18 ergibt sauberen SAFE. Stufe-1-Einsatz 1.5% = 15€. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> safe->value] [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> value->wackel]",
           "faire_quote": 1.11,
           "empfohlener_einsatz_prozent": 1.5,
           "einsatz_euro": 15.0,
