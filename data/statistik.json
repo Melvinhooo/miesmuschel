@@ -1,5 +1,5 @@
 {
-  "letzte_berechnung": "2026-12-05T06:15:17+00:00",
+  "letzte_berechnung": "2026-12-06T07:12:24+00:00",
   "gesamt": {
     "tipps": 251,
     "gewonnen": 154,
@@ -12,15 +12,15 @@
     "roi_prozent": 35.5
   },
   "letzte_30_tage": {
-    "tipps": 79,
-    "gewonnen": 40,
-    "verloren": 33,
+    "tipps": 68,
+    "gewonnen": 34,
+    "verloren": 28,
     "push": 0,
     "offen": 6,
-    "einsatz": 73.0,
-    "netto": 21.59,
+    "einsatz": 62.0,
+    "netto": 22.82,
     "trefferquote": 54.8,
-    "roi_prozent": 29.6
+    "roi_prozent": 36.8
   },
   "letzte_90_tage": {
     "tipps": 251,
@@ -2828,6 +2828,314 @@
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-05",
+      "gesamt": {
+        "tipps": 10,
+        "gewonnen": 7,
+        "verloren": 3,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 10.0,
+        "netto": 10.73,
+        "trefferquote": 70.0,
+        "roi_prozent": 107.3
+      },
+      "spiele": [
+        {
+          "id": "2026-12-05-che-liv",
+          "liga": "Premier League 2026/27 - Matchweek 14",
+          "heim": "Chelsea FC",
+          "gast": "Liverpool FC",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Doppelte Chance 1X (Chelsea oder Remis)",
+              "quote": 2.0,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 2.0,
+              "kommentar": "DC 1X: Chelsea gewonnen."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-lev-bmg",
+          "liga": "Bundesliga 2026/27 - 12. Spieltag",
+          "heim": "Bayer 04 Leverkusen",
+          "gast": "Borussia Moenchengladbach",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Doppelte Chance 1X (Leverkusen oder Remis)",
+              "quote": 1.18,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.18,
+              "kommentar": "DC 1X: Leverkusen gewonnen."
+            },
+            {
+              "markt": "Sieg Bayer Leverkusen (90 Min)",
+              "quote": 1.5,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.5,
+              "kommentar": "Sieg Leverkusen (Drehung nach HZ-Rueckstand)."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-rbl-mai",
+          "liga": "Bundesliga 2026/27 - 12. Spieltag",
+          "heim": "RB Leipzig",
+          "gast": "FSV Mainz 05",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Doppelte Chance 1X (Leipzig oder Remis)",
+              "quote": 1.22,
+              "kategorie": "safe",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "DC 1X: Mainz gewann auswaerts."
+            },
+            {
+              "markt": "Sieg RB Leipzig (90 Min)",
+              "quote": 1.55,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Sieg Leipzig verfehlt; 2:0-Insurance griff nicht (Leipzig nie 2+ vorn)."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-sfr-tsg",
+          "liga": "Bundesliga 2026/27 - 12. Spieltag",
+          "heim": "SC Freiburg",
+          "gast": "TSG Hoffenheim",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Doppelte Chance 1X (Freiburg oder Remis)",
+              "quote": 1.25,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.25,
+              "kommentar": "DC 1X: Remis zaehlt."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-fra-wer",
+          "liga": "Bundesliga 2026/27 - 12. Spieltag",
+          "heim": "Eintracht Frankfurt",
+          "gast": "SV Werder Bremen",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.55,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.55,
+              "kommentar": "BTTS: beide getroffen."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-bre-mci",
+          "liga": "Premier League 2026/27 - Matchweek 14",
+          "heim": "Brentford FC",
+          "gast": "Manchester City",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.5,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.5,
+              "kommentar": "BTTS: Haaland + Thiago."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-nap-lec",
+          "liga": "Serie A 2026/27 - Giornata 14",
+          "heim": "SSC Napoli",
+          "gast": "US Lecce",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Napoli (90 Min)",
+              "quote": 1.5,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Sieg Napoli verfehlt; 2:0-Insurance gilt in Serie A nicht."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-fro-int",
+          "liga": "Serie A 2026/27 - Giornata 14",
+          "heim": "Frosinone Calcio",
+          "gast": "FC Internazionale Milano",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.75,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.75,
+              "kommentar": "BTTS: 4-4."
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe-Kombi 3.49x - Favoriten-Trio",
+          "kategorie": "safe",
+          "gesamtquote": 3.49,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Bayer Leverkusen (90 Min)",
+              "quote": 1.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg RB Leipzig (90 Min)",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg SSC Napoli (90 Min)",
+              "quote": 1.5,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi 6.71x - Tor-Markt-Diversifikation",
+          "kategorie": "balance",
+          "gesamtquote": 6.71,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko-Kombi 16.21x - Underdogs + Totals",
+          "kategorie": "risk",
+          "gesamtquote": 16.21,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Aston Villa (90 Min)",
+              "quote": 1.95,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg SC Freiburg (90 Min)",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.8,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.6,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Moonshot 119x - Underdog-Siege + Tor-Festivals",
+          "kategorie": "moonshot",
+          "gesamtquote": 119.07,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Liverpool (90 Min)",
+              "quote": 2.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Brentford (90 Min)",
+              "quote": 4.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Werder Bremen (90 Min)",
+              "quote": 3.6,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-04",
       "gesamt": {
