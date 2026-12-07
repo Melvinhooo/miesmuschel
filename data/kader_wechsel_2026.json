@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-06 (Watchdog-Auswertung 2026-12-05 - Phillip Tietz (Augsburg -> Mainz, Jan 2026) ergaenzt, da er fuer Mainz bei Leipzig traf. Keine weiteren Fehlzuordnungen aufgefallen.)",
+  "stand": "2026-12-07 (Maintenance-Routine 2026-12-07 - Elche-Trainerwechsel Anselmi -> Contreras (Interim) am 06.12. ergaenzt; Benfica-Nachfolger Marco Silva (seit 10.06.2026, Vertrag bis 2028) nachgetragen; Glasner-Status Nottingham Forest auf 2026-12-06 bestaetigt (weiter im Amt, 4 Pkt. Luft auf Abstiegsplatz). Transferfenster geschlossen bis 01.01.2027 - kein Winter-Transfer-Update noetig. Watchdog-Auswertung 2026-12-05 hatte Phillip Tietz ergaenzt.)",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -1289,12 +1289,13 @@
     },
     {
       "verein": "SL Benfica",
-      "trainer_neu": "offen (live pruefen)",
+      "trainer_neu": "Marco Silva",
       "trainer_alt": "Jose Mourinho",
-      "seit": "2026-07",
-      "hinweis": "Mourinho verliess Benfica zur Saison 2026/27 in Richtung Real Madrid. Benfica-Nachfolger vor CL-/Europapokal-Tipps live pruefen (kicker.de, transfermarkt Trainerhistorie).",
-      "quelle": "https://www.aljazeera.com/sports/2026/6/11/jose-mourinho-named-real-madrid-coach-on-three-year-deal",
-      "stand": "2026-08-30"
+      "seit": "2026-06-10",
+      "vertrag_bis": "2028-06 (Option auf +1 Jahr)",
+      "hinweis": "Lueckenschluss per Maintenance 07.12.2026: Marco Silva nach 5 Jahren Fulham (bis Mai 2026) als Mourinho-Nachfolger bei Benfica, 2-Jahres-Vertrag mit Option. Taktische Aussagen ueber Benfica NICHT auf Mourinho-Stand stuetzen - Silva spielt besitzorientiertes 4-2-3-1 mit hohem Pressing (Fulham-Linie).",
+      "quelle": "https://sports.yahoo.com/articles/marco-silva-named-benfica-head-141000046.html",
+      "stand": "2026-12-07"
     },
     {
       "verein": "Athletic Club Bilbao",
@@ -1576,9 +1577,28 @@
       "hinweis": "Lustrinelli am 29.11.2026 nach 1:2-Heimpleite gegen Mainz 05 entlassen - 13 Pflichtspiele, Klassenerhalt gefaehrdet. Thorup (56, Daene) nach Sky-/Blick-/SRF-Berichten als Nachfolger bestaetigt, Vertrag bis 2029. War 2023-2025 Augsburg-Trainer (Bundesliga-Erfahrung), zuletzt KRC Genk (kurz). Horst Heldt verlaesst Union zum Saisonende. Dritter Bundesliga-Wechsel 2026/27 (nach Gladbach + Nottingham-Thema). Taktische Aussagen ueber Union NICHT mehr auf Lustrinelli-Stand stuetzen - Thorup spielt kompaktes 4-3-3 / 3-4-3 mit Konter-Fokus, in Augsburg historisch tiefstehend mit Set-Piece-Dichte. Zu-Null-Quote und Unter-2.5-Markt bei Union ab jetzt vorsichtig aufwerten sobald Thorup-Erstelf steht.",
       "quelle": "https://sport.sky.de/fussball/artikel/sky-exklusiv-jess-thorup-wird-neuer-trainer-von-union-berlin/13617936/35311",
       "stand": "2026-11-30"
+    },
+    {
+      "verein": "Elche CF",
+      "trainer_neu": "Pepe Contreras (Interim)",
+      "trainer_alt": "Martin Anselmi",
+      "seit": "2026-12-06",
+      "vertrag_bis": null,
+      "hinweis": "Anselmi am 06.12.2026 nach 2:0-Niederlage bei Osasuna im Sadar entlassen - Elche steht bei Platz 19, 2 Punkte Rueckstand auf Non-Abstiegsplatz nach 5 sieglosen LaLiga-Spielen; Copa-Pleite in der Woche davor gegen Drittligist Cartagena. Sporting Director Pepe Contreras uebernimmt vorerst kommissarisch, endgueltiger Nachfolger offen. Vierter LaLiga-Trainerwechsel 2026/27 (nach Valencia / Osasuna / Espanyol). Bis zur Bekanntgabe: Elche-Aufstellungs-Vorschau JEDES Spiel live pruefen. Taktische Aussagen NICHT mehr auf Anselmi-Stand stuetzen - Interim bedeutet pragmatisches 4-4-2 und Krisen-Stabilisierung, erhoehtes Unter-2.5-Signal in den naechsten 2-3 Spielen.",
+      "quelle": "https://www.infobae.com/america/agencias/2026/12/06/el-argentino-martin-anselmi-destituido-como-entrenador-del-elche/",
+      "stand": "2026-12-07"
+    },
+    {
+      "verein": "Nottingham Forest",
+      "trainer": "Oliver Glasner",
+      "seit": "2026-07",
+      "status": "weiter im Amt trotz Druck (Stand 07.12.)",
+      "hinweis": "Status 07.12.2026: Glasner nach Sieg gegen Chelsea + Remis gegen Hull City + 0:0 gegen Brighton weiter im Amt, Forest vier Punkte ueber dem Abstiegsstrich vor dem 14. Spieltag. Beinsports: 'Forest boss Glasner aiming to end hectic week on a high' (04.12.). KEIN Trainerwechsel bestaetigt - dennoch Aufstellungs-Vorschau am Spieltag weiter live pruefen.",
+      "quelle": "https://www.beinsports.com/en-us/soccer/premier-league/articles/forest-boss-glasner-aiming-to-end-hectic-week-on-a-high-2026-12-04",
+      "stand": "2026-12-07"
     }
   ],
-  "trainer_hinweis": "4 von 18 Bundesliga-Klubs mit Trainerwechsel zur Saison 2026/27 (Leverkusen, Frankfurt, Leipzig, Union). Zum Saisonstart sind nur drei Cheftrainer laenger als zwei Jahre im Amt: Hoeness (Stuttgart), Kompany (Bayern), Schuster (Freiburg). Alle uebrigen Vereine und alle anderen Ligen pro Spiel live pruefen (kicker.de / transfermarkt Trainer-Historie). Eine taktische Aussage im Stil von 'Trainer X laesst offensiv spielen' ist wertlos, wenn X seit Juli weg ist. Fulham hat mit Arbeloa (ex-Real Madrid) einen neuen Trainer, Silva zu Benfica (bestaetigt 25.08.2026). Saison-Verlauf (Stand 15.11.2026): erster Bundesliga-Wechsel Gladbach 13.09. (Polanski -> Lichte Interim -> Blessin ab 22.09. permanent, Vertrag bis 2028); sechs Serie-A-Wechsel Fiorentina 07.09. (Grosso -> Vanoli), Bologna 16.09. (Tedesco -> Palladino), Parma 27.09. (Cuesta -> Gilardino ab 30.09. permanent, Weltmeister 2006), Venezia 13.10. (Stroppa -> Nicola), Udinese 01.11. (Runjaic -> Zanetti), Sassuolo 09.11. (Aquilani -> D'Aversa ab 10.11.); AC Milan 06. (Allegri -> Amorim verifiziert 26.10.); drei LaLiga-Wechsel Valencia 13.09. (Corberan -> Aguirre ab 23.09.), Osasuna 12.10. (Ramis -> Arrasate), Espanyol 27.10. (Gonzalez -> Sarabia ab 28.10.); drei Premier-League-Wechsel West Ham 27.09. (Potter -> Nuno Espirito Santo, sofort auf 3 Jahre), Man Utd 12.11. (Carrick -> Pochettino ab 18.11., Vertrag bis 2029), Crystal Palace 12.11. (Sage entlassen, Thomas Frank seit 16.11. offiziell, Vertrag bis 2029); zweiter Bundesliga-Wechsel Union Berlin 29.11. (Lustrinelli -> Thorup ab 30.11., Vertrag bis 2029). Interim-Rollen aktuell: keine offenen Positionen. Nottingham Forest: Glasner trotz anhaltendem Druck noch im Amt - vor Forest-Tipps weiterhin Aufstellungs-Vorschau live pruefen. Benfica (nach Mourinho-Abgang) noch offen - vor Europapokal-Tipps auf diese Klubs live pruefen. Bayern-Interim durch Kompany-Krankheit: Aaron Danks seit Mitte Okt.",
+  "trainer_hinweis": "4 von 18 Bundesliga-Klubs mit Trainerwechsel zur Saison 2026/27 (Leverkusen, Frankfurt, Leipzig, Union). Zum Saisonstart sind nur drei Cheftrainer laenger als zwei Jahre im Amt: Hoeness (Stuttgart), Kompany (Bayern), Schuster (Freiburg). Alle uebrigen Vereine und alle anderen Ligen pro Spiel live pruefen (kicker.de / transfermarkt Trainer-Historie). Eine taktische Aussage im Stil von 'Trainer X laesst offensiv spielen' ist wertlos, wenn X seit Juli weg ist. Fulham hat mit Arbeloa (ex-Real Madrid) einen neuen Trainer, Silva zu Benfica (bestaetigt 10.06.2026, Nachtrag Maintenance 07.12.). Saison-Verlauf (Stand 07.12.2026): erster Bundesliga-Wechsel Gladbach 13.09. (Polanski -> Lichte Interim -> Blessin ab 22.09. permanent, Vertrag bis 2028); sechs Serie-A-Wechsel Fiorentina 07.09. (Grosso -> Vanoli), Bologna 16.09. (Tedesco -> Palladino), Parma 27.09. (Cuesta -> Gilardino ab 30.09. permanent, Weltmeister 2006), Venezia 13.10. (Stroppa -> Nicola), Udinese 01.11. (Runjaic -> Zanetti), Sassuolo 09.11. (Aquilani -> D'Aversa ab 10.11.); AC Milan 06. (Allegri -> Amorim verifiziert 26.10.); vier LaLiga-Wechsel Valencia 13.09. (Corberan -> Aguirre ab 23.09.), Osasuna 12.10. (Ramis -> Arrasate), Espanyol 27.10. (Gonzalez -> Sarabia ab 28.10.), Elche 06.12. (Anselmi -> Contreras Interim ab 06.12., permanenter Nachfolger offen); drei Premier-League-Wechsel West Ham 27.09. (Potter -> Nuno Espirito Santo, sofort auf 3 Jahre), Man Utd 12.11. (Carrick -> Pochettino ab 18.11., Vertrag bis 2029), Crystal Palace 12.11. (Sage entlassen, Thomas Frank seit 16.11. offiziell, Vertrag bis 2029); zweiter Bundesliga-Wechsel Union Berlin 29.11. (Lustrinelli -> Thorup ab 30.11., Vertrag bis 2029). Interim-Rollen aktuell: Elche (Contreras). Nottingham Forest: Glasner trotz anhaltendem Druck noch im Amt (Stand 07.12.) - vor Forest-Tipps weiterhin Aufstellungs-Vorschau live pruefen. Napoli (De Laurentiis erwaegt Allegri-Trennung Stand 01.12.) im Monitoring. Bayern-Interim durch Kompany-Krankheit: Aaron Danks seit Mitte Okt.",
   "quellen": [
     "https://www.bundesliga.com/en/bundesliga/news/official-bundesliga-transfer-centre-summer-2026-37051",
     "https://www.tntsports.co.uk/football/transfers/2026-2027/deadline-day-summer-2026-done-deals-premier-league-la-liga-serie-a-ligue-1-bundesliga_sto23333078/story.shtml",
@@ -1608,6 +1628,9 @@
     "https://www.cpfc.co.uk/news/announcement/pierre-sage-appointed-crystal-palace-manager/",
     "https://www.corrieredellosport.it/news/calcio/serie-a/sassuolo/2026/11/10-152509327/ufficiale_d_aversa_al_sassuolo_il_nuovo_allenatore_dopo_l_esonero_di_aquilani",
     "https://www.goal.com/en/news/mauricio-pochettino-manchester-united-manager-usmnt-liverpool/bltce123719a1128621",
-    "https://www.goal.com/en/news/crystal-palace-sack-pierre-sage-thomas-frank-tottenham/blt5cd90c43e1ed687b"
+    "https://www.goal.com/en/news/crystal-palace-sack-pierre-sage-thomas-frank-tottenham/blt5cd90c43e1ed687b",
+    "https://www.infobae.com/america/agencias/2026/12/06/el-argentino-martin-anselmi-destituido-como-entrenador-del-elche/",
+    "https://sports.yahoo.com/articles/marco-silva-named-benfica-head-141000046.html",
+    "https://www.beinsports.com/en-us/soccer/premier-league/articles/forest-boss-glasner-aiming-to-end-hectic-week-on-a-high-2026-12-04"
   ]
 }
