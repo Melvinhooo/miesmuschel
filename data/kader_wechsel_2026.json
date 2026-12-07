@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-07 (Maintenance-Routine 2026-12-07 - Elche-Trainerwechsel Anselmi -> Contreras (Interim) am 06.12. ergaenzt; Benfica-Nachfolger Marco Silva (seit 10.06.2026, Vertrag bis 2028) nachgetragen; Glasner-Status Nottingham Forest auf 2026-12-06 bestaetigt (weiter im Amt, 4 Pkt. Luft auf Abstiegsplatz). Transferfenster geschlossen bis 01.01.2027 - kein Winter-Transfer-Update noetig. Watchdog-Auswertung 2026-12-05 hatte Phillip Tietz ergaenzt.)",
+  "stand": "2026-12-07 (Auswertung 06.12. - Woltemade-Leihe Newcastle->Juventus seit 01.09. ergaenzt (kader-verifikations-fehler bei new-sun-3), Lazio-Trainer Gattuso seit 23.06.2026 ergaenzt (Sarri-Atalanta bereits bestaetigt).)",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -559,6 +559,15 @@
       "ablöse_mio": 4,
       "hinweis": "Winter-Transfer Jan 2026 - Augsburg -> Mainz. Aufgefallen bei Watchdog-Auswertung 05.12.2026: traf in der 2. Minute zum 0:1 fuer Mainz bei Leipzig (1:3-Auswaertssieg). Nicht mehr als Augsburg-Spieler tippen; als Mainz-Torschuetzen-Volumen-Kandidat vermerken.",
       "quelle": "https://www.fcaugsburg.de/en/article/phillip-tietz-moves-to-1-fsv-mainz-05-22715"
+    },
+    {
+      "spieler": "Nick Woltemade",
+      "von": "Newcastle United",
+      "nach": "Juventus (Leihe bis 30.06.2027)",
+      "datum": "2026-09-01",
+      "hinweis": "Leihe Deadline-Day 01.09.2026 - Leihgebuehr ca. £3.5m, keine Kaufoption. NIE mehr als Newcastle-Torschuetze tippen. Aufgefallen bei Auswertung 06.12.2026: Woltemade stand im Juve-4:0 gegen Udinese als Startelf, traf 51' (Ersatz fuer gesperrten Kolo Muani). Parallel im Dossier 06.12. als Newcastle-Torschuetze fuer das Tyne-Wear-Derby getippt - verlor zwangslaeufig.",
+      "quelle": "https://www.juventus.com/en/news/articles/nick-woltemade-joins-01-09-26",
+      "stand": "2026-12-07"
     }
   ],
   "zugaenge_neue_optionen": [
@@ -1595,6 +1604,16 @@
       "status": "weiter im Amt trotz Druck (Stand 07.12.)",
       "hinweis": "Status 07.12.2026: Glasner nach Sieg gegen Chelsea + Remis gegen Hull City + 0:0 gegen Brighton weiter im Amt, Forest vier Punkte ueber dem Abstiegsstrich vor dem 14. Spieltag. Beinsports: 'Forest boss Glasner aiming to end hectic week on a high' (04.12.). KEIN Trainerwechsel bestaetigt - dennoch Aufstellungs-Vorschau am Spieltag weiter live pruefen.",
       "quelle": "https://www.beinsports.com/en-us/soccer/premier-league/articles/forest-boss-glasner-aiming-to-end-hectic-week-on-a-high-2026-12-04",
+      "stand": "2026-12-07"
+    },
+    {
+      "verein": "SS Lazio",
+      "trainer_neu": "Gennaro Gattuso",
+      "trainer_alt": "Maurizio Sarri",
+      "seit": "2026-06-23",
+      "vertrag_bis": "2028-06",
+      "hinweis": "Gattuso ersetzt Sarri (geschasst 27.05.2026 nach 9. Platz + Coppa-Finale-Pleite). Sarri jetzt bei Atalanta nach Gasperini-Abgang. Lazio 06.12.2026 Spitzenreiter (nach 2:2 vs Atalanta +3). Taktische Aussagen zu Lazio NICHT mehr auf Sarri-Stand stuetzen.",
+      "quelle": "https://www.beinsports.com/en-us/soccer/serie-a/articles/gattuso-succeeds-sarri-at-lazio-2026-06-23",
       "stand": "2026-12-07"
     }
   ],
