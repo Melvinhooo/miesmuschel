@@ -46,14 +46,15 @@
         },
         {
           "id": "ven-sas-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Venezia oder Remis (Doppelte Chance 1X)",
           "quote": 1.45,
           "edge_prozent": 5.5,
-          "begruendung": "Venezia zuhause mit Heimvorteil-Edge; Sassuolo auswaerts bei 6 Niederlagen in 7 Spielen + 6 Ausfaelle im Kader (Kone, Leysen, Boloca, Pieragnolo, Adzic, Turati) ist zur Zeit kein Auswaerts-Gegner, der Druck macht. DC 1X ist Markt-Goldgrube im System (31 Tipps, 73.3% Hitrate, +55.1% ROI) - aktiv gesucht. 2.15 auf Venezia-Sieg direkt ist aber WACKEL, weil Venezia selbst zu zahnlos ist, um durchzustechen. Stake Stufe 1: 2% = 20 EUR.",
+          "begruendung": "Venezia zuhause mit Heimvorteil-Edge; Sassuolo auswaerts bei 6 Niederlagen in 7 Spielen + 6 Ausfaelle im Kader (Kone, Leysen, Boloca, Pieragnolo, Adzic, Turati) ist zur Zeit kein Auswaerts-Gegner, der Druck macht. DC 1X ist Markt-Goldgrube im System (31 Tipps, 73.3% Hitrate, +55.1% ROI) - aktiv gesucht. 2.15 auf Venezia-Sieg direkt ist aber WACKEL, weil Venezia selbst zu zahnlos ist, um durchzustechen. Stake Stufe 1: 2% = 20 EUR. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> value->wackel]",
           "faire_quote": 1.37,
           "empfohlener_einsatz_prozent": 2.0,
-          "stake_euro": 20.0
+          "stake_euro": 20.0,
+          "_saison_kontext_sanity_downgrade": true
         },
         {
           "id": "ven-sas-3",
@@ -168,7 +169,8 @@
       "quote": 1.35,
       "empfohlener_einsatz_prozent": 2.0,
       "stake_euro": 20.0,
-      "begruendung": "Scontro diretto salvezza mit Angst-Muster: Venezia schwaechste Offensive der Liga (0.6 Tore/Spiel, 5/6 Spiele ohne Tor), Sassuolo 3 Spiele ohne Tor. 4+ Tore extrem unwahrscheinlich. SAFE in Liga-Goldgrube Serie A Giornata 14."
+      "begruendung": "Scontro diretto salvezza mit Angst-Muster: Venezia schwaechste Offensive der Liga (0.6 Tore/Spiel, 5/6 Spiele ohne Tor), Sassuolo 3 Spiele ohne Tor. 4+ Tore extrem unwahrscheinlich. SAFE in Liga-Goldgrube Serie A Giornata 14.",
+      "rang": 1
     },
     {
       "id": "fio-cag-1",
@@ -179,7 +181,8 @@
       "quote": 1.7,
       "empfohlener_einsatz_prozent": 2.0,
       "stake_euro": 20.0,
-      "begruendung": "Markt-Goldgrube Ueber 2.5 (+32.6% ROI). Fiorentina-Heim 85% der Spiele mit >2 Toren. Cagliari-Abwehr labil (9 Gegentore in 5 Spielen). Pronostico-Konsens Eurosport."
+      "begruendung": "Markt-Goldgrube Ueber 2.5 (+32.6% ROI). Fiorentina-Heim 85% der Spiele mit >2 Toren. Cagliari-Abwehr labil (9 Gegentore in 5 Spielen). Pronostico-Konsens Eurosport.",
+      "rang": 2
     },
     {
       "id": "fio-cag-2",
@@ -190,7 +193,8 @@
       "quote": 1.72,
       "empfohlener_einsatz_prozent": 1.5,
       "stake_euro": 15.0,
-      "begruendung": "Markt-Goldgrube BTTS Ja (+66% ROI). Cagliari auswaerts regelmaessig an Toren beteiligt, Fiorentina-Heim offensiv-produktiv."
+      "begruendung": "Markt-Goldgrube BTTS Ja (+66% ROI). Cagliari auswaerts regelmaessig an Toren beteiligt, Fiorentina-Heim offensiv-produktiv.",
+      "rang": 3
     },
     {
       "id": "ven-sas-2",
@@ -201,7 +205,8 @@
       "quote": 1.45,
       "empfohlener_einsatz_prozent": 2.0,
       "stake_euro": 20.0,
-      "begruendung": "Markt-Goldgrube DC 1X (73.3% Hitrate, +55.1% ROI). Sassuolo auswaerts (6 Niederlagen in 7) + 6 Ausfaelle. Sicherer als Venezia-Sieg direkt."
+      "begruendung": "Markt-Goldgrube DC 1X (73.3% Hitrate, +55.1% ROI). Sassuolo auswaerts (6 Niederlagen in 7) + 6 Ausfaelle. Sicherer als Venezia-Sieg direkt.",
+      "rang": 4
     },
     {
       "id": "ven-sas-3",
@@ -212,7 +217,8 @@
       "quote": 1.75,
       "empfohlener_einsatz_prozent": 1.5,
       "stake_euro": 15.0,
-      "begruendung": "Aggressivere Tor-Linie als Unter 3.5. Xg-Erwartung unter 2.0 Tore. Riskier als Unter 3.5, daher VALUE."
+      "begruendung": "Aggressivere Tor-Linie als Unter 3.5. Xg-Erwartung unter 2.0 Tore. Riskier als Unter 3.5, daher VALUE.",
+      "rang": 5
     },
     {
       "id": "fio-cag-3",
@@ -223,7 +229,8 @@
       "quote": 1.32,
       "empfohlener_einsatz_prozent": 1.0,
       "stake_euro": 10.0,
-      "begruendung": "DC 1X Goldgrube, aber Fiorentina selbst Krisenverein (9 Pkt). Niedrige Quote = enger Zehnender Edge. Eher Kombi-Bein als Einzel-Tipp."
+      "begruendung": "DC 1X Goldgrube, aber Fiorentina selbst Krisenverein (9 Pkt). Niedrige Quote = enger Zehnender Edge. Eher Kombi-Bein als Einzel-Tipp.",
+      "rang": 6
     },
     {
       "id": "fio-cag-4",
@@ -234,7 +241,8 @@
       "quote": 1.75,
       "empfohlener_einsatz_prozent": 0.5,
       "stake_euro": 5.0,
-      "begruendung": "Pronostico-Konsens tippt 2:1 Fiorentina. Heim-Vanoli-Impuls. Krise schwaecht aber Sieg-Edge - daher Wackel."
+      "begruendung": "Pronostico-Konsens tippt 2:1 Fiorentina. Heim-Vanoli-Impuls. Krise schwaecht aber Sieg-Edge - daher Wackel.",
+      "rang": 7
     },
     {
       "id": "ven-sas-4",
@@ -245,7 +253,8 @@
       "quote": 1.95,
       "empfohlener_einsatz_prozent": 0.5,
       "stake_euro": 5.0,
-      "begruendung": "Beide auf Null-Tor-Serien, Shutout plausibel. Risiko: Standardsituationen koennen immer mal reinrutschen."
+      "begruendung": "Beide auf Null-Tor-Serien, Shutout plausibel. Risiko: Standardsituationen koennen immer mal reinrutschen.",
+      "rang": 8
     }
   ],
   "kombis": [
