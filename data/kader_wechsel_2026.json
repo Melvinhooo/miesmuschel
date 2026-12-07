@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-07 (Auswertung 06.12. - Woltemade-Leihe Newcastle->Juventus seit 01.09. ergaenzt (kader-verifikations-fehler bei new-sun-3), Lazio-Trainer Gattuso seit 23.06.2026 ergaenzt (Sarri-Atalanta bereits bestaetigt).)",
+  "stand": "2026-12-07 (Watchdog Tages-Routine Mo-Fr: Kean-Fiorentina->Como-Abgang + Mastantuono-Real-Leihe ergaenzt nach Eurosport-/ilfoglio-Preview fuer Fiorentina-Cagliari.)",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -567,6 +567,15 @@
       "datum": "2026-09-01",
       "hinweis": "Leihe Deadline-Day 01.09.2026 - Leihgebuehr ca. £3.5m, keine Kaufoption. NIE mehr als Newcastle-Torschuetze tippen. Aufgefallen bei Auswertung 06.12.2026: Woltemade stand im Juve-4:0 gegen Udinese als Startelf, traf 51' (Ersatz fuer gesperrten Kolo Muani). Parallel im Dossier 06.12. als Newcastle-Torschuetze fuer das Tyne-Wear-Derby getippt - verlor zwangslaeufig.",
       "quelle": "https://www.juventus.com/en/news/articles/nick-woltemade-joins-01-09-26",
+      "stand": "2026-12-07"
+    },
+    {
+      "spieler": "Moise Kean",
+      "von": "ACF Fiorentina",
+      "nach": "Como 1907",
+      "datum": "2026-08",
+      "hinweis": "Nicht mehr als Fiorentina-Torschuetze tippen. Wechsel im Sommer 2026 nach Como. Fiorentina-Angriff 2026/27 unter Vanoli/Pellegrino-Beto-Gonçalves umgebaut. Aufgefallen beim Watchdog-Lauf 2026-12-07 (Fiorentina-Cagliari-Preview) - Eurosport-Preview bestaetigt: 'in estate l attacco ha perso Kean, passato al Como, e Gudmundsson, finito alla Lazio'.",
+      "quelle": "https://www.eurosport.it/scommesse/fiorentina-cagliari-pronostico-7-12-2026/",
       "stand": "2026-12-07"
     }
   ],
@@ -1148,6 +1157,15 @@
       "stand": "2026-12-02",
       "hinweis": "Kiel-Fruehtor-Schuetze (9.) beim 5:2 gegen Koeln am 01.12.2026. 2.BL-Scorer-Option.",
       "quelle": "https://www.sportschau.de/fussball/dfbpokal/kiel-erlebt-grossen-pokalabend-gegen-koeln,spielbericht-dfb-pokal-hoelstein-kiel-fc-koeln-100.html"
+    },
+    {
+      "spieler": "Franco Mastantuono",
+      "nach": "ACF Fiorentina",
+      "von": "Real Madrid (Leihe)",
+      "datum": "2026-08-24",
+      "hinweis": "Argentinischer Offensiv-Spieler, 18 Jahre, Trikotnummer 30. Leihe ohne Kaufoption von Real Madrid ('Paratici secured Mastantuono on a straight loan'). Spielt im 4-3-3 unter Vanoli zentral im Mittelfeld hinter dem Sturm, nicht als klassischer Stuermer - Torschuetzen-Tipp nur mit Form-Edge-Verifikation.",
+      "quelle": "https://www.ilfoglio.it/en/sport/2026/08/24/news/a-mastantuono-to-mark-fiorentinas-centenary--405311",
+      "stand": "2026-12-07"
     }
   ],
   "trainer_2026_27": [
