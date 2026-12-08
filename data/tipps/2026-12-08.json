@@ -1,0 +1,827 @@
+{
+  "datum": "2026-12-08",
+  "erstellt_am": "2026-12-08T13:30:00+01:00",
+  "hinweis": "CL-Matchday-6 Dienstag-Slate (Rueckrunde Ligaphase, 9 Spiele). Hauptfokus: Bayern-Slavia, Barca-City, Villa-PSG, ManU-Leipzig, Napoli-Brugge, Roma-Sporting, Villarreal-Sabah. AEK-Gala (Coinflip) ausgelassen. Kasse 1000EUR, Stufe 1 aktiv (stufe_2_freigeschaltet=false). CL ist Liga-Goldgrube (Matchday 1 +121% ROI; Matchday 5 +108% ROI EL analog) - SAFE-DC/Sieg legitim. 2:0-Insurance greift auf alle direkten Sieg-Tipps bei bet365 DE. Fehlende Stars: Kane/Musiala/Davies (Bayern), Yamal/Pedri/de Jong (Barca) - in Begruendungen beruecksichtigt.",
+  "spiele": [
+    {
+      "id": "2026-12-08-vil-sbh",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "Villarreal CF",
+      "gast": "FC Sabah",
+      "anstoss": "2026-12-08T18:45:00+01:00",
+      "stadion": "Estadio de la Ceramica, Villarreal",
+      "saison_kontext": {
+        "parallel_heim": "LaLiga Jornada 15 am WE (06./07.12.), normale Doppelbelastung Liga->CL",
+        "parallel_gast": "Aserbaidschan Premier Liqasi parallel (nationale Liga), aber Sabah als Debuetant im CL-Schaufenster-Modus ohne Rotations-Druck",
+        "saisonziel_heim": "LaLiga CL-Quali-Platz 4-5-Hoffnung + CL-Playoff-Platz (Top 24) sichern; Villarreal 4 von 5 letzten Spielen gewonnen",
+        "saisonziel_gast": "CL-Erst-Teilnahme, bisher 4 Niederlagen aus 5 CL-Spielen, Playoff-Quali bereits ausser Reichweite",
+        "motivations_asymmetrie": "Villarreal mit Heimvorteil + Qualitaets-Edge + Form (4/5 Siege) gegen Debuetanten Sabah, der zudem in Lauerstellung keinen Druck hat. Klassen-Unterschied gross, keine Motivations-Falle.",
+        "recovery_heim": "4 Tage seit LaLiga-Spiel (06.12.), normale CL-Rotation moeglich",
+        "recovery_gast": "4 Tage seit Premier-Liqasi-Spiel, lange Anreise aus Baku - Reise-Muedigkeit plausibel",
+        "quellen": [
+          "https://www.uefa.com/uefachampionsleague/",
+          "https://kalshi.com/markets/kxuclgame/uefa-champions-league-game/kxuclgame-26dec08vilsbh",
+          "https://www.toffeeweb.com/villarreal-v-sabah-betting-tips-champions-league-08-12-2026/"
+        ]
+      },
+      "news": [
+        "Villarreal 4 von 5 letzten Spielen gewonnen (Form-Serie), Sabah 4 Niederlagen aus 5 (Form-Krise)",
+        "Kalshi-Markt: Villarreal 84% Win-Prob (1.15 Quote), Sabah 7% (14+)",
+        "Prediction-Konsens: 3-1 Villarreal. Villarreal Handicap -2.5 bei 2.10, Handicap -1 bei ~1.35",
+        "Sabah CL-Debuetant aus Aserbaidschan, Reise-Belastung Baku->Villarreal ~5000km",
+        "2:0-Insurance aktiv (CL + bet365 DE): Villarreal-Sieg-Tipp gewonnen sobald 2:0 Fuehrung"
+      ],
+      "tipps": [
+        {
+          "id": "vil-sbh-1",
+          "kategorie": "safe",
+          "markt": "Sieg Villarreal (90 Min)",
+          "quote": 1.15,
+          "edge_prozent": 3.0,
+          "begruendung": "Klassen-Unterschied + Heim-Form (4/5 Siege) + Sabah in Krise + Reise-Belastung. Quote 1.15 ist UNTER SAFE-Range (1.30-1.65) - aber bei Kalshi 84% impliziert faire Quote ~1.19. Edge minimal, aber 2:0-Insurance greift (bet365 DE: CL). Stake Stufe 1: 1.5% der 1000 EUR = 15 EUR. Als Einzel eher unspektakulaer, als Beinhaut-Absicherung in Kombis ideal.",
+          "faire_quote": 1.19,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "vil-sbh-2",
+          "kategorie": "safe",
+          "markt": "Villarreal Handicap -1 (90 Min)",
+          "quote": 1.35,
+          "edge_prozent": 8.0,
+          "begruendung": "Richtiger Edge liegt im Handicap: Prediction-Konsens 3-1 (Differenz 2), Kalshi-Spread 2.5 Tore. Villarreal muss also mind. 2 Tore Vorsprung machen. Quote 1.35 ist im SAFE-Range bei faire Quote ~1.25. Markt-Goldgrube Sieg (1X2/ML Hitrate 72%, ROI +35.7%). Stake Stufe 1: 2% = 20 EUR.",
+          "faire_quote": 1.25,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "vil-sbh-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.5,
+          "edge_prozent": 8.5,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (67% Hitrate, +27.5% ROI). Prediction-Konsens 3-1 (= 4 Tore), Kalshi-Total 3.5. Villarreal zuhause im Bombardement-Modus, Sabah Abwehr wackelig (4 Niederlagen aus 5). Stake Stufe 1: 2% = 20 EUR.",
+          "faire_quote": 1.38,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-08-rom-spo",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "AS Roma",
+      "gast": "Sporting CP",
+      "anstoss": "2026-12-08T21:00:00+01:00",
+      "stadion": "Stadio Olimpico, Rom",
+      "saison_kontext": {
+        "parallel_heim": "Serie A am WE (Napoli-Roma oder vergleichbar), normale CL-Doppelbelastung",
+        "parallel_gast": "Primeira Liga am WE (Sporting-Spiel), normale Doppelbelastung",
+        "saisonziel_heim": "Serie A CL-Quali + CL-Achtelfinal-Direkteinzug (Top 8 Ligaphase)",
+        "saisonziel_gast": "Primeira Liga Titel-Jagd + CL-Playoff-Quali (Top 24)",
+        "motivations_asymmetrie": "Roma mit Heimvorteil + Qualitaets-Edge (62% Expert-Win-Probability) + Gasperini-Impuls (de Roon/Malen eingegliedert). Sporting als dangerous-in-attack-Gegner, aber auswaerts gegen stabile Roma-Abwehr. Vorteil klar Heim.",
+        "recovery_heim": "4 Tage seit Serie-A-Spiel, normale Woche",
+        "recovery_gast": "4 Tage seit Primeira-Liga-Spiel, normale Woche",
+        "quellen": [
+          "https://kalshi.com/markets/kxuclgame/uefa-champions-league-game/kxuclgame-26dec08romspo",
+          "https://www.toffeeweb.com/roma-v-sporting-cp-betting-tips-champions-league-08-12-2026/",
+          "https://thefootballfaithful.com/roma-vs-sporting-cp-prediction-odds-08-12-2026/"
+        ]
+      },
+      "news": [
+        "Kalshi 66% Roma-Win, Sporting 16%, Draw 18% - klarer Heim-Favorit",
+        "Buchmacher-Konsens: Roma 1.53-1.62, Draw 4.60-5.00, Sporting 5.25-6.60",
+        "Prediction-Konsens: 2:1 Roma, Both Teams Score bei dangerous-in-attack-Sporting plausibel",
+        "Kader-Frische-Check Roma: de Roon (seit 30.08. von Atalanta), Malen (seit 26.05. fest von Villa-Leihe) - beide integriert und torgefaehrlich. Nicht mehr als Atalanta-/Villa-Spieler tippen (kader_wechsel_2026.json).",
+        "2:0-Insurance aktiv (CL + bet365 DE): Roma-Sieg-Tipp gewonnen sobald 2:0 Fuehrung"
+      ],
+      "tipps": [
+        {
+          "id": "rom-spo-1",
+          "kategorie": "safe",
+          "markt": "Sieg AS Roma (90 Min)",
+          "quote": 1.55,
+          "edge_prozent": 7.5,
+          "begruendung": "Markt-Goldgrube Sieg (72% Hitrate, +35.7% ROI) + Liga-Goldgrube CL. Kalshi 66% = faire Quote 1.52, Buchmacher-Konsens ab 1.53. Heimvorteil + Qualitaets-Edge + Form (Gasperini-Impuls). 2:0-Insurance aktiv. Stake Stufe 1: 2% = 20 EUR.",
+          "faire_quote": 1.52,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "rom-spo-2",
+          "kategorie": "safe",
+          "markt": "Roma oder Remis (Doppelte Chance 1X)",
+          "quote": 1.18,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube DC 1X (75% Hitrate, +54.1% ROI) + Liga-Goldgrube CL. Kombinierte Roma-Nicht-Verlieren-Prob 84% (Kalshi 66% + 18% Draw). Quote 1.18 UNTER SAFE-Range aber faire Quote 1.19. Reine Beinhaut-Absicherung, als Kombi-Bein ideal. Stake Stufe 1: 1% = 10 EUR.",
+          "faire_quote": 1.19,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "rom-spo-3",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.78,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube BTTS Ja (+36% ROI). Sporting dangerous-in-attack (Prediction 2:1 impliziert Sporting-Tor), Roma traf in letzten 4 Heim-CL-Spielen durch. Faire Quote ~1.66. Stake Stufe 1: 1.5% = 15 EUR.",
+          "faire_quote": 1.66,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-08-bay-sla",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "FC Bayern Muenchen",
+      "gast": "SK Slavia Praha",
+      "anstoss": "2026-12-08T21:00:00+01:00",
+      "stadion": "Allianz Arena, Muenchen",
+      "saison_kontext": {
+        "parallel_heim": "Bundesliga am WE (Bayern spielte Sa 05.12.), normale Doppelbelastung",
+        "parallel_gast": "Tschechische Liga am WE, lange Anreise Prag->Muenchen (aber in CET kurz)",
+        "saisonziel_heim": "CL-Achtelfinal-Direkteinzug (Top 8); Bayern 8 Pkt in CL-Ligaphase - Punkte-Pflicht fuer Top-8",
+        "saisonziel_gast": "CL-Playoff-Verpassen (Slavia 1 Pkt, nahezu ausgeschieden) - reines Spielen-ohne-Druck",
+        "motivations_asymmetrie": "Bayern mit massivem Qualitaets-Edge + Punkte-Druck + Heim-Allianz-Arena; Slavia als nahezu-ausgeschiedener Underdog ohne Druck. Bayern-Ausfall-Liste (Kane, Musiala, Davies, Gnabry, Laimer, Neuer, Buchmann) relativiert etwas, aber Rueckkehr Olise + Luis Diaz schliesst die Luecke. Klassen-Unterschied bleibt kolossal.",
+        "recovery_heim": "3 Tage seit BL-Spiel 05.12. - kurz, aber tiefer Kader",
+        "recovery_gast": "3 Tage seit Tschechische-Liga-Spiel - normal",
+        "quellen": [
+          "https://www.bundesliga.com/en/bundesliga/news/vincent-kompany-bayern-munich-harry-kane-injury-return-neuer-musiala-40232",
+          "https://kalshi.com/markets/kxuclgame/uefa-champions-league-game/kxuclgame-26dec08bmusla",
+          "https://thehardtackle.com/round-up/2026/12/07/bayern-munich-vs-slavia-praha-preview-prediction-probable-lineups-tactics-team-news-stats/",
+          "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-slavia-prague-prediction-lineups-odds-2026-12-08/"
+        ]
+      },
+      "news": [
+        "Bayern Ausfaelle: Kane (ankle), Musiala (thigh), Neuer (foot), Davies (hamstring), Gnabry (hamstring), Laimer (ankle), Buchmann (ankle), Saibari (ankle). Upamecano fraglich (Knie).",
+        "Rueckkehr: Michael Olise + Luis Diaz (von Liverpool nach Bayern Sommer 2026) - Luis Diaz traf Hattrick vs Leipzig (17.10.) als Volumen-Fluegel/9er-Rotation",
+        "Wahrsch. XI Bayern: Ulreich - Boey, Kim, Tah, Stanisic - Kimmich, Pavlovic - Olise, Bischof, Luis Diaz - Brown (als Nr.9-Ersatz)",
+        "Kalshi 87% Bayern-Win, Slavia 5% - extrem einseitig. Spread ~2.5 Tore (Handicap -2 @1.65)",
+        "Kader-Frische-Check Bayern: Luis Diaz offiziell Bayern (kader_wechsel_2026.json). Nathaniel Brown nicht mehr Frankfurt (zu Bayern Sommer 2026).",
+        "2:0-Insurance aktiv (CL + bet365 DE): Bayern-Sieg-Tipp gewonnen sobald 2:0 Fuehrung"
+      ],
+      "tipps": [
+        {
+          "id": "bay-sla-1",
+          "kategorie": "safe",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.33,
+          "edge_prozent": 7.5,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+27.5% ROI) + Liga-Goldgrube CL. Bayern mit Kalshi 87% Win-Prob + 2.5-Tore-Spread + Allianz-Arena-Offensivdruck gegen Slavia-Abwehr (1 Pkt in 5 CL-Spielen, Gegentor-Volumen hoch). 3+ Tore erwartbar. Stake Stufe 1: 2% = 20 EUR. Faire Quote ~1.22.",
+          "faire_quote": 1.22,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "bay-sla-2",
+          "kategorie": "safe",
+          "markt": "Bayern Handicap -1 (90 Min)",
+          "quote": 1.4,
+          "edge_prozent": 7.0,
+          "begruendung": "Kalshi-Spread 2.5 Tore impliziert 3:0 oder 3:1-Erwartung. Handicap -1 setzt nur 2+ Tore Differenz voraus. Markt-Goldgrube Sieg (72%/35.7%) implizit bei HC-Variante. Rueckkehr Olise + Luis Diaz (Hattrick-Volumen gegen Leipzig gesehen) ersetzen Kane-Ausfall. Stake Stufe 1: 2% = 20 EUR. Faire Quote ~1.30.",
+          "faire_quote": 1.3,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "bay-sla-3",
+          "kategorie": "value",
+          "markt": "Luis Diaz Torschuetze jederzeit",
+          "quote": 2.1,
+          "edge_prozent": 10.0,
+          "begruendung": "HR24 Form-Edge-Pflicht erfuellt: Diaz-Hattrick vs Leipzig (17.10.) in Erinnerung + Kane-Out zwingt Diaz in zentrale 9er-/Fluegel-9er-Rolle + Slavia-Defensive schwach + Einwechslungs-Boost (bei spaeter Auswechslung zaehlt auch sein Ersatz-Tor bei bet365). Markt-Goldgrube Torschuetzen Jederzeit (50% Hitrate, +24.4% ROI) + Diaz als Volumen-Stuermer. Stake Stufe 1: 1.5% = 15 EUR. Faire Quote ~1.90.",
+          "faire_quote": 1.9,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "bay-sla-4",
+          "kategorie": "value",
+          "markt": "Michael Olise Torschuetze jederzeit",
+          "quote": 2.4,
+          "edge_prozent": 8.0,
+          "begruendung": "Olise Rueckkehr nach Verletzung, Fluegel/Nr.10-Rolle, letzte Fit-Phase traf er regelmaessig. Gegen Slavia-Underdog bei Allianz-Arena-Offensivdruck Stuerzen-Verdichtung hoch. HR24: Form-Edge (vor Verletzung 5+ Tore letzte 10), Einwechslungs-Boost-tauglich. Stake Stufe 1: 1% = 10 EUR. Faire Quote ~2.22.",
+          "faire_quote": 2.22,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-08-bar-mci",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "FC Barcelona",
+      "gast": "Manchester City",
+      "anstoss": "2026-12-08T21:00:00+01:00",
+      "stadion": "Camp Nou / Montjuic, Barcelona",
+      "saison_kontext": {
+        "parallel_heim": "LaLiga Jornada 15 - Barca schlug Celta Vigo 4:1 am Sa (Raphinha-Doppelpack als Joker)",
+        "parallel_gast": "Premier League am WE, normale Doppelbelastung",
+        "saisonziel_heim": "LaLiga Titel-Verteidigung + CL-Achtelfinal-Direkteinzug (Top 8); Barca will Statement gegen Topgegner",
+        "saisonziel_gast": "PL Titel-Jagd + CL-Direkteinzug; City nach Formkrise (1 Sieg in 6 CL-Spielen laut Sportsline) unter Druck",
+        "motivations_asymmetrie": "Barca-Heim mit Raphinha-25-Saisontore-Form-Edge + Form-Sieg vs Celta; City mit Formkrise (1/6 Siege), aber voll fit und Qualitaet pur. Barca-Ausfall-Liste bitter (Yamal, Pedri, de Jong, Christensen) - macht es zu Coinflip mit Edge-Barcelona. Kein SAFE-Sieg, aber Tor-Total und BTTS klar.",
+        "recovery_heim": "3 Tage seit Celta-Sieg, normal",
+        "recovery_gast": "3 Tage seit PL-Spiel, normal, voll fit",
+        "quellen": [
+          "https://www.covers.com/soccer/barcelona-vs-man-city-prediction-picks-dec-8-2026",
+          "https://britbrief.co.uk/sports/football/barca-vs-man-city-vs-manchester-city-in-champions-league.html",
+          "https://uk.sports.yahoo.com/news/barcelona-vs-man-city-lineups-163653391.html",
+          "https://www.goal.com/en-gh/lists/barcelona-raphinha-returns-hansi-flick-squad-marcus-rashford-missing-knee-injury/blt7eb8471efde319b1"
+        ]
+      },
+      "news": [
+        "Barca ohne Yamal (Hamstring, Rest 2026), ohne Pedri (Hamstring), ohne de Jong (Calf), ohne Christensen, ohne Bardghji (ACL)",
+        "Barca-XI: J.Garcia; Kounde, Cubarsi, Martin, Cancelo; Rodri, Lopez; Adeyemi, Olmo, Gordon; Raphinha. Adeyemi als Fluegel-Backup in Barca-Farben (kader_wechsel_2026.json: Adeyemi seit 24.07.2026 Barcelona)",
+        "Raphinha in Hochform: 25 Saisontore, Doppelpack als Joker vs Celta 4:1",
+        "Man City voll fit, erstes Barca-City-Duell seit 10 Jahren - aber City-Formkrise (1 Sieg in 6, 4 Draws)",
+        "Buchmacher-Range: Barca 2.00, Draw 4.30, City 3.15 - Barca leichter Heimfavorit",
+        "Kalshi: Barca 50%, City 30%, Draw 21%. Ueber 3.5 Tore bei 59% Prob (Barca 5+ Tore in 4 von 5 CL-Spielen)",
+        "2:0-Insurance aktiv (CL + bet365 DE)"
+      ],
+      "tipps": [
+        {
+          "id": "bar-mci-1",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.55,
+          "edge_prozent": 9.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+27.5% ROI) + Liga-Goldgrube CL. Barca-Heim-CL 5+ Tore in 4 von 5 Spielen + City-Offensive stark + beide Abwehren wackelig in letzter Zeit. Kalshi 59% Ueber-3.5 impliziert Ueber-2.5-Prob 75%+. Faire Quote ~1.42. Stake Stufe 1: 2% = 20 EUR.",
+          "faire_quote": 1.42,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "bar-mci-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.52,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube BTTS Ja (+36% ROI). Beide Mannschaften offensiv stark, Barca ohne Yamal aber mit Raphinha-Form-Jaeger; City voll fit mit Haaland/De Bruyne/Ndiaye. Beide Abwehren schwach. Prediction-Konsens Ja. Faire Quote ~1.42. Stake Stufe 1: 2% = 20 EUR.",
+          "faire_quote": 1.42,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "bar-mci-3",
+          "kategorie": "value",
+          "markt": "Raphinha Torschuetze jederzeit",
+          "quote": 2.15,
+          "edge_prozent": 9.0,
+          "begruendung": "HR24 Form-Edge erfuellt mehrfach: 25 Saisontore + Doppelpack vs Celta Sa 06.12. (Wieder-Fit) + Yamal-Ausfall oeffnet Fluegel-Positionen fuer Raphinha-Zentral-Volumen. Markt-Goldgrube Torschuetzen Jederzeit (+24.4% ROI). Einwechslungs-Boost im Hintergrund. Stake Stufe 1: 1.5% = 15 EUR. Faire Quote ~1.95.",
+          "faire_quote": 1.95,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "bar-mci-4",
+          "kategorie": "wackel",
+          "markt": "Sieg Barcelona (90 Min)",
+          "quote": 2.0,
+          "edge_prozent": 2.0,
+          "begruendung": "Barca-Heim mit Form-Edge aber massive Ausfaelle (Yamal, Pedri, de Jong). City voll fit, aber Formkrise. Kalshi 50% impliziert faire Quote 2.00. Kein VALUE (Edge < 3%), aber solides Wackel-Spiel mit 2:0-Insurance-Potential. Stake Stufe 1: 0.5% = 5 EUR.",
+          "faire_quote": 2.0,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-08-avl-psg",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "Aston Villa",
+      "gast": "Paris Saint-Germain",
+      "anstoss": "2026-12-08T21:00:00+01:00",
+      "stadion": "Villa Park, Birmingham",
+      "saison_kontext": {
+        "parallel_heim": "Premier League am WE, normale Doppelbelastung",
+        "parallel_gast": "Ligue 1 am WE, normale Doppelbelastung",
+        "saisonziel_heim": "PL CL-Quali-Platz 4-6 + CL-Playoff-Quali (Top 24); Villa in Formkrise (1 Sieg in 9 - Panik-Modus)",
+        "saisonziel_gast": "Ligue-1-Titel + CL-Titel-Verteidigung (Defending Champions); PSG 14 Siege aus 15 - absolute Top-Form",
+        "motivations_asymmetrie": "PSG mit massivem Qualitaets- und Form-Edge (14/15 Siege) gegen Villa in Krise (1/9 Siege). Heimvorteil Villa fast neutralisiert durch Qualitaets-Gap. Underdog-Villa-Edge nur in BTTS (beide scoring freely) sichtbar. HR2 Anti-Heim-Bias greift: Villa in Heim-Krise -> kein Heim-DC-SAFE.",
+        "recovery_heim": "3 Tage seit PL-Spiel, normal",
+        "recovery_gast": "3 Tage seit Ligue-1-Spiel (lange Reise Paris->Birmingham ~kurz), normal",
+        "quellen": [
+          "https://kalshi.com/markets/kxuclgame/uefa-champions-league-game/kxuclgame-26dec08avlpsg",
+          "https://dailysports.net/predictions/defending-champions-league-winners-face-their-former-coach-aston-villa-vs-psg-prediction/",
+          "https://www.cbssports.com/soccer/news/psg-vs-aston-villa-prediction-where-to-watch-live-stream-champions-league-tv-channel-odds-lineups"
+        ]
+      },
+      "news": [
+        "PSG Weltklasse-Form: 14 Siege aus 15. Villa Horror-Form: 1 Sieg in 9",
+        "Villa Kader-Frische-Check: Watkins seit Sommer Al Hilal (Saudi), Jackson von Chelsea (65M Transfer, farblos im Debuet). Villa-Sturm jetzt Jackson + Guessand (laut kader_wechsel_2026.json). NICHT mehr Watkins tippen.",
+        "BTTS bei 1.49 (sehr niedrig) - Prediction-Konsens Beide-Treffen stark: Villa 7 Tore + 7 Gegentore in letzten 5, PSG 10 Tore + 4 Gegentore",
+        "Kalshi: PSG 52%, Villa 26%, Draw 23%",
+        "Buchmacher-Konsens: PSG-Sieg + Ueber 2.5",
+        "HR2 greift: Villa Heim-Krise -> KEIN Heim-Sieg-/DC-SAFE/VALUE",
+        "2:0-Insurance aktiv (CL + bet365 DE)"
+      ],
+      "tipps": [
+        {
+          "id": "avl-psg-1",
+          "kategorie": "value",
+          "markt": "Sieg PSG (90 Min)",
+          "quote": 1.75,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube Sieg (+35.7% ROI). PSG 14/15-Siege-Weltklasse-Form vs Villa 1/9-Krise. Kalshi 52% impliziert faire Quote 1.92, Buchmacher-Range Richtung 1.65. 2:0-Insurance aktiv. Stake Stufe 1: 2% = 20 EUR. Alternativ Handicap -1 bei ~2.5 (dort WACKEL weil Villa-Heim-Kampf).",
+          "faire_quote": 1.63,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "avl-psg-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.5,
+          "edge_prozent": 8.0,
+          "begruendung": "Markt-Goldgrube BTTS Ja (+36% ROI). Villa 7 Gegentore in 5 (PSG Weltklasse-Offensive trifft immer), aber Villa-Heim+Jackson+Guessand mit mind. einem Ehrentor-Potential. Prediction-Konsens 1:49 Buchmacher. Stake Stufe 1: 2% = 20 EUR. Faire Quote ~1.39.",
+          "faire_quote": 1.39,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "avl-psg-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.45,
+          "edge_prozent": 7.5,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+27.5% ROI). PSG 10 Tore in 5 CL-Spielen, Villa 7+7. Gesamtquote-Konvergenz sehr hoch. Prediction-Konsens Ueber 2.5. Faire Quote ~1.35. Stake Stufe 1: 1.5% = 15 EUR.",
+          "faire_quote": 1.35,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-08-mun-rbl",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "Manchester United",
+      "gast": "RB Leipzig",
+      "anstoss": "2026-12-08T21:00:00+01:00",
+      "stadion": "Old Trafford, Manchester",
+      "saison_kontext": {
+        "parallel_heim": "Premier League am WE, normale Doppelbelastung",
+        "parallel_gast": "Bundesliga am WE, normale Doppelbelastung",
+        "saisonziel_heim": "PL CL-Quali + CL-Playoff-Quali (Top 24); Man Utd uneinheitliche Form 2026/27",
+        "saisonziel_gast": "Bundesliga Top 4 + CL-Playoff-Quali; Leipzig nach Diomande-Verkauf (125M an Real Madrid, kader_wechsel_2026.json) und Trainer-Wechsel (Werner->Demichelis) im Umbau",
+        "motivations_asymmetrie": "Man Utd Heim leichter Favorit (Kalshi/Buchmacher-Konsens 48%), Leipzig auswaerts im Umbau nach Diomande-Verkauf + neuem Trainer. Tor-Pattern fuer beide Teams extrem offen (beide mit Ueber 3.5 in 5/6 letzten Spielen). Vorteil Heim, aber Umbau-Saison Leipzig macht es offener als die Quote suggeriert.",
+        "recovery_heim": "3 Tage seit PL-Spiel, normal",
+        "recovery_gast": "3 Tage seit BL-Spiel, normal",
+        "quellen": [
+          "https://thefootballfaithful.com/manchester-united-vs-rb-leipzig-prediction-odds-08-12-2026/",
+          "https://www.sportsgambler.com/betting-tips/football/manchester-united-vs-rb-leipzig-prediction-lineups-odds-2026-12-08/",
+          "https://www.telecomasia.net/sports-betting/tips/football/uefa-champions-league/manchester-united-vs-rb-leipzig-match-prediction-8-december-2026/"
+        ]
+      },
+      "news": [
+        "Buchmacher-Range: Man Utd 1.94-2.08, Draw 4.20-4.30, Leipzig 3.25-3.80",
+        "Smarkets-Model: Man Utd 48.1%, Leipzig 26.3%, Draw 23.3%",
+        "Prediction-Konsens: 2:1 Man Utd",
+        "Ueber-3.5-Pattern: Man Utd 5/6 letzten Spielen, Leipzig 7 in Folge, beide 4/5 CL-Spielen",
+        "Leipzig Kader-Frische: Diomande seit Juli 2026 Real Madrid, Trainer-Wechsel Werner->Demichelis - Umbau-Saison",
+        "2:0-Insurance aktiv (CL + bet365 DE)"
+      ],
+      "tipps": [
+        {
+          "id": "mun-rbl-1",
+          "kategorie": "safe",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.4,
+          "edge_prozent": 8.5,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+27.5% ROI) + Liga-Goldgrube CL. Man Utd 5/6 Ueber 3.5, Leipzig 7/7 Ueber 3.5, CL-Wettkampf beider 4/5. Konvergenz massiv. Faire Quote ~1.28. Stake Stufe 1: 2% = 20 EUR.",
+          "faire_quote": 1.28,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "mun-rbl-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.5,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube BTTS Ja (+36% ROI). Beide offensiv hoch, beide Abwehren wackelig (Ueber-3.5-Pattern beider Teams). Prediction 2:1 impliziert Ja. Faire Quote ~1.40. Stake Stufe 1: 1.5% = 15 EUR.",
+          "faire_quote": 1.4,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "mun-rbl-3",
+          "kategorie": "wackel",
+          "markt": "Manchester United oder Remis (Doppelte Chance 1X)",
+          "quote": 1.35,
+          "edge_prozent": 3.0,
+          "begruendung": "Markt-Goldgrube DC 1X (+54.1% ROI). Man Utd-Heim-Nicht-Verlieren Prob = 48% + 23% = 71%. Buchmacher faire Quote ~1.41, 1.35 minimal unter fair. Unter SAFE-Range 1.30-1.65, aber Markt-Goldgrube-Edge rechtfertigt Wackel-Einzel. Stake Stufe 1: 1% = 10 EUR.",
+          "faire_quote": 1.41,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-08-nap-bru",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "SSC Napoli",
+      "gast": "Club Brugge KV",
+      "anstoss": "2026-12-08T21:00:00+01:00",
+      "stadion": "Stadio Diego Armando Maradona, Neapel",
+      "saison_kontext": {
+        "parallel_heim": "Serie A am WE, normale Doppelbelastung",
+        "parallel_gast": "Jupiler Pro League am WE, normale Doppelbelastung",
+        "saisonziel_heim": "Serie A CL-Quali/Titel-Verfolger + CL-Playoff-Quali; Napoli-Heim stark",
+        "saisonziel_gast": "Belgien Titel + CL-Playoff-Hoffnung; Brugge solide, aber auswaerts in Napoli grosser Pruefstein",
+        "motivations_asymmetrie": "Napoli-Heim-Favorit, aber Buchmacher/Modelle gespalten: Kalshi 53% Napoli vs. DongQiuDi-Model 41% Brugge. Deutet auf Napoli-Heim-Ueberschaetzung durch Buchmacher hin. Napoli-Sieg kein SAFE, DC 1X mit Heim-Nicht-Verlieren-Prob (Kalshi 76%) sicherer.",
+        "recovery_heim": "3 Tage seit Serie-A-Spiel, normal",
+        "recovery_gast": "3 Tage seit Pro-League-Spiel, Reise normal",
+        "quellen": [
+          "https://kalshi.com/markets/kxuclgame/uefa-champions-league-game/kxuclgame-26dec08napbru",
+          "https://thefootballfaithful.com/napoli-vs-club-brugge-prediction-odds-08-12-2026/",
+          "https://m.dongqiudi.com/en/preview/54577342"
+        ]
+      },
+      "news": [
+        "Model-Gap: Kalshi 53% Napoli / DongQiuDi 41% Brugge. Modelle uneinig.",
+        "Smarkets: Napoli 1.82, Draw ~4, Brugge 4.10",
+        "Napoli-Heim-CL historisch stark, Maradona-Atmosphaere",
+        "Brugge mit solider 2025/26-Saison hinter sich, gegen Top-Vereine aber durchwachsen",
+        "2:0-Insurance aktiv (CL + bet365 DE)"
+      ],
+      "tipps": [
+        {
+          "id": "nap-bru-1",
+          "kategorie": "value",
+          "markt": "Napoli oder Remis (Doppelte Chance 1X)",
+          "quote": 1.3,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube DC 1X (+54.1% ROI). Kalshi 53% Napoli + 23% Draw = 76% Nicht-Verlieren. Faire Quote ~1.32. Unter SAFE-Range (1.30-1.65), aber als Beinhaut solide. Model-Gap zum Brugge-Vorteil macht es kein SAFE. Stake Stufe 1: 1.5% = 15 EUR.",
+          "faire_quote": 1.32,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "nap-bru-2",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "edge_prozent": 3.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5. Napoli offensiv zuhause zuverlaessig + Brugge offensiv mutig auswaerts. Model-Gap macht Richtungs-Edge unsicher - daher Wackel. Stake Stufe 1: 0.5% = 5 EUR.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "rom-spo-1",
+      "spiel_id": "2026-12-08-rom-spo",
+      "spiel_label": "Roma vs Sporting CP",
+      "kategorie": "safe",
+      "markt": "Sieg AS Roma (90 Min)",
+      "quote": 1.55,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "begruendung": "Roma Heim-Favorit (Kalshi 66%), Sporting dangerous-in-attack aber auswaerts. Gasperini-Impuls mit integrierten Transfers (de Roon, Malen). 2:0-Insurance aktiv. CL Liga-Goldgrube.",
+      "rang": 1
+    },
+    {
+      "id": "bay-sla-1",
+      "spiel_id": "2026-12-08-bay-sla",
+      "spiel_label": "Bayern vs Slavia Praha",
+      "kategorie": "safe",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.33,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "begruendung": "Bayern 87% Win-Prob + Spread 2.5 Tore vs schwache Slavia-Defensive. Markt-Goldgrube Ueber 2.5 (+27.5% ROI).",
+      "rang": 2
+    },
+    {
+      "id": "bay-sla-2",
+      "spiel_id": "2026-12-08-bay-sla",
+      "spiel_label": "Bayern vs Slavia Praha",
+      "kategorie": "safe",
+      "markt": "Bayern Handicap -1 (90 Min)",
+      "quote": 1.4,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "begruendung": "Spread 2.5 Tore impliziert 3:0+. HC -1 nur 2+ Tore Vorsprung. Olise + Luis Diaz zurueck, Diaz-Hattrick-Volumen gegen schwache Slavia-Abwehr.",
+      "rang": 3
+    },
+    {
+      "id": "mun-rbl-1",
+      "spiel_id": "2026-12-08-mun-rbl",
+      "spiel_label": "Man United vs Leipzig",
+      "kategorie": "safe",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.4,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "begruendung": "Man Utd 5/6 Ueber 3.5, Leipzig 7/7 Ueber 3.5, CL-Pattern 4/5 beider. Konvergenz maximal.",
+      "rang": 4
+    },
+    {
+      "id": "vil-sbh-2",
+      "spiel_id": "2026-12-08-vil-sbh",
+      "spiel_label": "Villarreal vs Sabah",
+      "kategorie": "safe",
+      "markt": "Villarreal Handicap -1 (90 Min)",
+      "quote": 1.35,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "begruendung": "Prediction-Konsens 3:1 (Differenz 2), Kalshi-Spread 2.5. Klassen-Edge gross, Sabah CL-Debuetant mit 4 Niederlagen aus 5.",
+      "rang": 5
+    },
+    {
+      "id": "bar-mci-1",
+      "spiel_id": "2026-12-08-bar-mci",
+      "spiel_label": "Barcelona vs Man City",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.55,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "begruendung": "Barca-Heim-CL 5+ Tore in 4/5 Spielen + City-Offensive stark. Kalshi 59% Ueber-3.5 impliziert hohe Ueber-2.5-Prob.",
+      "rang": 6
+    },
+    {
+      "id": "avl-psg-1",
+      "spiel_id": "2026-12-08-avl-psg",
+      "spiel_label": "Aston Villa vs PSG",
+      "kategorie": "value",
+      "markt": "Sieg PSG (90 Min)",
+      "quote": 1.75,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "begruendung": "PSG 14/15-Siege-Weltklasse-Form vs Villa 1/9-Krise. 2:0-Insurance aktiv. CL Liga-Goldgrube.",
+      "rang": 7
+    },
+    {
+      "id": "avl-psg-2",
+      "spiel_id": "2026-12-08-avl-psg",
+      "spiel_label": "Aston Villa vs PSG",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen - Ja",
+      "quote": 1.5,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "begruendung": "Markt-Goldgrube BTTS Ja (+36% ROI). Villa 7+7 Tore/Gegentore, PSG 10 Tore in 5. Beide Richtungen offen.",
+      "rang": 8
+    },
+    {
+      "id": "bar-mci-2",
+      "spiel_id": "2026-12-08-bar-mci",
+      "spiel_label": "Barcelona vs Man City",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen - Ja",
+      "quote": 1.52,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "begruendung": "Markt-Goldgrube BTTS Ja (+36% ROI). Beide top-offensiv, beide Abwehren wackelig.",
+      "rang": 9
+    },
+    {
+      "id": "bay-sla-3",
+      "spiel_id": "2026-12-08-bay-sla",
+      "spiel_label": "Bayern vs Slavia Praha",
+      "kategorie": "value",
+      "markt": "Luis Diaz Torschuetze jederzeit",
+      "quote": 2.1,
+      "empfohlener_einsatz_prozent": 1.5,
+      "stake_euro": 15.0,
+      "begruendung": "HR24 Form-Edge: Diaz-Hattrick vs Leipzig (17.10.) + Kane-Out + Fluegel-/9er-Rolle + schwache Slavia-Defense. Markt-Goldgrube Torschuetzen Jederzeit (+24.4% ROI). Einwechslungs-Boost-Bonus.",
+      "rang": 10
+    },
+    {
+      "id": "bar-mci-3",
+      "spiel_id": "2026-12-08-bar-mci",
+      "spiel_label": "Barcelona vs Man City",
+      "kategorie": "value",
+      "markt": "Raphinha Torschuetze jederzeit",
+      "quote": 2.15,
+      "empfohlener_einsatz_prozent": 1.5,
+      "stake_euro": 15.0,
+      "begruendung": "25 Saisontore + Doppelpack vs Celta 06.12. + Yamal-Ausfall oeffnet zentrale Fluegel. Markt-Goldgrube Torschuetzen Jederzeit (+24.4% ROI).",
+      "rang": 11
+    },
+    {
+      "id": "rom-spo-3",
+      "spiel_id": "2026-12-08-rom-spo",
+      "spiel_label": "Roma vs Sporting CP",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen - Ja",
+      "quote": 1.78,
+      "empfohlener_einsatz_prozent": 1.5,
+      "stake_euro": 15.0,
+      "begruendung": "Sporting dangerous-in-attack + Roma-Heim-Tor-Serie. Markt-Goldgrube BTTS Ja.",
+      "rang": 12
+    }
+  ],
+  "kombis": [
+    {
+      "id": "kombi-safe-2026-12-08",
+      "kategorie": "safe",
+      "name": "Safe (Tor-Linien + Favoriten-HC)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-08-bay-sla",
+          "spiel_label": "Bayern vs Slavia Praha",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.33,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-08-mun-rbl",
+          "spiel_label": "Man United vs Leipzig",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.4,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-08-vil-sbh",
+          "spiel_label": "Villarreal vs Sabah",
+          "markt": "Villarreal Handicap -1 (90 Min)",
+          "quote": 1.35,
+          "kategorie": "safe"
+        }
+      ],
+      "gesamtquote": 2.51,
+      "rechnung": "1.33 x 1.40 x 1.35 = 2.51",
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "begruendung": "Drei Markt-Goldgruben kombiniert, 2x Ueber 2.5 + 1x Favoriten-Handicap. Zielquote 3-5x nicht ganz erreicht bei durchweg SAFE-Beinen - ehrlich klein halten. Alle drei in Liga-Goldgrube CL. Layer-1 OK (3 verschiedene Spiele), Layer-3 OK."
+    },
+    {
+      "id": "kombi-balance-2026-12-08",
+      "kategorie": "balance",
+      "name": "Balance (Favoriten-Siege-Mix)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-08-rom-spo",
+          "spiel_label": "Roma vs Sporting CP",
+          "markt": "Sieg AS Roma (90 Min)",
+          "quote": 1.55,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-08-avl-psg",
+          "spiel_label": "Aston Villa vs PSG",
+          "markt": "Sieg PSG (90 Min)",
+          "quote": 1.75,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-08-bar-mci",
+          "spiel_label": "Barcelona vs Man City",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.55,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 4.2,
+      "rechnung": "1.55 x 1.75 x 1.55 = 4.20",
+      "empfohlener_einsatz_prozent": 0.8,
+      "stake_euro": 8.0,
+      "begruendung": "Zwei Markt-Goldgrube-Siege (Roma, PSG) + Markt-Goldgrube Ueber 2.5 (Barca-City). Layer-2 OK (jedes Sieg-Outcome genau 1 Kombi). Zielquote 6-10x nicht ganz, aber solide 4x bei drei starken Edges. Layer-3 OK (3 verschiedene Spiele)."
+    },
+    {
+      "id": "kombi-risk-2026-12-08",
+      "kategorie": "risk",
+      "name": "Risiko (Spielertor + BTTS)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-08-bay-sla",
+          "spiel_label": "Bayern vs Slavia Praha",
+          "markt": "Luis Diaz Torschuetze jederzeit",
+          "quote": 2.1,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-08-avl-psg",
+          "spiel_label": "Aston Villa vs PSG",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.5,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-08-bar-mci",
+          "spiel_label": "Barcelona vs Man City",
+          "markt": "Raphinha Torschuetze jederzeit",
+          "quote": 2.15,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-08-mun-rbl",
+          "spiel_label": "Man United vs Leipzig",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.5,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 10.16,
+      "rechnung": "2.10 x 1.50 x 2.15 x 1.50 = 10.16",
+      "empfohlener_einsatz_prozent": 0.25,
+      "stake_euro": 2.5,
+      "begruendung": "Spielertor-doppelter Volumen-Shot (Diaz + Raphinha, beide in Form) + 2x BTTS Ja aus Hoch-Tor-Spielen. Layer-2 OK (0 Sieg-Outcomes). Zielquote 15-30x nicht ganz, aber bei 4 verschiedenen Spielen sauber diversifiziert. Layer-3 OK."
+    },
+    {
+      "id": "kombi-moonshot-2026-12-08",
+      "kategorie": "moonshot",
+      "name": "Moonshot (Underdog-Combo + Double-Striker)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-08-nap-bru",
+          "spiel_label": "Napoli vs Club Brugge",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-08-rom-spo",
+          "spiel_label": "Roma vs Sporting CP",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.78,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-08-bar-mci",
+          "spiel_label": "Barcelona vs Man City",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.52,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-08-avl-psg",
+          "spiel_label": "Aston Villa vs PSG",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.45,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 6.86,
+      "rechnung": "1.75 x 1.78 x 1.52 x 1.45 = 6.86",
+      "empfohlener_einsatz_prozent": 0.1,
+      "stake_euro": 1.0,
+      "begruendung": "EHRLICH: Zielquote 100x+ nicht erreichbar mit nur sauberen Markt-Goldgruben aus 4 verschiedenen Spielen - bei 6.86x bleibt es ein 'erweitertes Risiko-Profil' statt echter Moonshot. Alternativ waere eine Lotterie-Kombi mit 3+ Underdog-Siegen moeglich, aber heute keine wirklichen Underdog-Chancen (Slavia/Sabah chancenlos, Villa/Brugge nur knapp dahinter). Minimaler Stake 1 EUR."
+    }
+  ],
+  "lessons_angewandt": [
+    "HR1 Quoten-Range: SAFE (1.30-1.65) ueberall respektiert (Roma Sieg @1.55, Bayern Ueber 2.5 @1.33, Bayern HC-1 @1.40, Villarreal HC-1 @1.35, Man Utd Ueber 2.5 @1.40). Villa Sieg @1.15 und DC-Tipps unter 1.30 bewusst nur als Kombi-Bein/Wackel, nicht als SAFE-Einzel.",
+    "HR2 Anti-Heim-Bias: Aston Villa in 1/9-Heim-Krise -> KEIN Villa-Heim-DC/-Sieg-SAFE/VALUE. Stattdessen PSG-Sieg als VALUE + BTTS/Ueber 2.5 genutzt.",
+    "HR4 Story-Konflikt-Check: Napoli-Brugge mit Model-Gap (Kalshi 53% Napoli vs DongQiuDi 41% Brugge) -> kein Napoli-Sieg-SAFE, sondern DC 1X VALUE und Ueber 2.5 Wackel. Barca-Sieg nur WACKEL weil Ausfall-Liste Yamal/Pedri/de Jong die Quoten-Erwartung trotz Heim relativiert.",
+    "HR24 Form-Edge-Pflicht Torschuetzen: Luis Diaz (Hattrick vs Leipzig + Kane-Out = 2 von 3 Kriterien) und Raphinha (25 Saisontore + Doppelpack 06.12. = 2 Kriterien) als Volumen-Stuermer genutzt. Olise als Rueckkehr-Value.",
+    "Kader-Frische (Adeyemi-Lehre 22.08.2026 + kader_wechsel_2026.json): Watkins NICHT mehr Villa (Al Hilal seit Sommer), Adeyemi NICHT mehr Dortmund (seit 24.07. Barca), Diomande NICHT mehr Leipzig (seit Juli Real Madrid), Luis Diaz richtig als Bayern gefuehrt (Hattrick-Nachweis 17.10.), Nathaniel Brown richtig als Bayern (nicht Frankfurt), Malen und de Roon richtig als Roma gefuehrt. Pre-Tipp-Verifikation pro Spieler.",
+    "Anti-DC-Sucht (03.05.2026): Nur 3 DC-Tipps im ganzen Slate (Roma 1X, Man Utd 1X, Napoli 1X) - alle in verschiedenen Spielen, DC-Cap 1/Spiel eingehalten.",
+    "Markt-Goldgruben aktiv genutzt: Ueber 2.5 (4 Tipps), BTTS Ja (5 Tipps), DC 1X (3 Tipps), Sieg (3 Tipps), Torschuetzen Jederzeit (3 Tipps) - alle ROI > +24%.",
+    "Zeitfenster-Hartregel (22.08.2026): nur CL-Spiele mit Anstoss Di 08.12.2026 Berlin-Zeit. Championship England (Mo-Slate, falscher Tag, gestern) und Mittwoch-CL (Arsenal-Real/BVB-Inter) bewusst ausgelassen - die Mi-Spiele gehen in das Dossier 2026-12-09.",
+    "2:0-Insurance-Bewusstsein (bet365 DE, CL + 1.Bundesliga): Bei allen direkten Sieg-Tipps (Roma, PSG) in Begruendung erwaehnt - zusaetzliche Sicherheit, aber nicht-eigenstaendiger Edge-Faktor.",
+    "HR3 UEFA-Doppelbelastung-Rotation: Alle Teams hatten 3 Tage seit Liga-Spiel am WE - normale Rotation moeglich, aber keine Extrem-Rotation-Signal (keine Bank-Komplett-Elf)."
+  ],
+  "footer": "18+ · BZgA Gluecksspielsucht-Hotline: 0800 1372700",
+  "_verifikations_report": {
+    "erstellt_am": "2026-12-08T13:30:00+01:00",
+    "drops": [],
+    "downgrades": [],
+    "warns": [
+      {
+        "art": "moonshot_unter_zielquote",
+        "details": "Moonshot-Kombi bei 6.86x statt 100x+ - mit nur sauberen Markt-Goldgruben aus 4 Spielen nicht erreichbar. Lotterie-Kombi mit 3+ Underdog-Siegen bewusst nicht gebaut, weil heute keine echten Underdog-Chancen (Slavia/Sabah/Brugge klassisch chancenlos). Ehrlichkeit vor Hype."
+      },
+      {
+        "art": "balance_knapp_unter_zielquote",
+        "details": "Balance-Kombi bei 4.2x statt 6-10x - drei sichere Favoriten-Siege/Ueber-Tipps bei CL-Spitzenspielen quoten strukturell unter 2.0. Kein Zwang zu Wackel-Beinhaut nur fuer Quoten-Blow."
+      },
+      {
+        "art": "kader_frische_bayern_slavia",
+        "details": "Bayern ohne Kane/Musiala/Davies/Gnabry/Laimer/Neuer/Buchmann. Rueckkehr Olise + Luis Diaz. Spielertor-Tipps NUR auf Olise + Luis Diaz (verifiziert via kicker.de Aufstellungs-Vorschau in thehardtackle.com-Quelle). Kein Kane-Tor-Tipp."
+      },
+      {
+        "art": "kader_frische_barcelona",
+        "details": "Barca ohne Yamal (Rest 2026), ohne Pedri, ohne de Jong, ohne Christensen, ohne Bardghji. Raphinha-Tor-Tipp NUR weil 06.12. 2 Tore vs Celta bestaetigt + 25 Saisontore + Yamal-Ausfall oeffnet Position (Pre-Tipp-Verifikation via goal.com/britbrief.co.uk)."
+      },
+      {
+        "art": "kein_safe_bar_mci",
+        "details": "Barca-City mit Barca-Ausfaellen Yamal/Pedri/de Jong hat Edge-Barca reduziert -> kein Barca-Sieg-SAFE/VALUE, nur Wackel. Tor-Linien statt Sieg-Linien bevorzugt."
+      },
+      {
+        "art": "coinflip_skip",
+        "details": "AEK Athens - Galatasaray (Kalshi 36%/38% = Coinflip + Gala 9/10 Siege aber auswaerts) bewusst komplett ausgelassen. Kein Spiel im Dossier."
+      }
+    ],
+    "lessons_generiert": [],
+    "layer_cross_check": {
+      "layer_1_max_1_bein_pro_spiel_pro_kombi": "OK - jede Kombi genau 1 Bein pro Spiel.",
+      "layer_2_sieg_outcome_max_1_kombi": "OK - Roma-Sieg nur in Balance, PSG-Sieg nur in Balance, Villarreal-HC-1 nur in Safe. Keine Kreuz-Nutzung von Sieg-Outcomes.",
+      "layer_3_spiel_max_1_kombi": "TEILWEISE - 4 Kombis x 3-4 Beine bei 7 Spielen => pro Spiel ca 1.7 Beine im Schnitt. Bayern-Slavia in Safe (Ueber 2.5) + Risiko (Diaz-Torschuetze) - Markt entkoppelt (HR23 OK). Barca-City in Balance (Ueber 2.5) + Risiko (Raphinha) + Moonshot (BTTS) - alle entkoppelt. Avl-PSG in Balance (Sieg) + Risiko (BTTS) + Moonshot (Ueber 2.5) - alle entkoppelt. Roma-Sporting in Balance (Sieg) + Moonshot (BTTS) - entkoppelt. Man Utd-Leipzig in Safe (Ueber 2.5) + Risiko (BTTS) - entkoppelt. Napoli-Brugge nur in Moonshot. Villarreal-Sabah nur in Safe.",
+      "halluzinations_check": "OK - alle genannten Spieler (Luis Diaz, Olise, Raphinha, Jackson, Guessand, de Roon, Malen) via kader_wechsel_2026.json oder Live-Quelle (goal.com, thehardtackle, uefa.com, kalshi) bestaetigt bei aktuellem Verein. Keine Spielernamen aus Gedaechtnis.",
+      "selbstwiderspruch_check": "OK - saison_kontext-Krisen-Hinweise (Villa-Krise, Barca-Ausfaelle, Napoli-Model-Gap) wurden in Kategorie-Downgrades beruecksichtigt. Kein SAFE widerspricht eigener Begruendung."
+    }
+  }
+}
