@@ -4575,6 +4575,30 @@ window.__MIESMUSCHEL_LESSONS = {
       "kategorie": "Torschuetzen-Bluter Cluster-Brick 06.12.",
       "lesson": "HR12-07-4 Torschuetzen-Jederzeit-Markt 4 von 4 verloren (Woltemade N/A, Kolo Muani gesperrt, Ramos 0 Tore, Bergvall 0 Tore - Kudus traf stattdessen fuer Spurs). Statt Spieler-Bluter-Tag ist es ein STARTELF-PFLICHT-SCAN-Ausfall: 2 der 4 getippten Spieler standen gar nicht im Kader (Kader-Wechsel + Sperre). Verfeinerung Lehre 04.12. (Olise/Boye-Elfer-Volumen-9er): das Narrativ funktioniert nur wenn Spieler SPIELT. Hartregel: vor Torschuetzen-Tipps 2x gegenpruefen: 1) Kader-Status (kader_wechsel_2026.json), 2) Sperre/Verletzung letzte 72h. Bergvall (Spurs) spielte, aber Kudus traf - Substituts-/Volume-9er-Hoffnung reicht nicht. Markt-Bluter-Status Torschuetzen Jederzeit wird vermutlich wieder aktiv nach naechster Berechnung.",
       "bezug_spiel_id": null
+    },
+    {
+      "datum": "2026-12-08",
+      "kategorie": "HR12-08-1 Goldgrube-Cluster-WIN 07.12.",
+      "lesson": "Markt-Goldgrube-Cluster in Fiorentina-Cagliari 3:1 voll durch: Ueber 2.5 ✓ (4 Tore), BTTS Ja ✓, DC 1X Fiorentina ✓ und zusaetzlich Sieg Fiorentina (90 Min) ✓. Dazu in Venezia-Sassuolo 2:1 die Unter 3.5 ✓ und DC 1X Venezia ✓. Gesamt-Bilanz heute 6/8 Tipps gewonnen, Unit-ROI +16.1% am Tag. Die aktiv gesuchten Markt-Goldgruben (DC 1X +55% ROI, BTTS Ja +66% ROI, Ueber 2.5 +32% ROI) haben in einem kleinen Montags-Slate geliefert - Serie A Posticipo als Liga-Mini-Goldgrube bestaetigt.",
+      "bezug_spiel_id": "2026-12-07-fio-cag"
+    },
+    {
+      "datum": "2026-12-08",
+      "kategorie": "HR12-08-2 Comeback-Doppel nach Rote-Karte 07.12.",
+      "lesson": "Beide Montags-Spiele Comeback-Win nach 0:1-Rueckstand (Ven-Sas 0:1→2:1, Fio-Cag 0:1→3:1). Nicht technisch Drehung (Algorithmus braucht ≥2 Tore Differenz), aber Spirit-Drehung: Favoriten/Heim-Comeback. In Ven-Sas oeffnete die Rote-Karte an Bowie (18', VAR-Upgrade nach 11'-Tor) die Dynamik - Sassuolo kollabierte in Unterzahl, 30 Schuesse gegen 10. Lehre: Angst-Match-Prognose (BTTS Nein @1.95, Unter 2.5 @1.75) scheitert in Abstiegs-Duellen oefter als gedacht, wenn Rote-Karten-Dynamik oder Backup-Stuermer (Adorante) Spielstaende oeffnen. Wackel-Linie Unter 2.5 bei beiden Teams in Tor-Flaute ist plausibel aber kein VALUE - wie hier geschehen auf wackel halten.",
+      "bezug_spiel_id": "2026-12-07-ven-sas"
+    },
+    {
+      "datum": "2026-12-08",
+      "kategorie": "HR12-08-3 Pellegrino-Volumen-Hit ohne Tipp 07.12. (Section 8i)",
+      "lesson": "Mateo Pellegrino traf 39'+44' fuer Fiorentina (Doppelpack in 5 Minuten) in Vanolis 4-3-3 - der Mittelstuermer, den das Dossier ausdruecklich als Volume-Angreifer nannte. Torschuetzen-Tipps wurden aber wegen Kader-Frische-Vorsicht (Kean→Como, Gudmundsson→Lazio, Mastantuono-Leihe neu) komplett ausgelassen. Lehre: Fuer Spieler, die (a) in Kader-Wechsel-Datei als 'zugaenge_neue_optionen' oder (b) explizit im eigenen Dossier-news als Volumen-Stuermer genannt werden und (c) Live-Aufstellung bestaetigt starten - naechste Fiorentina-Heim-Ansetzung: Pellegrino Torschuetze Jederzeit als VALUE-Kandidat setzen (mit Live-Lineup-URL in saison_kontext.quellen).",
+      "bezug_spiel_id": "2026-12-07-fio-cag"
+    },
+    {
+      "datum": "2026-12-08",
+      "kategorie": "HR12-08-4 Bank-Joker Adorante Matchwinner 07.12. (Section 8i)",
+      "lesson": "Andrea Adorante kam fuer Venezia von der Bank und erzielte beide Venezia-Tore (48'+73') zum 2:1-Sieg. Vorlagengeber beide Male Hainaut. Pattern: Bei Abstiegs-Teams mit unsicherer Stuermer-Hierarchie (Venezia hat kein echtes Stamm-Team unter Nicola seit Okt 2026) kommen Bank-Joker haeufiger zum Tor als Starter. Lehre: Volumen-Backup-Stuermer bei Abstiegs-Teams aktiv in Pre-Match-Recherche scannen - nicht nur Starter. Ergaenzung zum bekannten Einwechslungs-Boost: auch 'planmaessige' Joker (keine Verletzungs-Einwechslung) mit Volumen-Backup-Rolle verdienen Torschuetzen-Jederzeit-Pruefung ab Minute 60.",
+      "bezug_spiel_id": "2026-12-07-ven-sas"
     }
   ],
   "stand": "2026-12-06T09:00:00+01:00 (Watchdog-Recovery Auswertung 2026-12-05)"

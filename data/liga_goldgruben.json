@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-07T06:17:36+00:00",
+  "stand": "2026-12-08T00:09:05+00:00",
   "kriterium": "ROI > 15.0% ODER (Trefferquote >= 65.0% UND ROI > 0%) bei min. 5 Tipps",
   "wirkung": "Schema-Mapper bestaetigt SAFE-Tipps in diesen Ligen. Andere SAFE-Tipps werden auf VALUE downgegradet wenn der Markt-Typ nicht in markt_goldgruben.json ist (Hebel C ROI-Sanierung 04.05.).",
   "ligen": [
@@ -25,13 +25,6 @@
       "netto": 13.35
     },
     {
-      "liga": "Serie A 2026/27 - Giornata 14",
-      "tipps": 5,
-      "trefferquote": 80.0,
-      "roi_prozent": 112.0,
-      "netto": 5.6
-    },
-    {
       "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 5",
       "tipps": 10,
       "trefferquote": 80.0,
@@ -51,6 +44,13 @@
       "trefferquote": 40.0,
       "roi_prozent": 62.0,
       "netto": 3.1
+    },
+    {
+      "liga": "Serie A 2026/27 - Giornata 14",
+      "tipps": 13,
+      "trefferquote": 76.9,
+      "roi_prozent": 53.0,
+      "netto": 6.89
     },
     {
       "liga": "Bundesliga 2026/27 - 6. Spieltag",

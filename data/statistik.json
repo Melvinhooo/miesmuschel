@@ -1,37 +1,37 @@
 {
-  "letzte_berechnung": "2026-12-07T06:17:36+00:00",
+  "letzte_berechnung": "2026-12-08T00:09:05+00:00",
   "gesamt": {
-    "tipps": 265,
-    "gewonnen": 163,
-    "verloren": 90,
+    "tipps": 273,
+    "gewonnen": 169,
+    "verloren": 92,
     "push": 0,
     "offen": 12,
-    "einsatz": 253.0,
-    "netto": 97.65,
-    "trefferquote": 64.4,
-    "roi_prozent": 38.6
+    "einsatz": 261.0,
+    "netto": 98.94,
+    "trefferquote": 64.8,
+    "roi_prozent": 37.9
   },
   "letzte_30_tage": {
-    "tipps": 82,
-    "gewonnen": 43,
-    "verloren": 33,
+    "tipps": 90,
+    "gewonnen": 49,
+    "verloren": 35,
     "push": 0,
     "offen": 6,
-    "einsatz": 76.0,
-    "netto": 35.67,
-    "trefferquote": 56.6,
-    "roi_prozent": 46.9
+    "einsatz": 84.0,
+    "netto": 36.96,
+    "trefferquote": 58.3,
+    "roi_prozent": 44.0
   },
   "letzte_90_tage": {
-    "tipps": 255,
-    "gewonnen": 157,
-    "verloren": 86,
+    "tipps": 263,
+    "gewonnen": 163,
+    "verloren": 88,
     "push": 0,
     "offen": 12,
-    "einsatz": 243.0,
-    "netto": 86.21,
-    "trefferquote": 64.6,
-    "roi_prozent": 35.5
+    "einsatz": 251.0,
+    "netto": 87.5,
+    "trefferquote": 64.9,
+    "roi_prozent": 34.9
   },
   "nach_liga": {
     "LaLiga - Jornada 4": {
@@ -574,15 +574,15 @@
       "roi_prozent": 0.0
     },
     "Serie A 2026/27 - Giornata 14": {
-      "tipps": 5,
-      "gewonnen": 4,
-      "verloren": 1,
+      "tipps": 13,
+      "gewonnen": 10,
+      "verloren": 3,
       "push": 0,
       "offen": 0,
-      "einsatz": 5.0,
-      "netto": 5.6,
-      "trefferquote": 80.0,
-      "roi_prozent": 112.0
+      "einsatz": 13.0,
+      "netto": 6.89,
+      "trefferquote": 76.9,
+      "roi_prozent": 53.0
     },
     "LaLiga 2026/27 - Jornada 15": {
       "tipps": 4,
@@ -620,15 +620,15 @@
   },
   "nach_markt": {
     "Unter 2.5 Tore": {
-      "tipps": 14,
+      "tipps": 15,
       "gewonnen": 4,
-      "verloren": 10,
+      "verloren": 11,
       "push": 0,
       "offen": 0,
-      "einsatz": 14.0,
-      "netto": 3.9,
-      "trefferquote": 28.6,
-      "roi_prozent": 27.9
+      "einsatz": 15.0,
+      "netto": 2.9,
+      "trefferquote": 26.7,
+      "roi_prozent": 19.3
     },
     "Doppelte Chance Real Sociedad oder Remis": {
       "tipps": 1,
@@ -664,15 +664,15 @@
       "roi_prozent": 0.0
     },
     "Beide Teams treffen - Nein": {
-      "tipps": 2,
+      "tipps": 3,
       "gewonnen": 1,
-      "verloren": 1,
+      "verloren": 2,
       "push": 0,
       "offen": 0,
-      "einsatz": 2.0,
-      "netto": 1.69,
-      "trefferquote": 50.0,
-      "roi_prozent": 84.5
+      "einsatz": 3.0,
+      "netto": 0.69,
+      "trefferquote": 33.3,
+      "roi_prozent": 23.0
     },
     "Mattia Zaccagni Torschuetze jederzeit": {
       "tipps": 1,
@@ -774,15 +774,15 @@
       "roi_prozent": 160.0
     },
     "Ueber 2.5 Tore": {
-      "tipps": 26,
-      "gewonnen": 14,
+      "tipps": 27,
+      "gewonnen": 15,
       "verloren": 10,
       "push": 0,
       "offen": 2,
-      "einsatz": 24.0,
-      "netto": 6.02,
-      "trefferquote": 58.3,
-      "roi_prozent": 25.1
+      "einsatz": 25.0,
+      "netto": 6.72,
+      "trefferquote": 60.0,
+      "roi_prozent": 26.9
     },
     "Ueber 3.5 Tore": {
       "tipps": 2,
@@ -1181,15 +1181,15 @@
       "roi_prozent": 75.0
     },
     "Unter 3.5 Tore": {
-      "tipps": 3,
-      "gewonnen": 2,
+      "tipps": 4,
+      "gewonnen": 3,
       "verloren": 1,
       "push": 0,
       "offen": 0,
-      "einsatz": 3.0,
-      "netto": 0.85,
-      "trefferquote": 66.7,
-      "roi_prozent": 28.3
+      "einsatz": 4.0,
+      "netto": 1.2,
+      "trefferquote": 75.0,
+      "roi_prozent": 30.0
     },
     "Sieg Aston Villa (90 Min)": {
       "tipps": 1,
@@ -2554,19 +2554,63 @@
       "netto": 0.0,
       "trefferquote": 0.0,
       "roi_prozent": 0.0
+    },
+    "Beide Teams treffen - Ja": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.72,
+      "trefferquote": 100.0,
+      "roi_prozent": 72.0
+    },
+    "Venezia oder Remis (Doppelte Chance 1X)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.45,
+      "trefferquote": 100.0,
+      "roi_prozent": 45.0
+    },
+    "Fiorentina oder Remis (Doppelte Chance 1X)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.32,
+      "trefferquote": 100.0,
+      "roi_prozent": 32.0
+    },
+    "Sieg Fiorentina (90 Min)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.75,
+      "trefferquote": 100.0,
+      "roi_prozent": 75.0
     }
   },
   "nach_markt_typ": {
     "Unter 2.5 Tore": {
-      "tipps": 14,
+      "tipps": 15,
       "gewonnen": 4,
-      "verloren": 10,
+      "verloren": 11,
       "push": 0,
       "offen": 0,
-      "einsatz": 14.0,
-      "netto": 3.9,
-      "trefferquote": 28.6,
-      "roi_prozent": 27.9
+      "einsatz": 15.0,
+      "netto": 2.9,
+      "trefferquote": 26.7,
+      "roi_prozent": 19.3
     },
     "Doppelte Chance": {
       "tipps": 45,
@@ -2591,15 +2635,15 @@
       "roi_prozent": -9.4
     },
     "Beide Teams treffen NEIN": {
-      "tipps": 3,
+      "tipps": 4,
       "gewonnen": 2,
-      "verloren": 1,
+      "verloren": 2,
       "push": 0,
       "offen": 0,
-      "einsatz": 3.0,
-      "netto": 2.59,
-      "trefferquote": 66.7,
-      "roi_prozent": 86.3
+      "einsatz": 4.0,
+      "netto": 1.59,
+      "trefferquote": 50.0,
+      "roi_prozent": 39.8
     },
     "Spread/Handicap": {
       "tipps": 3,
@@ -2624,15 +2668,15 @@
       "roi_prozent": 170.0
     },
     "Doppelte Chance 1X": {
-      "tipps": 31,
-      "gewonnen": 22,
+      "tipps": 33,
+      "gewonnen": 24,
       "verloren": 8,
       "push": 0,
       "offen": 1,
-      "einsatz": 30.0,
-      "netto": 16.53,
-      "trefferquote": 73.3,
-      "roi_prozent": 55.1
+      "einsatz": 32.0,
+      "netto": 17.3,
+      "trefferquote": 75.0,
+      "roi_prozent": 54.1
     },
     "Doppelte Chance X2": {
       "tipps": 24,
@@ -2646,15 +2690,15 @@
       "roi_prozent": 21.1
     },
     "Ueber 2.5 Tore": {
-      "tipps": 46,
-      "gewonnen": 24,
+      "tipps": 47,
+      "gewonnen": 25,
       "verloren": 18,
       "push": 0,
       "offen": 4,
-      "einsatz": 42.0,
-      "netto": 13.68,
-      "trefferquote": 57.1,
-      "roi_prozent": 32.6
+      "einsatz": 43.0,
+      "netto": 14.38,
+      "trefferquote": 58.1,
+      "roi_prozent": 33.4
     },
     "Ueber 3.5 Tore": {
       "tipps": 3,
@@ -2668,26 +2712,26 @@
       "roi_prozent": 123.3
     },
     "Beide Teams treffen JA": {
-      "tipps": 10,
-      "gewonnen": 6,
+      "tipps": 11,
+      "gewonnen": 7,
       "verloren": 4,
       "push": 0,
       "offen": 0,
-      "einsatz": 10.0,
-      "netto": 3.2,
-      "trefferquote": 60.0,
-      "roi_prozent": 32.0
+      "einsatz": 11.0,
+      "netto": 3.92,
+      "trefferquote": 63.6,
+      "roi_prozent": 35.6
     },
     "Sieg (1X2 / ML)": {
-      "tipps": 37,
-      "gewonnen": 25,
+      "tipps": 38,
+      "gewonnen": 26,
       "verloren": 10,
       "push": 0,
       "offen": 2,
-      "einsatz": 35.0,
-      "netto": 12.09,
-      "trefferquote": 71.4,
-      "roi_prozent": 34.5
+      "einsatz": 36.0,
+      "netto": 12.84,
+      "trefferquote": 72.2,
+      "roi_prozent": 35.7
     },
     "Beide Teams treffen": {
       "tipps": 10,
@@ -2723,15 +2767,15 @@
       "roi_prozent": 0.0
     },
     "Unter 3.5 Tore": {
-      "tipps": 3,
-      "gewonnen": 2,
+      "tipps": 4,
+      "gewonnen": 3,
       "verloren": 1,
       "push": 0,
       "offen": 0,
-      "einsatz": 3.0,
-      "netto": 0.85,
-      "trefferquote": 66.7,
-      "roi_prozent": 28.3
+      "einsatz": 4.0,
+      "netto": 1.2,
+      "trefferquote": 75.0,
+      "roi_prozent": 30.0
     },
     "Guirassy Torschütze jederzeit": {
       "tipps": 1,
@@ -2813,15 +2857,15 @@
   },
   "nach_quoten_range": {
     "1.50-2.00": {
-      "tipps": 117,
-      "gewonnen": 66,
-      "verloren": 46,
+      "tipps": 122,
+      "gewonnen": 69,
+      "verloren": 48,
       "push": 0,
       "offen": 5,
-      "einsatz": 112.0,
-      "netto": 53.81,
-      "trefferquote": 58.9,
-      "roi_prozent": 48.0
+      "einsatz": 117.0,
+      "netto": 53.98,
+      "trefferquote": 59.0,
+      "roi_prozent": 46.1
     },
     "2.00-3.00": {
       "tipps": 21,
@@ -2846,50 +2890,50 @@
       "roi_prozent": 80.0
     },
     "1.00-1.50": {
-      "tipps": 118,
-      "gewonnen": 90,
+      "tipps": 121,
+      "gewonnen": 93,
       "verloren": 22,
       "push": 0,
       "offen": 6,
-      "einsatz": 112.0,
-      "netto": 40.49,
-      "trefferquote": 80.4,
+      "einsatz": 115.0,
+      "netto": 41.61,
+      "trefferquote": 80.9,
       "roi_prozent": 36.2
     }
   },
   "nach_kategorie": {
     "safe": {
-      "tipps": 51,
-      "gewonnen": 42,
+      "tipps": 52,
+      "gewonnen": 43,
       "verloren": 8,
       "push": 0,
       "offen": 1,
-      "einsatz": 50.0,
-      "netto": 22.63,
-      "trefferquote": 84.0,
-      "roi_prozent": 45.3
+      "einsatz": 51.0,
+      "netto": 22.98,
+      "trefferquote": 84.3,
+      "roi_prozent": 45.1
     },
     "value": {
-      "tipps": 162,
-      "gewonnen": 95,
-      "verloren": 60,
+      "tipps": 165,
+      "gewonnen": 97,
+      "verloren": 61,
       "push": 0,
       "offen": 7,
-      "einsatz": 155.0,
-      "netto": 52.0,
-      "trefferquote": 61.3,
-      "roi_prozent": 33.5
+      "einsatz": 158.0,
+      "netto": 52.42,
+      "trefferquote": 61.4,
+      "roi_prozent": 33.2
     },
     "wackel": {
-      "tipps": 50,
-      "gewonnen": 25,
-      "verloren": 22,
+      "tipps": 54,
+      "gewonnen": 28,
+      "verloren": 23,
       "push": 0,
       "offen": 3,
-      "einsatz": 47.0,
-      "netto": 22.02,
-      "trefferquote": 53.2,
-      "roi_prozent": 46.9
+      "einsatz": 51.0,
+      "netto": 22.54,
+      "trefferquote": 54.9,
+      "roi_prozent": 44.2
     },
     "risk": {
       "tipps": 2,
@@ -2922,15 +2966,15 @@
   "saisons": {
     "aktuelle_saison": "2026/27",
     "gesamt": {
-      "tipps": 265,
-      "gewonnen": 163,
-      "verloren": 90,
+      "tipps": 273,
+      "gewonnen": 169,
+      "verloren": 92,
       "push": 0,
       "offen": 12,
-      "einsatz": 253.0,
-      "netto": 97.65,
-      "trefferquote": 64.4,
-      "roi_prozent": 38.6
+      "einsatz": 261.0,
+      "netto": 98.94,
+      "trefferquote": 64.8,
+      "roi_prozent": 37.9
     },
     "kasse": {
       "name": "2026/27",
@@ -2967,21 +3011,184 @@
         "start": "2026-08-22",
         "ende": "2027-06-30",
         "bilanz": {
-          "tipps": 265,
-          "gewonnen": 163,
-          "verloren": 90,
+          "tipps": 273,
+          "gewonnen": 169,
+          "verloren": 92,
           "push": 0,
           "offen": 12,
-          "einsatz": 253.0,
-          "netto": 97.65,
-          "trefferquote": 64.4,
-          "roi_prozent": 38.6
+          "einsatz": 261.0,
+          "netto": 98.94,
+          "trefferquote": 64.8,
+          "roi_prozent": 37.9
         },
         "ist_aktuell": true
       }
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-07",
+      "gesamt": {
+        "tipps": 8,
+        "gewonnen": 6,
+        "verloren": 2,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 8.0,
+        "netto": 1.29,
+        "trefferquote": 75.0,
+        "roi_prozent": 16.1
+      },
+      "spiele": [
+        {
+          "id": "2026-12-07-ven-sas",
+          "liga": "Serie A 2026/27 - Giornata 14",
+          "heim": "Venezia FC",
+          "gast": "US Sassuolo",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Unter 3.5 Tore",
+              "quote": 1.35,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.35,
+              "kommentar": ""
+            },
+            {
+              "markt": "Venezia oder Remis (Doppelte Chance 1X)",
+              "quote": 1.45,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.45,
+              "kommentar": ""
+            },
+            {
+              "markt": "Unter 2.5 Tore",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Nein",
+              "quote": 1.95,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-fio-cag",
+          "liga": "Serie A 2026/27 - Giornata 14",
+          "heim": "ACF Fiorentina",
+          "gast": "Cagliari Calcio",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.7,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.7,
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.72,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.72,
+              "kommentar": ""
+            },
+            {
+              "markt": "Fiorentina oder Remis (Doppelte Chance 1X)",
+              "quote": 1.32,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.32,
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Fiorentina (90 Min)",
+              "quote": 1.75,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.75,
+              "kommentar": "Sieg Fiorentina 3:1 (90 Min)"
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe (Doppel-Tor-Edge)",
+          "kategorie": "safe",
+          "gesamtquote": 2.3,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Unter 3.5 Tore",
+              "quote": 1.35,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.7,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance (Doppel-Sieg-Edge)",
+          "kategorie": "balance",
+          "gesamtquote": 2.54,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Venezia oder Remis (Doppelte Chance 1X)",
+              "quote": 1.45,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Fiorentina (90 Min)",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko (BTTS-entkoppelt)",
+          "kategorie": "risk",
+          "gesamtquote": 3.35,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Beide Teams treffen - Nein",
+              "quote": 1.95,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.72,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-06",
       "gesamt": {
