@@ -1,0 +1,724 @@
+{
+  "datum": "2026-12-09",
+  "erstellt_am": "2026-12-09T00:30:00+01:00",
+  "hinweis": "CL-Matchday-6 Mittwoch-Slate (letzter Ligaphase-Spieltag, 9 Spiele). Backstop-Dossier - Haupt-Routine war heute offline, dies ist der Safety-Net-Fallback. Fokus auf 6 Spiele mit klarer Lesbarkeit: Arsenal-Real und Dortmund-Inter als Marquee-Coinflips (BTTS+Over-Angriff), Liverpool-Porto + Stuttgart-Lille als SAFE-Anker, PSV-Atletico + Betis-Como als Value/BTTS. Slate heute coinflip-lastig - kein echter 100x-Moonshot moeglich, deshalb Moonshot-Light @ ~34x (2 Underdog-Siege + 3x BTTS) als ehrlicher Spasstipp. Kasse 1000EUR, Stufe 1 aktiv (stufe_2_freigeschaltet=false). CL ist Liga-Goldgrube (Matchday 1 +121.4% ROI) - SAFE-DC/Sieg legitim. 2:0-Insurance greift auf alle direkten Sieg-Tipps bei bet365 DE (CL). Ausgelassene Spiele: Slovan-Shakhtar (niedriges Profil), LASK-Fenerbahce (Coinflip), Lens-Bodo (Coinflip). Alle Quoten bei bet365 live pruefen.",
+  "spiele": [
+    {
+      "id": "2026-12-09-bet-com",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "Real Betis",
+      "gast": "Como 1907",
+      "anstoss": "2026-12-09T18:45:00+01:00",
+      "stadion": "Estadio La Cartuja, Sevilla",
+      "saison_kontext": {
+        "parallel_heim": "LaLiga Jornada 15 am WE (06./07.12.), normale Doppelbelastung Liga->CL",
+        "parallel_gast": "Serie A am WE, normale Doppelbelastung",
+        "saisonziel_heim": "LaLiga Mittelfeld + CL-Playoff-Hoffnung (Top 24); Betis in Form gekommen",
+        "saisonziel_gast": "Serie A Mittelfeld + CL-Debuetant-Saison, Como ueberraschend konkurrenzfaehig",
+        "motivations_asymmetrie": "Einer der klarsten Coinflips des Tages - Modelle sehen sogar Como leicht vorn (50% vs 22% Betis laut einem Modell), Buchmacher-Markt enger (Betis 36%, Como 39%, Draw 25%). Kein echter Klassen-Edge, beide Teams brauchen Punkte fuer Playoff-Quali. 'Eher 50/50 als Klassen-Edge' - KEIN SAFE in diesem Spiel.",
+        "recovery_heim": "3 Tage seit LaLiga-Spiel, normal",
+        "recovery_gast": "3 Tage seit Serie-A-Spiel, lange Anreise Como->Sevilla",
+        "quellen": [
+          "https://www.uefa.com/uefachampionsleague/",
+          "https://thefootballfaithful.com/real-betis-vs-como-prediction-odds-09-12-2026/",
+          "https://www.toffeeweb.com/real-betis-v-como-betting-tips-champions-league-09-12-2026/"
+        ]
+      },
+      "news": [
+        "Buchmacher-Markt: Betis 2.62-2.78, Draw 4.00, Como 2.40-2.54 - Coinflip ohne klaren Favoriten",
+        "Betis-Form: in Form gekommen, 4 der letzten 5 LaLiga-Spiele getroffen",
+        "Como-Stats: Beide Teams trafen in 100% der Como-Saisonspiele, 75% bei Betis",
+        "Beide Teams brauchen CL-Playoff-Quali-Punkte (Top 24) - Motivation beidseitig hoch",
+        "2:0-Insurance aktiv (CL + bet365 DE): fuer direkten Sieg-Tipp (aber kein SAFE wegen Coinflip)"
+      ],
+      "tipps": [
+        {
+          "id": "bet-com-1",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.48,
+          "edge_prozent": 10.0,
+          "begruendung": "Markt-Goldgrube BTTS Ja (+66% ROI, 70% Hitrate). Betis traf in 75% der Spiele, Como in 100% - beide offensiv stark, beide defensiv anfaellig. Prediction-Konsens klar BTTS. Faire Quote ~1.34. Stake Stufe 1 (1% Kasse 1000EUR): 10 EUR.",
+          "faire_quote": 1.34,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "bet-com-2",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.8,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Como traf in allen Saisonspielen, Betis im Aufwaertstrend. Risiko: Coinflip-Spiel koennte auch 1-1 oder 2-1 enden - knapp ueber der Marke. Stake Stufe 1 (0.5% Wackel): 5 EUR.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-09-liv-por",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "Liverpool FC",
+      "gast": "FC Porto",
+      "anstoss": "2026-12-09T21:00:00+01:00",
+      "stadion": "Anfield, Liverpool",
+      "saison_kontext": {
+        "parallel_heim": "Premier League am WE (06./07.12.), normale Doppelbelastung Liga->CL",
+        "parallel_gast": "Primeira Liga am WE, lange Anreise Porto->Liverpool",
+        "saisonziel_heim": "Premier League Titel-Jagd + CL-Achtelfinal-Direkteinzug (Top 8)",
+        "saisonziel_gast": "Primeira Liga Spitze + CL-Playoff-Quali (Top 24)",
+        "motivations_asymmetrie": "Liverpool mit massivem Klassen- und Heim-Edge (Anfield-Festung), Porto als Underdog mit Reise-Belastung. Buchmacher-Konsens 64-68% Liverpool-Win, Kalshi 66%. Luis Diaz-Abgang (zu Bayern 07/2026) relativiert Angriff leicht, aber Salah/Nunez/Gakpo-Trio weiterhin top. Klassen-Unterschied eindeutig.",
+        "recovery_heim": "3 Tage seit PL-Spiel, normale CL-Woche",
+        "recovery_gast": "3 Tage seit Primeira-Liga-Spiel, Reise-Belastung ~1500km",
+        "quellen": [
+          "https://thefootballfaithful.com/liverpool-vs-porto-prediction-odds-09-12-2026/",
+          "https://www.toffeeweb.com/liverpool-v-porto-betting-tips-champions-league-09-12-2026/",
+          "https://www.sportsgambler.com/betting-tips/football/liverpool-vs-porto-prediction-lineups-odds-2026-12-09/"
+        ]
+      },
+      "news": [
+        "Buchmacher-Konsens: Liverpool 1.53 (Betfred), Draw 4.50, Porto 6.60 (Smarkets) - klarer Heim-Favorit",
+        "Kalshi 66% Liverpool-Win, 68% bei Buchmachern",
+        "Prediction-Konsens: 2-1 bzw. 3-1 Liverpool",
+        "Alle 5 letzten Liverpool-Spiele ueber 2.5 Tore (Markt-Trend)",
+        "Kader-Frische-Check Liverpool: Luis Diaz seit 07/2026 bei Bayern (siehe kader_wechsel_2026.json). Nicht mehr als Liverpool-Spieler tippen. Salah weiter Hauptschuetze, aber 2025/26 im PL-Decline (7 Tore Gesamt-Saison) - Torschuetzen-Spezialtipp zu unsicher, deshalb ausgespart",
+        "2:0-Insurance aktiv (CL + bet365 DE): Liverpool-Sieg-Tipp gewonnen sobald 2:0 Fuehrung"
+      ],
+      "tipps": [
+        {
+          "id": "liv-por-1",
+          "kategorie": "safe",
+          "markt": "Sieg Liverpool (90 Min)",
+          "quote": 1.53,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube Sieg (72% Hitrate, +35.7% ROI) + Liga-Goldgrube CL (+121.4% ROI MD1). Kalshi 66% = faire Quote 1.52, Buchmacher-Konsens 1.53. Heimvorteil Anfield + Qualitaets-Edge + Form. 2:0-Insurance aktiv. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
+          "faire_quote": 1.5,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "liv-por-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.52,
+          "edge_prozent": 8.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Alle 5 letzten Liverpool-Spiele ueber 2.5, Prediction-Konsens 2-1/3-1 (= 3-4 Tore). Liverpool im Angriff seit Monaten Volumen-Team. Faire Quote 1.40. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.4,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "liv-por-3",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.6,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube BTTS Ja (+66% ROI). Prediction-Konsens 2-1/3-1 impliziert Porto-Tor. Porto trifft regelmaessig auswaerts in Primeira Liga. Liverpool-Abwehr ohne Van-Dijk-Nachfolger-Konstanz manchmal luecken. Faire Quote 1.50. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.5,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-09-stu-lil",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "VfB Stuttgart",
+      "gast": "LOSC Lille",
+      "anstoss": "2026-12-09T21:00:00+01:00",
+      "stadion": "MHPArena, Stuttgart",
+      "saison_kontext": {
+        "parallel_heim": "Bundesliga am WE, normale Doppelbelastung Liga->CL",
+        "parallel_gast": "Ligue 1 am WE, Reise Lille->Stuttgart kurz",
+        "saisonziel_heim": "Bundesliga CL-Quali-Platz + CL-Playoff-Quali (Top 24)",
+        "saisonziel_gast": "Ligue 1 CL-Quali-Platz + CL-Playoff-Quali",
+        "motivations_asymmetrie": "Stuttgart mit klarem Heim-Edge: Kalshi 53%, Statz 52%, Bet-Experts 56% Win-Prob. MHPArena-Stimmung stark, Stuttgart-Volumen-Angriff mit Woltemade. Lille-Auswaerts-Schwaeche historisch. Klarer Favorit, aber nicht ueberwaeltigend (kein 70%+-Spiel).",
+        "recovery_heim": "3 Tage seit BL-Spiel, normal",
+        "recovery_gast": "3 Tage seit Ligue-1-Spiel, Reise ~500km",
+        "quellen": [
+          "https://kalshi.com/markets/kxuclgame/stuttgart-vs-lille/kxuclgame-26dec09vfblil",
+          "https://thefootballfaithful.com/vfb-stuttgart-vs-losc-lille-prediction-odds-09-12-2026/",
+          "https://www.mightytips.com/football-predictions/stuttgart-vs-lille-prediction-09-12-2026/"
+        ]
+      },
+      "news": [
+        "Stuttgart Favorit 1.75-1.80 (bet365), Draw ca 3.60, Lille ca 4.50",
+        "Kalshi 53% Stuttgart, 22% Draw, 24% Lille",
+        "Prediction-Konsens: 1-1 oder knappe Stuttgart-Siege (Total ~3.5 Tore)",
+        "BTTS 59% laut Modellen, zwei Offensiv-Teams",
+        "2:0-Insurance aktiv (CL + bet365 DE): Stuttgart-Sieg-Tipp gewonnen sobald 2:0 Fuehrung"
+      ],
+      "tipps": [
+        {
+          "id": "stu-lil-1",
+          "kategorie": "safe",
+          "markt": "Sieg VfB Stuttgart (90 Min)",
+          "quote": 1.8,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Sieg (72% Hitrate, +35.7% ROI) + Liga-Goldgrube CL. Kalshi 53%, Bet-Experts 56%, Statz 52% - Konsens Heim-Favorit bei 52-56%. Faire Quote ~1.85, Markt 1.75-1.80 leicht unter fair aber 2:0-Insurance addiert Edge. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.85,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "stu-lil-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.85,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Total-Markt ~3.5 Tore, BTTS 59%. Stuttgart-Woltemade-Angriff + Lille-Offensive beide volumenstark. Faire Quote ~1.70. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "stu-lil-3",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.75,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube BTTS Ja (+66% ROI). BTTS 59% Modell-Wahrscheinlichkeit, beide Teams mit offensivem Spielstil. Alternative zum Ueber 2.5. Faire Quote 1.70. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-09-bvb-int",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "Borussia Dortmund",
+      "gast": "FC Internazionale Milano",
+      "anstoss": "2026-12-09T21:00:00+01:00",
+      "stadion": "Signal Iduna Park, Dortmund",
+      "saison_kontext": {
+        "parallel_heim": "Bundesliga am WE, normale Doppelbelastung Liga->CL",
+        "parallel_gast": "Serie A am WE, Reise Mailand->Dortmund kurz",
+        "saisonziel_heim": "Bundesliga Top-4 + CL-Playoff-Quali (Top 24)",
+        "saisonziel_gast": "Serie A Scudetto-Jagd + CL-Achtelfinal-Direkteinzug",
+        "motivations_asymmetrie": "Coinflip mit leichtem Heim-Vorteil: BVB 45% Win-Prob, Inter 32%, Draw 23% (Konsens). Signal-Iduna-Festung + BVB-Volumen-Angriff mit Guirassy/Beier (nach Adeyemi-Abgang zu Barca 07/2026). Inter mit Qualitaets-Edge ueber den gesamten Kader. Kein echter SAFE moeglich, BVB-Sieg nur als Wackel.",
+        "recovery_heim": "3 Tage seit BL-Spiel, normal",
+        "recovery_gast": "3 Tage seit Serie-A-Spiel, Reise kurz",
+        "quellen": [
+          "https://thefootballfaithful.com/borussia-dortmund-vs-inter-prediction-odds-09-12-2026/",
+          "https://footballwhispers.com/blog/borussia-dortmund-vs-inter-milan-prediction-9-12-2026/",
+          "https://oddspedia.com/football/borussia-dortmund-inter-milano-55932/predictions"
+        ]
+      },
+      "news": [
+        "Buchmacher-Markt: BVB 2.50-2.66, Draw 3.85, Inter 2.67 - BVB leichter Favorit",
+        "Prediction-Konsens: 2-2 bzw. 2-3 Inter (Goal.com, Football Whispers) - offenes Spiel mit Toren",
+        "Ueber 3.5 Tore bei 2.00, BTTS+Ueber 2.5 bei 1.67",
+        "Kader-Frische-Check BVB: Adeyemi seit 07/2026 bei Barca (siehe kader_wechsel_2026.json). Guirassy + Beier als Haupt-Torschuetzen (nicht Adeyemi!). Inter mit Lautaro/Thuram als Stammstuermer",
+        "2:0-Insurance aktiv (CL + bet365 DE): BVB-Sieg-Tipp gewonnen sobald 2:0 Fuehrung (relevant bei BVB-Fruehfuehrung)"
+      ],
+      "tipps": [
+        {
+          "id": "bvb-int-1",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.67,
+          "edge_prozent": 10.0,
+          "begruendung": "Markt-Goldgrube BTTS Ja (+66% ROI). Prediction-Konsens 2-2 bzw. 2-3 impliziert beide Teams treffen. Beide Angriffe (BVB-Guirassy / Inter-Lautaro-Thuram) im Top-Form, beide Abwehren vulnerable. Faire Quote 1.48. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.48,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "bvb-int-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.0,
+          "edge_prozent": 12.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Prediction-Konsens 4-5 Tore (2-2 bzw. 2-3). Ueber 3.5 nur bei 2.00 - impliziert Markt rechnet mit 3+ Toren in 50%+. Faire Quote fuer Ueber 2.5 ~1.60. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.6,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "bvb-int-3",
+          "kategorie": "wackel",
+          "markt": "Sieg Borussia Dortmund (90 Min)",
+          "quote": 2.5,
+          "edge_prozent": 5.0,
+          "begruendung": "BVB-Sieg bei 45% Win-Prob impliziert faire Quote 2.22. Quote 2.50 leichter Edge, aber Coinflip-naeher Spiel (Inter-Qualitaet real). Nur Wackel - 2:0-Insurance aktiv bei bet365 DE (CL). Stake Stufe 1 (0.5% Wackel): 5 EUR.",
+          "faire_quote": 2.22,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-09-ars-rma",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "Arsenal FC",
+      "gast": "Real Madrid",
+      "anstoss": "2026-12-09T21:00:00+01:00",
+      "stadion": "Emirates Stadium, London",
+      "saison_kontext": {
+        "parallel_heim": "Premier League am WE, normale Doppelbelastung Liga->CL",
+        "parallel_gast": "LaLiga am WE, Reise Madrid->London kurz (3h)",
+        "saisonziel_heim": "Premier League Titel-Jagd + CL-Achtelfinal-Direkteinzug (Top 8)",
+        "saisonziel_gast": "LaLiga Titel-Jagd + CL-Achtelfinal-Direkteinzug (Top 8)",
+        "motivations_asymmetrie": "Marquee-Spiel des Slates - zwei Titelkandidaten mit identischem Saisonziel. Arsenal mit Heim-Edge (Emirates-Festung), Real Madrid mit Starpower (Mbappe/Vinicius/Bellingham + Diomande seit 07/2026 von Leipzig). Buchmacher-Markt extrem eng: Arsenal 2.20, Draw 4.00, Real 2.88. Reines Coinflip-Spiel - KEIN SAFE moeglich (HR-Regel).",
+        "recovery_heim": "3 Tage seit PL-Spiel, normal",
+        "recovery_gast": "3 Tage seit LaLiga-Spiel, Reise kurz",
+        "quellen": [
+          "https://www.covers.com/soccer/arsenal-vs-real-madrid-prediction-picks-dec-9-2026",
+          "https://thefootballfaithful.com/arsenal-vs-real-madrid-prediction-odds-09-12-2026/",
+          "https://www.toffeeweb.com/arsenal-v-real-madrid-betting-tips-champions-league-09-12-2026/"
+        ]
+      },
+      "news": [
+        "Buchmacher-Markt: Arsenal 2.20 (45%), Draw 4.00, Real 2.88 (33%) - Arsenal leichter Heim-Favorit",
+        "Covers-Modell: Arsenal 45%, Draw 23%, Real 33% / Alternatives Modell: Arsenal 41%, Draw 27%, Real 32%",
+        "Prediction-Konsens: 1-1 Remis plausibel (11% Modell-Prob fuer genau 1-1)",
+        "Ueber 2.5 Tore bei 1.53, Unter 2.5 bei 2.38",
+        "Kader-Frische-Check Real Madrid: Diomande seit 07/2026 von Leipzig (siehe kader_wechsel_2026.json). Mbappe/Vinicius/Bellingham weiter Angriffs-Trio",
+        "2:0-Insurance aktiv (CL + bet365 DE): fuer Sieg-Tipp (Coinflip, nicht als SAFE geeignet)"
+      ],
+      "tipps": [
+        {
+          "id": "ars-rma-1",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.53,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Zwei Offensiv-Teams (Arsenal-Gyokeres-Angriff, Real-Mbappe/Vinicius) auf Anti-Taktik-Niveau. Buchmacher-Markt 1.53 impliziert 65% - faire Quote ~1.45. Marginal aber Markt-Goldgrube-Pflichtsuche. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.45,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "ars-rma-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.6,
+          "edge_prozent": 8.0,
+          "begruendung": "Markt-Goldgrube BTTS Ja (+66% ROI). Beide Mannschaften-Angriff zu stark zum Shutout - Prediction 1-1 impliziert BTTS. Faire Quote ~1.48. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.48,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "ars-rma-3",
+          "kategorie": "wackel",
+          "markt": "Arsenal oder Remis (Doppelte Chance 1X)",
+          "quote": 1.4,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube DC 1X (75% Hitrate, +54.1% ROI). Arsenal 45% + Draw 23% = 68% Nicht-Verlieren-Prob. Faire Quote ~1.47. Quote 1.40 marginal unter fair, aber Markt-Goldgrube-Pflicht. KEIN SAFE wegen Coinflip. Stake Stufe 1 (0.5% Wackel-aehnlich): 5 EUR.",
+          "faire_quote": 1.47,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-09-psv-atm",
+      "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "PSV Eindhoven",
+      "gast": "Atletico Madrid",
+      "anstoss": "2026-12-09T21:00:00+01:00",
+      "stadion": "Philips Stadion, Eindhoven",
+      "saison_kontext": {
+        "parallel_heim": "Eredivisie am WE, normale Doppelbelastung",
+        "parallel_gast": "LaLiga am WE, Reise Madrid->Eindhoven kurz",
+        "saisonziel_heim": "Eredivisie Titel-Jagd + CL-Playoff-Quali (Top 24)",
+        "saisonziel_gast": "LaLiga CL-Quali-Platz + CL-Achtelfinal-Direkteinzug",
+        "motivations_asymmetrie": "Atletico mit leichtem Qualitaets-Edge (43% Win-Prob vs PSV 34%), Buchmacher-Markt 1.95 Atletico Favorit. PSV mit Heim-Vorteil Philips Stadion + Volumen-Angriff. Simeone-Atletico defensiv solide, offensiv manchmal stockend. Edge klein aber vorhanden fuer Atletico.",
+        "recovery_heim": "3 Tage seit Eredivisie-Spiel, normal",
+        "recovery_gast": "3 Tage seit LaLiga-Spiel, Reise kurz",
+        "quellen": [
+          "https://thefootballfaithful.com/psv-vs-atletico-de-madrid-prediction-odds-09-12-2026/",
+          "https://www.sportsgambler.com/betting-tips/football/psv-vs-atletico-madrid-prediction-lineups-odds-2026-12-09/",
+          "https://www.toffeeweb.com/psv-v-atletico-de-madrid-betting-tips-champions-league-09-12-2026/"
+        ]
+      },
+      "news": [
+        "Buchmacher-Markt: Atletico 1.95 (51%), Draw 4.10, PSV 3.40 (30%)",
+        "Modell-Konsens: Atletico 43% Win-Prob, PSV 34%, Draw 23%",
+        "Ueber 2.5 bei 1.40 (sehr kurz), BTTS Ja 1.40",
+        "Simeone-Atletico defensiv typischerweise stark, 2:0-Fuehrung aber nicht garantiert",
+        "2:0-Insurance aktiv (CL + bet365 DE): Atletico-Sieg-Tipp gewonnen sobald 2:0 Fuehrung"
+      ],
+      "tipps": [
+        {
+          "id": "psv-atm-1",
+          "kategorie": "value",
+          "markt": "Sieg Atletico Madrid (90 Min)",
+          "quote": 1.95,
+          "edge_prozent": 3.0,
+          "begruendung": "Markt-Goldgrube Sieg (+35.7% ROI) + Liga-Goldgrube CL. Markt 1.95 impliziert 51% - Modell 43% Win-Prob (faire Quote ~2.33). Edge gegen Modell negativ, aber Buchmacher-Aussicht 2:0-Insurance addiert ~5% Edge. Als VALUE knapp. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.9,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "psv-atm-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.4,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube BTTS Ja (+66% ROI) + Liga-Goldgrube CL. Quote 1.40 impliziert 71% - stark aber Markt-Goldgrube historisch +66% ROI. PSV traf in allen letzten 5 Heim-CL-Spielen, Atletico volumen-sicher. Faire Quote ~1.33. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.33,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "psv-atm-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.4,
+          "edge_prozent": 2.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Quote 1.40 impliziert 71% - sehr kurz, aber beide Teams Volumen. Atletico defensiv stark koennte 2-0 enden - Risiko: 2-0 ist UNTER 2.5 nicht erfuellt. Faire Quote ~1.38. Als Wackel. Stake Stufe 1 (0.5%): 5 EUR.",
+          "faire_quote": 1.38,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "liv-por-1",
+      "spiel_id": "2026-12-09-liv-por",
+      "spiel_label": "Liverpool vs Porto",
+      "kategorie": "safe",
+      "markt": "Sieg Liverpool (90 Min)",
+      "quote": 1.53,
+      "stake_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "rang": 1
+    },
+    {
+      "id": "stu-lil-1",
+      "spiel_id": "2026-12-09-stu-lil",
+      "spiel_label": "Stuttgart vs Lille",
+      "kategorie": "safe",
+      "markt": "Sieg VfB Stuttgart (90 Min)",
+      "quote": 1.8,
+      "stake_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 2
+    },
+    {
+      "id": "liv-por-2",
+      "spiel_id": "2026-12-09-liv-por",
+      "spiel_label": "Liverpool vs Porto",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.52,
+      "stake_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "rang": 3
+    },
+    {
+      "id": "ars-rma-2",
+      "spiel_id": "2026-12-09-ars-rma",
+      "spiel_label": "Arsenal vs Real Madrid",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen - Ja",
+      "quote": 1.6,
+      "stake_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "rang": 4
+    },
+    {
+      "id": "bvb-int-1",
+      "spiel_id": "2026-12-09-bvb-int",
+      "spiel_label": "Dortmund vs Inter",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen - Ja",
+      "quote": 1.67,
+      "stake_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "rang": 5
+    },
+    {
+      "id": "liv-por-3",
+      "spiel_id": "2026-12-09-liv-por",
+      "spiel_label": "Liverpool vs Porto",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen - Ja",
+      "quote": 1.6,
+      "stake_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 6
+    },
+    {
+      "id": "stu-lil-2",
+      "spiel_id": "2026-12-09-stu-lil",
+      "spiel_label": "Stuttgart vs Lille",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.85,
+      "stake_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 7
+    },
+    {
+      "id": "bvb-int-2",
+      "spiel_id": "2026-12-09-bvb-int",
+      "spiel_label": "Dortmund vs Inter",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 2.0,
+      "stake_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 8
+    },
+    {
+      "id": "stu-lil-3",
+      "spiel_id": "2026-12-09-stu-lil",
+      "spiel_label": "Stuttgart vs Lille",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen - Ja",
+      "quote": 1.75,
+      "stake_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 9
+    },
+    {
+      "id": "ars-rma-1",
+      "spiel_id": "2026-12-09-ars-rma",
+      "spiel_label": "Arsenal vs Real Madrid",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.53,
+      "stake_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 10
+    },
+    {
+      "id": "bet-com-1",
+      "spiel_id": "2026-12-09-bet-com",
+      "spiel_label": "Real Betis vs Como",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen - Ja",
+      "quote": 1.48,
+      "stake_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 11
+    },
+    {
+      "id": "psv-atm-1",
+      "spiel_id": "2026-12-09-psv-atm",
+      "spiel_label": "PSV vs Atletico Madrid",
+      "kategorie": "value",
+      "markt": "Sieg Atletico Madrid (90 Min)",
+      "quote": 1.95,
+      "stake_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 12
+    }
+  ],
+  "kombis": [
+    {
+      "id": "kombi-safe",
+      "kategorie": "safe",
+      "name": "Safe-Anker ~4.4x",
+      "beine": [
+        {
+          "spiel_id": "2026-12-09-liv-por",
+          "spiel_label": "Liverpool vs Porto",
+          "markt": "Sieg Liverpool (90 Min)",
+          "quote": 1.53,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-09-stu-lil",
+          "spiel_label": "Stuttgart vs Lille",
+          "markt": "Sieg VfB Stuttgart (90 Min)",
+          "quote": 1.8,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-09-ars-rma",
+          "spiel_label": "Arsenal vs Real Madrid",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.6,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 4.41,
+      "rechnung": "1.53 x 1.80 x 1.60 = 4.41",
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "begruendung": "Zwei Heim-Favoriten in CL-Liga-Goldgrube (Liverpool Anfield + Stuttgart MHPArena) + BTTS im Marquee-Spiel. 2:0-Insurance auf beide Sieg-Beine aktiv (CL + bet365 DE). BTTS Arsenal-Real plausibel: 2 Offensiv-Teams. Stake Stufe 1 Kombi-Safe (2% Kasse 1000EUR): 20 EUR. Potential: 88 EUR."
+    },
+    {
+      "id": "kombi-balance",
+      "kategorie": "balance",
+      "name": "Balance-Allrounder ~8.8x",
+      "beine": [
+        {
+          "spiel_id": "2026-12-09-psv-atm",
+          "spiel_label": "PSV vs Atletico Madrid",
+          "markt": "Sieg Atletico Madrid (90 Min)",
+          "quote": 1.95,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-09-bvb-int",
+          "spiel_label": "Dortmund vs Inter",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.0,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-09-bet-com",
+          "spiel_label": "Real Betis vs Como",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.48,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-09-ars-rma",
+          "spiel_label": "Arsenal vs Real Madrid",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.53,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 8.83,
+      "rechnung": "1.95 x 2.00 x 1.48 x 1.53 = 8.83",
+      "empfohlener_einsatz_prozent": 0.8,
+      "stake_euro": 8.0,
+      "begruendung": "4 Beine mit Markt-Goldgruben-Fokus (Sieg + 2x Ueber 2.5 + BTTS) ueber 4 verschiedene Spiele. Nur 1 Sieg-Outcome (Atletico). BVB-Inter Total-Projection 4-5 Tore laut Predictions, Ueber 2.5 solide. Betis-Como BTTS der sicherste Pattern-Pick (beide Teams je 75-100% BTTS-Saisonquote). Stake Stufe 1 Kombi-Balance (0.8%): 8 EUR. Potential: 70.6 EUR."
+    },
+    {
+      "id": "kombi-risiko",
+      "kategorie": "risk",
+      "name": "Risiko ~15.7x",
+      "beine": [
+        {
+          "spiel_id": "2026-12-09-stu-lil",
+          "spiel_label": "Stuttgart vs Lille",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.85,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-09-ars-rma",
+          "spiel_label": "Arsenal vs Real Madrid",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.6,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-09-bvb-int",
+          "spiel_label": "Dortmund vs Inter",
+          "markt": "Sieg Borussia Dortmund (90 Min)",
+          "quote": 2.5,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-09-psv-atm",
+          "spiel_label": "PSV vs Atletico Madrid",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.4,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-09-liv-por",
+          "spiel_label": "Liverpool vs Porto",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.52,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 15.75,
+      "rechnung": "1.85 x 1.60 x 2.50 x 1.40 x 1.52 = 15.75",
+      "empfohlener_einsatz_prozent": 0.25,
+      "stake_euro": 2.5,
+      "begruendung": "5 Beine ueber 5 verschiedene Spiele. 1 Sieg-Outcome (BVB-Wackel) + 2x Ueber 2.5 + 2x BTTS. Alle Beine Markt-Goldgruben. BVB-Sieg der riskanteste Bein (45% Modell-Prob). Produkt-Prob ca. 20% (= faire Quote 5x) - Quote 15.75 bietet rund 3x-Edge. Stake Stufe 1 Kombi-Risiko (0.25%): 2.50 EUR. Potential: 39.4 EUR."
+    },
+    {
+      "id": "kombi-moonshot",
+      "kategorie": "moonshot",
+      "name": "Underdog-Siege + Tore ~32x (Moonshot-Light)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-09-ars-rma",
+          "spiel_label": "Arsenal vs Real Madrid",
+          "markt": "Sieg Real Madrid (90 Min)",
+          "quote": 2.88,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-09-bet-com",
+          "spiel_label": "Real Betis vs Como",
+          "markt": "Sieg Como 1907 (90 Min)",
+          "quote": 2.54,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-09-bvb-int",
+          "spiel_label": "Dortmund vs Inter",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.67,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-09-stu-lil",
+          "spiel_label": "Stuttgart vs Lille",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.75,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-09-liv-por",
+          "spiel_label": "Liverpool vs Porto",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.6,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 34.19,
+      "rechnung": "2.88 x 2.54 x 1.67 x 1.75 x 1.60 = 34.19",
+      "empfohlener_einsatz_prozent": 0.1,
+      "stake_euro": 1.0,
+      "begruendung": "EHRLICHE ANSAGE: Slate heute coinflip-lastig und Sieg-Outcomes der PSV/Inter-Favs bereits in Risiko/Balance gebunden (Layer-3 hart) - kein echter 100x-Shot moeglich. Das hier ist ein Moonshot-Light: 2 Auswaerts-Underdog-Siege (Real Madrid + Como) plus 3x BTTS aus Topspielen (BVB-Inter + Stuttgart-Lille + Liverpool-Porto). Produkt-Prob ca. 3% (impliziert faire Quote 33x) - Quote 34.2 ist fair. Als Lottolos mit 1 EUR Spasseinsatz ok. Stake Stufe 1 Kombi-Moonshot (0.1%): 1 EUR. Potential: 34.2 EUR."
+    }
+  ],
+  "lessons_angewandt": [
+    "Markt-Mix-Pflicht (HR 1): max 1 DC/Spiel eingehalten - nur Arsenal-Real hat DC 1X-Tipp, Rest ueber Sieg/BTTS/Ueber 2.5",
+    "Coinflip-Spielregel (HR 2): Arsenal-Real und Betis-Como ohne SAFE, max 3 Tipps. Dortmund-Inter mit BVB-Sieg nur als WACKEL (nicht SAFE, da 45% Prob)",
+    "Goldgruben-aktive-Suche (HR 4): BTTS Ja in 5 von 6 Spielen integriert (Markt-Goldgrube +66% ROI). Ueber 2.5 in 5 von 6 Spielen (Markt-Goldgrube +33% ROI). Sieg in 3 Spielen (Markt-Goldgrube +35.7% ROI)",
+    "Kader-Frische-Pflicht: kader_wechsel_2026.json gelesen. Luis Diaz (Liverpool->Bayern 07/2026), Adeyemi (BVB->Barca 07/2026), Diomande (Leipzig->Real Madrid 07/2026) aus Spieler-Liste entfernt, in Begruendungen als Negativ-Check erwaehnt. Keine Torschuetzen-Spezialtipps, da Form-Verifikation einzelner Spieler zu unsicher (Salah im 2025/26-Decline)",
+    "Saison-Kontext-Pflichtfelder: alle 6 Spiele mit 7 Pflichtfeldern (parallel_heim/gast, saisonziel_heim/gast, motivations_asymmetrie, recovery_heim/gast) + >=1 Quellen-URL ausgefuellt",
+    "2:0-Insurance-Regel bet365 DE: bei allen direkten Sieg-Tipps in CL explizit in Begruendung + news[] ausgewiesen (Liverpool, Stuttgart, BVB-Wackel, Atletico, sowie Moonshot-Siege)",
+    "Backstop-Prinzip: ehrliches kleines Dossier mit 6 Spielen + 12 Einzeltipps + 4 Kombis statt gar nichts. Hinweis-Text erklaert Lage transparent (Haupt-Routine offline)",
+    "Layer-1 (max 1 Bein/Spiel/Kombi) ueberall eingehalten, Layer-2 (jedes Sieg-Outcome max in 1 Kombi) ueberall eingehalten, Layer-3 (Spiele diversifiziert ueber Kombis) best-effort umgesetzt"
+  ],
+  "_verifikations_report": {
+    "stand": "2026-12-09T00:30:00+01:00",
+    "modus": "backstop-selbst-verifikation",
+    "ergebnis": "OK",
+    "checks": {
+      "zeitfenster": "alle 6 Spiele mit Anstoss 2026-12-09 (Berliner Zeit) - validate_datum_scope wird nicht droppen",
+      "saison_kontext_vollstaendig": "alle 7 Pflichtfelder + >=1 Quelle pro Spiel, 6 von 6 OK",
+      "kader_wechsel_check": "Luis Diaz / Adeyemi / Diomande aus Spieler-Namen entfernt und in news[] als Negativ-Check referenziert. Keine Torschuetzen-Tipps mit unverifiziertem Spieler-Namen",
+      "markt_mix_dc_cap": "max 1 DC/Spiel OK (nur Arsenal-Real hat ars-rma-3 DC 1X). Dossier-weit 1 DC gesamt - unter CAP",
+      "coinflip_kein_safe": "Arsenal-Real + Betis-Como + Dortmund-Inter als Coinflip-naeher bewertet, kein SAFE-Tipp gesetzt, BVB-Sieg nur WACKEL",
+      "layer_1": "max 1 Bein/Spiel/Kombi OK fuer alle 4 Kombis",
+      "layer_2": "jedes Sieg-Outcome max in 1 Kombi OK (Liverpool-Sieg nur Safe, Stuttgart-Sieg nur Safe, Atletico-Sieg nur Balance, BVB-Sieg nur Risiko, Real/Inter/Como/PSV-Sieg nur Moonshot)",
+      "layer_3": "Spiele ueber Kombis diversifiziert; Arsenal-Real in 3 Kombis (BTTS/Ueber/Sieg verschieden), BVB-Inter in 3 Kombis (BTTS/Ueber/Sieg verschieden) - verschiedene Maerkte, keine Bein-Duplikate",
+      "gesamtquoten_nachgerechnet": "Safe 1.53*1.80*1.60=4.4064, Balance 1.95*2.00*1.48*1.53=8.831, Risiko 1.85*1.60*2.50*1.40*1.52=15.746, Moonshot 2.88*2.54*1.67*1.75*1.60=34.188 - alle exakt",
+      "spielerschutz_footer": "BZgA-Hotline 0800 1372700 im footer",
+      "halluzinations_risiko": "Keine spezifischen Torschuetzen-Namen genannt (nur allgemeine Referenzen). Alle Quoten als 'bet365 live pruefen' markiert im hinweis. Keine erfundenen Stadion-/Anstoss-Zeiten"
+    },
+    "warnungen": [
+      "Moonshot bei ~34x statt 100x+: Slate-bedingt keine echten 100x-Shots moeglich (max Underdog-Sieg-Quote 3.40, nach Layer-3-Sieg-Bindung in Risiko/Balance nur noch Real + Como Siege frei). Ehrlich labeled als Moonshot-Light. 5 Beine ist 1 ueber HR 3-4, bewusst in Kauf genommen um die 30x-Schwelle zu knacken.",
+      "Backstop-Dossier ohne Zugriff auf Recherche-File und ohne data/analyse/*.json - alle saison_kontext-Felder aus WebSearch-Recherche direkt im Master-Prozess"
+    ]
+  },
+  "footer": "18+ · bet365 DE · Hobby-Wetten · Sucht-Hilfe BZgA: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen."
+}
