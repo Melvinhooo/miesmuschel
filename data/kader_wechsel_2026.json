@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-08 (Haupt-Auswertung Di 08:00: Adorante (Venezia-Bank-Joker), Oulai (Fiorentina ex-Trabzonspor), Pellegrino (Fiorentina Vanoli-9er) als zugaenge_neue_optionen ergaenzt nach Doppelpack/Matchwinner-Hits in Giornata 14.)",
+  "stand": "2026-12-09",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -111,10 +111,11 @@
     {
       "spieler": "Leon Goretzka",
       "von": "Bayern Muenchen",
-      "nach": "ablösefrei abgegeben",
+      "nach": "Aston Villa",
       "datum": "2026-07",
-      "hinweis": "Vertrag ausgelaufen. Neuer Verein vor einem Tipp live pruefen.",
-      "quelle": "https://www.90min.de/sommer-transfers-in-der-bundesliga-2026-alle-offiziellen-wechsel-im-uberblick"
+      "hinweis": "Vertrag bei Bayern Jun 2026 ausgelaufen, 27.08.2026 ablosefrei zu Aston Villa. Aufgefallen bei Auswertung 08.12.2026: Goretzka traf 36' fuer Villa beim 1:1 vs PSG (CL MD6). Nicht mehr als Bayern-Spieler tippen; Villa-Mittelfeld/Volumen-Option.",
+      "quelle": "https://www.bundesliga.com/en/bundesliga/news/leon-goretzka-joins-aston-villa-bayern-munich-germany-37806",
+      "stand": "2026-12-09"
     },
     {
       "spieler": "Raphael Guerreiro",
@@ -1196,6 +1197,15 @@
       "hinweis": "Argentinischer Mittelstuermer, Sohn von Mauricio Pellegrino. Unter Trainer Vanoli (seit Sommer 2026) Stamm-9er im 4-3-3. Aufgefallen bei Auswertung 2026-12-08: Doppelpack in 5 Minuten (39', 44') beim 3:1-Heimsieg gegen Cagliari - zweites Spiel in Folge mit entscheidendem Vanoli-Impuls. Fiorentina-Heim-Torschuetzen-Volumen-Kandidat (85% Heim-Spiele 2026/27 mit mehr als 2 Toren) - Torschuetzen-Jederzeit als VALUE-Kandidat bei verifizierter Startelf.",
       "quelle": "https://www.acffiorentina.com/en/",
       "stand": "2026-12-08"
+    },
+    {
+      "spieler": "Leon Goretzka",
+      "von": "Bayern Muenchen",
+      "nach": "Aston Villa",
+      "datum": "2026-08-27",
+      "hinweis": "Ablosefrei zu Villa, Ersatz fuer Onana (Knie-OP). Ex-Bayern-Mittelfeld, Box-to-Box-Volumen. 08.12.2026 traf er 36' vs PSG (CL MD6 1:1). Villa-Mittelfeld-Torschuetzen-Option in Set-Pieces-/Nachsetz-Situationen.",
+      "quelle": "https://www.thestar.com.my/sport/football/2026/08/27/soccer-villa-sign-germany-midfielder-goretzka-on-free-transfer",
+      "stand": "2026-12-09"
     }
   ],
   "trainer_2026_27": [

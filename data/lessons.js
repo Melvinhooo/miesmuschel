@@ -4599,7 +4599,31 @@ window.__MIESMUSCHEL_LESSONS = {
       "kategorie": "HR12-08-4 Bank-Joker Adorante Matchwinner 07.12. (Section 8i)",
       "lesson": "Andrea Adorante kam fuer Venezia von der Bank und erzielte beide Venezia-Tore (48'+73') zum 2:1-Sieg. Vorlagengeber beide Male Hainaut. Pattern: Bei Abstiegs-Teams mit unsicherer Stuermer-Hierarchie (Venezia hat kein echtes Stamm-Team unter Nicola seit Okt 2026) kommen Bank-Joker haeufiger zum Tor als Starter. Lehre: Volumen-Backup-Stuermer bei Abstiegs-Teams aktiv in Pre-Match-Recherche scannen - nicht nur Starter. Ergaenzung zum bekannten Einwechslungs-Boost: auch 'planmaessige' Joker (keine Verletzungs-Einwechslung) mit Volumen-Backup-Rolle verdienen Torschuetzen-Jederzeit-Pruefung ab Minute 60.",
       "bezug_spiel_id": "2026-12-07-ven-sas"
+    },
+    {
+      "datum": "2026-12-09",
+      "kategorie": "HR12-09-1 Bayern-Blamage 3:5 vs Slavia - Drehung + Favoriten-Kombi-Verlust (Section 8f/8a)",
+      "lesson": "Bayern lag nach 5' per Ito 1:0 vorn und verlor 3:5 - Drehung voll erfuellt (Zwischenstand 1:3 bzw 2:4 beide mit 2-Tore-Differenz). Slavia-Doppeltorschuetzen Jurasek (Verteidiger!) und Kubiak (MF) nutzten die Bayern-Fragilitaet ohne Upamecano/Davies/Neuer. Folgen fuer uns: (a) bay-sla-2 HC -1 verloren (-20 EUR). (b) kombi-safe (3 Beine) fiel wegen Ueber 2.5 nicht, sondern wegen Man-Utd-Ueber-2.5-Flop - aber die Diaz-Torschuetzen-Legs der kombi-risk kippte bay-sla ebenfalls. (c) bay-sla-3 Diaz als VALUE-Torschuetze trotz HR24-Form-Edge-Pflicht: Diaz traf nicht, kein Einwechslungs-Boost nachweisbar, Bayern-Tore kamen stattdessen von Ito/Karl/Olise. Lehre: Bei SAFE-Favoriten auf Handicap-Linien (HC -1, HC -2) in CL-Ligaphasen-Matches gegen Playoff-Nahezu-Aus-Teams NICHT zusaetzlich einen Torschuetzen-Tipp aufsatteln, der dieselbe Pro-Bayern-Story voraussetzt - Korrelation zwischen Sieg-Deckung und Spieler-Tor steigt mit gleichem Narrativ. Diversifikation ueber Teams statt Teams-Doppelung.",
+      "bezug_spiel_id": "2026-12-08-bay-sla"
+    },
+    {
+      "datum": "2026-12-09",
+      "kategorie": "HR12-09-2 Ueber-2.5-Falle in CL-Top-Taktik-Matches (Section 8g)",
+      "lesson": "Markt-Goldgrube Ueber 2.5 heute 5 von 7 - **in den beiden Taktik-engen Favoriten-Matches** aber verloren: Man Utd-Leipzig 1:1 (nur 2 Tore trotz Ueber-3.5-Pattern beider: Man Utd 5/6, Leipzig 7/7!) und Aston Villa-PSG 1:1 (nur 2 Tore trotz PSG-Weltklasse-Form 14/15). Beide Spiele: Underdog-Heimvorteil + enger Favorit = Low-Tempo-Taktik. Pattern: Wenn der Underdog zu Hause spielt und der Favorit enger Favorit ist (Buchmacher-Range 1.75-2.00), bricht der Ueber-2.5-Pattern-Erwartung 2x haeufiger als bei klaren Favoriten-Auswaerts-Spielen. Lehre: fuer CL-Ligaphasen-Matches den Ueber-2.5 nicht nur nach Historien-Pattern beider Teams, sondern auch nach Favoriten-Enge pruefen. Bei Favoriten-Quote > 1.70 und Underdog-Heim tendenziell auf Wackel downgraden oder ganz skippen; Konvergenz-Narrativ reicht nicht.",
+      "bezug_spiel_id": "2026-12-08-mun-rbl"
+    },
+    {
+      "datum": "2026-12-09",
+      "kategorie": "HR12-09-3 BTTS-Goldgrube bestaetigt (4/5), Sieg-Markt wackelt (3/4) (Section 8c)",
+      "lesson": "BTTS Ja heute 4 von 5 (Barca-City ✓, Villa-PSG ✓, Man Utd-Leipzig ✓, Napoli-Brugge ✓ via nap-bru-2 Ueber 2.5, Roma-Sporting 0:0 ✗). Sieg-Markt dagegen nur 2 von 4 Einzel-Tipps gewonnen (Barca ✓, Roma ✗ (0:0), PSG ✗ (1:1), Villarreal ✓). Pattern: CL-Ligaphase-Rueckrunde tendiert zu Toren auf beiden Seiten, aber Favoriten-Siege sind weniger sicher als Historie-Hitrate 72% suggeriert. Lehre: BTTS-Ja als VALUE-Bein in Kombis aggressiver nutzen (heute waere eine BTTS-Only-Kombi 1.78 x 1.50 x 1.52 x 1.50 = 6.1x gewonnen - aber Rom-Spo-BTTS 1.78 war gerade in Moonshot als Verlierer-Bein eingebaut). Kombi-Konstruktion: wenn mehrere BTTS-Kandidaten im Slate, lieber eine BTTS-Vierer-Kombi als mixed Spielertor/Ueber-Kombis, deren Korrelation an Kernspiele hoch ist.",
+      "bezug_spiel_id": null
+    },
+    {
+      "datum": "2026-12-09",
+      "kategorie": "HR12-09-4 Kader-Pflege Goretzka @Villa - Pre-Match-Scan-Luecke",
+      "lesson": "Villa-Torschuetze beim 1:1 vs PSG war Leon Goretzka (36.) - der 27.08.2026 ablosefrei von Bayern zu Villa wechselte (Ersatz fuer Amadou Onana). In kader_wechsel_2026.json war Goretzka als Bayern-Abgang gefuehrt, aber OHNE Angabe des neuen Vereins (nach: 'ablösefrei abgegeben') und NICHT als Villa-Zugang. Das Dossier fuer avl-psg hat ihn nie erwogen - weder in der Volume-Prognose noch als Torschuetzen-Option. Korrigiert: Goretzka jetzt in abgaenge.nach='Aston Villa' und in zugaenge_neue_optionen mit Volume/Set-Piece-Rolle-Hinweis. Lehre ueber den Einzelfall hinaus: wenn kader_wechsel einen Abgang ohne konkreten Zielverein fuehrt ('ablosefrei abgegeben', 'noch offen'), per WebSearch den aktuellen Verein nachtragen - NICHT offen stehen lassen, sonst tippen wir blind an Volumen-MF/Stuermer vorbei.",
+      "bezug_spiel_id": "2026-12-08-avl-psg"
     }
   ],
-  "stand": "2026-12-08T08:00:00+01:00 (Haupt-Auswertung 2026-12-07 - 4 Lessons aus Serie A Giornata 14 Posticipo (Goldgrube-Cluster-WIN, Comeback-Doppel nach Roter Karte, Pellegrino-Volumen-Hit ohne Tipp, Bank-Joker Adorante Matchwinner))"
+  "stand": "2026-12-09"
 };

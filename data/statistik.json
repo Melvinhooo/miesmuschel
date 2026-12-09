@@ -1,5 +1,5 @@
 {
-  "letzte_berechnung": "2026-12-08T06:09:23+00:00",
+  "letzte_berechnung": "2026-12-09T06:14:37+00:00",
   "gesamt": {
     "tipps": 273,
     "gewonnen": 169,
@@ -3026,6 +3026,294 @@
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-08",
+      "gesamt": {
+        "tipps": 12,
+        "gewonnen": 6,
+        "verloren": 6,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 12.0,
+        "netto": -2.6,
+        "trefferquote": 50.0,
+        "roi_prozent": -21.7
+      },
+      "spiele": [
+        {
+          "id": "2026-12-08-vil-sbh",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "Villarreal CF",
+          "gast": "FC Sabah",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Villarreal Handicap -1 (90 Min)",
+              "quote": 1.35,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.35,
+              "kommentar": "Villarreal 4:2 = 2 Tore Vorsprung, HC -1 (virtuell 3:2) durch"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-rom-spo",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "AS Roma",
+          "gast": "Sporting CP",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg AS Roma (90 Min)",
+              "quote": 1.55,
+              "kategorie": "safe",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "0:0 - kein Roma-Sieg"
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.78,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "0:0 - BTTS Nein"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-bay-sla",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "FC Bayern Muenchen",
+          "gast": "SK Slavia Praha",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.33,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.33,
+              "kommentar": "8 Tore im Spiel (3:5)"
+            },
+            {
+              "markt": "Bayern Handicap -1 (90 Min)",
+              "quote": 1.4,
+              "kategorie": "safe",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Bayern verlor 3:5, HC -1 (virtuell 2:5) klar verloren"
+            },
+            {
+              "markt": "Luis Diaz Torschuetze jederzeit",
+              "quote": 2.1,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Luis Diaz nicht unter den Bayern-Torschuetzen (Ito, Karl, Olise). Einwechslungs-Boost: keine Daten dass Diaz ausgewechselt wurde und sein Ersatz traf"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-bar-mci",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "FC Barcelona",
+          "gast": "Manchester City",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.55,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.55,
+              "kommentar": "3 Tore (2:1)"
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.52,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.52,
+              "kommentar": "Barca (F. Lopez 34', Raphinha 78') + City (Haaland 73') beide getroffen"
+            },
+            {
+              "markt": "Raphinha Torschuetze jederzeit",
+              "quote": 2.15,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.15,
+              "kommentar": "Raphinha traf in 78' zum 2:1"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-avl-psg",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "Aston Villa",
+          "gast": "Paris Saint-Germain",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg PSG (90 Min)",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "1:1 Remis, kein PSG-Sieg. 2:0-Insurance greift NICHT (Villa fuehrte nie 2:0)"
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.5,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.5,
+              "kommentar": "Villa (Goretzka 36') + PSG (Pacho 89') trafen"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-mun-rbl",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "Manchester United",
+          "gast": "RB Leipzig",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.4,
+              "kategorie": "safe",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "nur 2 Tore (1:1)"
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe (Tor-Linien + Favoriten-HC)",
+          "kategorie": "safe",
+          "gesamtquote": 2.51,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.33,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Villarreal Handicap -1 (90 Min)",
+              "quote": 1.35,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance (Favoriten-Siege-Mix)",
+          "kategorie": "balance",
+          "gesamtquote": 4.2,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg AS Roma (90 Min)",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg PSG (90 Min)",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko (Spielertor + BTTS)",
+          "kategorie": "risk",
+          "gesamtquote": 10.16,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Luis Diaz Torschuetze jederzeit",
+              "quote": 2.1,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Raphinha Torschuetze jederzeit",
+              "quote": 2.15,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.5,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Moonshot (Underdog-Combo + Double-Striker)",
+          "kategorie": "moonshot",
+          "gesamtquote": 6.86,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.78,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.52,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.45,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-07",
       "gesamt": {
