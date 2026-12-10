@@ -4623,7 +4623,42 @@ window.__MIESMUSCHEL_LESSONS = {
       "kategorie": "HR12-09-4 Kader-Pflege Goretzka @Villa - Pre-Match-Scan-Luecke",
       "lesson": "Villa-Torschuetze beim 1:1 vs PSG war Leon Goretzka (36.) - der 27.08.2026 ablosefrei von Bayern zu Villa wechselte (Ersatz fuer Amadou Onana). In kader_wechsel_2026.json war Goretzka als Bayern-Abgang gefuehrt, aber OHNE Angabe des neuen Vereins (nach: 'ablösefrei abgegeben') und NICHT als Villa-Zugang. Das Dossier fuer avl-psg hat ihn nie erwogen - weder in der Volume-Prognose noch als Torschuetzen-Option. Korrigiert: Goretzka jetzt in abgaenge.nach='Aston Villa' und in zugaenge_neue_optionen mit Volume/Set-Piece-Rolle-Hinweis. Lehre ueber den Einzelfall hinaus: wenn kader_wechsel einen Abgang ohne konkreten Zielverein fuehrt ('ablosefrei abgegeben', 'noch offen'), per WebSearch den aktuellen Verein nachtragen - NICHT offen stehen lassen, sonst tippen wir blind an Volumen-MF/Stuermer vorbei.",
       "bezug_spiel_id": "2026-12-08-avl-psg"
+    },
+    {
+      "datum": "2026-12-10",
+      "kategorie": "AUTO-PATTERN: UEFA Champions League 2026/27 - Ligaphase Spieltag 6 / Sieg/Spread / safe - 80% Verlust (4/5)",
+      "lesson": "Auto-erkannter Verlust-Cluster Stand 2026-12-10: in Liga 'UEFA Champions League 2026/27 - Ligaphase Spieltag 6' wurden 5 SAFE-Tipps auf Markt-Kat 'Sieg/Spread' platziert, davon 4 verloren (80%). Empfehlung: diesen Cluster in den naechsten Lauefen NICHT mehr als SAFE - max eine Stufe runter (safe->value, value->wackel) bis Verlust-Quote < 50%. Beispiele: 2026-12-08 AS Roma - Sporting CP (Sieg AS Roma (90 Min)) -> ?; 2026-12-08 FC Bayern Muenchen - SK Slavia Praha (Bayern Handicap -1 (90 Min)) -> ?; 2026-12-09 Liverpool FC - FC Porto (Sieg Liverpool (90 Min)) -> ?",
+      "bezug_spiel_id": null,
+      "auto_generiert": true
+    },
+    {
+      "datum": "2026-12-10",
+      "kategorie": "Favoriten-Flop-Cluster Mittwoch-CL-MD6",
+      "lesson": "CL-Matchday-6 Mittwoch 2026-12-09: alle drei Heim-Favoriten unter Quote 2.00 (Liverpool 1.53, Stuttgart 1.80, PSV 1.95 fuer Atletico) VERLOREN. 3 Spiele mit <2.00-Quote = 0 Treffer. Plus Arsenal (2.20) verlor krachend 2:4. Lehre: in CL-Ligaphase-Rueckrunde (MD6) brauen sich Favoriten-Floppings zusammen - naechste MD6-Slates mehr Kombi-Diversifikation ueber Maerkte (BTTS/Ueber 2.5 statt reine Sieg-Kombis) priorisieren, SAFE-Siegtipps mit Doppelte Chance absichern.",
+      "bezug_spiel_id": "2026-12-09-liv-por",
+      "auto_generiert": false
+    },
+    {
+      "datum": "2026-12-10",
+      "kategorie": "Einwechslungs-Boost-Trigger ohne Tipp (Lesson 8i)",
+      "lesson": "Dortmund-Inter: Maximilian Beier erzielte in der 95. Minute das 2:1 als Joker. Guirassy war als Elfmeter-Schuetze 63' der 1:1-Schuetze. Wenn bei naechstem BVB-Spiel Beier oder Guirassy als Torschuetzen-Volumen-Kandidaten im Dossier stehen: Einwechslungs-Boost-Pattern wuerde Backup-Beier automatisch auf Guirassy-Tipp zaehlen (falls Guirassy ausgewechselt waere). Volumen-Backup-Stuermer aktiv scannen - fuer dieses Spiel kein Tipp vorhanden, aber Pattern bestaetigt BVB-Backup-Scorer-Qualitaet.",
+      "bezug_spiel_id": "2026-12-09-bvb-int",
+      "auto_generiert": false
+    },
+    {
+      "datum": "2026-12-10",
+      "kategorie": "Markt-Pattern 'Ueber 2.5' CL-MD6 (Lesson 8g)",
+      "lesson": "CL-MD6 Mittwoch: 3 von 6 Spielen ueber 2.5 Tore (Liv-Por 3, BVB-Int 3, Ars-RM 6). Die anderen 3 landeten alle genau oder unter: Bet-Como 0, Stu-Lil 1, PSV-Atl 2. Marquee-Spiele = Tore sicher, Coinflip-Spiele = Tor-Risiko. Fuer naechste CL-Slates: Ueber 2.5 nur bei Top-Klassen-Spielen SAFE, in Mittelfeld-Coinflips auf WACKEL downgraden - heute 2 von 4 Ueber-2.5-Tipps auf nicht-Marquee-Spielen verloren.",
+      "bezug_spiel_id": null,
+      "auto_generiert": false
+    },
+    {
+      "datum": "2026-12-10",
+      "kategorie": "Kombi-Safe-Fragilitaet durch 2:0-Insurance-Fehldeutung",
+      "lesson": "Kombi-Safe (4.4x) bestand aus 2 Sieg-Beinen (Liverpool, Stuttgart) + BTTS Ars-RM. BTTS-Bein gewann, beide Sieg-Beine verloren. 2:0-Insurance hat KEIN Bein gerettet (Liverpool ging nie 2:0 in Fuehrung, Stuttgart lag immer hinten). Lehre: 2:0-Insurance ist kein 'Safety-Net' bei Sieg-Tipps auf CL-Favoriten unter 1.80 - sie greift nur bei frueher Fuehrung. Fuer Kombi-Safes besser Doppelte Chance 1X / X2 als 'Pseudo-Insurance' statt reine Sieg-Tipps.",
+      "bezug_spiel_id": null,
+      "auto_generiert": false
     }
   ],
-  "stand": "2026-12-09"
+  "stand": "2026-12-10"
 };

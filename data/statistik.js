@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-12-09T06:14:37+00:00",
+  "letzte_berechnung": "2026-12-10T01:09:49+00:00",
   "gesamt": {
     "tipps": 273,
     "gewonnen": 169,
@@ -13,26 +13,26 @@ window.__MIESMUSCHEL_STAT = {
     "roi_prozent": 37.9
   },
   "letzte_30_tage": {
-    "tipps": 90,
-    "gewonnen": 49,
-    "verloren": 35,
+    "tipps": 87,
+    "gewonnen": 48,
+    "verloren": 33,
     "push": 0,
     "offen": 6,
-    "einsatz": 84.0,
-    "netto": 36.96,
-    "trefferquote": 58.3,
-    "roi_prozent": 44.0
+    "einsatz": 81.0,
+    "netto": 35.54,
+    "trefferquote": 59.3,
+    "roi_prozent": 43.9
   },
   "letzte_90_tage": {
-    "tipps": 263,
-    "gewonnen": 163,
-    "verloren": 88,
+    "tipps": 252,
+    "gewonnen": 155,
+    "verloren": 85,
     "push": 0,
     "offen": 12,
-    "einsatz": 251.0,
-    "netto": 87.5,
-    "trefferquote": 64.9,
-    "roi_prozent": 34.9
+    "einsatz": 240.0,
+    "netto": 74.15,
+    "trefferquote": 64.6,
+    "roi_prozent": 30.9
   },
   "nach_liga": {
     "LaLiga - Jornada 4": {
@@ -3027,6 +3027,312 @@ window.__MIESMUSCHEL_STAT = {
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-09",
+      "gesamt": {
+        "tipps": 12,
+        "gewonnen": 6,
+        "verloren": 6,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 12.0,
+        "netto": -2.08,
+        "trefferquote": 50.0,
+        "roi_prozent": -17.3
+      },
+      "spiele": [
+        {
+          "id": "2026-12-09-bet-com",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "Real Betis",
+          "gast": "Como 1907",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.48,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-liv-por",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "Liverpool FC",
+          "gast": "FC Porto",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Liverpool (90 Min)",
+              "quote": 1.53,
+              "kategorie": "safe",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Sieg Liverpool - 1:2 Porto, nie 2:0-Fuehrung, keine Insurance"
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.52,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.52,
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.6,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.6,
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-stu-lil",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "VfB Stuttgart",
+          "gast": "LOSC Lille",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg VfB Stuttgart (90 Min)",
+              "quote": 1.8,
+              "kategorie": "safe",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.85,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-bvb-int",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "Borussia Dortmund",
+          "gast": "FC Internazionale Milano",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.67,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.67,
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 2.0,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.0,
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-ars-rma",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "Arsenal FC",
+          "gast": "Real Madrid",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.53,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.53,
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.6,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.6,
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-psv-atm",
+          "liga": "UEFA Champions League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "PSV Eindhoven",
+          "gast": "Atletico Madrid",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Atletico Madrid (90 Min)",
+              "quote": 1.95,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Sieg Atletico - Endstand 1:1, nie 2:0-Fuehrung"
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe-Anker ~4.4x",
+          "kategorie": "safe",
+          "gesamtquote": 4.41,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Liverpool (90 Min)",
+              "quote": 1.53,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg VfB Stuttgart (90 Min)",
+              "quote": 1.8,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.6,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance-Allrounder ~8.8x",
+          "kategorie": "balance",
+          "gesamtquote": 8.83,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Atletico Madrid (90 Min)",
+              "quote": 1.95,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 2.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.48,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.53,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko ~15.7x",
+          "kategorie": "risk",
+          "gesamtquote": 15.75,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.85,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.6,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Borussia Dortmund (90 Min)",
+              "quote": 2.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.52,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Underdog-Siege + Tore ~32x (Moonshot-Light)",
+          "kategorie": "moonshot",
+          "gesamtquote": 34.19,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Real Madrid (90 Min)",
+              "quote": 2.88,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Como 1907 (90 Min)",
+              "quote": 2.54,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.67,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.6,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-08",
       "gesamt": {
