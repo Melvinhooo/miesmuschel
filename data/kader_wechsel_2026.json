@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-09",
+  "stand": "2026-12-10",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -529,12 +529,12 @@
     {
       "spieler": "Serhou Guirassy",
       "von": "Borussia Dortmund (bleibt dort)",
-      "nach": "Krankenstand (Muskelverletzung Oberschenkel)",
+      "nach": "Comeback am 09.12.2026 bestaetigt - wieder spielfaehig (Muskelverletzung ausgeheilt)",
       "datum": "2026-11-21",
-      "hinweis": "AKTUELL VERLETZT (kurzfristig). Guirassy fiel am 21.11. mit Muskelverletzung Oberschenkel aus (laut offizieller BVB-Aufstellungsmeldung). Fabio Silva begann als 9er. Routine tippte Guirassy trotzdem als Wackel-Torschuetzen + Moonshot 2+ Tore in Gladbach-BVB 0:1 - beide verloren. Vor naechstem Guirassy-Torschuetzen-Tipp Verletzungsstatus bei kicker/ran pruefen. Comeback voraussichtlich Dezember 2026 nach CL-Doppelbelastung.",
-      "wiedereinsatzbereit_ab": "unbekannt (schaetzung Dez 2026)",
-      "quelle": "https://www.bvb.de/de/en/news/news-overview/news.html/2026/11/21/Nmecha-Propels-BVB-Into-First-Place.html",
-      "stand": "2026-11-22"
+      "hinweis": "HISTORISCH / RESOLVED: Guirassy fiel am 21.11.2026 mit Muskelverletzung Oberschenkel aus (BVB-Aufstellungsmeldung). Comeback bestaetigt am 09.12.2026 im CL-MD6 gegen Inter (BVB 2:1): Guirassy traf per Elfmeter in der 63. Minute zum 1:1. Beier erzielte das 2:1 (95.) als Joker. Guirassy ab sofort wieder als BVB-Torschuetzen-Volumen-Option scoutbar. Fabio Silva weiter als Backup gelistet. Ueberpruefung vor Torschuetzen-Tipp dennoch sinnvoll (Belastungsstatus).",
+      "wiedereinsatzbereit_ab": "2026-12-09",
+      "quelle": "https://www.uefa.com/uefachampionsleague/match/2047283--dortmund-vs-inter/",
+      "stand": "2026-12-10"
     },
     {
       "spieler": "Jonathan Burkardt",
