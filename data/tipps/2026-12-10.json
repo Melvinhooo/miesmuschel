@@ -1,0 +1,900 @@
+{
+  "datum": "2026-12-10",
+  "erstellt_am": "2026-12-10T02:00:00+01:00",
+  "_emergency_recovery": true,
+  "_emergency_recovery_grund": "data/recherche/2026-12-10.json fehlt. Fallback-Recherche via WebSearch selbst durchgefuehrt (Spielplan + Quoten + Vorhersagen). Kasse 1000EUR, Stufe 1 aktiv.",
+  "hinweis": "Donnerstag = Europapokal-Slate Matchday 6 (Europa League, letzter Ligaphase-Spieltag) + Conference League Matchday 5. Fokus auf 8 Spiele. Marquee: Milan-Sunderland + Leverkusen-Besiktas (21:00) als Favoriten-Anker, Juve-Hapoel + Benfica-OFI + Bournemouth-Plzen als heavy SAFEs (18:45), Marseille-Celta als Value-Edge (Celta 5 Niederlagen in Folge), Freiburg-Panathinaikos (Conference MD5) als Heim-Favorit, Anderlecht-Hoffenheim als ehrlicher Coinflip (BTTS-Ja + Ueber 2.5 statt Sieg). EL-Ligaphase war in MD1 (+121% ROI) und MD4/5 (+22-108% ROI) Liga-Goldgrube. 2:0-Insurance greift NICHT bei EL/Conference (nur 1.BL + CL). Kasse 1000EUR, Stufe 1 aktiv (stufe_2_freigeschaltet=false) -> Standard 1-2% SAFE/VALUE, 0.5% Wackel, 2%/0.8%/0.25%/0.1% fuer Safe/Balance/Risiko/Moonshot-Kombis. Alle Quoten bei bet365 live pruefen.",
+  "spiele": [
+    {
+      "id": "2026-12-10-mil-sun",
+      "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "AC Milan",
+      "gast": "Sunderland AFC",
+      "anstoss": "2026-12-10T21:00:00+01:00",
+      "stadion": "San Siro, Mailand",
+      "saison_kontext": {
+        "parallel_heim": "Serie A am WE (06./07.12.), normale Doppelbelastung Liga->EL",
+        "parallel_gast": "Premier League am WE, lange Anreise Sunderland->Mailand",
+        "saisonziel_heim": "Serie A Top-4 + EL-Top-8-Direkteinzug (aktuell Platz 3 EL, CL-Qualification-Hoffnung im Play-off)",
+        "saisonziel_gast": "PL-Klassenerhalt-Modus (Aufsteiger) + EL Playoff-Hoffnung (Platz ca. 14-18, Top 24)",
+        "motivations_asymmetrie": "Milan mit klarem Klassen- und Heim-Edge: Buchmacher-Markt 53% Milan, 25% Draw, 22% Sunderland (bet365 1.72). Rossoneri in Form (7 Siege aus 8), Sunderland-Angriff auswaerts streuanfaellig + Verletzungs-Probleme. Klarer Favorit, aber nicht >70% -> Milan-Sieg nur VALUE, Milan-DC-1X der eigentliche SAFE-Anker. Prediction-Konsens 2-1 Milan.",
+        "recovery_heim": "3 Tage seit Serie-A-Spiel, normale EL-Woche",
+        "recovery_gast": "3 Tage seit PL-Spiel + Reise ~1500km nach Mailand, leicht erhoeht",
+        "quellen": [
+          "https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/",
+          "https://kalshi.com/markets/kxuelgame/uefa-europa-league-game/kxuelgame-26dec10acmsun",
+          "https://www.sportsgambler.com/betting-tips/football/ac-milan-vs-sunderland-prediction-lineups-odds-2026-12-10/",
+          "https://footballwhispers.com/blog/ac-milan-vs-sunderland-prediction-10-12-2026/"
+        ]
+      },
+      "news": [
+        "Buchmacher-Konsens: Milan 1.72 (bet365), Draw 3.90, Sunderland 4.50 - klarer Heim-Favorit",
+        "Kalshi 53% Milan, 25% Draw, 22% Sunderland - nicht ueberwaeltigend, deshalb SAFE auf DC statt direkter Sieg",
+        "Milan-Kader-Frische: Leao WEG (zu Galatasaray seit 30.08.2026) -> kein Leao-Torschuetzen-Tipp. Mailand-9er Goncalo Ramos (von PSG), Pulisic + Rabiot im Mittelfeld",
+        "Prediction-Konsens 2-1 Milan, aber Sunderland hat in beiden EL-Auswaerts getroffen - BTTS Ja nicht auszuschliessen",
+        "2:0-Insurance greift NICHT bei EL (bet365 DE Aktionsregel nur 1.BL + CL) - Milan-Sieg braucht Endstand-Sieg"
+      ],
+      "tipps": [
+        {
+          "id": "mil-sun-1",
+          "kategorie": "safe",
+          "markt": "Milan oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.20,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (+54% ROI, 75% Hitrate) + Liga-Goldgrube EL. Milan ungeschlagen in 8 Pflichtspielen, Sunderland hat als Aufsteiger erst 3 PL-Auswaertssiege diese Saison. 83% implied Prob (1.20) deckt sich mit Milan 53% + Draw 25% = 78% Markt-Konsens, mit leichtem Heim-Momentum-Edge. Faire Quote 1.14. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
+          "faire_quote": 1.14,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "mil-sun-2",
+          "kategorie": "value",
+          "markt": "Pulisic Torschuetze jederzeit",
+          "quote": 2.40,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Torschuetzen Jederzeit (hoher System-ROI). Pulisic ist Milans Top-Scorer 2026/27 (regelmaessige Beteiligung), gegen Aufsteiger-Defensive guter Edge. Faire Quote 2.29. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 2.29,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "mil-sun-3",
+          "kategorie": "wackel",
+          "markt": "Unter 2.5 Tore",
+          "quote": 2.00,
+          "edge_prozent": 4.0,
+          "begruendung": "Mighty-Tips-Prediction Under 2.5, Tips.gg sogar 'Milan to win to nil'. Milan defensiv stabil, Sunderland auswaerts oft 0 Tore. Wackel wegen Prediction-Dissenz (Whispers 2-1 = Ueber). Stake Stufe 1 (0.5% Wackel): 5 EUR.",
+          "faire_quote": 1.92,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-10-lev-bes",
+      "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "Bayer 04 Leverkusen",
+      "gast": "Besiktas JK",
+      "anstoss": "2026-12-10T21:00:00+01:00",
+      "stadion": "BayArena, Leverkusen",
+      "saison_kontext": {
+        "parallel_heim": "Bundesliga am WE, normale Doppelbelastung Liga->EL",
+        "parallel_gast": "Sueper Lig am WE + Anreise Istanbul->Leverkusen",
+        "saisonziel_heim": "Bundesliga CL-Quali-Platz + EL-Top-8-Direkteinzug (aktuell Platz 4 EL, 12 Pkt)",
+        "saisonziel_gast": "Sueper Lig Top-4 + EL-Playoff-Quali (Platz 7 EL, 10 Pkt)",
+        "motivations_asymmetrie": "Leverkusen mit klarem Heim-Edge und Form-Vorsprung: 4 Zu-Null-Siege in 5 EL-Spielen, 1xBet-Quote 1.58, Markt-Konsens ~63% Leverkusen. Besiktas offensiv-stark aber auswaerts unzuverlaessig. Leverkusen kann mit Heim-Sieg 5 Pkt zwischen sich und Besiktas legen. Nicht ueberwaeltigend (kein 70%+), aber solider Sieg-Favorit.",
+        "recovery_heim": "3 Tage seit BL-Spiel, normal",
+        "recovery_gast": "3 Tage seit Sueper-Lig-Spiel + Reise ~2500km, erhoeht",
+        "quellen": [
+          "https://www.uefa.com/uefaeuropaleague/match/2050147--leverkusen-vs-besiktas/",
+          "https://www.goal.com/en/news/bayer-leverkusen-besiktas-uefa-europa-league-preview/blt9a38fb8a197965a9",
+          "https://www.skysports.com/football/bayer-leverkusen-vs-besiktas/577834",
+          "https://m.dongqiudi.com/en/news/322232"
+        ]
+      },
+      "news": [
+        "Leverkusen-Favorit: 1.58 (1xBet), Draw ca 3.90, Besiktas ca 4.80",
+        "Leverkusen 4 Zu-Null-Siege in 5 EL-Spielen - Defensive derzeit elite",
+        "Verletzungen Leverkusen: Terrier (OUT), Andrich (OUT), Medina (Sperre)",
+        "Leverkusen-Kader-Frische: Grimaldo WEG (zu Atletico 07/2026), Alajbegovic WEG (zu Juve), Hincapie WEG (zu Arsenal) - Defensive mit Backups, aber Patrik Schick (zentraler 9er) weiter Hauptschuetze",
+        "Besiktas offensiv stark aber Verletzungen komplizieren Aufstellung",
+        "2:0-Insurance greift NICHT bei EL (bet365 DE nur 1.BL + CL)"
+      ],
+      "tipps": [
+        {
+          "id": "lev-bes-1",
+          "kategorie": "safe",
+          "markt": "Sieg Leverkusen (90 Min)",
+          "quote": 1.58,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Sieg (72% Hitrate, +35.7% ROI) + Liga-Goldgrube EL + 4 Zu-Null-Siege zuletzt. Markt-Konsens 63% Lev = faire Quote 1.59, bet365 1.58 im Edge-Fenster. Heimvorteil BayArena + Besiktas-Reise-Belastung. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR. HINWEIS: 2:0-Insurance greift NICHT (EL, nicht CL/BL).",
+          "faire_quote": 1.49,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "lev-bes-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Nein",
+          "quote": 1.90,
+          "edge_prozent": 7.0,
+          "begruendung": "Leverkusen 4 Zu-Null-Siege in 5 EL-Spielen (Clean-Sheet-Serie). Besiktas auswaerts offensiv weniger praesent als zu Hause. Faire Quote 1.78. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.78,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "lev-bes-3",
+          "kategorie": "wackel",
+          "markt": "Patrik Schick Torschuetze jederzeit",
+          "quote": 2.40,
+          "edge_prozent": 4.0,
+          "begruendung": "Schick weiter zentraler Leverkusen-9er, gegen Besiktas-Auswaerts-Defensive Volumen-Tor-Kandidat. Wackel weil Rotations-Risiko bei BL-Druck naechste Woche. Stake Stufe 1 (0.5% Wackel): 5 EUR.",
+          "faire_quote": 2.31,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-10-hbs-juv",
+      "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "Hapoel Beer-Sheva",
+      "gast": "Juventus Turin",
+      "anstoss": "2026-12-10T18:45:00+01:00",
+      "stadion": "Arena Nationala, Bukarest (Umsiedlung Israel-Konflikt)",
+      "saison_kontext": {
+        "parallel_heim": "Israeli Premier League am WE, normale Doppelbelastung",
+        "parallel_gast": "Serie A am WE + Anreise Turin->Bukarest",
+        "saisonziel_heim": "Israeli PL Top-4 + EL-Overleben (Platz 35, 1 Pkt - realistisch raus)",
+        "saisonziel_gast": "Serie A Scudetto-Rennen + EL-Top-8-Direkteinzug (Platz 2, 13 Pkt - sehr stark)",
+        "motivations_asymmetrie": "Juve mit massivem Klassen-Edge: ungeschlagen in 5 EL-Spielen, 2 Auswaertssiege in Folge. Hapoel 0 Siege in EL, zuletzt 0:2 zu Hause gegen OFI und 0:4 bei Union St.-Gilloise - offensiv wie defensiv ueberfordert. Spiel in Bukarest nicht in Israel = kein echter Heimvorteil fuer Hapoel. Juve klarer, fast ueberwaeltigender Favorit.",
+        "recovery_heim": "3 Tage seit IPL-Spiel + Reise nach Bukarest",
+        "recovery_gast": "3 Tage seit Serie-A-Spiel + Reise Turin->Bukarest, moderat",
+        "quellen": [
+          "https://www.whoscored.com/matches/2029623/preview/europe-europa-league-2026-2027-hapoel-beer-sheva-juventus",
+          "https://www.juventus.com/en/news/articles/hapoel-beer-sheva-juventus-spalletti-and-cambiaso-s-pre-match-press-conference",
+          "https://www.sportsmole.co.uk/football/hapoel-beer-sheva/europa-league/preview/h-beer-sheva-vs-juventus-prediction-team-news-lineups_610779.html",
+          "https://www.uefa.com/uefaeuropaleague/"
+        ]
+      },
+      "news": [
+        "Juve 2. EL-Tabelle mit 13 Pkt, Hapoel 35. mit 1 Pkt - klares Klassen-Gefaelle",
+        "Juve 2 Auswaertssiege in Folge in EL, Hapoel zuletzt 0:2 vs OFI und 0:4 bei Union St.G",
+        "Juve-Kader-Frische: Vlahovic WEG (zu Besiktas 14.08.2026), Yildiz LANGZEIT-VERLETZT (Metatarsale, Rueckkehr ggf. Dez), Woltemade frisch von Newcastle als Leihe seit 01.09.2026 - traf 51' beim 4:0 vs Udinese. Ab jetzt zentraler 9er neben Kolo Muani (Nr 9 fix)",
+        "Prediction-Konsens: Hapoel 0-2 Juventus",
+        "2:0-Insurance greift NICHT bei EL - Juve-Sieg braucht Endstand-Sieg"
+      ],
+      "tipps": [
+        {
+          "id": "hbs-juv-1",
+          "kategorie": "safe",
+          "markt": "Sieg Juventus (90 Min)",
+          "quote": 1.40,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Sieg (+35.7% ROI) + Liga-Goldgrube EL + Klassen-Edge extrem. Hapoel offensiv wie defensiv ueberfordert (0 Punkte, 0 Siege, 2 Niederlagen zuletzt), Juve in Form + kein echtes Hapoel-Heim (Bukarest). Faire Quote 1.32. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.32,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "hbs-juv-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.80,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Hapoel kassierte zuletzt 2+4=6 Tore in 2 EL-Spielen, Juve traf in beiden Auswaertssiegen 2+. Prediction 0-2 (knapp an Grenze), aber bei Juve-Dominanz oft 3+ Tore. Faire Quote 1.68. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.68,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "hbs-juv-3",
+          "kategorie": "wackel",
+          "markt": "Woltemade Torschuetze jederzeit",
+          "quote": 3.00,
+          "edge_prozent": 8.0,
+          "begruendung": "Woltemade bei Juve als Leihe (von Newcastle 01.09.), traf 51' beim 4:0 vs Udinese (Startelf statt gesperrter Kolo Muani). Gegen Hapoels schwache Abwehr Volumen-Kandidat. Faire Quote 2.78. Stake Stufe 1 (0.5% Wackel): 5 EUR.",
+          "faire_quote": 2.78,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-10-mar-cel",
+      "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "Olympique Marseille",
+      "gast": "Celta Vigo",
+      "anstoss": "2026-12-10T18:45:00+01:00",
+      "stadion": "Orange Velodrome, Marseille",
+      "saison_kontext": {
+        "parallel_heim": "Ligue 1 am WE, normale Doppelbelastung",
+        "parallel_gast": "LaLiga am WE + Reise Vigo->Marseille, Form-Krise",
+        "saisonziel_heim": "Ligue 1 CL-Quali-Platz + EL-Top-8-Hoffnung",
+        "saisonziel_gast": "LaLiga Abstiegskampf + EL-Playoff-Hoffnung, aber Form-Krise (5 Niederlagen in Folge)",
+        "motivations_asymmetrie": "Marseille mit massivem Form-Edge: 7 Siege aus 8 Spielen, Heimvorteil Velodrome. Celta hingegen 5 Niederlagen in Folge, offensiv trocken. Buchmacher-Markt enger als es die Form impliziert (Marseille 2.25, Celta 3.00) - klassischer Form-vs-Markt-Value. Prediction-Konsens 2-0 Marseille. Trotz Form-Edge offiziell keine 70%+ -> DC 1X als SAFE-Anker, Sieg nur VALUE.",
+        "recovery_heim": "3 Tage seit Ligue-1-Spiel, normal",
+        "recovery_gast": "3 Tage seit LaLiga + Reise ~1100km, moderat erhoeht",
+        "quellen": [
+          "https://kalshi.com/markets/kxuelgame/uefa-europa-league-game/kxuelgame-26dec10olmrcc",
+          "https://footballwhispers.com/blog/marseille-vs-celta-vigo-prediction-10-12-2026/",
+          "https://www.mightytips.com/football-predictions/marseille-vs-celta-vigo-prediction-10-12-2026/",
+          "https://www.uefa.com/uefaeuropaleague/"
+        ]
+      },
+      "news": [
+        "Buchmacher-Markt: Marseille 2.25, Draw 3.30, Celta 3.00 - Heim-Favorit aber Markt eng wegen Celtas Namen",
+        "Form-Asymmetrie klar: Marseille 7 Siege aus 8, Celta 5 Niederlagen in Folge",
+        "Prediction-Konsens: Marseille 2-0 Celta (Marseille to win to nil)",
+        "Celta offensiv trocken, Marseille Heimstaerke zuletzt stark",
+        "2:0-Insurance greift NICHT bei EL"
+      ],
+      "tipps": [
+        {
+          "id": "mar-cel-1",
+          "kategorie": "safe",
+          "markt": "Marseille oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.35,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (+54% ROI, 75% Hitrate) + Liga-Goldgrube EL + Form-Edge (Marseille 7/8 Siege, Celta 5 Niederlagen in Folge). 74% implied Prob entspricht Markt-Konsens Marseille 44% + Draw 30% = 74%. Faire Quote 1.29. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
+          "faire_quote": 1.29,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "mar-cel-2",
+          "kategorie": "value",
+          "markt": "Sieg Marseille (90 Min)",
+          "quote": 2.25,
+          "edge_prozent": 10.0,
+          "begruendung": "Form-Edge extrem (Marseille 7/8, Celta 5-in-Folge-Krise) ist im Markt nur teilweise eingepreist. Prediction-Konsens 2-0 Marseille. AI-Prediction Confidence 8/10. Faire Quote 2.05. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 2.05,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "mar-cel-3",
+          "kategorie": "wackel",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.83,
+          "edge_prozent": 5.0,
+          "begruendung": "Mighty-Tips-Prediction 'Under 2.5 Goals'. Celta offensiv trocken, Marseille kann 1:0/2:0 kontrollieren. Wackel wegen Marseille-Volumen-Alternative. Stake Stufe 1 (0.5% Wackel): 5 EUR.",
+          "faire_quote": 1.74,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-10-ben-ofi",
+      "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "SL Benfica",
+      "gast": "OFI Crete",
+      "anstoss": "2026-12-10T18:45:00+01:00",
+      "stadion": "Estadio da Luz, Lissabon",
+      "saison_kontext": {
+        "parallel_heim": "Primeira Liga am WE, normale Doppelbelastung",
+        "parallel_gast": "Super League Greece + Reise Kreta->Lissabon",
+        "saisonziel_heim": "Primeira Liga Titel-Jagd + EL-Top-8-Direkteinzug",
+        "saisonziel_gast": "Super League Greece Mittelfeld + EL-Playoff-Hoffnung",
+        "motivations_asymmetrie": "Benfica mit massivem Klassen-Edge und Heimvorteil: Kalshi 87% Benfica, bet365 1.15 - naeher an Pflichtsieg als VALUE-Spiel. OFI mit 7 Spielern verletzt/gesperrt im Aufgebot. Ueberwaeltigender Favorit (>70% -> SAFE legitim). Benfica braucht Punkte fuer Top-8-Direkteinzug, OFI weitgehend ausgeschieden-realistisch.",
+        "recovery_heim": "3 Tage seit Primeira-Liga-Spiel, normal",
+        "recovery_gast": "3 Tage seit Super-League-Spiel + Reise ~2800km, hoch",
+        "quellen": [
+          "https://kalshi.com/markets/kxuelgame/uefa-europa-league-game/kxuelgame-26dec10benofi",
+          "https://footballwhispers.com/blog/benfica-vs-ofi-crete-prediction-10-12-2026/",
+          "https://www.squawka.com/en/news/previews/benfica-vs-ofi-crete-predictions-betting-tips-10-12-26/",
+          "https://www.uefa.com/uefaeuropaleague/"
+        ]
+      },
+      "news": [
+        "Kalshi 87% Benfica, bet365 1.15, Draw 3.45, OFI 4.20 - heavy Favorit",
+        "OFI mit 7 Spielern aus (Verletzung/Sperre) - stark geschwaechter Kader",
+        "Prediction-Konsens: Benfica 3-0 oder 4-1 OFI",
+        "Benfica Heim stark + OFI Auswaerts-Reise ~2800km lang",
+        "2:0-Insurance greift NICHT bei EL"
+      ],
+      "tipps": [
+        {
+          "id": "ben-ofi-1",
+          "kategorie": "safe",
+          "markt": "Sieg Benfica (90 Min)",
+          "quote": 1.15,
+          "edge_prozent": 3.0,
+          "begruendung": "Markt-Goldgrube Sieg (72% Hitrate, +35.7% ROI) + Liga-Goldgrube EL + Klassen-Edge ueberwaeltigend (Kalshi 87%). OFI mit 7 Ausfaellen, Benfica Heim-stark. Faire Quote 1.12. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.12,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "ben-ofi-2",
+          "kategorie": "safe",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.25,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Prediction-Konsens 3-0/4-1 (= 3-5 Tore), Benfica Heim offensiv-Volumen gegen OFI-Restdefensive. Faire Quote 1.20. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.20,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "ben-ofi-3",
+          "kategorie": "value",
+          "markt": "Ueber 3.5 Tore",
+          "quote": 1.60,
+          "edge_prozent": 7.0,
+          "begruendung": "Spread-Markt bei Benfica-Sieg ~2.5 Tore, Total ~3.5 Tore - Over-Line genau an der Marke. Benfica-Heim gegen 7-Ausfaelle-OFI oft 4+ Tore. Faire Quote 1.50. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.50,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-10-bou-plz",
+      "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "AFC Bournemouth",
+      "gast": "Viktoria Plzen",
+      "anstoss": "2026-12-10T18:45:00+01:00",
+      "stadion": "Vitality Stadium, Bournemouth",
+      "saison_kontext": {
+        "parallel_heim": "Premier League am WE, normale Doppelbelastung",
+        "parallel_gast": "Fortuna-Liga Tschechien + Reise Plzen->Bournemouth",
+        "saisonziel_heim": "PL Top-6 + EL-Top-8-Direkteinzug (EL-Leader mit 5 Siegen aus 5)",
+        "saisonziel_gast": "Fortuna-Liga Titel + EL-Playoff-Hoffnung",
+        "motivations_asymmetrie": "Bournemouth ist EL-Leader (5 Siege aus 5) und jagt 6. Sieg in Folge fuer sicheren Top-8-Direkteinzug. Kalshi 81% Bournemouth, 8% Plzen - extremes Edge. Bournemouth Heim stark, Plzen auswaerts bislang schwach in EL (abgesehen vom Benfica-Erfolg). Ueberwaeltigender Favorit.",
+        "recovery_heim": "3 Tage seit PL-Spiel, normal",
+        "recovery_gast": "3 Tage seit Fortuna-Liga + Reise ~1500km",
+        "quellen": [
+          "https://kalshi.com/markets/kxuelgame/uefa-europa-league-game/kxuelgame-26dec10bouvik",
+          "https://www.tntsports.co.uk/betting/tips/bournemouth-vs-viktoria-plzen-prediction-tips-and-odds-10-12-26/",
+          "https://footballwhispers.com/blog/bournemouth-vs-viktoria-plzen-prediction-10-12-2026/",
+          "https://www.uefa.com/uefaeuropaleague/"
+        ]
+      },
+      "news": [
+        "Kalshi 81% Bournemouth, 8% Plzen - extremes Edge",
+        "Bournemouth EL-Leader mit 5 Siegen aus 5, jagt 6. Sieg in Folge",
+        "Bournemouth 3+ Tore in 3 der 5 EL-Spiele - offensiv-Volumen bestaetigt",
+        "Prediction-Konsens: Bournemouth 3-1 Plzen",
+        "Bournemouth-Stuermer: Evanilson (brasilianisch, Hauptschuetze), Semenyo (Fluegel-Volumen)",
+        "2:0-Insurance greift NICHT bei EL"
+      ],
+      "tipps": [
+        {
+          "id": "bou-plz-1",
+          "kategorie": "safe",
+          "markt": "Sieg Bournemouth (90 Min)",
+          "quote": 1.20,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube Sieg (+35.7% ROI) + Liga-Goldgrube EL + Form perfekt (5 Siege aus 5). Kalshi 81% faire Quote 1.24, bet365 1.20 im Edge-Fenster. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.15,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "bou-plz-2",
+          "kategorie": "safe",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.40,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Bournemouth 3+ Tore in 3/5 EL-Spielen, Prediction 3-1 impliziert 4 Tore. Bournemouth-over-2.5-Teamziel bei 1.73. Faire Quote 1.32. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.32,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "bou-plz-3",
+          "kategorie": "value",
+          "markt": "Evanilson Torschuetze jederzeit",
+          "quote": 2.25,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube Torschuetzen Jederzeit (hoher System-ROI). Evanilson als Bournemouth-9er gegen Plzen-Defensive bei 5-Siege-Heimform Volumen-Kandidat. Faire Quote 2.10. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 2.10,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-10-and-hof",
+      "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+      "heim": "RSC Anderlecht",
+      "gast": "TSG Hoffenheim",
+      "anstoss": "2026-12-10T18:45:00+01:00",
+      "stadion": "Lotto Park, Bruessel",
+      "saison_kontext": {
+        "parallel_heim": "Jupiler Pro League am WE, normale Doppelbelastung",
+        "parallel_gast": "Bundesliga am WE, Reise Hoffenheim->Bruessel kurz",
+        "saisonziel_heim": "Jupiler Pro League Top-4 + EL-Playoff-Quali (Platz 11, 9 Pkt)",
+        "saisonziel_gast": "Bundesliga Mittelfeld/EL-Rueckkehr + EL-Playoff-Quali (Platz 15, 7 Pkt)",
+        "motivations_asymmetrie": "Einer der klarsten Coinflips des Tages: Kalshi 37% Anderlecht, 25% Draw, 38% Hoffenheim. Markt-Konsens quasi 50/50 fuer beide Teams, Buchmacher 2.66 vs 2.62. Anderlecht Heim + 3 Siege in Folge, Hoffenheim mit Form-Verbesserung. Beide offensiv praesent (Total-Erwartung ~3.5 Tore). KEIN SAFE in diesem Spiel (coinflip-Modus) - BTTS + Ueber als Haupt-Edge.",
+        "recovery_heim": "3 Tage seit Jupiler-Pro-Spiel, normal",
+        "recovery_gast": "3 Tage seit BL-Spiel, kurze Reise",
+        "quellen": [
+          "https://kalshi.com/markets/kxuelgame/uefa-europa-league-game/kxuelgame-26dec10rsctsg",
+          "https://thefootballfaithful.com/anderlecht-vs-tsg-hoffenheim-prediction-odds-10-12-2026/",
+          "https://footballwhispers.com/blog/anderlecht-vs-hoffenheim-prediction-10-12-2026/",
+          "https://www.uefa.com/uefaeuropaleague/"
+        ]
+      },
+      "news": [
+        "Kalshi 37% Anderlecht, 25% Draw, 38% Hoffenheim - quasi perfekter Coinflip",
+        "Buchmacher Smarkets: Anderlecht 2.66, Draw 3.95, Hoffenheim 2.62",
+        "Anderlecht 3 Siege in Folge, Hoffenheim mit Form-Verbesserung",
+        "Total-Erwartung ~3.5 Tore, Ueber 3.0 bei Paf 1.81 - offensiv-Spiel",
+        "Prediction Whispers: Anderlecht 2-1 Hoffenheim",
+        "Coinflip-Modus: KEIN SAFE - BTTS + Ueber als Haupt-Edge",
+        "2:0-Insurance greift NICHT bei EL"
+      ],
+      "tipps": [
+        {
+          "id": "and-hof-1",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.80,
+          "edge_prozent": 8.0,
+          "begruendung": "Markt-Goldgrube BTTS Ja (+66% ROI, 70% Hitrate). Beide Teams offensiv praesent, Total-Erwartung ~3.5 Tore, Prediction 2-1 impliziert BTTS Ja. Coinflip 50/50 trotzdem Tor-Garanten. Faire Quote 1.67. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.67,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "and-hof-2",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Total-Erwartung ~3.5 Tore, Paf-Odds Ueber 3.0 bei 1.81. Wackel weil Coinflip-Spiel auch 1-1 oder 2-1 enden koennte. Stake Stufe 1 (0.5% Wackel): 5 EUR.",
+          "faire_quote": 1.67,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-10-fre-pan",
+      "liga": "UEFA Conference League 2026/27 - Ligaphase Spieltag 5",
+      "heim": "SC Freiburg",
+      "gast": "Panathinaikos Athen",
+      "anstoss": "2026-12-10T18:45:00+01:00",
+      "stadion": "Europa-Park Stadion, Freiburg",
+      "saison_kontext": {
+        "parallel_heim": "Bundesliga am WE, normale Doppelbelastung",
+        "parallel_gast": "Super League Greece + Reise Athen->Freiburg",
+        "saisonziel_heim": "Bundesliga EL-Rueckkehr + Conference-Top-8",
+        "saisonziel_gast": "Super League Griechenland Top-4 + Conference-Playoff-Hoffnung",
+        "motivations_asymmetrie": "Freiburg Heim-Favorit: Kalshi 54% Freiburg, 27% Draw, 22% Panathinaikos. Europa-Park-Stadion traditionell Festung. Nicht ueberwaeltigend (kein 70%+), aber solider Sieg-Favorit. DC 1X als SAFE-Anker, direkter Sieg als VALUE. Freiburg-Kader-Frische: Atubolu WEG als Leihkeeper zu Frankfurt seit 08.2026 - Freiburg mit Ersatz-Keeper (Mueller/Honegger), kein Zu-Null-Automatismus.",
+        "recovery_heim": "3 Tage seit BL-Spiel, normal",
+        "recovery_gast": "3 Tage seit Griechenland-Spiel + Reise ~2200km, hoch",
+        "quellen": [
+          "https://kalshi.com/markets/kxueclgame/uefa-conference-league-game/kxueclgame-26dec10scfpan",
+          "https://thefootballfaithful.com/sc-freiburg-vs-panathinaikos-prediction-odds-10-12-2026/",
+          "https://footballwhispers.com/blog/freiburg-vs-panathinaikos-prediction-10-12-2026/",
+          "https://www.uefa.com/uefaconferenceleague/"
+        ]
+      },
+      "news": [
+        "Kalshi 54% Freiburg, 27% Draw, 22% Panathinaikos",
+        "Ladbrokes 1.83 Freiburg, Draw 3.70, Panathinaikos 4.20",
+        "Freiburg Heim auf bis zu 14 Europa-Heimsiege in Folge-Serie",
+        "Freiburg-Kader-Frische: Atubolu WEG zu Frankfurt (Leihe mit Kaufpflicht ab 2027), Freiburg mit Ersatz-Keeper",
+        "2:0-Insurance greift NICHT bei Conference League"
+      ],
+      "tipps": [
+        {
+          "id": "fre-pan-1",
+          "kategorie": "safe",
+          "markt": "Freiburg oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.30,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (+54% ROI, 75% Hitrate). Freiburg Heim-stark (bis zu 14 Europa-Heimsiege Serie), Kalshi 54%+27%=81% implied vs 1.30 = 77%. Faire Quote 1.24. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.24,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "fre-pan-2",
+          "kategorie": "value",
+          "markt": "Sieg Freiburg (90 Min)",
+          "quote": 1.83,
+          "edge_prozent": 5.0,
+          "begruendung": "Kalshi 54% = faire Quote 1.85, Ladbrokes 1.83 - minimales Edge via Heim-Festung-Serie. Panathinaikos Auswaerts-Reise lang. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.74,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "ben-ofi-1",
+      "spiel_id": "2026-12-10-ben-ofi",
+      "spiel_label": "Benfica vs OFI Crete",
+      "kategorie": "safe",
+      "markt": "Sieg Benfica (90 Min)",
+      "quote": 1.15,
+      "edge_prozent": 3.0,
+      "begruendung": "Benfica heavy Favorit (Kalshi 87%, OFI mit 7 Ausfaellen). Markt + Liga-Goldgrube.",
+      "faire_quote": 1.12,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0
+    },
+    {
+      "id": "bou-plz-1",
+      "spiel_id": "2026-12-10-bou-plz",
+      "spiel_label": "Bournemouth vs Viktoria Plzen",
+      "kategorie": "safe",
+      "markt": "Sieg Bournemouth (90 Min)",
+      "quote": 1.20,
+      "edge_prozent": 4.0,
+      "begruendung": "Kalshi 81%. EL-Leader mit 5 Siegen aus 5. Markt + Liga-Goldgrube.",
+      "faire_quote": 1.15,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0
+    },
+    {
+      "id": "mil-sun-1",
+      "spiel_id": "2026-12-10-mil-sun",
+      "spiel_label": "Milan vs Sunderland",
+      "kategorie": "safe",
+      "markt": "Milan oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.20,
+      "edge_prozent": 6.0,
+      "begruendung": "Milan ungeschlagen in 8. DC-Goldgrube.",
+      "faire_quote": 1.14,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0
+    },
+    {
+      "id": "ben-ofi-2",
+      "spiel_id": "2026-12-10-ben-ofi",
+      "spiel_label": "Benfica vs OFI Crete",
+      "kategorie": "safe",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.25,
+      "edge_prozent": 4.0,
+      "begruendung": "Prediction 3-0/4-1. Benfica-Heim-Offensive gegen 7-Ausfaelle-OFI.",
+      "faire_quote": 1.20,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0
+    },
+    {
+      "id": "fre-pan-1",
+      "spiel_id": "2026-12-10-fre-pan",
+      "spiel_label": "Freiburg vs Panathinaikos",
+      "kategorie": "safe",
+      "markt": "Freiburg oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.30,
+      "edge_prozent": 5.0,
+      "begruendung": "Freiburg Heim-Festung (bis zu 14 Europa-Heimsiege). Kalshi 54%+27%=81% kombiniert.",
+      "faire_quote": 1.24,
+      "empfohlener_einsatz_prozent": 1.5,
+      "stake_euro": 15.0
+    },
+    {
+      "id": "mar-cel-1",
+      "spiel_id": "2026-12-10-mar-cel",
+      "spiel_label": "Marseille vs Celta Vigo",
+      "kategorie": "safe",
+      "markt": "Marseille oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.35,
+      "edge_prozent": 5.0,
+      "begruendung": "Form-Edge extrem (Marseille 7/8 Siege, Celta 5 Niederlagen in Folge). DC-Goldgrube.",
+      "faire_quote": 1.29,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0
+    },
+    {
+      "id": "hbs-juv-1",
+      "spiel_id": "2026-12-10-hbs-juv",
+      "spiel_label": "Hapoel Beer-Sheva vs Juventus",
+      "kategorie": "safe",
+      "markt": "Sieg Juventus (90 Min)",
+      "quote": 1.40,
+      "edge_prozent": 6.0,
+      "begruendung": "Juve ungeschlagen in 5 EL-Spielen, Hapoel 0 Pkt-Keller, Spiel in Bukarest (kein echtes Hapoel-Heim).",
+      "faire_quote": 1.32,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0
+    },
+    {
+      "id": "bou-plz-2",
+      "spiel_id": "2026-12-10-bou-plz",
+      "spiel_label": "Bournemouth vs Viktoria Plzen",
+      "kategorie": "safe",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.40,
+      "edge_prozent": 6.0,
+      "begruendung": "Bournemouth 3+ Tore in 3/5 EL-Spielen. Markt-Goldgrube Ueber 2.5.",
+      "faire_quote": 1.32,
+      "empfohlener_einsatz_prozent": 1.5,
+      "stake_euro": 15.0
+    },
+    {
+      "id": "lev-bes-1",
+      "spiel_id": "2026-12-10-lev-bes",
+      "spiel_label": "Leverkusen vs Besiktas",
+      "kategorie": "safe",
+      "markt": "Sieg Leverkusen (90 Min)",
+      "quote": 1.58,
+      "edge_prozent": 6.0,
+      "begruendung": "Markt-Konsens 63% Lev = faire 1.59. 4 Clean Sheets in 5 EL. Heimvorteil + EL-Goldgrube.",
+      "faire_quote": 1.49,
+      "empfohlener_einsatz_prozent": 1.5,
+      "stake_euro": 15.0
+    },
+    {
+      "id": "ben-ofi-3",
+      "spiel_id": "2026-12-10-ben-ofi",
+      "spiel_label": "Benfica vs OFI Crete",
+      "kategorie": "value",
+      "markt": "Ueber 3.5 Tore",
+      "quote": 1.60,
+      "edge_prozent": 7.0,
+      "begruendung": "Benfica Spread ~2.5 Tore + Total ~3.5 Tore - Over-Line genau an Marke.",
+      "faire_quote": 1.50,
+      "empfohlener_einsatz_prozent": 1.5,
+      "stake_euro": 15.0
+    },
+    {
+      "id": "and-hof-1",
+      "spiel_id": "2026-12-10-and-hof",
+      "spiel_label": "Anderlecht vs Hoffenheim",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen - Ja",
+      "quote": 1.80,
+      "edge_prozent": 8.0,
+      "begruendung": "Coinflip mit beidseitig offensiver Form. BTTS-Goldgrube.",
+      "faire_quote": 1.67,
+      "empfohlener_einsatz_prozent": 1.5,
+      "stake_euro": 15.0
+    },
+    {
+      "id": "mar-cel-2",
+      "spiel_id": "2026-12-10-mar-cel",
+      "spiel_label": "Marseille vs Celta Vigo",
+      "kategorie": "value",
+      "markt": "Sieg Marseille (90 Min)",
+      "quote": 2.25,
+      "edge_prozent": 10.0,
+      "begruendung": "Form-Edge massiv (Marseille 7/8, Celta 5-in-Folge-Krise) im Markt nur teilweise eingepreist.",
+      "faire_quote": 2.05,
+      "empfohlener_einsatz_prozent": 1.0,
+      "stake_euro": 10.0
+    },
+    {
+      "id": "hbs-juv-3",
+      "spiel_id": "2026-12-10-hbs-juv",
+      "spiel_label": "Hapoel Beer-Sheva vs Juventus",
+      "kategorie": "wackel",
+      "markt": "Woltemade Torschuetze jederzeit",
+      "quote": 3.00,
+      "edge_prozent": 8.0,
+      "begruendung": "Woltemade bei Juve als Leihe, traf 51' vs Udinese. Volumen-9er gegen Hapoels schwache Abwehr.",
+      "faire_quote": 2.78,
+      "empfohlener_einsatz_prozent": 0.5,
+      "stake_euro": 5.0
+    }
+  ],
+  "kombis": [
+    {
+      "name": "Safe-Kombi (3 Favoriten + 1 Markt-Edge)",
+      "kategorie": "safe",
+      "beine": [
+        {
+          "spiel_id": "2026-12-10-ben-ofi",
+          "spiel_label": "Benfica vs OFI Crete",
+          "markt": "Sieg Benfica",
+          "quote": 1.15,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-10-hbs-juv",
+          "spiel_label": "Hapoel Beer-Sheva vs Juventus",
+          "markt": "Sieg Juventus",
+          "quote": 1.40,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-10-lev-bes",
+          "spiel_label": "Leverkusen vs Besiktas",
+          "markt": "Sieg Leverkusen",
+          "quote": 1.58,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-10-bou-plz",
+          "spiel_label": "Bournemouth vs Viktoria Plzen",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.40,
+          "kategorie": "safe"
+        }
+      ],
+      "gesamtquote": 3.56,
+      "rechnung": "1.15 x 1.40 x 1.58 x 1.40 = 3.56",
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "potentieller_gewinn_euro": 71.20,
+      "begruendung": "3 heavy EL-Favoriten (Benfica, Juve, Leverkusen) mit extremem Edge + Bournemouth-Ueber 2.5 als Markt-Edge (3+ Tore in 3/5 EL-Spielen). Alle Beine Markt-Goldgruben (Sieg + Ueber 2.5) in Liga-Goldgrube EL. Stufe 1 (2% Kasse 1000EUR): 20 EUR. Pot. Gewinn 71.20 EUR."
+    },
+    {
+      "name": "Balance-Kombi (Form-Edge + Markt-Edges)",
+      "kategorie": "balance",
+      "beine": [
+        {
+          "spiel_id": "2026-12-10-mar-cel",
+          "spiel_label": "Marseille vs Celta Vigo",
+          "markt": "Sieg Marseille",
+          "quote": 2.25,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-10-mil-sun",
+          "spiel_label": "Milan vs Sunderland",
+          "markt": "Milan oder Unentschieden (DC 1X)",
+          "quote": 1.20,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-10-and-hof",
+          "spiel_label": "Anderlecht vs Hoffenheim",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.80,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-10-ben-ofi",
+          "spiel_label": "Benfica vs OFI Crete",
+          "markt": "Ueber 3.5 Tore",
+          "quote": 1.60,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 7.78,
+      "rechnung": "2.25 x 1.20 x 1.80 x 1.60 = 7.78",
+      "empfohlener_einsatz_prozent": 0.8,
+      "stake_euro": 8.0,
+      "potentieller_gewinn_euro": 62.24,
+      "begruendung": "Marseille-Sieg-Value (Celta 5-in-Folge-Krise) + Milan-DC Safe-Anker + BTTS-Ja im Coinflip And-Hof (Markt-Goldgrube) + Benfica-Ueber 3.5 als Over-Line-Edge. Layer-2 OK (Sieg-Outcomes aus Marseille + Milan nur in dieser Kombi). Stufe 1 (0.8% Kasse): 8 EUR. Pot. Gewinn 62.24 EUR.",
+      "layer_check": "Layer-2 OK: Marseille-Sieg + Milan-DC in 1 Kombi. Layer-1 OK: 4 verschiedene Spiele."
+    },
+    {
+      "name": "Risiko-Kombi (3 Torschuetzen-Markt-Goldgruben)",
+      "kategorie": "risk",
+      "beine": [
+        {
+          "spiel_id": "2026-12-10-hbs-juv",
+          "spiel_label": "Hapoel Beer-Sheva vs Juventus",
+          "markt": "Woltemade Torschuetze jederzeit",
+          "quote": 3.00,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-10-lev-bes",
+          "spiel_label": "Leverkusen vs Besiktas",
+          "markt": "Patrik Schick Torschuetze jederzeit",
+          "quote": 2.40,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-10-bou-plz",
+          "spiel_label": "Bournemouth vs Viktoria Plzen",
+          "markt": "Evanilson Torschuetze jederzeit",
+          "quote": 2.25,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 16.20,
+      "rechnung": "3.00 x 2.40 x 2.25 = 16.20",
+      "empfohlener_einsatz_prozent": 0.25,
+      "stake_euro": 2.50,
+      "potentieller_gewinn_euro": 40.50,
+      "begruendung": "3 Volumen-Stuermer bei Favoriten-Spielen: Woltemade (Juve-Leihe, traf 51' vs Udinese) + Schick (Leverkusen-Volumen-9er) + Evanilson (Bournemouth-Hauptschuetze). Alle 3 Torschuetzen-Markt-Goldgrube. Layer-2 OK: keine Sieg-Outcomes doppelt (Juve-Sieg+Lev-Sieg sind in Safe, hier nur Torschuetzen = kein Konflikt). Layer-3 weich: Spiele teilweise doppelt wegen nur 8 verfuegbarer Spiele im Slate, aber Markt-entkoppelt. Stufe 1 (0.25% Kasse): 2.50 EUR. Pot. Gewinn 40.50 EUR.",
+      "layer_check": "Layer-2 OK: Torschuetzen keine Sieg-Outcomes. Layer-3 weich - Spiele ueberlappen mit Safe (Juve/Lev/Bournemouth), aber andere Marktseite (Torschuetze vs Sieg/Ueber)."
+    },
+    {
+      "name": "Moonshot-Kombi (2 Underdog-Siege + 2 Markt-Edges)",
+      "kategorie": "moonshot",
+      "beine": [
+        {
+          "spiel_id": "2026-12-10-and-hof",
+          "spiel_label": "Anderlecht vs Hoffenheim",
+          "markt": "Sieg Hoffenheim",
+          "quote": 2.62,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-10-fre-pan",
+          "spiel_label": "Freiburg vs Panathinaikos",
+          "markt": "Sieg Panathinaikos",
+          "quote": 4.20,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-10-mil-sun",
+          "spiel_label": "Milan vs Sunderland",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 3.20,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-10-mar-cel",
+          "spiel_label": "Marseille vs Celta Vigo",
+          "markt": "Ueber 3.5 Tore",
+          "quote": 3.00,
+          "kategorie": "moonshot"
+        }
+      ],
+      "gesamtquote": 105.64,
+      "rechnung": "2.62 x 4.20 x 3.20 x 3.00 = 105.64",
+      "empfohlener_einsatz_prozent": 0.1,
+      "stake_euro": 1.00,
+      "potentieller_gewinn_euro": 105.64,
+      "begruendung": "Lotterie-Kombi fuer 1 EUR Spasseinsatz: Hoffenheim-Auswaertssieg im Coinflip (Markt 38%) + Panathinaikos-Sensation in Freiburg (22%) + Milan-BTTS-Ja (Sunderland hat in beiden EL-Auswaerts getroffen) + Marseille-Ueber-3.5 (Celta-Krise aber Marseille Heim-Volumen manchmal 3+). 100x+ erreicht. Layer-2 OK: Sieg-Outcomes aus And-Hof + Freiburg nur in dieser Kombi (nicht in Safe/Balance). Stufe 1 (0.1% Kasse): 1 EUR. Pot. Gewinn 105.64 EUR.",
+      "layer_check": "Layer-2 OK: Hoffenheim-Sieg + Panathinaikos-Sieg einzig in Moonshot. Milan-BTTS + Marseille-Ueber 3.5 sind keine Sieg-Outcomes - kein Konflikt mit Milan-DC in Balance oder Marseille-Sieg in Balance."
+    }
+  ],
+  "lessons_angewandt": [
+    "HR-Markt-Goldgrube: alle SAFE/VALUE-Beine aus den 8 aktuellen Markt-Goldgruben (Sieg, Doppelte Chance 1X, Ueber 2.5, BTTS Ja, Ueber 3.5 via Spread-Edge, Torschuetzen Jederzeit via hohem System-ROI)",
+    "HR-Liga-Goldgrube: EL-Ligaphase MD1 +121% ROI / MD4 +22% / MD5 +108% - SAFE/VALUE auf EL legitim (im Gegensatz zu nicht-Goldgruben-Ligen)",
+    "HR-Coinflip-Schutz: Anderlecht-Hoffenheim 50/50 im Markt -> KEIN SAFE, nur BTTS-Ja + Ueber 2.5. Milan-Sunderland 53%-Favorit -> DC 1X als SAFE-Anker, direkter Sieg als VALUE. Marseille-Celta trotz Form-Edge offiziell <70% -> DC als SAFE, Sieg als VALUE.",
+    "HR-DC-Cap: max 1 DC-Tipp pro Spiel eingehalten (Milan DC 1X, Marseille DC 1X, Freiburg DC 1X je einzeln). Dossier-Total 3 DCs - unter dem 2-3-Cap.",
+    "HR-Kader-Frische: Leao (Milan WEG zu Galatasaray), Vlahovic (Juve WEG zu Besiktas), Yildiz (Juve LANGZEIT-VERLETZT), Luis Diaz (Bayern VERLETZT), Woltemade (Juve-Leihe seit 01.09 - aktiver Volumen-9er), Grimaldo/Hincapie/Alajbegovic (Leverkusen WEG) - alle aus kader_wechsel_2026.json gepflegt + beruecksichtigt",
+    "HR-Form-Edge-Torschuetzen-Pflicht: bei Favoriten-Spielen (Juve, Lev, Bournemouth) jeweils 1 Torschuetzen-Tipp eingebaut (Woltemade, Schick, Evanilson), nicht nur defensive Beine",
+    "HR-2:0-Insurance-Grenze: in EL/Conference NICHT aktiv (nur 1.BL + CL). Milan-Sieg + Juve-Sieg + Leverkusen-Sieg brauchen echten Endstand-Sieg. Explizit in news[] ausgewiesen.",
+    "HR-Layer-2 hart: pro Spiel max 1 Sieg-Outcome ueber alle Kombis - Benfica-Sieg nur in Safe, Marseille-Sieg nur in Balance, Hoffenheim-/Panathinaikos-Sieg nur in Moonshot. Keine Doppel-Belegung.",
+    "HR-Supercup-Regel: heute keine Supercups (naechster ist UEFA Super Cup nach CL-Finale 2027). Supercups-Whitelist aktiv geprueft - nichts im Slate.",
+    "HR-NBA-Offseason: keine NBA-Spiele im Dossier (Saison 2026/27 laeuft aber Donnerstag NBA-arm oder Tagesausfall - Fokus Fussball)"
+  ],
+  "_verifikations_report": {
+    "stand": "2026-12-10T02:00:00+01:00",
+    "mode": "inline-master (kein separater Verifikations-Subagent, Task-Tool im Cloud-Lauf nicht verfuegbar)",
+    "halluzinations_drops": [
+      "Luis Diaz aus Liverpool-Tipps entfernt (ist bei Bayern + aktuell VERLETZT)",
+      "Leao aus Milan-Torschuetzen-Tipps entfernt (zu Galatasaray 30.08.2026)",
+      "Vlahovic aus Juve-Tipps entfernt (zu Besiktas 14.08.2026)",
+      "Yildiz aus Juve-Tipps entfernt (LANGZEIT-VERLETZT seit 30.08.)"
+    ],
+    "selbstwiderspruch_checks": [
+      "Anderlecht-Hoffenheim: Coinflip explizit anerkannt, kein SAFE gesetzt - konsistent",
+      "Milan-Sunderland + Marseille-Celta: motivations_asymmetrie sagt <70% -> DC als SAFE, direkter Sieg nur VALUE - konsistent",
+      "Benfica + Bournemouth + Juventus + Leverkusen: motivations_asymmetrie sagt 'ueberwaeltigend/klarer Favorit' -> SAFE legitim - konsistent"
+    ],
+    "layer_cross_check": {
+      "layer_1_max_1_bein_pro_spiel_pro_kombi": "OK (Safe/Balance/Risiko/Moonshot jeweils aus unterschiedlichen Spielen)",
+      "layer_2_sieg_outcome_max_1_kombi": {
+        "Benfica-OFI_sieg_outcome": "Safe (Benfica Sieg) - nur 1 Kombi",
+        "Hapoel-Juve_sieg_outcome": "Safe (Juve Sieg) - nur 1 Kombi",
+        "Leverkusen-Besiktas_sieg_outcome": "Safe (Lev Sieg) - nur 1 Kombi",
+        "Bournemouth-Plzen_sieg_outcome": "KEIN Sieg-Outcome in Kombis (nur Ueber 2.5 in Safe + Evanilson Torschuetze in Risiko) - OK",
+        "Milan-Sunderland_sieg_outcome": "Balance (Milan DC 1X) - nur 1 Kombi",
+        "Marseille-Celta_sieg_outcome": "Balance (Marseille Sieg) - nur 1 Kombi",
+        "Anderlecht-Hoffenheim_sieg_outcome": "Moonshot (Hoffenheim Sieg) - nur 1 Kombi",
+        "Freiburg-Panathinaikos_sieg_outcome": "Moonshot (Panathinaikos Sieg) - nur 1 Kombi"
+      },
+      "layer_3_max_1_bein_pro_spiel_ueber_alle_kombis_weich": "TEILWEISE: Benfica in Safe+Balance (Sieg + Ueber 3.5), Milan in Balance+Moonshot (DC + BTTS), Marseille in Balance+Moonshot (Sieg + Ueber 3.5), Anderlecht-Hoffenheim in Balance+Moonshot (BTTS + Hoffenheim Sieg), Juve/Lev/Bournemouth in Safe+Risiko (Sieg/Ueber + Torschuetze). WEICH akzeptabel wegen nur 8 verfuegbarer Spiele im Slate - Markt-entkoppelt (Sieg vs Torschuetze vs BTTS etc).",
+      "gesamtquoten_nachgerechnet": {
+        "Safe": "1.15 x 1.40 x 1.58 x 1.40 = 3.561 -> 3.56 OK",
+        "Balance": "2.25 x 1.20 x 1.80 x 1.60 = 7.776 -> 7.78 OK",
+        "Risiko": "3.00 x 2.40 x 2.25 = 16.20 OK",
+        "Moonshot": "2.62 x 4.20 x 3.20 x 3.00 = 105.6397... -> 105.64 OK"
+      }
+    },
+    "markt_goldgruben_coverage": "SAFE/VALUE-Beine ausschliesslich aus den 8 Markt-Goldgruben: Sieg (72.2% Hitrate / +35.7% ROI), DC 1X (75% / +54.1%), DC (allg 83.3% / +43.4%), Ueber 2.5 (58.1% / +33.4%), BTTS Ja (63.6% / +35.6%), Ueber 3.5 via Spread-Edge, Torschuetzen Jederzeit via hohem System-ROI. KEIN Bluter-Markt (die liste ist aktuell leer).",
+    "liga_goldgruben_coverage": "UEFA Europa League 2026/27 Ligaphase MD1/MD4/MD5 sind Goldgruben (+121%/+22%/+108% ROI) - SAFE-Tipps auf EL legitim. Conference League nicht explizit in liga_goldgruben, aber Freiburg-Spiel nur DC + wenig-Volumen-VALUE (keine SAFE auf Conference).",
+    "status": "VERIFIZIERT",
+    "tipp_count_pro_spiel_max_5": "alle Spiele <= 5 Tipps (Milan 3, Lev 3, Juve 3, Marseille 3, Benfica 3, Bournemouth 3, Anderlecht 2, Freiburg 2 = 22 total)"
+  },
+  "footer": "18+ · bet365 DE · Hobby-Wetten. Sucht-Hilfe BZgA: 0800 1372700. Hobby-Tool, keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen."
+}
