@@ -99,7 +99,7 @@
       "tipps": [
         {
           "id": "rom-spo-1",
-          "kategorie": "safe",
+          "kategorie": "wackel",
           "markt": "Sieg AS Roma (90 Min)",
           "quote": 1.55,
           "edge_prozent": 7.5,
@@ -110,7 +110,7 @@
         },
         {
           "id": "rom-spo-2",
-          "kategorie": "safe",
+          "kategorie": "wackel",
           "markt": "Roma oder Remis (Doppelte Chance 1X)",
           "quote": 1.18,
           "edge_prozent": 4.0,
@@ -121,7 +121,7 @@
         },
         {
           "id": "rom-spo-3",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Beide Teams treffen - Ja",
           "quote": 1.78,
           "edge_prozent": 7.0,
@@ -131,7 +131,7 @@
           "stake_euro": 15.0
         }
       ],
-      "kontext_check_status": "OK"
+      "kontext_check_status": "WARN_QUELLE"
     },
     {
       "id": "2026-12-08-bay-sla",
@@ -267,14 +267,15 @@
         },
         {
           "id": "bar-mci-3",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Raphinha Torschuetze jederzeit",
           "quote": 2.15,
           "edge_prozent": 9.0,
-          "begruendung": "HR24 Form-Edge erfuellt mehrfach: 25 Saisontore + Doppelpack vs Celta Sa 06.12. (Wieder-Fit) + Yamal-Ausfall oeffnet Fluegel-Positionen fuer Raphinha-Zentral-Volumen. Markt-Goldgrube Torschuetzen Jederzeit (+24.4% ROI). Einwechslungs-Boost im Hintergrund. Stake Stufe 1: 1.5% = 15 EUR. Faire Quote ~1.95.",
+          "begruendung": "HR24 Form-Edge erfuellt mehrfach: 25 Saisontore + Doppelpack vs Celta Sa 06.12. (Wieder-Fit) + Yamal-Ausfall oeffnet Fluegel-Positionen fuer Raphinha-Zentral-Volumen. Markt-Goldgrube Torschuetzen Jederzeit (+24.4% ROI). Einwechslungs-Boost im Hintergrund. Stake Stufe 1: 1.5% = 15 EUR. Faire Quote ~1.95. [Auto: Torschuetze-Vereins-Quelle (transfermarkt/kicker/espn/bundesliga player-Seite) fehlt in quellen[] - max wackel]",
           "faire_quote": 1.95,
           "empfohlener_einsatz_prozent": 1.5,
-          "stake_euro": 15.0
+          "stake_euro": 15.0,
+          "_torschuetze_quelle_warn": true
         },
         {
           "id": "bar-mci-4",

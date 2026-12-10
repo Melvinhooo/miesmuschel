@@ -39,7 +39,7 @@
           "id": "mil-sun-1",
           "kategorie": "safe",
           "markt": "Milan oder Unentschieden (Doppelte Chance 1X)",
-          "quote": 1.20,
+          "quote": 1.2,
           "edge_prozent": 6.0,
           "begruendung": "Markt-Goldgrube Doppelte Chance 1X (+54% ROI, 75% Hitrate) + Liga-Goldgrube EL. Milan ungeschlagen in 8 Pflichtspielen, Sunderland hat als Aufsteiger erst 3 PL-Auswaertssiege diese Saison. 83% implied Prob (1.20) deckt sich mit Milan 53% + Draw 25% = 78% Markt-Konsens, mit leichtem Heim-Momentum-Edge. Faire Quote 1.14. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
           "faire_quote": 1.14,
@@ -48,20 +48,21 @@
         },
         {
           "id": "mil-sun-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Pulisic Torschuetze jederzeit",
-          "quote": 2.40,
+          "quote": 2.4,
           "edge_prozent": 5.0,
-          "begruendung": "Markt-Goldgrube Torschuetzen Jederzeit (hoher System-ROI). Pulisic ist Milans Top-Scorer 2026/27 (regelmaessige Beteiligung), gegen Aufsteiger-Defensive guter Edge. Faire Quote 2.29. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "begruendung": "Markt-Goldgrube Torschuetzen Jederzeit (hoher System-ROI). Pulisic ist Milans Top-Scorer 2026/27 (regelmaessige Beteiligung), gegen Aufsteiger-Defensive guter Edge. Faire Quote 2.29. Stake Stufe 1 (1% Kasse): 10 EUR. [Auto: Torschuetze-Vereins-Quelle (transfermarkt/kicker/espn/bundesliga player-Seite) fehlt in quellen[] - max wackel]",
           "faire_quote": 2.29,
           "empfohlener_einsatz_prozent": 1.0,
-          "stake_euro": 10.0
+          "stake_euro": 10.0,
+          "_torschuetze_quelle_warn": true
         },
         {
           "id": "mil-sun-3",
           "kategorie": "wackel",
           "markt": "Unter 2.5 Tore",
-          "quote": 2.00,
+          "quote": 2.0,
           "edge_prozent": 4.0,
           "begruendung": "Mighty-Tips-Prediction Under 2.5, Tips.gg sogar 'Milan to win to nil'. Milan defensiv stabil, Sunderland auswaerts oft 0 Tore. Wackel wegen Prediction-Dissenz (Whispers 2-1 = Ueber). Stake Stufe 1 (0.5% Wackel): 5 EUR.",
           "faire_quote": 1.92,
@@ -117,7 +118,7 @@
           "id": "lev-bes-2",
           "kategorie": "value",
           "markt": "Beide Teams treffen - Nein",
-          "quote": 1.90,
+          "quote": 1.9,
           "edge_prozent": 7.0,
           "begruendung": "Leverkusen 4 Zu-Null-Siege in 5 EL-Spielen (Clean-Sheet-Serie). Besiktas auswaerts offensiv weniger praesent als zu Hause. Faire Quote 1.78. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
           "faire_quote": 1.78,
@@ -128,7 +129,7 @@
           "id": "lev-bes-3",
           "kategorie": "wackel",
           "markt": "Patrik Schick Torschuetze jederzeit",
-          "quote": 2.40,
+          "quote": 2.4,
           "edge_prozent": 4.0,
           "begruendung": "Schick weiter zentraler Leverkusen-9er, gegen Besiktas-Auswaerts-Defensive Volumen-Tor-Kandidat. Wackel weil Rotations-Risiko bei BL-Druck naechste Woche. Stake Stufe 1 (0.5% Wackel): 5 EUR.",
           "faire_quote": 2.31,
@@ -172,7 +173,7 @@
           "id": "hbs-juv-1",
           "kategorie": "safe",
           "markt": "Sieg Juventus (90 Min)",
-          "quote": 1.40,
+          "quote": 1.4,
           "edge_prozent": 6.0,
           "begruendung": "Markt-Goldgrube Sieg (+35.7% ROI) + Liga-Goldgrube EL + Klassen-Edge extrem. Hapoel offensiv wie defensiv ueberfordert (0 Punkte, 0 Siege, 2 Niederlagen zuletzt), Juve in Form + kein echtes Hapoel-Heim (Bukarest). Faire Quote 1.32. Stake Stufe 1 (2% Kasse): 20 EUR.",
           "faire_quote": 1.32,
@@ -183,7 +184,7 @@
           "id": "hbs-juv-2",
           "kategorie": "value",
           "markt": "Ueber 2.5 Tore",
-          "quote": 1.80,
+          "quote": 1.8,
           "edge_prozent": 7.0,
           "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Hapoel kassierte zuletzt 2+4=6 Tore in 2 EL-Spielen, Juve traf in beiden Auswaertssiegen 2+. Prediction 0-2 (knapp an Grenze), aber bei Juve-Dominanz oft 3+ Tore. Faire Quote 1.68. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
           "faire_quote": 1.68,
@@ -194,7 +195,7 @@
           "id": "hbs-juv-3",
           "kategorie": "wackel",
           "markt": "Woltemade Torschuetze jederzeit",
-          "quote": 3.00,
+          "quote": 3.0,
           "edge_prozent": 8.0,
           "begruendung": "Woltemade bei Juve als Leihe (von Newcastle 01.09.), traf 51' beim 4:0 vs Udinese (Startelf statt gesperrter Kolo Muani). Gegen Hapoels schwache Abwehr Volumen-Kandidat. Faire Quote 2.78. Stake Stufe 1 (0.5% Wackel): 5 EUR.",
           "faire_quote": 2.78,
@@ -318,7 +319,7 @@
           "quote": 1.25,
           "edge_prozent": 4.0,
           "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Prediction-Konsens 3-0/4-1 (= 3-5 Tore), Benfica Heim offensiv-Volumen gegen OFI-Restdefensive. Faire Quote 1.20. Stake Stufe 1 (2% Kasse): 20 EUR.",
-          "faire_quote": 1.20,
+          "faire_quote": 1.2,
           "empfohlener_einsatz_prozent": 2.0,
           "stake_euro": 20.0
         },
@@ -326,10 +327,10 @@
           "id": "ben-ofi-3",
           "kategorie": "value",
           "markt": "Ueber 3.5 Tore",
-          "quote": 1.60,
+          "quote": 1.6,
           "edge_prozent": 7.0,
           "begruendung": "Spread-Markt bei Benfica-Sieg ~2.5 Tore, Total ~3.5 Tore - Over-Line genau an der Marke. Benfica-Heim gegen 7-Ausfaelle-OFI oft 4+ Tore. Faire Quote 1.50. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
-          "faire_quote": 1.50,
+          "faire_quote": 1.5,
           "empfohlener_einsatz_prozent": 1.5,
           "stake_euro": 15.0
         }
@@ -371,7 +372,7 @@
           "id": "bou-plz-1",
           "kategorie": "safe",
           "markt": "Sieg Bournemouth (90 Min)",
-          "quote": 1.20,
+          "quote": 1.2,
           "edge_prozent": 4.0,
           "begruendung": "Markt-Goldgrube Sieg (+35.7% ROI) + Liga-Goldgrube EL + Form perfekt (5 Siege aus 5). Kalshi 81% faire Quote 1.24, bet365 1.20 im Edge-Fenster. Stake Stufe 1 (2% Kasse): 20 EUR.",
           "faire_quote": 1.15,
@@ -382,7 +383,7 @@
           "id": "bou-plz-2",
           "kategorie": "safe",
           "markt": "Ueber 2.5 Tore",
-          "quote": 1.40,
+          "quote": 1.4,
           "edge_prozent": 6.0,
           "begruendung": "Markt-Goldgrube Ueber 2.5 (+33.4% ROI). Bournemouth 3+ Tore in 3/5 EL-Spielen, Prediction 3-1 impliziert 4 Tore. Bournemouth-over-2.5-Teamziel bei 1.73. Faire Quote 1.32. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
           "faire_quote": 1.32,
@@ -391,14 +392,15 @@
         },
         {
           "id": "bou-plz-3",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Evanilson Torschuetze jederzeit",
           "quote": 2.25,
           "edge_prozent": 7.0,
-          "begruendung": "Markt-Goldgrube Torschuetzen Jederzeit (hoher System-ROI). Evanilson als Bournemouth-9er gegen Plzen-Defensive bei 5-Siege-Heimform Volumen-Kandidat. Faire Quote 2.10. Stake Stufe 1 (1% Kasse): 10 EUR.",
-          "faire_quote": 2.10,
+          "begruendung": "Markt-Goldgrube Torschuetzen Jederzeit (hoher System-ROI). Evanilson als Bournemouth-9er gegen Plzen-Defensive bei 5-Siege-Heimform Volumen-Kandidat. Faire Quote 2.10. Stake Stufe 1 (1% Kasse): 10 EUR. [Auto: Torschuetze-Vereins-Quelle (transfermarkt/kicker/espn/bundesliga player-Seite) fehlt in quellen[] - max wackel]",
+          "faire_quote": 2.1,
           "empfohlener_einsatz_prozent": 1.0,
-          "stake_euro": 10.0
+          "stake_euro": 10.0,
+          "_torschuetze_quelle_warn": true
         }
       ],
       "kontext_check_status": "OK"
@@ -439,7 +441,7 @@
           "id": "and-hof-1",
           "kategorie": "value",
           "markt": "Beide Teams treffen - Ja",
-          "quote": 1.80,
+          "quote": 1.8,
           "edge_prozent": 8.0,
           "begruendung": "Markt-Goldgrube BTTS Ja (+66% ROI, 70% Hitrate). Beide Teams offensiv praesent, Total-Erwartung ~3.5 Tore, Prediction 2-1 impliziert BTTS Ja. Coinflip 50/50 trotzdem Tor-Garanten. Faire Quote 1.67. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
           "faire_quote": 1.67,
@@ -494,7 +496,7 @@
           "id": "fre-pan-1",
           "kategorie": "safe",
           "markt": "Freiburg oder Unentschieden (Doppelte Chance 1X)",
-          "quote": 1.30,
+          "quote": 1.3,
           "edge_prozent": 5.0,
           "begruendung": "Markt-Goldgrube Doppelte Chance 1X (+54% ROI, 75% Hitrate). Freiburg Heim-stark (bis zu 14 Europa-Heimsiege Serie), Kalshi 54%+27%=81% implied vs 1.30 = 77%. Faire Quote 1.24. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
           "faire_quote": 1.24,
@@ -528,7 +530,8 @@
       "begruendung": "Benfica heavy Favorit (Kalshi 87%, OFI mit 7 Ausfaellen). Markt + Liga-Goldgrube.",
       "faire_quote": 1.12,
       "empfohlener_einsatz_prozent": 2.0,
-      "stake_euro": 20.0
+      "stake_euro": 20.0,
+      "rang": 1
     },
     {
       "id": "bou-plz-1",
@@ -536,12 +539,13 @@
       "spiel_label": "Bournemouth vs Viktoria Plzen",
       "kategorie": "safe",
       "markt": "Sieg Bournemouth (90 Min)",
-      "quote": 1.20,
+      "quote": 1.2,
       "edge_prozent": 4.0,
       "begruendung": "Kalshi 81%. EL-Leader mit 5 Siegen aus 5. Markt + Liga-Goldgrube.",
       "faire_quote": 1.15,
       "empfohlener_einsatz_prozent": 2.0,
-      "stake_euro": 20.0
+      "stake_euro": 20.0,
+      "rang": 2
     },
     {
       "id": "mil-sun-1",
@@ -549,12 +553,13 @@
       "spiel_label": "Milan vs Sunderland",
       "kategorie": "safe",
       "markt": "Milan oder Unentschieden (Doppelte Chance 1X)",
-      "quote": 1.20,
+      "quote": 1.2,
       "edge_prozent": 6.0,
       "begruendung": "Milan ungeschlagen in 8. DC-Goldgrube.",
       "faire_quote": 1.14,
       "empfohlener_einsatz_prozent": 2.0,
-      "stake_euro": 20.0
+      "stake_euro": 20.0,
+      "rang": 3
     },
     {
       "id": "ben-ofi-2",
@@ -565,9 +570,10 @@
       "quote": 1.25,
       "edge_prozent": 4.0,
       "begruendung": "Prediction 3-0/4-1. Benfica-Heim-Offensive gegen 7-Ausfaelle-OFI.",
-      "faire_quote": 1.20,
+      "faire_quote": 1.2,
       "empfohlener_einsatz_prozent": 2.0,
-      "stake_euro": 20.0
+      "stake_euro": 20.0,
+      "rang": 4
     },
     {
       "id": "fre-pan-1",
@@ -575,12 +581,13 @@
       "spiel_label": "Freiburg vs Panathinaikos",
       "kategorie": "safe",
       "markt": "Freiburg oder Unentschieden (Doppelte Chance 1X)",
-      "quote": 1.30,
+      "quote": 1.3,
       "edge_prozent": 5.0,
       "begruendung": "Freiburg Heim-Festung (bis zu 14 Europa-Heimsiege). Kalshi 54%+27%=81% kombiniert.",
       "faire_quote": 1.24,
       "empfohlener_einsatz_prozent": 1.5,
-      "stake_euro": 15.0
+      "stake_euro": 15.0,
+      "rang": 5
     },
     {
       "id": "mar-cel-1",
@@ -593,7 +600,8 @@
       "begruendung": "Form-Edge extrem (Marseille 7/8 Siege, Celta 5 Niederlagen in Folge). DC-Goldgrube.",
       "faire_quote": 1.29,
       "empfohlener_einsatz_prozent": 2.0,
-      "stake_euro": 20.0
+      "stake_euro": 20.0,
+      "rang": 6
     },
     {
       "id": "hbs-juv-1",
@@ -601,12 +609,13 @@
       "spiel_label": "Hapoel Beer-Sheva vs Juventus",
       "kategorie": "safe",
       "markt": "Sieg Juventus (90 Min)",
-      "quote": 1.40,
+      "quote": 1.4,
       "edge_prozent": 6.0,
       "begruendung": "Juve ungeschlagen in 5 EL-Spielen, Hapoel 0 Pkt-Keller, Spiel in Bukarest (kein echtes Hapoel-Heim).",
       "faire_quote": 1.32,
       "empfohlener_einsatz_prozent": 2.0,
-      "stake_euro": 20.0
+      "stake_euro": 20.0,
+      "rang": 7
     },
     {
       "id": "bou-plz-2",
@@ -614,12 +623,13 @@
       "spiel_label": "Bournemouth vs Viktoria Plzen",
       "kategorie": "safe",
       "markt": "Ueber 2.5 Tore",
-      "quote": 1.40,
+      "quote": 1.4,
       "edge_prozent": 6.0,
       "begruendung": "Bournemouth 3+ Tore in 3/5 EL-Spielen. Markt-Goldgrube Ueber 2.5.",
       "faire_quote": 1.32,
       "empfohlener_einsatz_prozent": 1.5,
-      "stake_euro": 15.0
+      "stake_euro": 15.0,
+      "rang": 8
     },
     {
       "id": "lev-bes-1",
@@ -632,7 +642,8 @@
       "begruendung": "Markt-Konsens 63% Lev = faire 1.59. 4 Clean Sheets in 5 EL. Heimvorteil + EL-Goldgrube.",
       "faire_quote": 1.49,
       "empfohlener_einsatz_prozent": 1.5,
-      "stake_euro": 15.0
+      "stake_euro": 15.0,
+      "rang": 9
     },
     {
       "id": "ben-ofi-3",
@@ -640,12 +651,13 @@
       "spiel_label": "Benfica vs OFI Crete",
       "kategorie": "value",
       "markt": "Ueber 3.5 Tore",
-      "quote": 1.60,
+      "quote": 1.6,
       "edge_prozent": 7.0,
       "begruendung": "Benfica Spread ~2.5 Tore + Total ~3.5 Tore - Over-Line genau an Marke.",
-      "faire_quote": 1.50,
+      "faire_quote": 1.5,
       "empfohlener_einsatz_prozent": 1.5,
-      "stake_euro": 15.0
+      "stake_euro": 15.0,
+      "rang": 10
     },
     {
       "id": "and-hof-1",
@@ -653,12 +665,13 @@
       "spiel_label": "Anderlecht vs Hoffenheim",
       "kategorie": "value",
       "markt": "Beide Teams treffen - Ja",
-      "quote": 1.80,
+      "quote": 1.8,
       "edge_prozent": 8.0,
       "begruendung": "Coinflip mit beidseitig offensiver Form. BTTS-Goldgrube.",
       "faire_quote": 1.67,
       "empfohlener_einsatz_prozent": 1.5,
-      "stake_euro": 15.0
+      "stake_euro": 15.0,
+      "rang": 11
     },
     {
       "id": "mar-cel-2",
@@ -671,7 +684,8 @@
       "begruendung": "Form-Edge massiv (Marseille 7/8, Celta 5-in-Folge-Krise) im Markt nur teilweise eingepreist.",
       "faire_quote": 2.05,
       "empfohlener_einsatz_prozent": 1.0,
-      "stake_euro": 10.0
+      "stake_euro": 10.0,
+      "rang": 12
     },
     {
       "id": "hbs-juv-3",
@@ -679,12 +693,13 @@
       "spiel_label": "Hapoel Beer-Sheva vs Juventus",
       "kategorie": "wackel",
       "markt": "Woltemade Torschuetze jederzeit",
-      "quote": 3.00,
+      "quote": 3.0,
       "edge_prozent": 8.0,
       "begruendung": "Woltemade bei Juve als Leihe, traf 51' vs Udinese. Volumen-9er gegen Hapoels schwache Abwehr.",
       "faire_quote": 2.78,
       "empfohlener_einsatz_prozent": 0.5,
-      "stake_euro": 5.0
+      "stake_euro": 5.0,
+      "rang": 13
     }
   ],
   "kombis": [
@@ -703,7 +718,7 @@
           "spiel_id": "2026-12-10-hbs-juv",
           "spiel_label": "Hapoel Beer-Sheva vs Juventus",
           "markt": "Sieg Juventus",
-          "quote": 1.40,
+          "quote": 1.4,
           "kategorie": "safe"
         },
         {
@@ -717,7 +732,7 @@
           "spiel_id": "2026-12-10-bou-plz",
           "spiel_label": "Bournemouth vs Viktoria Plzen",
           "markt": "Ueber 2.5 Tore",
-          "quote": 1.40,
+          "quote": 1.4,
           "kategorie": "safe"
         }
       ],
@@ -725,7 +740,7 @@
       "rechnung": "1.15 x 1.40 x 1.58 x 1.40 = 3.56",
       "empfohlener_einsatz_prozent": 2.0,
       "stake_euro": 20.0,
-      "potentieller_gewinn_euro": 71.20,
+      "potentieller_gewinn_euro": 71.2,
       "begruendung": "3 heavy EL-Favoriten (Benfica, Juve, Leverkusen) mit extremem Edge + Bournemouth-Ueber 2.5 als Markt-Edge (3+ Tore in 3/5 EL-Spielen). Alle Beine Markt-Goldgruben (Sieg + Ueber 2.5) in Liga-Goldgrube EL. Stufe 1 (2% Kasse 1000EUR): 20 EUR. Pot. Gewinn 71.20 EUR."
     },
     {
@@ -743,21 +758,21 @@
           "spiel_id": "2026-12-10-mil-sun",
           "spiel_label": "Milan vs Sunderland",
           "markt": "Milan oder Unentschieden (DC 1X)",
-          "quote": 1.20,
+          "quote": 1.2,
           "kategorie": "safe"
         },
         {
           "spiel_id": "2026-12-10-and-hof",
           "spiel_label": "Anderlecht vs Hoffenheim",
           "markt": "Beide Teams treffen - Ja",
-          "quote": 1.80,
+          "quote": 1.8,
           "kategorie": "value"
         },
         {
           "spiel_id": "2026-12-10-ben-ofi",
           "spiel_label": "Benfica vs OFI Crete",
           "markt": "Ueber 3.5 Tore",
-          "quote": 1.60,
+          "quote": 1.6,
           "kategorie": "value"
         }
       ],
@@ -777,14 +792,14 @@
           "spiel_id": "2026-12-10-hbs-juv",
           "spiel_label": "Hapoel Beer-Sheva vs Juventus",
           "markt": "Woltemade Torschuetze jederzeit",
-          "quote": 3.00,
+          "quote": 3.0,
           "kategorie": "wackel"
         },
         {
           "spiel_id": "2026-12-10-lev-bes",
           "spiel_label": "Leverkusen vs Besiktas",
           "markt": "Patrik Schick Torschuetze jederzeit",
-          "quote": 2.40,
+          "quote": 2.4,
           "kategorie": "wackel"
         },
         {
@@ -795,11 +810,11 @@
           "kategorie": "value"
         }
       ],
-      "gesamtquote": 16.20,
+      "gesamtquote": 16.2,
       "rechnung": "3.00 x 2.40 x 2.25 = 16.20",
       "empfohlener_einsatz_prozent": 0.25,
-      "stake_euro": 2.50,
-      "potentieller_gewinn_euro": 40.50,
+      "stake_euro": 2.5,
+      "potentieller_gewinn_euro": 40.5,
       "begruendung": "3 Volumen-Stuermer bei Favoriten-Spielen: Woltemade (Juve-Leihe, traf 51' vs Udinese) + Schick (Leverkusen-Volumen-9er) + Evanilson (Bournemouth-Hauptschuetze). Alle 3 Torschuetzen-Markt-Goldgrube. Layer-2 OK: keine Sieg-Outcomes doppelt (Juve-Sieg+Lev-Sieg sind in Safe, hier nur Torschuetzen = kein Konflikt). Layer-3 weich: Spiele teilweise doppelt wegen nur 8 verfuegbarer Spiele im Slate, aber Markt-entkoppelt. Stufe 1 (0.25% Kasse): 2.50 EUR. Pot. Gewinn 40.50 EUR.",
       "layer_check": "Layer-2 OK: Torschuetzen keine Sieg-Outcomes. Layer-3 weich - Spiele ueberlappen mit Safe (Juve/Lev/Bournemouth), aber andere Marktseite (Torschuetze vs Sieg/Ueber)."
     },
@@ -818,28 +833,28 @@
           "spiel_id": "2026-12-10-fre-pan",
           "spiel_label": "Freiburg vs Panathinaikos",
           "markt": "Sieg Panathinaikos",
-          "quote": 4.20,
+          "quote": 4.2,
           "kategorie": "moonshot"
         },
         {
           "spiel_id": "2026-12-10-mil-sun",
           "spiel_label": "Milan vs Sunderland",
           "markt": "Beide Teams treffen - Ja",
-          "quote": 3.20,
+          "quote": 3.2,
           "kategorie": "moonshot"
         },
         {
           "spiel_id": "2026-12-10-mar-cel",
           "spiel_label": "Marseille vs Celta Vigo",
           "markt": "Ueber 3.5 Tore",
-          "quote": 3.00,
+          "quote": 3.0,
           "kategorie": "moonshot"
         }
       ],
       "gesamtquote": 105.64,
       "rechnung": "2.62 x 4.20 x 3.20 x 3.00 = 105.64",
       "empfohlener_einsatz_prozent": 0.1,
-      "stake_euro": 1.00,
+      "stake_euro": 1.0,
       "potentieller_gewinn_euro": 105.64,
       "begruendung": "Lotterie-Kombi fuer 1 EUR Spasseinsatz: Hoffenheim-Auswaertssieg im Coinflip (Markt 38%) + Panathinaikos-Sensation in Freiburg (22%) + Milan-BTTS-Ja (Sunderland hat in beiden EL-Auswaerts getroffen) + Marseille-Ueber-3.5 (Celta-Krise aber Marseille Heim-Volumen manchmal 3+). 100x+ erreicht. Layer-2 OK: Sieg-Outcomes aus And-Hof + Freiburg nur in dieser Kombi (nicht in Safe/Balance). Stufe 1 (0.1% Kasse): 1 EUR. Pot. Gewinn 105.64 EUR.",
       "layer_check": "Layer-2 OK: Hoffenheim-Sieg + Panathinaikos-Sieg einzig in Moonshot. Milan-BTTS + Marseille-Ueber 3.5 sind keine Sieg-Outcomes - kein Konflikt mit Milan-DC in Balance oder Marseille-Sieg in Balance."
