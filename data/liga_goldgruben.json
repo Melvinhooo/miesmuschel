@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-10T01:09:49+00:00",
+  "stand": "2026-12-11T03:58:48+00:00",
   "kriterium": "ROI > 15.0% ODER (Trefferquote >= 65.0% UND ROI > 0%) bei min. 5 Tipps",
   "wirkung": "Schema-Mapper bestaetigt SAFE-Tipps in diesen Ligen. Andere SAFE-Tipps werden auf VALUE downgegradet wenn der Markt-Typ nicht in markt_goldgruben.json ist (Hebel C ROI-Sanierung 04.05.).",
   "ligen": [
@@ -93,6 +93,13 @@
       "trefferquote": 85.7,
       "roi_prozent": 16.4,
       "netto": 1.15
+    },
+    {
+      "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+      "tipps": 12,
+      "trefferquote": 75.0,
+      "roi_prozent": 6.1,
+      "netto": 0.73
     },
     {
       "liga": "UEFA Champions League - Ligaphase Spieltag 3",

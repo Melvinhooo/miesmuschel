@@ -1,38 +1,38 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-12-10T01:09:49+00:00",
+  "letzte_berechnung": "2026-12-11T03:58:48+00:00",
   "gesamt": {
-    "tipps": 273,
-    "gewonnen": 169,
-    "verloren": 92,
+    "tipps": 286,
+    "gewonnen": 179,
+    "verloren": 95,
     "push": 0,
     "offen": 12,
-    "einsatz": 261.0,
-    "netto": 98.94,
-    "trefferquote": 64.8,
-    "roi_prozent": 37.9
+    "einsatz": 274.0,
+    "netto": 99.97,
+    "trefferquote": 65.3,
+    "roi_prozent": 36.5
   },
   "letzte_30_tage": {
-    "tipps": 87,
-    "gewonnen": 48,
-    "verloren": 33,
+    "tipps": 100,
+    "gewonnen": 58,
+    "verloren": 36,
     "push": 0,
     "offen": 6,
-    "einsatz": 81.0,
-    "netto": 35.54,
-    "trefferquote": 59.3,
-    "roi_prozent": 43.9
+    "einsatz": 94.0,
+    "netto": 36.57,
+    "trefferquote": 61.7,
+    "roi_prozent": 38.9
   },
   "letzte_90_tage": {
-    "tipps": 252,
-    "gewonnen": 155,
-    "verloren": 85,
+    "tipps": 257,
+    "gewonnen": 159,
+    "verloren": 86,
     "push": 0,
     "offen": 12,
-    "einsatz": 240.0,
-    "netto": 74.15,
-    "trefferquote": 64.6,
-    "roi_prozent": 30.9
+    "einsatz": 245.0,
+    "netto": 65.85,
+    "trefferquote": 64.9,
+    "roi_prozent": 26.9
   },
   "nach_liga": {
     "LaLiga - Jornada 4": {
@@ -617,6 +617,28 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 1.5,
       "trefferquote": 100.0,
       "roi_prozent": 150.0
+    },
+    "UEFA Europa League 2026/27 - Ligaphase Spieltag 6": {
+      "tipps": 12,
+      "gewonnen": 9,
+      "verloren": 3,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 12.0,
+      "netto": 0.73,
+      "trefferquote": 75.0,
+      "roi_prozent": 6.1
+    },
+    "UEFA Conference League 2026/27 - Ligaphase Spieltag 5": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.3,
+      "trefferquote": 100.0,
+      "roi_prozent": 30.0
     }
   },
   "nach_markt": {
@@ -775,26 +797,26 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 160.0
     },
     "Ueber 2.5 Tore": {
-      "tipps": 27,
-      "gewonnen": 15,
+      "tipps": 29,
+      "gewonnen": 17,
       "verloren": 10,
       "push": 0,
       "offen": 2,
-      "einsatz": 25.0,
-      "netto": 6.72,
-      "trefferquote": 60.0,
-      "roi_prozent": 26.9
+      "einsatz": 27.0,
+      "netto": 7.37,
+      "trefferquote": 63.0,
+      "roi_prozent": 27.3
     },
     "Ueber 3.5 Tore": {
-      "tipps": 2,
-      "gewonnen": 2,
+      "tipps": 3,
+      "gewonnen": 3,
       "verloren": 0,
       "push": 0,
       "offen": 0,
-      "einsatz": 2.0,
-      "netto": 3.7,
+      "einsatz": 3.0,
+      "netto": 4.3,
       "trefferquote": 100.0,
-      "roi_prozent": 185.0
+      "roi_prozent": 143.3
     },
     "Doppelte Chance 1X (Nuernberg oder Remis)": {
       "tipps": 1,
@@ -896,15 +918,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 66.0
     },
     "Sieg Juventus (90 Min)": {
-      "tipps": 1,
-      "gewonnen": 1,
+      "tipps": 2,
+      "gewonnen": 2,
       "verloren": 0,
       "push": 0,
       "offen": 0,
-      "einsatz": 1.0,
-      "netto": 0.2,
+      "einsatz": 2.0,
+      "netto": 0.6,
       "trefferquote": 100.0,
-      "roi_prozent": 20.0
+      "roi_prozent": 30.0
     },
     "Sieg Crystal Palace (90 Min)": {
       "tipps": 1,
@@ -2546,26 +2568,26 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 155.0
     },
     "Woltemade Torschuetze jederzeit": {
-      "tipps": 1,
+      "tipps": 2,
       "gewonnen": 0,
-      "verloren": 1,
+      "verloren": 2,
       "push": 0,
       "offen": 0,
-      "einsatz": 1.0,
-      "netto": 0.0,
+      "einsatz": 2.0,
+      "netto": -1.0,
       "trefferquote": 0.0,
-      "roi_prozent": 0.0
+      "roi_prozent": -50.0
     },
     "Beide Teams treffen - Ja": {
-      "tipps": 1,
-      "gewonnen": 1,
+      "tipps": 2,
+      "gewonnen": 2,
       "verloren": 0,
       "push": 0,
       "offen": 0,
-      "einsatz": 1.0,
-      "netto": 0.72,
+      "einsatz": 2.0,
+      "netto": 1.52,
       "trefferquote": 100.0,
-      "roi_prozent": 72.0
+      "roi_prozent": 76.0
     },
     "Venezia oder Remis (Doppelte Chance 1X)": {
       "tipps": 1,
@@ -2599,6 +2621,83 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 0.75,
       "trefferquote": 100.0,
       "roi_prozent": 75.0
+    },
+    "Milan oder Unentschieden (Doppelte Chance 1X)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.2,
+      "trefferquote": 100.0,
+      "roi_prozent": 20.0
+    },
+    "Sieg Leverkusen (90 Min)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.58,
+      "trefferquote": 100.0,
+      "roi_prozent": 58.0
+    },
+    "Marseille oder Unentschieden (Doppelte Chance 1X)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.35,
+      "trefferquote": 100.0,
+      "roi_prozent": 35.0
+    },
+    "Sieg Marseille (90 Min)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
+    },
+    "Sieg Benfica (90 Min)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.15,
+      "trefferquote": 100.0,
+      "roi_prozent": 15.0
+    },
+    "Sieg Bournemouth (90 Min)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
+    },
+    "Freiburg oder Unentschieden (Doppelte Chance 1X)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.3,
+      "trefferquote": 100.0,
+      "roi_prozent": 30.0
     }
   },
   "nach_markt_typ": {
@@ -2625,15 +2724,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 43.4
     },
     "Torschuetzen Jederzeit": {
-      "tipps": 26,
+      "tipps": 27,
       "gewonnen": 7,
-      "verloren": 18,
+      "verloren": 19,
       "push": 0,
       "offen": 1,
-      "einsatz": 25.0,
-      "netto": -2.35,
-      "trefferquote": 28.0,
-      "roi_prozent": -9.4
+      "einsatz": 26.0,
+      "netto": -3.35,
+      "trefferquote": 26.9,
+      "roi_prozent": -12.9
     },
     "Beide Teams treffen NEIN": {
       "tipps": 4,
@@ -2669,15 +2768,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 170.0
     },
     "Doppelte Chance 1X": {
-      "tipps": 33,
-      "gewonnen": 24,
+      "tipps": 36,
+      "gewonnen": 27,
       "verloren": 8,
       "push": 0,
       "offen": 1,
-      "einsatz": 32.0,
-      "netto": 17.3,
-      "trefferquote": 75.0,
-      "roi_prozent": 54.1
+      "einsatz": 35.0,
+      "netto": 18.15,
+      "trefferquote": 77.1,
+      "roi_prozent": 51.9
     },
     "Doppelte Chance X2": {
       "tipps": 24,
@@ -2691,48 +2790,48 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 21.1
     },
     "Ueber 2.5 Tore": {
-      "tipps": 47,
-      "gewonnen": 25,
+      "tipps": 49,
+      "gewonnen": 27,
       "verloren": 18,
       "push": 0,
       "offen": 4,
-      "einsatz": 43.0,
-      "netto": 14.38,
-      "trefferquote": 58.1,
+      "einsatz": 45.0,
+      "netto": 15.03,
+      "trefferquote": 60.0,
       "roi_prozent": 33.4
     },
     "Ueber 3.5 Tore": {
-      "tipps": 3,
-      "gewonnen": 2,
+      "tipps": 4,
+      "gewonnen": 3,
       "verloren": 1,
       "push": 0,
       "offen": 0,
-      "einsatz": 3.0,
-      "netto": 3.7,
-      "trefferquote": 66.7,
-      "roi_prozent": 123.3
+      "einsatz": 4.0,
+      "netto": 4.3,
+      "trefferquote": 75.0,
+      "roi_prozent": 107.5
     },
     "Beide Teams treffen JA": {
-      "tipps": 11,
-      "gewonnen": 7,
+      "tipps": 12,
+      "gewonnen": 8,
       "verloren": 4,
       "push": 0,
       "offen": 0,
-      "einsatz": 11.0,
-      "netto": 3.92,
-      "trefferquote": 63.6,
-      "roi_prozent": 35.6
+      "einsatz": 12.0,
+      "netto": 4.72,
+      "trefferquote": 66.7,
+      "roi_prozent": 39.3
     },
     "Sieg (1X2 / ML)": {
-      "tipps": 38,
-      "gewonnen": 26,
-      "verloren": 10,
+      "tipps": 43,
+      "gewonnen": 29,
+      "verloren": 12,
       "push": 0,
       "offen": 2,
-      "einsatz": 36.0,
-      "netto": 12.84,
-      "trefferquote": 72.2,
-      "roi_prozent": 35.7
+      "einsatz": 41.0,
+      "netto": 11.97,
+      "trefferquote": 70.7,
+      "roi_prozent": 29.2
     },
     "Beide Teams treffen": {
       "tipps": 10,
@@ -2858,83 +2957,83 @@ window.__MIESMUSCHEL_STAT = {
   },
   "nach_quoten_range": {
     "1.50-2.00": {
-      "tipps": 122,
-      "gewonnen": 69,
+      "tipps": 125,
+      "gewonnen": 72,
       "verloren": 48,
       "push": 0,
       "offen": 5,
-      "einsatz": 117.0,
-      "netto": 53.98,
-      "trefferquote": 59.0,
-      "roi_prozent": 46.1
+      "einsatz": 120.0,
+      "netto": 55.96,
+      "trefferquote": 60.0,
+      "roi_prozent": 46.6
     },
     "2.00-3.00": {
-      "tipps": 21,
+      "tipps": 22,
       "gewonnen": 4,
-      "verloren": 16,
+      "verloren": 17,
       "push": 0,
       "offen": 1,
-      "einsatz": 20.0,
-      "netto": -3.85,
-      "trefferquote": 20.0,
-      "roi_prozent": -19.2
+      "einsatz": 21.0,
+      "netto": -4.85,
+      "trefferquote": 19.0,
+      "roi_prozent": -23.1
     },
     "3.00+": {
-      "tipps": 9,
+      "tipps": 10,
       "gewonnen": 3,
-      "verloren": 6,
+      "verloren": 7,
       "push": 0,
       "offen": 0,
-      "einsatz": 9.0,
-      "netto": 7.2,
-      "trefferquote": 33.3,
-      "roi_prozent": 80.0
+      "einsatz": 10.0,
+      "netto": 6.2,
+      "trefferquote": 30.0,
+      "roi_prozent": 62.0
     },
     "1.00-1.50": {
-      "tipps": 121,
-      "gewonnen": 93,
-      "verloren": 22,
+      "tipps": 129,
+      "gewonnen": 100,
+      "verloren": 23,
       "push": 0,
       "offen": 6,
-      "einsatz": 115.0,
-      "netto": 41.61,
-      "trefferquote": 80.9,
-      "roi_prozent": 36.2
+      "einsatz": 123.0,
+      "netto": 42.66,
+      "trefferquote": 81.3,
+      "roi_prozent": 34.7
     }
   },
   "nach_kategorie": {
     "safe": {
-      "tipps": 52,
-      "gewonnen": 43,
-      "verloren": 8,
+      "tipps": 61,
+      "gewonnen": 51,
+      "verloren": 9,
       "push": 0,
       "offen": 1,
-      "einsatz": 51.0,
-      "netto": 22.98,
-      "trefferquote": 84.3,
-      "roi_prozent": 45.1
+      "einsatz": 60.0,
+      "netto": 24.61,
+      "trefferquote": 85.0,
+      "roi_prozent": 41.0
     },
     "value": {
-      "tipps": 165,
-      "gewonnen": 97,
-      "verloren": 61,
+      "tipps": 168,
+      "gewonnen": 99,
+      "verloren": 62,
       "push": 0,
       "offen": 7,
-      "einsatz": 158.0,
-      "netto": 52.42,
-      "trefferquote": 61.4,
-      "roi_prozent": 33.2
+      "einsatz": 161.0,
+      "netto": 52.82,
+      "trefferquote": 61.5,
+      "roi_prozent": 32.8
     },
     "wackel": {
-      "tipps": 54,
+      "tipps": 55,
       "gewonnen": 28,
-      "verloren": 23,
+      "verloren": 24,
       "push": 0,
       "offen": 3,
-      "einsatz": 51.0,
-      "netto": 22.54,
-      "trefferquote": 54.9,
-      "roi_prozent": 44.2
+      "einsatz": 52.0,
+      "netto": 21.54,
+      "trefferquote": 53.8,
+      "roi_prozent": 41.4
     },
     "risk": {
       "tipps": 2,
@@ -2967,15 +3066,15 @@ window.__MIESMUSCHEL_STAT = {
   "saisons": {
     "aktuelle_saison": "2026/27",
     "gesamt": {
-      "tipps": 273,
-      "gewonnen": 169,
-      "verloren": 92,
+      "tipps": 286,
+      "gewonnen": 179,
+      "verloren": 95,
       "push": 0,
       "offen": 12,
-      "einsatz": 261.0,
-      "netto": 98.94,
-      "trefferquote": 64.8,
-      "roi_prozent": 37.9
+      "einsatz": 274.0,
+      "netto": 99.97,
+      "trefferquote": 65.3,
+      "roi_prozent": 36.5
     },
     "kasse": {
       "name": "2026/27",
@@ -3012,21 +3111,341 @@ window.__MIESMUSCHEL_STAT = {
         "start": "2026-08-22",
         "ende": "2027-06-30",
         "bilanz": {
-          "tipps": 273,
-          "gewonnen": 169,
-          "verloren": 92,
+          "tipps": 286,
+          "gewonnen": 179,
+          "verloren": 95,
           "push": 0,
           "offen": 12,
-          "einsatz": 261.0,
-          "netto": 98.94,
-          "trefferquote": 64.8,
-          "roi_prozent": 37.9
+          "einsatz": 274.0,
+          "netto": 99.97,
+          "trefferquote": 65.3,
+          "roi_prozent": 36.5
         },
         "ist_aktuell": true
       }
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-10",
+      "gesamt": {
+        "tipps": 13,
+        "gewonnen": 10,
+        "verloren": 3,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 13.0,
+        "netto": 1.03,
+        "trefferquote": 76.9,
+        "roi_prozent": 7.9
+      },
+      "spiele": [
+        {
+          "id": "2026-12-10-mil-sun",
+          "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "AC Milan",
+          "gast": "Sunderland AFC",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Milan oder Unentschieden (Doppelte Chance 1X)",
+              "quote": 1.2,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.2,
+              "kommentar": "Milan gewinnt 3:0, DC 1X erfuellt."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-lev-bes",
+          "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "Bayer 04 Leverkusen",
+          "gast": "Besiktas JK",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Leverkusen (90 Min)",
+              "quote": 1.58,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.58,
+              "kommentar": "Leverkusen gewinnt 4:0 souveraen."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-hbs-juv",
+          "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "Hapoel Beer-Sheva",
+          "gast": "Juventus Turin",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Juventus (90 Min)",
+              "quote": 1.4,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.4,
+              "kommentar": "Juventus gewinnt 5:1 souveraen, Pausenfuehrung 0:3."
+            },
+            {
+              "markt": "Woltemade Torschuetze jederzeit",
+              "quote": 3.0,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Woltemade saß komplett auf der Bank (unused substitute). Kein Einwechslungs-Boost moeglich, da Woltemade weder spielte noch ausgewechselt wurde. Juve setzte Ekhator als zweiten Stuermer neben Kolo Muani - Woltemade in dieser Startelf-Hierarchie erst 4. Wahl."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-mar-cel",
+          "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "Olympique Marseille",
+          "gast": "Celta Vigo",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Marseille oder Unentschieden (Doppelte Chance 1X)",
+              "quote": 1.35,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.35,
+              "kommentar": "Marseille mindestens Remis, DC 1X erfuellt."
+            },
+            {
+              "markt": "Sieg Marseille (90 Min)",
+              "quote": 2.25,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Remis 1:1, direkter Marseille-Sieg nicht erfuellt."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-ben-ofi",
+          "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "SL Benfica",
+          "gast": "OFI Crete",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Benfica (90 Min)",
+              "quote": 1.15,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.15,
+              "kommentar": "Benfica gewinnt 6:1 klar."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.25,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.25,
+              "kommentar": "7 Tore im Spiel, Ueber 2.5 klar erfuellt."
+            },
+            {
+              "markt": "Ueber 3.5 Tore",
+              "quote": 1.6,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.6,
+              "kommentar": "7 Tore im Spiel, Ueber 3.5 klar erfuellt."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-bou-plz",
+          "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "AFC Bournemouth",
+          "gast": "Viktoria Plzen",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Bournemouth (90 Min)",
+              "quote": 1.2,
+              "kategorie": "safe",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Bournemouth verliert 2:3 trotz Fuehrung - Plzen-Comeback. Erster EL-Rueckschlag der Cherries."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.4,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.4,
+              "kommentar": "5 Tore im Spiel, Ueber 2.5 klar erfuellt."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-and-hof",
+          "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 6",
+          "heim": "RSC Anderlecht",
+          "gast": "TSG Hoffenheim",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.8,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.8,
+              "kommentar": "Beide Teams trafen (Hoffenheim 4, Anderlecht 1 - Maamar 90+2)."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-fre-pan",
+          "liga": "UEFA Conference League 2026/27 - Ligaphase Spieltag 5",
+          "heim": "SC Freiburg",
+          "gast": "Panathinaikos Athen",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Freiburg oder Unentschieden (Doppelte Chance 1X)",
+              "quote": 1.3,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.3,
+              "kommentar": "Freiburg gewinnt nach Rueckstand 2:1, DC 1X erfuellt."
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe-Kombi (3 Favoriten + 1 Markt-Edge)",
+          "kategorie": "safe",
+          "gesamtquote": 3.56,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Benfica",
+              "quote": 1.15,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Juventus",
+              "quote": 1.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Leverkusen",
+              "quote": 1.58,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.4,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi (Form-Edge + Markt-Edges)",
+          "kategorie": "balance",
+          "gesamtquote": 7.78,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Marseille",
+              "quote": 2.25,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Milan oder Unentschieden (DC 1X)",
+              "quote": 1.2,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.8,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 3.5 Tore",
+              "quote": 1.6,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko-Kombi (3 Torschuetzen-Markt-Goldgruben)",
+          "kategorie": "risk",
+          "gesamtquote": 16.2,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Woltemade Torschuetze jederzeit",
+              "quote": 3.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Patrik Schick Torschuetze jederzeit",
+              "quote": 2.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Evanilson Torschuetze jederzeit",
+              "quote": 2.25,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Moonshot-Kombi (2 Underdog-Siege + 2 Markt-Edges)",
+          "kategorie": "moonshot",
+          "gesamtquote": 105.64,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Hoffenheim",
+              "quote": 2.62,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Panathinaikos",
+              "quote": 4.2,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 3.2,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 3.5 Tore",
+              "quote": 3.0,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-09",
       "gesamt": {

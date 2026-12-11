@@ -4658,7 +4658,35 @@ window.__MIESMUSCHEL_LESSONS = {
       "lesson": "Kombi-Safe (4.4x) bestand aus 2 Sieg-Beinen (Liverpool, Stuttgart) + BTTS Ars-RM. BTTS-Bein gewann, beide Sieg-Beine verloren. 2:0-Insurance hat KEIN Bein gerettet (Liverpool ging nie 2:0 in Fuehrung, Stuttgart lag immer hinten). Lehre: 2:0-Insurance ist kein 'Safety-Net' bei Sieg-Tipps auf CL-Favoriten unter 1.80 - sie greift nur bei frueher Fuehrung. Fuer Kombi-Safes besser Doppelte Chance 1X / X2 als 'Pseudo-Insurance' statt reine Sieg-Tipps.",
       "bezug_spiel_id": null,
       "auto_generiert": false
+    },
+    {
+      "datum": "2026-12-11",
+      "kategorie": "Einwechslungs-Boost-Bestaetigung (Lesson 8i)",
+      "lesson": "Leverkusen 4-0 Besiktas: Patrik Schick (Startelf-9er) traf nicht, wurde 46' fuer Christian Kofane ausgewechselt - Kofane traf 51' + 55'. Einwechslungs-Boost griff mustergueltig: Schick-Torschuetze-Tipp @ 2.40 (5€) gewonnen durch Tore des direkten Ersatzes. Pattern-Lehre: bei Favoriten mit Rotations-Backup-Stuermer (Lev hat Kofane, BVB hat Beier/Guirassy-Backup, Milan hat Camarda/Pulisic-Tandem) ist der Torschuetzen-Tipp robuster als die nominale Quote suggeriert - weiter aktiv suchen.",
+      "bezug_spiel_id": "2026-12-10-lev-bes",
+      "auto_generiert": false
+    },
+    {
+      "datum": "2026-12-11",
+      "kategorie": "Startelf-Check-Pflicht bei Torschuetzen-Tipps (Lesson 8b-Erweiterung)",
+      "lesson": "Hapoel-Juve 1-5: Nick Woltemade wurde als 'zentraler 9er neben Kolo Muani' im Dossier ausgewiesen und mit 3.00er Quote als Volumen-Torschuetze getippt. Reale Spalletti-Aufstellung: Ekhator + Kolo Muani vorn, Woltemade blieb UNUSED SUBSTITUTE - 0 Minuten Spielzeit. Lehre: Startelf-Aufstellung ~45min vor Anpfiff (kicker.de / UEFA.com Lineups) ist PFLICHT bei Torschuetzen-Tipps, nicht nur Kaderzugehoerigkeit. Nicht-Startelf-Spieler duerfen hoechstens als WACKEL mit begruendeter Einwechsel-Erwartung erscheinen.",
+      "bezug_spiel_id": "2026-12-10-hbs-juv",
+      "auto_generiert": false
+    },
+    {
+      "datum": "2026-12-11",
+      "kategorie": "Markt-Bluter-Warnung: Torschuetzen Jederzeit (Lesson 8c)",
+      "lesson": "Nach dem 10.12. ist 'Torschuetzen Jederzeit' erstmals als Markt-BLUTER aggregiert (27 Tipps / 26.9% Hitrate / -12.9% ROI). Heutige 4 Torschuetzen-Tipps: Pulisic (verloren - erst 67' eingewechselt), Woltemade (verloren - unused sub), Schick (gewonnen durch Einwechslungs-Boost), Evanilson (verloren - traf nicht nach Einwechslung). Nur 1 von 4 ehrlich gewonnen, 3 scheiterten an Startelf-/Minuten-Problemen. Schema-Mapper degradiert Torschuetzen-Tipps ab jetzt automatisch auf wackel. Zusaetzlich: Routinen sollen bei Torschuetzen nur noch Spieler setzen mit nachgewiesener Startelf-Garantie + Tor in 3 der letzten 5 Spiele.",
+      "bezug_spiel_id": null,
+      "auto_generiert": false
+    },
+    {
+      "datum": "2026-12-11",
+      "kategorie": "Safe-Kombi 100% Durchmarsch (Lesson 8a)",
+      "lesson": "EL-Slate MD6: Safe-Kombi (Benfica-Sieg 1.15 + Juve-Sieg 1.40 + Lev-Sieg 1.58 + Bournemouth-Ueber-2.5 1.40 = 3.56x @ 20€) ging durch - Reingewinn +51.20€. ALLE 4 Beine aus Liga-Goldgrube EL + Markt-Goldgruben (Sieg bzw. Ueber 2.5). Konstruktions-Pattern bestaetigt: 3 heavy-Favoriten (<1.60) + 1 Markt-Edge auf heavy-Favoriten-Spiel = robust gegen Einzelspielvarianz. Dagegen Bournemouth-Sieg EINZELN verlor (2:3 vs Plzen) - der Ueber-2.5-Bein rettete die Kombi nur weil 5 Tore fielen. Lehre: in Kombi besser Marktseiten mischen statt alle 4 Beine auf Sieg - Diversifikation nach Marktart schlaegt Diversifikation nach Spiel.",
+      "bezug_spiel_id": null,
+      "auto_generiert": false
     }
   ],
-  "stand": "2026-12-10"
+  "stand": "2026-12-11T03:58:15+00:00"
 };

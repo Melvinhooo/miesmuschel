@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-10T01:09:49+00:00",
+  "stand": "2026-12-11T03:58:48+00:00",
   "kriterium": "Hitrate > 75.0% UND ROI > 15.0% bei min. 5 Tipps",
   "wirkung": "Tipps-Routinen sollen diese Maerkte aktiv suchen. Schema-Mapper warnt wenn Spiel im Dossier ist und der Markt nicht als Tipp gesetzt wurde.",
   "maerkte": [
@@ -12,10 +12,10 @@
     },
     {
       "markt": "Doppelte Chance 1X",
-      "tipps": 33,
-      "trefferquote": 75.0,
-      "roi_prozent": 54.1,
-      "netto": 17.3
+      "tipps": 36,
+      "trefferquote": 77.1,
+      "roi_prozent": 51.9,
+      "netto": 18.15
     },
     {
       "markt": "Doppelte Chance",
@@ -25,25 +25,25 @@
       "netto": 18.21
     },
     {
-      "markt": "Sieg (1X2 / ML)",
-      "tipps": 38,
-      "trefferquote": 72.2,
-      "roi_prozent": 35.7,
-      "netto": 12.84
-    },
-    {
       "markt": "Beide Teams treffen JA",
-      "tipps": 11,
-      "trefferquote": 63.6,
-      "roi_prozent": 35.6,
-      "netto": 3.92
+      "tipps": 12,
+      "trefferquote": 66.7,
+      "roi_prozent": 39.3,
+      "netto": 4.72
     },
     {
       "markt": "Ueber 2.5 Tore",
-      "tipps": 47,
-      "trefferquote": 58.1,
+      "tipps": 49,
+      "trefferquote": 60.0,
       "roi_prozent": 33.4,
-      "netto": 14.38
+      "netto": 15.03
+    },
+    {
+      "markt": "Sieg (1X2 / ML)",
+      "tipps": 43,
+      "trefferquote": 70.7,
+      "roi_prozent": 29.2,
+      "netto": 11.97
     },
     {
       "markt": "Doppelte Chance X2",
