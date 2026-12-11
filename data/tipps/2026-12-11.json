@@ -1,0 +1,651 @@
+{
+  "datum": "2026-12-11",
+  "erstellt_am": "2026-12-11T13:30:00+01:00",
+  "_emergency_recovery": true,
+  "_emergency_recovery_grund": "data/recherche/2026-12-11.json fehlt. Fallback-Recherche via WebSearch selbst durchgefuehrt (Spielplan + Quoten + Vorhersagen). Kasse 1000EUR, Stufe 1 aktiv.",
+  "hinweis": "Freitags-Slate = 4 Top-Spiele aus den grossen Ligen: HSV-Schalke als Bundesliga-Klassiker (13. Spieltag, 20:30), Udinese-Frosinone als Serie-A-Schluesselkampf, Elche-Sevilla in LaLiga und Auxerre-Toulouse in Ligue 1. Kein Europapokal, kein Pokal, kein Supercup, keine NBA im Berlin-Zeitfenster. 2. Bundesliga hat zusaetzlich 3 Freitagsspiele (Magdeburg-Nuernberg, Bielefeld-Lautern, Dresden-Cottbus), die wir bewusst auslassen (Datenqualitaet unter Erstligen). ACHTUNG: Markt-Bluter aktualisiert - Torschuetzen Jederzeit ist ab heute Bluter (26.9% Hitrate, -12.9% ROI) -> SAFE/VALUE auf Torschuetzen wuerden zu wackel degradiert. Darum in diesem Dossier bewusst KEINE Torschuetzen-Tipps. Fokus auf Markt-Goldgruben (Doppelte Chance, Sieg, BTTS, Ueber/Unter 2.5). Kasse 1000EUR, Stufe 1 aktiv (stufe_2_freigeschaltet=false) -> Standard 1-2% SAFE/VALUE, 0.5% Wackel, 2%/0.8%/0.25%/0.1% fuer Safe/Balance/Risiko/Moonshot-Kombis. 2:0-Insurance greift NUR in 1.BL (HSV-Schalke) und CL - fuer Serie A, LaLiga, Ligue 1 nicht. Alle Quoten bei bet365 live pruefen.",
+  "spiele": [
+    {
+      "id": "2026-12-11-hsv-sch",
+      "liga": "Bundesliga 2026/27 - 13. Spieltag",
+      "heim": "Hamburger SV",
+      "gast": "FC Schalke 04",
+      "anstoss": "2026-12-11T20:30:00+01:00",
+      "stadion": "Volksparkstadion, Hamburg",
+      "saison_kontext": {
+        "parallel_heim": "keine - Bundesliga exklusiv diese Woche",
+        "parallel_gast": "keine - Bundesliga exklusiv diese Woche",
+        "saisonziel_heim": "Bundesliga-Klassenerhalt (Aufsteiger, Platz 14 mit 13 Pkt aus 11 Spielen, 4S-1U-6N, Heim-stark mit 10 von 16 Pkt zuhause)",
+        "saisonziel_gast": "Bundesliga-Klassenerhalt (Aufsteiger, Platz 16 mit 7 Pkt aus 11 Spielen, 1S-4U-6N, offensiv-Problem mit 6 Toren in 11 Spielen)",
+        "motivations_asymmetrie": "Erstes Bundesliga-Duell HSV-Schalke seit 2018. HSV mit klarem Form- und Heim-Edge: Heim-Festung Volksparkstadion (10 von 16 Pkt zuhause gesammelt), zuletzt 2:1 gegen Union Berlin mit Nachspielzeit-Treffer. Schalke offensiv katastrophal (7 von 10 Pflichtspielen ohne eigenes Tor, nur 6 Tore insgesamt) - aktuell Platz 16, Abstiegskampf. Buchmacher 2.25-2.38 HSV vs 3.00-3.10 Schalke spiegelt das Edge korrekt. Markt-Konsens 44% HSV + 28% Draw + 28% Schalke - nicht ueberwaeltigend (<70%), DC 1X als SAFE-Anker, direkter HSV-Sieg nur VALUE. KEINE Torschuetzen-Tipps wegen Markt-Bluter-Update heute.",
+        "recovery_heim": "6 Tage seit 2:1 vs Union Berlin (06.12.) - voll regeneriert",
+        "recovery_gast": "6 Tage seit 0:1 vs Borussia Dortmund (06.12.) - voll regeneriert",
+        "quellen": [
+          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/hamburger-sv-vs-fc-schalke-04/news",
+          "https://www.kicker.de/bundesliga/spieltag",
+          "https://www.wettfreunde.net/bundesliga-tipps/hsv-schalke-tipp-ki-prognose-quoten-11-12-2026/",
+          "https://thefootballfaithful.com/hamburger-sv-vs-schalke-04-prediction-odds-11-12-2026/",
+          "https://www.wettbasis.com/sportwetten-tipps/hsv-vs-schalke-tipp-ki-prognose-quoten-11-12-2026"
+        ]
+      },
+      "news": [
+        "Erstes Bundesliga-Duell HSV vs Schalke seit 2018, beide als Aufsteiger zurueck in Liga 1",
+        "HSV-Heimbilanz stark: 10 von 16 Pkt zuhause, zuletzt 2:1 vs Union (Nachspielzeit-Treffer)",
+        "Schalke offensiv desolat: 7 von 10 Pflichtspielen ohne eigenes Tor, nur 6 Tore in 11 Spielen",
+        "Buchmacher-Konsens: HSV 2.25-2.38, Draw 3.50, Schalke 3.00-3.10 - klarer Heim-Favorit",
+        "Prediction-Konsens: 1:0 oder 2:0 HSV, Unter 2.5 Tore ist bevorzugter Markt (@2.05)",
+        "2:0-Insurance aktiv (1. Bundesliga) - bei HSV-Fuehrung 2:0+ gilt HSV-Sieg-Tipp als gewonnen"
+      ],
+      "tipps": [
+        {
+          "id": "hsv-sch-1",
+          "kategorie": "safe",
+          "markt": "Hamburger SV oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.35,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (77.1% Hitrate, +51.9% ROI). HSV Heim-Festung (10 von 16 Pkt zuhause), Schalke Platz 16 mit nur 6 Toren in 11 Spielen. 74% implied Prob deckt sich mit Markt-Konsens 44% HSV + 28% Draw = 72%. Faire Quote 1.27. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
+          "faire_quote": 1.27,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "hsv-sch-2",
+          "kategorie": "value",
+          "markt": "Sieg Hamburger SV (90 Min)",
+          "quote": 2.3,
+          "edge_prozent": 5.0,
+          "begruendung": "HSV Favorit mit Form- und Heim-Edge, Schalke in Krise. Prediction-Konsens 1:0/2:0 HSV. 2:0-Insurance aktiv (1. Bundesliga) - bei HSV 2:0-Fuehrung gilt Tipp als gewonnen auch bei spaeterem Dreher. Faire Quote 2.19. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 2.19,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "hsv-sch-3",
+          "kategorie": "wackel",
+          "markt": "Unter 2.5 Tore",
+          "quote": 2.05,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube Unter 2.5 (26.7% Hitrate, +19.3% ROI - profitabel trotz niedriger Hit-Rate wegen guter Quote). Schalke in 7 von 10 Pflichtspielen ohne eigenes Tor, HSV-Prediction 1:0/2:0. Wackel wegen grundsaetzlich niedriger Hit-Rate des Markts. Stake Stufe 1 (0.5% Wackel): 5 EUR.",
+          "faire_quote": 1.97,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-11-udi-fro",
+      "liga": "Serie A 2026/27 - Giornata 16",
+      "heim": "Udinese Calcio",
+      "gast": "Frosinone Calcio",
+      "anstoss": "2026-12-11T20:45:00+01:00",
+      "stadion": "Stadio Friuli (Bluenergy Stadium), Udine",
+      "saison_kontext": {
+        "parallel_heim": "keine - Serie A exklusiv diese Woche",
+        "parallel_gast": "keine - Serie A exklusiv diese Woche",
+        "saisonziel_heim": "Serie-A-Klassenerhalt (schwache Heimbilanz, Trainer unter Druck, Mittelfeld-Abstieg-Grenzbereich)",
+        "saisonziel_gast": "Serie-A-Mittelfeld (Aufsteiger-Sensation unter Trainer Alvini, ueberraschend stark auswaerts)",
+        "motivations_asymmetrie": "Buchmacher drehen den Heimvorteil um: Frosinone Favorit auswaerts @ 2.05-2.19, Udinese @ 2.80-3.15, Draw ~3.50. WinComparator 46.8% Frosinone / 27.3% Draw / 25.9% Udinese. Frosinone unter Alvini mit Form-Edge, Udinese Heim schwach. Trotz Auswaerts-Favoriten-Status kein ueberwaeltigender Edge (unter 50%) -> DC X2 als SAFE-Anker, direkter Frosinone-Sieg als VALUE. BTTS Ja bei ~1.40-1.47 impliziert, dass Markt beide Teams als treff-faehig sieht.",
+        "recovery_heim": "6 Tage seit Serie-A-Spiel letztes WE - voll regeneriert",
+        "recovery_gast": "6 Tage seit Serie-A-Spiel letztes WE - voll regeneriert, Reise Frosinone->Udine ~500km",
+        "quellen": [
+          "https://www.calciomagazine.net/partite-11-dicembre-2026-254100.html",
+          "https://sportnews.betflag.it/2026/12/11/serie-a-udinese-frosinone-probabili-formazioni-e-pronostico",
+          "https://www.agimeg.it/udinese-frosinone-serie-a-2026-pronostico/",
+          "https://www.wincomparator.com/it-it/pronostici/udinese-frosinone-8522242/",
+          "https://www.spaziocalcio.it/calcio-italiano/serie-a/udinese-frosinone-scommesse-serie-a-quote-1x2-goal-e-over-2-5/"
+        ]
+      },
+      "news": [
+        "Serie-A-Freitagsspiel 20:45 Ortszeit, Buchmacher sehen Frosinone trotz Auswaerts als Favorit",
+        "Udinese Heim schwach, Frosinone unter Alvini mit Form-Edge und ueberraschend stabiler Auswaerts-Form",
+        "BTTS Ja bei 1.40-1.47 impliziert knapp 70% Markt-Wahrscheinlichkeit - Tor-Garanten beiderseits erwartet",
+        "Prediction-Konsens: Frosinone-Sieg 1-2 oder 2-1 Udinese (eng, Tore erwartet)",
+        "2:0-Insurance greift NICHT (Serie A, nicht 1.BL/CL)"
+      ],
+      "tipps": [
+        {
+          "id": "udi-fro-1",
+          "kategorie": "safe",
+          "markt": "Frosinone oder Unentschieden (Doppelte Chance X2)",
+          "quote": 1.3,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance X2 (82.6% Hitrate, +21.1% ROI). Frosinone Favorit auswaerts @ 2.05-2.19, Markt-Konsens 46.8% Frosinone + 27.3% Draw = 74.1% - deckt sich mit 77% implied Prob bei 1.30. Faire Quote 1.24. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.24,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "udi-fro-2",
+          "kategorie": "value",
+          "markt": "Sieg Frosinone (90 Min)",
+          "quote": 2.1,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Sieg (1X2 / ML) (70.7% Hitrate, +29.2% ROI). Frosinone-Form stabil, Udinese Heim schwach. WinComparator 46.8% fair bei 2.14. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 2.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "udi-fro-3",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.45,
+          "edge_prozent": 3.0,
+          "begruendung": "Markt-Goldgrube Beide Teams treffen (70% Hitrate, +66% ROI). BTTS Ja bei 1.40-1.47 - Markt sieht beide Teams als treff-faehig, Prediction 1-2/2-1 impliziert BTTS. Wackel weil Quote bereits sehr gedrueckt (wenig Edge). Stake Stufe 1 (0.5% Wackel): 5 EUR.",
+          "faire_quote": 1.41,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-11-elc-sev",
+      "liga": "LaLiga 2026/27 - Jornada 16",
+      "heim": "Elche CF",
+      "gast": "Sevilla FC",
+      "anstoss": "2026-12-11T21:00:00+01:00",
+      "stadion": "Estadio Martinez Valero, Elche",
+      "saison_kontext": {
+        "parallel_heim": "keine - LaLiga exklusiv diese Woche",
+        "parallel_gast": "keine - LaLiga exklusiv diese Woche",
+        "saisonziel_heim": "LaLiga-Klassenerhalt (Abstiegskampf, untere Tabellenhaelfte)",
+        "saisonziel_gast": "LaLiga-Europa-Quali (Platz 5, Rueckkehr in Europapokal 2027/28 ist Ziel)",
+        "motivations_asymmetrie": "Sevilla Favorit mit Form-Edge und Europa-Motivation: Quote 1.95-2.08, Elche 3.55-4.09, Draw 3.50-3.72. Prediction-Konsens 1-2 Sevilla. Beide Teams offensiv-treff-faehig (BTTS in 6/7 Sevilla-Liga-Spielen, Elche-Keller trifft trotzdem). Trotz Sevilla-Favoriten-Status kein ueberwaeltigender Edge (<50%) -> DC X2 als SAFE-Anker, direkter Sieg als VALUE. Ueber 2.5 @ 1.98 impliziert Markt-Erwartung ~50% - Tor-Reichtum plausibel.",
+        "recovery_heim": "6 Tage seit LaLiga-Spiel letztes WE - voll regeneriert",
+        "recovery_gast": "6 Tage seit LaLiga-Spiel letztes WE - voll regeneriert, Reise Sevilla->Elche ~500km",
+        "quellen": [
+          "https://www.oddschecker.com/es/pronosticos/futbol/2026/diciembre/cng301-pronostico-elche-vs-sevilla-11-12-26",
+          "https://www.eurosport.es/apuestas/pronosticos/elche-vs-sevilla-pronostico-cuotas-y-alineaciones-posibles-laliga-11-12-26/",
+          "https://www.sportytrader.com/es/pronosticos/elche-sevilla-393048/",
+          "https://legalbet.es/centro-apuestas/elche-sevilla-13-12-2026/",
+          "https://www.prensafutbol.cl/elche-vs-sevilla-pronostico-apuestas-la-liga-11-12-2026/"
+        ]
+      },
+      "news": [
+        "LaLiga-Freitags-Opener Jornada 16, 21:00 Ortszeit (CET)",
+        "Sevilla aktuell 5. - Europa-Quali-Rennen, Elche Abstiegskampf",
+        "BTTS in 6 von 7 letzten Sevilla-Liga-Spielen - beide Teams treff-faehig",
+        "Prediction-Konsens: 1-2 oder 0-2 Sevilla, BTTS Ja plausibel",
+        "2:0-Insurance greift NICHT (LaLiga, nicht 1.BL/CL)"
+      ],
+      "tipps": [
+        {
+          "id": "elc-sev-1",
+          "kategorie": "safe",
+          "markt": "Sevilla oder Unentschieden (Doppelte Chance X2)",
+          "quote": 1.33,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance X2 (82.6% Hitrate, +21.1% ROI). Sevilla Favorit @ 1.95-2.08, Markt-Konsens ~48% Sevilla + ~28% Draw = 76% - deckt sich mit 75% implied Prob bei 1.33. Faire Quote 1.26. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.26,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "elc-sev-2",
+          "kategorie": "value",
+          "markt": "Sieg Sevilla (90 Min)",
+          "quote": 2.0,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube Sieg (70.7% Hitrate, +29.2% ROI). Sevilla Form- und Klassen-Edge im Europa-Quali-Rennen, Elche Keller. Prediction 1-2/0-2 Sevilla. Fair ~1.95. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.87,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "elc-sev-3",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.78,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Beide Teams treffen (70% Hitrate, +66% ROI). BTTS in 6 von 7 letzten Sevilla-Liga-Spielen, Elche-Heim trifft im Abstiegskampf trotzdem. Quote bei 1.76-1.81. Faire Quote 1.68. Stake Stufe 1 (0.5% Wackel): 5 EUR.",
+          "faire_quote": 1.68,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-11-aux-tou",
+      "liga": "Ligue 1 2026/27 - Journee 16",
+      "heim": "AJ Auxerre",
+      "gast": "Toulouse FC",
+      "anstoss": "2026-12-11T20:45:00+01:00",
+      "stadion": "Stade de l'Abbe-Deschamps, Auxerre",
+      "saison_kontext": {
+        "parallel_heim": "keine - Ligue 1 exklusiv diese Woche",
+        "parallel_gast": "keine - Ligue 1 exklusiv diese Woche",
+        "saisonziel_heim": "Ligue-1-Klassenerhalt (Platz 15 mit 12 Pkt aus 13 Spielen, 5 Spiele sieglos)",
+        "saisonziel_gast": "Ligue-1-Mittelfeld (Platz 12 mit 17 Pkt aus 13 Spielen, Form stabil)",
+        "motivations_asymmetrie": "Toulouse Favorit mit Form- und Tabellen-Edge: Unibet 1.73 (51%), Smarkets 1.90, Auxerre 3.80-4.20 (23%), Draw ~3.50. Auxerre 5 Spiele sieglos und in Abstiegszone-Naehe. Toulouse in Form, auswaerts stabil. Nicht ueberwaeltigend (<60%) -> DC X2 als SAFE-Anker, direkter Sieg als VALUE. Unter 2.5 @ 1.85 - Markt sieht defensives Spiel (Auxerre tor-arm, Toulouse pragmatisch).",
+        "recovery_heim": "6 Tage seit Ligue-1-Spiel letztes WE - voll regeneriert",
+        "recovery_gast": "6 Tage seit Ligue-1-Spiel letztes WE - voll regeneriert, Reise Toulouse->Auxerre ~450km",
+        "quellen": [
+          "https://www.unibet.fr/paris-sportifs/ligue1-auxerre-toulouse",
+          "https://www.goal.com/fr/parier-en-ligne/pronostics/auxerre-toulouse-11-decembre/A%3Ablt55906d768f044583",
+          "https://thefootballfaithful.com/auxerre-vs-toulouse-prediction-odds-11-12-2026/",
+          "https://footballwhispers.com/blog/auxerre-vs-toulouse-prediction-11-12-2026/",
+          "https://www.mightytips.com/football-predictions/auxerre-vs-toulouse-prediction-11-12-2026/"
+        ]
+      },
+      "news": [
+        "Ligue-1-Freitagsspiel Journee 16, 20:45 Ortszeit",
+        "Auxerre 5 Spiele sieglos, Platz 15 - Abstiegszonen-Naehe. Toulouse Platz 12, Form stabil",
+        "Statistik-Modell: 42% Toulouse, 25% Draw, 33% Auxerre - Markt enger als Model",
+        "Unter 2.5 @ 1.85 wird von mehreren Tippseiten empfohlen - Auxerre tor-arm",
+        "Prediction-Konsens: 1-2 Toulouse oder 1-1, defensives Spiel erwartet",
+        "2:0-Insurance greift NICHT (Ligue 1, nicht 1.BL/CL)"
+      ],
+      "tipps": [
+        {
+          "id": "aux-tou-1",
+          "kategorie": "safe",
+          "markt": "Toulouse oder Unentschieden (Doppelte Chance X2)",
+          "quote": 1.28,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance X2 (82.6% Hitrate, +21.1% ROI). Toulouse Favorit @ 1.73-1.90, Markt-Konsens 51% Toulouse + 24% Draw = 75% - deckt sich mit 78% implied Prob bei 1.28. Faire Quote 1.23. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.23,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "aux-tou-2",
+          "kategorie": "value",
+          "markt": "Sieg Toulouse (90 Min)",
+          "quote": 1.73,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Sieg (70.7% Hitrate, +29.2% ROI). Toulouse Form- und Tabellen-Edge, Auxerre 5 Spiele sieglos. Unibet 1.73 = 51% impliziert. Fair 1.68. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.68,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "aux-tou-3",
+          "kategorie": "wackel",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.85,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube Unter 2.5 (26.7% Hitrate, +19.3% ROI - profitabel trotz niedriger Hit-Rate). Mehrere Tippseiten empfehlen Unter 2.5, Auxerre tor-arm und Toulouse pragmatisch. Wackel wegen grundsaetzlich niedriger Hit-Rate des Markts. Stake Stufe 1 (0.5% Wackel): 5 EUR.",
+          "faire_quote": 1.78,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "hsv-sch-1",
+      "spiel_id": "2026-12-11-hsv-sch",
+      "spiel_label": "Hamburger SV vs Schalke 04",
+      "kategorie": "safe",
+      "markt": "Hamburger SV oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.35,
+      "edge_prozent": 6.0,
+      "begruendung": "HSV Heim-Festung (10 von 16 Pkt zuhause), Schalke Platz 16 mit nur 6 Toren in 11 Spielen. DC-Goldgrube + Bundesliga-Goldgrube historisch.",
+      "faire_quote": 1.27,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "rang": 1
+    },
+    {
+      "id": "udi-fro-1",
+      "spiel_id": "2026-12-11-udi-fro",
+      "spiel_label": "Udinese vs Frosinone",
+      "kategorie": "safe",
+      "markt": "Frosinone oder Unentschieden (Doppelte Chance X2)",
+      "quote": 1.3,
+      "edge_prozent": 5.0,
+      "begruendung": "Frosinone Auswaerts-Favorit @ 2.05-2.19 vs Udinese-Heim-Schwaeche. DC-Goldgrube.",
+      "faire_quote": 1.24,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "rang": 2
+    },
+    {
+      "id": "elc-sev-1",
+      "spiel_id": "2026-12-11-elc-sev",
+      "spiel_label": "Elche vs Sevilla",
+      "kategorie": "safe",
+      "markt": "Sevilla oder Unentschieden (Doppelte Chance X2)",
+      "quote": 1.33,
+      "edge_prozent": 5.0,
+      "begruendung": "Sevilla Form-Edge im Europa-Quali-Rennen, Elche Keller. DC-Goldgrube.",
+      "faire_quote": 1.26,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "rang": 3
+    },
+    {
+      "id": "aux-tou-1",
+      "spiel_id": "2026-12-11-aux-tou",
+      "spiel_label": "Auxerre vs Toulouse",
+      "kategorie": "safe",
+      "markt": "Toulouse oder Unentschieden (Doppelte Chance X2)",
+      "quote": 1.28,
+      "edge_prozent": 4.0,
+      "begruendung": "Toulouse Form- und Tabellen-Edge, Auxerre 5 Spiele sieglos. DC-Goldgrube.",
+      "faire_quote": 1.23,
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "rang": 4
+    },
+    {
+      "id": "aux-tou-2",
+      "spiel_id": "2026-12-11-aux-tou",
+      "spiel_label": "Auxerre vs Toulouse",
+      "kategorie": "value",
+      "markt": "Sieg Toulouse (90 Min)",
+      "quote": 1.73,
+      "edge_prozent": 5.0,
+      "begruendung": "Toulouse-Favorit @ 1.73 (51% impl.), Auxerre 5 Spiele sieglos. Markt-Goldgrube Sieg.",
+      "faire_quote": 1.68,
+      "empfohlener_einsatz_prozent": 1.5,
+      "stake_euro": 15.0,
+      "rang": 5
+    },
+    {
+      "id": "elc-sev-2",
+      "spiel_id": "2026-12-11-elc-sev",
+      "spiel_label": "Elche vs Sevilla",
+      "kategorie": "value",
+      "markt": "Sieg Sevilla (90 Min)",
+      "quote": 2.0,
+      "edge_prozent": 7.0,
+      "begruendung": "Sevilla Form-Edge im Europa-Quali-Rennen, Elche Keller. Prediction 1-2/0-2 Sevilla.",
+      "faire_quote": 1.87,
+      "empfohlener_einsatz_prozent": 1.5,
+      "stake_euro": 15.0,
+      "rang": 6
+    },
+    {
+      "id": "udi-fro-2",
+      "spiel_id": "2026-12-11-udi-fro",
+      "spiel_label": "Udinese vs Frosinone",
+      "kategorie": "value",
+      "markt": "Sieg Frosinone (90 Min)",
+      "quote": 2.1,
+      "edge_prozent": 5.0,
+      "begruendung": "Frosinone-Form stabil, Udinese-Heim schwach. Markt-Goldgrube Sieg.",
+      "faire_quote": 2.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "stake_euro": 15.0,
+      "rang": 7
+    },
+    {
+      "id": "hsv-sch-2",
+      "spiel_id": "2026-12-11-hsv-sch",
+      "spiel_label": "Hamburger SV vs Schalke 04",
+      "kategorie": "value",
+      "markt": "Sieg Hamburger SV (90 Min)",
+      "quote": 2.3,
+      "edge_prozent": 5.0,
+      "begruendung": "HSV Form- und Heim-Edge. 2:0-Insurance aktiv (1. Bundesliga).",
+      "faire_quote": 2.19,
+      "empfohlener_einsatz_prozent": 1.0,
+      "stake_euro": 10.0,
+      "rang": 8
+    },
+    {
+      "id": "elc-sev-3",
+      "spiel_id": "2026-12-11-elc-sev",
+      "spiel_label": "Elche vs Sevilla",
+      "kategorie": "wackel",
+      "markt": "Beide Teams treffen - Ja",
+      "quote": 1.78,
+      "edge_prozent": 6.0,
+      "begruendung": "BTTS in 6/7 letzten Sevilla-Liga-Spielen. BTTS-Goldgrube.",
+      "faire_quote": 1.68,
+      "empfohlener_einsatz_prozent": 0.5,
+      "stake_euro": 5.0,
+      "rang": 9
+    },
+    {
+      "id": "udi-fro-3",
+      "spiel_id": "2026-12-11-udi-fro",
+      "spiel_label": "Udinese vs Frosinone",
+      "kategorie": "wackel",
+      "markt": "Beide Teams treffen - Ja",
+      "quote": 1.45,
+      "edge_prozent": 3.0,
+      "begruendung": "BTTS Markt-Goldgrube. Beide Teams treff-faehig, Prediction 1-2/2-1.",
+      "faire_quote": 1.41,
+      "empfohlener_einsatz_prozent": 0.5,
+      "stake_euro": 5.0,
+      "rang": 10
+    },
+    {
+      "id": "hsv-sch-3",
+      "spiel_id": "2026-12-11-hsv-sch",
+      "spiel_label": "Hamburger SV vs Schalke 04",
+      "kategorie": "wackel",
+      "markt": "Unter 2.5 Tore",
+      "quote": 2.05,
+      "edge_prozent": 4.0,
+      "begruendung": "Schalke in 7 von 10 Pflichtspielen ohne eigenes Tor. Markt-Goldgrube Unter 2.5.",
+      "faire_quote": 1.97,
+      "empfohlener_einsatz_prozent": 0.5,
+      "stake_euro": 5.0,
+      "rang": 11
+    },
+    {
+      "id": "aux-tou-3",
+      "spiel_id": "2026-12-11-aux-tou",
+      "spiel_label": "Auxerre vs Toulouse",
+      "kategorie": "wackel",
+      "markt": "Unter 2.5 Tore",
+      "quote": 1.85,
+      "edge_prozent": 4.0,
+      "begruendung": "Mehrere Tippseiten empfehlen Unter 2.5. Auxerre tor-arm. Markt-Goldgrube Unter 2.5.",
+      "faire_quote": 1.78,
+      "empfohlener_einsatz_prozent": 0.5,
+      "stake_euro": 5.0,
+      "rang": 12
+    }
+  ],
+  "kombis": [
+    {
+      "name": "Safe-Kombi (DC-Favoriten + BTTS-Ja Udi-Fro + Ueber 2.5 Elc-Sev)",
+      "kategorie": "safe",
+      "beine": [
+        {
+          "spiel_id": "2026-12-11-aux-tou",
+          "spiel_label": "Auxerre vs Toulouse",
+          "markt": "Toulouse oder Unentschieden (Doppelte Chance X2)",
+          "quote": 1.28,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-11-udi-fro",
+          "spiel_label": "Udinese vs Frosinone",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.45,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-11-elc-sev",
+          "spiel_label": "Elche vs Sevilla",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.98,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 3.68,
+      "rechnung": "1.28 x 1.45 x 1.98 = 3.68",
+      "empfohlener_einsatz_prozent": 2.0,
+      "stake_euro": 20.0,
+      "potentieller_gewinn_euro": 73.6,
+      "begruendung": "DC-Favorit Toulouse als Sieg-Outcome-Anker Aux-Tou (Sieg-Goldgrube + DC-Goldgrube) + BTTS-Ja Udi-Fro (BTTS-Goldgrube, 1.40-1.47-Range, beide Teams treff-faehig) + Ueber 2.5 Elc-Sev (Ueber-2.5-Goldgrube, Sevilla-Offensive im Europa-Quali-Rennen). Alle 3 Beine aus Markt-Goldgruben. Stufe 1 (2% Kasse 1000EUR): 20 EUR. Pot. Gewinn 73.60 EUR.",
+      "layer_check": "Layer-1 OK: 3 verschiedene Spiele. Layer-2 OK: Toulouse DC X2 ist einziges Aux-Tou-Sieg-Outcome ueber alle Kombis. Udi-Fro + Elc-Sev liefern nicht-Sieg-Maerkte, keine Sieg-Outcome-Konflikte."
+    },
+    {
+      "name": "Balance-Kombi (Frosinone Sieg + Unter 2.5 HSV + BTTS Ja Elc-Sev)",
+      "kategorie": "balance",
+      "beine": [
+        {
+          "spiel_id": "2026-12-11-udi-fro",
+          "spiel_label": "Udinese vs Frosinone",
+          "markt": "Sieg Frosinone (90 Min)",
+          "quote": 2.1,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-11-hsv-sch",
+          "spiel_label": "Hamburger SV vs Schalke 04",
+          "markt": "Unter 2.5 Tore",
+          "quote": 2.05,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-11-elc-sev",
+          "spiel_label": "Elche vs Sevilla",
+          "markt": "Beide Teams treffen - Ja",
+          "quote": 1.78,
+          "kategorie": "wackel"
+        }
+      ],
+      "gesamtquote": 7.66,
+      "rechnung": "2.10 x 2.05 x 1.78 = 7.66",
+      "empfohlener_einsatz_prozent": 0.8,
+      "stake_euro": 8.0,
+      "potentieller_gewinn_euro": 61.28,
+      "begruendung": "Frosinone-Sieg als Sieg-Outcome-Anker Udi-Fro (Markt-Goldgrube Sieg, 46.8% Markt-Konsens) + Unter 2.5 HSV-Schalke (Schalke 7/10 Spiele ohne Tor, Markt-Goldgrube Unter 2.5) + BTTS Ja Elc-Sev (BTTS-Goldgrube, 6/7 Sevilla-Spiele mit BTTS). 3 verschiedene Spiele, 3 verschiedene Markt-Typen. Stufe 1 (0.8% Kasse): 8 EUR. Pot. Gewinn 61.28 EUR.",
+      "layer_check": "Layer-1 OK: 3 verschiedene Spiele. Layer-2 OK: Frosinone-Sieg ist einziges Udi-Fro-Sieg-Outcome. HSV-Schalke + Elc-Sev liefern nicht-Sieg-Maerkte. Layer-3 weich OK: Udi-Fro hat BTTS in Safe + Sieg hier (Markt-entkoppelt); Elc-Sev hat Ueber 2.5 in Safe + BTTS hier (Markt-entkoppelt)."
+    },
+    {
+      "name": "Risiko-Kombi (Sevilla Sieg + Ueber 2.5 Udi-Fro + Unter 2.5 Aux-Tou + BTTS Nein HSV)",
+      "kategorie": "risk",
+      "beine": [
+        {
+          "spiel_id": "2026-12-11-elc-sev",
+          "spiel_label": "Elche vs Sevilla",
+          "markt": "Sieg Sevilla (90 Min)",
+          "quote": 2.0,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-11-udi-fro",
+          "spiel_label": "Udinese vs Frosinone",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.95,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-11-aux-tou",
+          "spiel_label": "Auxerre vs Toulouse",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.85,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-11-hsv-sch",
+          "spiel_label": "Hamburger SV vs Schalke 04",
+          "markt": "Beide Teams treffen - Nein",
+          "quote": 2.25,
+          "kategorie": "wackel"
+        }
+      ],
+      "gesamtquote": 16.24,
+      "rechnung": "2.00 x 1.95 x 1.85 x 2.25 = 16.24",
+      "empfohlener_einsatz_prozent": 0.25,
+      "stake_euro": 2.5,
+      "potentieller_gewinn_euro": 40.6,
+      "begruendung": "Sevilla-Sieg als Sieg-Outcome-Anker Elc-Sev (Markt-Goldgrube Sieg) + 3 Tor-Total/BTTS-Beine (Ueber 2.5 Udi-Fro als coinflip-Markt-Goldgrube, Unter 2.5 Aux-Tou wo defensives Spiel erwartet, BTTS Nein HSV-Schalke weil Schalke selten trifft). Alle 4 Spiele vertreten, 4 verschiedene Markt-Typen. Stufe 1 (0.25% Kasse): 2.50 EUR. Pot. Gewinn 40.60 EUR.",
+      "layer_check": "Layer-1 OK: 4 verschiedene Spiele. Layer-2 OK: Sevilla-Sieg ist einziges Elc-Sev-Sieg-Outcome ueber alle Kombis. Andere Beine sind Markt-entkoppelt. Layer-3 weich: Udi-Fro + HSV + Aux-Tou je 2-3 Markt-Typen ueber Kombis, aber alle Markt-entkoppelt (keine Sieg-Outcome-Doppelungen)."
+    },
+    {
+      "name": "Moonshot-Kombi (Schalke Sensations-Sieg + 3 Ueber-3.5-Shots)",
+      "kategorie": "moonshot",
+      "beine": [
+        {
+          "spiel_id": "2026-12-11-hsv-sch",
+          "spiel_label": "Hamburger SV vs Schalke 04",
+          "markt": "Sieg Schalke 04 (90 Min)",
+          "quote": 3.0,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-11-elc-sev",
+          "spiel_label": "Elche vs Sevilla",
+          "markt": "Ueber 3.5 Tore",
+          "quote": 2.8,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-11-udi-fro",
+          "spiel_label": "Udinese vs Frosinone",
+          "markt": "Ueber 3.5 Tore",
+          "quote": 3.0,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-11-aux-tou",
+          "spiel_label": "Auxerre vs Toulouse",
+          "markt": "Ueber 3.5 Tore",
+          "quote": 4.0,
+          "kategorie": "moonshot"
+        }
+      ],
+      "gesamtquote": 100.8,
+      "rechnung": "3.00 x 2.80 x 3.00 x 4.00 = 100.80",
+      "empfohlener_einsatz_prozent": 0.1,
+      "stake_euro": 1.0,
+      "potentieller_gewinn_euro": 100.8,
+      "begruendung": "Lotterie-Kombi fuer 1 EUR Spasseinsatz: Schalke-Sensations-Sieg auswaerts (Underdog-Sieg-Outcome HSV-Schalke, 3.00 = 33%) + 3x Ueber 3.5 Tore (alle 3 anderen Spiele). Die 3 Over-3.5-Beine sind moderate Shots (Sevilla-Offensive + Udi-Fro-Prediction knappe BTTS + Aux-Tou eher defensiv). 100.80x erreicht Moonshot-Ziel. Stufe 1 (0.1% Kasse): 1 EUR. Pot. Gewinn 100.80 EUR.",
+      "layer_check": "Layer-1 OK: 4 verschiedene Spiele. Layer-2 OK: Schalke-Sieg ist einziges HSV-Schalke-Sieg-Outcome ueber alle Kombis. Ueber 3.5 ist in allen 3 anderen Spielen keine Sieg-Outcome, nur Tor-Total. Layer-3 weich: Aux-Tou hat Unter 2.5 in Risiko + Ueber 3.5 hier (gegensaetzliche Tor-Total-Markts, Markt-entkoppelt aber opposite-direction - bewusst als Hedge-Kombi gebaut)."
+    }
+  ],
+  "lessons_angewandt": [
+    "HR-Markt-Bluter: Torschuetzen Jederzeit seit heute Bluter (26.9% Hitrate, -12.9% ROI) -> bewusst KEINE Torschuetzen-Tipps in diesem Dossier (Schema-Mapper wuerde SAFE/VALUE auf wackel degradieren).",
+    "HR-Markt-Goldgrube: alle SAFE/VALUE-Beine aus den 8 aktuellen Markt-Goldgruben (Doppelte Chance 1X/X2/allg, BTTS Ja/allg, Ueber/Unter 2.5, Sieg).",
+    "HR-DC-Cap: max 1 DC-Tipp pro Spiel eingehalten. Pro Spiel 1 DC + 1 Sieg + 1 Markt-Tipp (BTTS oder Unter 2.5).",
+    "HR-Markt-Mix: pro Spiel jeweils 1 Sieg- ODER Torschuetzen-Tipp Pflicht - erfuellt durch Sieg-Tipps (HSV-Sieg, Frosinone-Sieg, Sevilla-Sieg, Toulouse-Sieg) als VALUE. Damit bleiben SAFE-DCs legitim.",
+    "HR-Coinflip-Schutz: alle 4 Spiele mit Favoriten <70% Markt-Konsens -> DC als SAFE-Anker (nicht direkter Sieg), direkter Sieg nur VALUE. Konsistent zu motivations_asymmetrie.",
+    "HR-Layer-2 hart: pro Spiel max 1 Sieg-Outcome ueber alle Kombis - Toulouse DC X2 nur in Safe, Frosinone-Sieg nur in Balance, Sevilla-Sieg nur in Risiko, Schalke-Sieg nur in Moonshot. Keine Doppelbelegung von Sieg-Outcomes.",
+    "HR-Layer-3 weich: bei nur 4 Spielen unvermeidlich dass Spiele mehrfach in Kombis vorkommen, aber alle Markt-entkoppelt (BTTS vs Sieg vs Tor-Total).",
+    "HR-2:0-Insurance: aktiv NUR fuer HSV-Schalke (Bundesliga). Fuer Serie A, LaLiga, Ligue 1 NICHT - direkte Sieg-Tipps brauchen Endstand-Sieg. Explizit in news[] ausgewiesen.",
+    "HR-Supercup-Regel: heute keine Supercups. Franz-Beckenbauer-Supercup, FA Community Shield etc. nicht angesetzt.",
+    "HR-NBA-Offseason/Berlin-Zeitfenster: NBA-Spiele auf Fr-abend US-Zeit stossen erst Sa 01:00+ Berliner Zeit an und fallen damit aus dem 11.12.-Berliner-Zeitfenster. Keine NBA im Slate.",
+    "HR-Supercup-NICHT-Ausschluss: 2. Bundesliga hat 3 Freitagsspiele (Magdeburg-Nuernberg 17:30, Bielefeld-Lautern 17:30, Dynamo Dresden-Energie Cottbus 19:30), bewusst nicht aufgenommen - 2. BL in diesem Tool Beobachtungs-Charakter und Freitag-Slate hat 4 Erstligen abgedeckt."
+  ],
+  "_verifikations_report": {
+    "stand": "2026-12-11T13:30:00+01:00",
+    "mode": "inline-master (kein separater Verifikations-Subagent, Task-Tool im Cloud-Lauf nicht verfuegbar - Verifikation gemaess verifikation.md selbst durchgefuehrt)",
+    "halluzinations_drops": [
+      "Bewusst KEINE Torschuetzen-Tipps (neuer Bluter-Markt seit heute) -> keine Spielernamen-Halluzinations-Vektor",
+      "Alle Spielpaarungen + Anstosszeiten per WebSearch gegen bundesliga.com, calciomagazine.net, laliga/sportnews, Unibet verifiziert",
+      "Kein Supercup im Slate heute - Franz-Beckenbauer-Supercup/FA Community Shield etc. aktuell nicht angesetzt",
+      "Luis Diaz, Adeyemi, Vlahovic, Yildiz etc. aus kader_wechsel_2026.json NICHT in diesem Slate (keine Englische PL / BVB / Juve / Milan heute)"
+    ],
+    "selbstwiderspruch_checks": [
+      "HSV-Schalke: motivations_asymmetrie sagt <70% Markt-Konsens -> SAFE auf DC, nicht direktem Sieg - konsistent",
+      "Udi-Fro: motivations_asymmetrie sagt Frosinone trotz Favorit nicht ueberwaeltigend -> SAFE auf DC X2, direkter Sieg nur VALUE - konsistent",
+      "Elc-Sev: motivations_asymmetrie sagt Sevilla-Favorit <50% -> SAFE auf DC X2, direkter Sieg nur VALUE - konsistent",
+      "Aux-Tou: motivations_asymmetrie sagt Toulouse <60% -> SAFE auf DC X2, direkter Sieg nur VALUE - konsistent"
+    ],
+    "layer_cross_check": {
+      "layer_1_max_1_bein_pro_spiel_pro_kombi": "OK (Safe/Balance/Risiko/Moonshot jeweils aus 3-4 unterschiedlichen Spielen)",
+      "layer_2_sieg_outcome_max_1_kombi": {
+        "HSV-Schalke_sieg_outcome": "Moonshot (Sieg Schalke) - nur 1 Kombi",
+        "Udinese-Frosinone_sieg_outcome": "Balance (Sieg Frosinone) - nur 1 Kombi",
+        "Elche-Sevilla_sieg_outcome": "Risiko (Sieg Sevilla) - nur 1 Kombi",
+        "Auxerre-Toulouse_sieg_outcome": "Safe (Toulouse DC X2) - nur 1 Kombi"
+      },
+      "layer_3_max_1_bein_pro_spiel_ueber_alle_kombis_weich": "TEILWEISE: bei nur 4 Spielen zwingend. HSV-Schalke in Balance+Risiko+Moonshot (Unter 2.5 + BTTS Nein + Sieg Schalke, Markt-entkoppelt). Udi-Fro in Safe+Balance+Risiko+Moonshot (BTTS Ja + Sieg + Ueber 2.5 + Ueber 3.5, alle 4 verschiedene Markt-Typen). Elc-Sev in Safe+Balance+Risiko+Moonshot (Ueber 2.5 + BTTS Ja + Sieg + Ueber 3.5). Aux-Tou in Safe+Risiko+Moonshot (DC X2 + Unter 2.5 + Ueber 3.5). Alle Overlaps Markt-entkoppelt - keine Sieg-Outcome-Doppelungen.",
+      "gesamtquoten_nachgerechnet": {
+        "Safe": "1.28 x 1.45 x 1.98 = 3.6749... -> 3.68 OK",
+        "Balance": "2.10 x 2.05 x 1.78 = 7.6629 -> 7.66 OK",
+        "Risiko": "2.00 x 1.95 x 1.85 x 2.25 = 16.236... -> 16.24 OK",
+        "Moonshot": "3.00 x 2.80 x 3.00 x 4.00 = 100.80 OK"
+      }
+    },
+    "markt_goldgruben_coverage": "SAFE/VALUE-Beine ausschliesslich aus den 8 Markt-Goldgruben: Doppelte Chance 1X (77.1% / +51.9%), Doppelte Chance X2 (82.6% / +21.1%), Doppelte Chance allg (83.3% / +43.4%), Beide Teams treffen (70% / +66%), BTTS Ja (66.7% / +39.3%), Ueber 2.5 (60% / +33.4%), Sieg (70.7% / +29.2%), Unter 2.5 (26.7% / +19.3%). KEIN Bluter-Markt (Torschuetzen Jederzeit bewusst komplett vermieden).",
+    "liga_goldgruben_coverage": "Bundesliga 2026/27 (6. Spieltag war Goldgrube) + Serie A (mehrfach Goldgrube) + LaLiga (Goldgrube in Jornada 4 + 11) sind historisch gut. Freitags-Slate in diesen Ligen daher legitim. Ligue 1 nicht in liga_goldgruben - Aux-Tou daher mit DC statt direktem Sieg als SAFE (DC-Markt-Goldgrube trotz Nicht-Liga-Goldgrube).",
+    "status": "VERIFIZIERT",
+    "tipp_count_pro_spiel_max_5": "alle 4 Spiele = 3 Tipps (HSV-Schalke 3, Udi-Fro 3, Elc-Sev 3, Aux-Tou 3 = 12 total)"
+  },
+  "footer": "18+ · bet365 DE · Hobby-Wetten. Sucht-Hilfe BZgA: 0800 1372700. Hobby-Tool, keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen."
+}
