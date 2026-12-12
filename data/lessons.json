@@ -4685,7 +4685,35 @@
       "lesson": "EL-Slate MD6: Safe-Kombi (Benfica-Sieg 1.15 + Juve-Sieg 1.40 + Lev-Sieg 1.58 + Bournemouth-Ueber-2.5 1.40 = 3.56x @ 20€) ging durch - Reingewinn +51.20€. ALLE 4 Beine aus Liga-Goldgrube EL + Markt-Goldgruben (Sieg bzw. Ueber 2.5). Konstruktions-Pattern bestaetigt: 3 heavy-Favoriten (<1.60) + 1 Markt-Edge auf heavy-Favoriten-Spiel = robust gegen Einzelspielvarianz. Dagegen Bournemouth-Sieg EINZELN verlor (2:3 vs Plzen) - der Ueber-2.5-Bein rettete die Kombi nur weil 5 Tore fielen. Lehre: in Kombi besser Marktseiten mischen statt alle 4 Beine auf Sieg - Diversifikation nach Marktart schlaegt Diversifikation nach Spiel.",
       "bezug_spiel_id": null,
       "auto_generiert": false
+    },
+    {
+      "datum": "2026-12-11",
+      "kategorie": "Reality-Check VALUE-Sieg-Tipp auf nicht-ueberwaeltigende Favoriten (Lesson 8e)",
+      "lesson": "Freitags-Slate 2026-12-11: VALUE Sieg-Tipps auf Favoriten unter 2.30 trafen nur 1/3 (Frosinone 2.10 getroffen; HSV 2.30 verloren weil Schalke 3:1 drehte; Toulouse 1.73 verloren weil 1:1-Remis; Sevilla 2.00 verloren weil 0:0). Markt-Goldgrube 'Sieg' (70.7% / +29.2%) ist historisch stark, aber bei Favoriten >1.80 mit <70% Markt-Konsens sammelt sich Remis-Risiko. Lehre: wenn motivations_asymmetrie bereits 'kein ueberwaeltigender Edge' sagt und DC als SAFE-Anker gewaehlt wird, den direkten Sieg-Tipp mindestens auf WACKEL downgraden - oder weglassen. DC X2/1X ist die 'Pseudo-Insurance' bei Remis-Risiko, wie schon bei CL-MD6 (10.12.) beobachtet.",
+      "bezug_spiel_id": null,
+      "auto_generiert": false
+    },
+    {
+      "datum": "2026-12-11",
+      "kategorie": "Korrelations-Cluster Einzelspiel (Lesson 8a)",
+      "lesson": "HSV-Schalke 1:3 war das Reality-Grab des Slates: 4 Beine/Tipps hingen an diesem Spiel und alle verloren (hsv-sch-1 DC 1X, hsv-sch-2 Sieg, hsv-sch-3 Unter 2.5, Balance-Kombi via Unter 2.5, Risiko-Kombi via BTTS-Nein, Moonshot-Kombi haetten Schalke-Sieg als EINZIGES Bein gewonnen, aber alle anderen Beine haben darauf keinen Einfluss). Schalke-Blitz-Doppelschlag 10./11. Minute nullifizierte alles ausser dem Moonshot-Underdog-Bein. Lehre: bei nur 4 Spielen im Slate wird jedes Einzelspiel zum Korrelations-Risiko. Pro Spiel max 3 Beine ueber alle Kombis (nicht nur Layer-1 pro Kombi), damit Single-Game-Blow-ups nicht die ganze Kasse treffen. Heute: HSV hatte 6 Expositions (3 Einzeltipps + 3 Kombi-Beine) - zu viel.",
+      "bezug_spiel_id": "2026-12-11-hsv-sch",
+      "auto_generiert": false
+    },
+    {
+      "datum": "2026-12-11",
+      "kategorie": "BTTS-Goldgrube: 0:0-Risiko bei Ein-Team-Argument (Lesson 8c)",
+      "lesson": "Elche-Sevilla 0:0 killte BTTS-Ja @ 1.78 (6€ Verlust Einzel) + 2 Kombi-Beine (Safe-Ueber-2.5 + Balance-BTTS). Begruendung war 'BTTS in 6/7 letzten Sevilla-Spielen + Elche-Keller trifft trotzdem'. Realitaet: Elche-Keller traf eben NICHT, und Sevilla war in Jornada 16 ohne Durchschlagskraft. BTTS-Markt-Goldgrube (70% Hitrate, +66% ROI) bleibt gut, aber der 'Ein-Team-Argument'-Automatismus (ein Team trifft immer) rechnet nicht mit 0:0-Doppel-Blackout. Lehre: BTTS nur SAFE/VALUE wenn BEIDE Teams in letzten 5 Spielen min. 1 Tor pro Spiel - sonst WACKEL. Udinese-Frosinone hat BTTS geliefert (2:3), weil beide Teams in Form waren.",
+      "bezug_spiel_id": "2026-12-11-elc-sev",
+      "auto_generiert": false
+    },
+    {
+      "datum": "2026-12-11",
+      "kategorie": "Moonshot-Underdog-Bein bei Aufsteiger-Duell (Lesson 8g+8i)",
+      "lesson": "Schalke-Sieg @ 3.00 im Moonshot-Bein hat getroffen - 1:3 auswaerts beim HSV. Pattern: bei Aufsteiger-vs-Aufsteiger-Duellen (hier beide gerade in 1.BL) ist die nominale Underdog-Quote oft zu hoch, weil Buchmacher Heimfestungs-Logik mit Platz-14-vs-16-Aufsteiger-Gleichheit vermischen. 3.00 = 33% implied Prob, aber bei Aufsteiger-Duellen liegt die reale Varianz naeher an 40-45% je Team. Lehre: Aufsteiger-Duelle sollten MOONSHOT-Bein mit Underdog-Sieg aktiv tragen (nicht nur Favoriten-Sieg im DC-Safe-Modus). Auch bei: Promoted-vs-Promoted-Spielen in Serie A, LaLiga, Ligue 1 im Blick behalten - heute das 100x-Moonshot-Bein war die einzige Underdog-Gewinnchance.",
+      "bezug_spiel_id": "2026-12-11-hsv-sch",
+      "auto_generiert": false
     }
   ],
-  "stand": "2026-12-11T03:58:15+00:00"
+  "stand": "2026-12-12 (Safety-Net Backstop Auswertung)"
 }
