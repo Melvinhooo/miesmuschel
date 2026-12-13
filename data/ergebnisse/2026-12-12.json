@@ -74,21 +74,21 @@
       "tipps_ergebnis": [
         {
           "tipp_id": "hof-bay-1",
-          "status": "offen",
+          "status": "verschoben",
           "gewinn_faktor": 0.0,
-          "kommentar": "kein API-Match"
+          "kommentar": "Spiel verschoben: tatsaechlicher Anstoss So 13.12.2026 16:30 SNP Arena (bundesliga.com 2026/27 MD13) - 12.12.-Dossier hatte Sa 15:30 falsch terminiert. Tipp wandert in 13.12.-Auswertung; hier als 'verschoben' void (stake zurueck, gewinn_faktor 0)."
         },
         {
           "tipp_id": "hof-bay-2",
-          "status": "offen",
+          "status": "verschoben",
           "gewinn_faktor": 0.0,
-          "kommentar": "kein API-Match"
+          "kommentar": "Spiel verschoben: tatsaechlicher Anstoss So 13.12.2026 16:30 SNP Arena (bundesliga.com 2026/27 MD13) - 12.12.-Dossier hatte Sa 15:30 falsch terminiert. Tipp wandert in 13.12.-Auswertung; hier als 'verschoben' void (stake zurueck, gewinn_faktor 0)."
         },
         {
           "tipp_id": "hof-bay-3",
-          "status": "offen",
+          "status": "verschoben",
           "gewinn_faktor": 0.0,
-          "kommentar": "kein API-Match"
+          "kommentar": "Spiel verschoben: tatsaechlicher Anstoss So 13.12.2026 16:30 SNP Arena (bundesliga.com 2026/27 MD13) - 12.12.-Dossier hatte Sa 15:30 falsch terminiert. Tipp wandert in 13.12.-Auswertung; hier als 'verschoben' void (stake zurueck, gewinn_faktor 0)."
         }
       ],
       "volle_analyse": {
@@ -97,7 +97,7 @@
         "tore": [],
         "drehung": {
           "war_drehung": null,
-          "details": "Ergebnis nicht verfuegbar - weder football-data.org API-Match noch WebSearch lieferte verifizierbaren Endstand fuer 2026-12-12."
+          "details": "Kein Ergebnis: Spiel war fuer 12.12. terminiert, tatsaechlicher Anstoss ist So 13.12. 16:30 (bundesliga.com 2026/27 MD13, SNP Arena). Dossier-Datumsfehler."
         },
         "markt_resultate": {
           "btts": null,
@@ -111,7 +111,7 @@
         "rotation_highlights": [],
         "einwechslungs_tor_highlights": [],
         "auffaellige_patterns": [
-          "Keine verifizierten Daten verfuegbar - Backstop setzt null statt zu erfinden."
+          "Terminierungs-Fehler im 12.12.-Dossier: Hoffenheim-Bayern tatsaechlich So 13.12. 16:30, nicht Sa 12.12. 15:30. Als verschoben gewertet, Auswertung landet im 13.12.-Dossier."
         ]
       }
     },
@@ -348,7 +348,8 @@
         "rotation_highlights": [],
         "einwechslungs_tor_highlights": [],
         "auffaellige_patterns": [
-          "Goalscorer-Minuten nicht verifizierbar via WebSearch/API fuer 2026-12-12; nur Endstand + HZ-Stand aus football-data.org API."
+          "Liverpool-Leeds 0:0: VALUE Sieg-Liv (1.35) + Ueber 2.5 (1.55) gebustet, aber SAFE DC 1X (1.08) via Remis gehalten -> DC-X-Buffer rettet die Safe-Kategorie.",
+          "Goalscorer-Minuten nicht verifizierbar via WebSearch/API."
         ]
       }
     },
@@ -452,7 +453,7 @@
         "tore": [],
         "drehung": {
           "war_drehung": false,
-          "details": "HZ-basierte Drehungs-Erkennung ohne Goalscorer-Minute-Daten; keine Zwischenstaende verifiziert."
+          "details": "HZ 0:1 -> Endstand 3:3. Differenz nie >=2 Tore, kein Drehungs-Kriterium gemaess Algorithmus. City kam zurueck, Chelsea glich spaet aus - starkes Comeback-Wechsel-Spiel ohne 2-Tore-Fuehrung."
         },
         "markt_resultate": {
           "btts": "JA",
@@ -466,7 +467,8 @@
         "rotation_highlights": [],
         "einwechslungs_tor_highlights": [],
         "auffaellige_patterns": [
-          "Goalscorer-Minuten nicht verifizierbar via WebSearch/API fuer 2026-12-12; nur Endstand + HZ-Stand aus football-data.org API."
+          "Wechsel-Spiel 0:1 -> 3:3: SAFE Sieg-City gebustet, BTTS Ja + Ueber 2.5/3.5 Hit.",
+          "Goalscorer-Minuten nicht verifizierbar; nur Endstand + HZ aus football-data.org API."
         ]
       }
     },
@@ -584,7 +586,8 @@
         "rotation_highlights": [],
         "einwechslungs_tor_highlights": [],
         "auffaellige_patterns": [
-          "Goalscorer-Minuten nicht verifizierbar via WebSearch/API fuer 2026-12-12; nur Endstand + HZ-Stand aus football-data.org API."
+          "Barca-Blowout 0:6 bei Aufsteiger Malaga: Halbzeit bereits 0:3, BTTS NEIN (Malaga ohne Tor), Ueber 4.5 getroffen - Klassen-Edge maximal durchgeschlagen.",
+          "Goalscorer-Minuten nicht verifizierbar via WebSearch/API."
         ]
       }
     },
@@ -671,7 +674,7 @@
         "tore": [],
         "drehung": {
           "war_drehung": false,
-          "details": "HZ-basierte Drehungs-Erkennung ohne Goalscorer-Minute-Daten; keine Zwischenstaende verifiziert."
+          "details": "HZ 0:1 -> Endstand 2:1. Comeback von Como, aber Differenz nie >=2 Tore -> kein formales Drehungs-Kriterium."
         },
         "markt_resultate": {
           "btts": "JA",
@@ -685,7 +688,8 @@
         "rotation_highlights": [],
         "einwechslungs_tor_highlights": [],
         "auffaellige_patterns": [
-          "Goalscorer-Minuten nicht verifizierbar via WebSearch/API fuer 2026-12-12; nur Endstand + HZ-Stand aus football-data.org API."
+          "Como-Comeback 0:1 -> 2:1: Moonshot-Como-Sieg (3.00) als einzelner Underdog-Hit, aber Kombi-Partner Ueber 4.5 Liv-Lee bustete.",
+          "Goalscorer-Minuten nicht verifizierbar via WebSearch/API."
         ]
       }
     }
@@ -1182,9 +1186,9 @@
       "empfohlener_einsatz_prozent": 2.0,
       "stake_euro": 20.0,
       "rang": 2,
-      "status": "offen",
+      "status": "verschoben",
       "gewinn_faktor": 0.0,
-      "kommentar": "kein API-Match"
+      "kommentar": "Spiel verschoben: tatsaechlicher Anstoss So 13.12.2026 16:30 SNP Arena (bundesliga.com 2026/27 MD13) - 12.12.-Dossier hatte Sa 15:30 falsch terminiert. Tipp wandert in 13.12.-Auswertung; hier als 'verschoben' void (stake zurueck, gewinn_faktor 0)."
     },
     {
       "id": "mal-bar-1",
@@ -1250,9 +1254,9 @@
       "empfohlener_einsatz_prozent": 1.5,
       "stake_euro": 15.0,
       "rang": 6,
-      "status": "offen",
+      "status": "verschoben",
       "gewinn_faktor": 0.0,
-      "kommentar": "kein API-Match"
+      "kommentar": "Spiel verschoben: tatsaechlicher Anstoss So 13.12.2026 16:30 SNP Arena (bundesliga.com 2026/27 MD13) - 12.12.-Dossier hatte Sa 15:30 falsch terminiert. Tipp wandert in 13.12.-Auswertung; hier als 'verschoben' void (stake zurueck, gewinn_faktor 0)."
     },
     {
       "id": "stu-uni-1",
@@ -1352,9 +1356,9 @@
       "empfohlener_einsatz_prozent": 0.5,
       "stake_euro": 5.0,
       "rang": 12,
-      "status": "offen",
+      "status": "verschoben",
       "gewinn_faktor": 0.0,
-      "kommentar": "kein API-Match"
+      "kommentar": "Spiel verschoben: tatsaechlicher Anstoss So 13.12.2026 16:30 SNP Arena (bundesliga.com 2026/27 MD13) - 12.12.-Dossier hatte Sa 15:30 falsch terminiert. Tipp wandert in 13.12.-Auswertung; hier als 'verschoben' void (stake zurueck, gewinn_faktor 0)."
     },
     {
       "id": "com-bol-1",
@@ -1487,8 +1491,11 @@
       ]
     }
   ],
-  "ausgewertet_am": "2026-12-13T09:00:00+00:00",
+  "ausgewertet_am": "2026-12-13T07:00:00+01:00",
   "_backstop_run": true,
   "_backstop_run_am": "2026-12-13T09:00:00+00:00",
-  "_backstop_grund": "Cloud-Hauptroutine 08:00 + Watchdog 09:00 lieferten keine vollstaendige Auswertung. Backstop fuellte offene Tipps + volle_analyse."
+  "_backstop_grund": "Cloud-Hauptroutine 08:00 + Watchdog 09:00 lieferten keine vollstaendige Auswertung. Backstop fuellte offene Tipps + volle_analyse.",
+  "_tagesauswertung_run": true,
+  "_tagesauswertung_run_am": "2026-12-13T07:00:00+01:00",
+  "_tagesauswertung_delta": "Hof-Bay auf verschoben gesetzt (Anstoss tatsaechlich So 13.12. 16:30 nicht Sa 12.12. 15:30). Volle_analyse mit Drehungs-Clarification fuer MC-Che und Com-Bol praezisiert. API-Zugriff im Sandbox nicht moeglich, HZ+Endstand-Daten stammen aus Backstop-Run 09:00 UTC."
 }

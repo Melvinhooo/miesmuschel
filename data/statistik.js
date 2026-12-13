@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-12-13T02:22:55+00:00",
+  "letzte_berechnung": "2026-12-13T06:10:51+00:00",
   "gesamt": {
     "tipps": 286,
     "gewonnen": 179,
@@ -3151,25 +3151,25 @@ window.__MIESMUSCHEL_STAT = {
               "markt": "Bayern Muenchen oder Unentschieden (Doppelte Chance X2)",
               "quote": 1.1,
               "kategorie": "safe",
-              "status": "offen",
+              "status": "verschoben",
               "gewinn_faktor": 0.0,
-              "kommentar": "kein API-Match"
+              "kommentar": "Spiel verschoben: tatsaechlicher Anstoss So 13.12.2026 16:30 SNP Arena (bundesliga.com 2026/27 MD13) - 12.12.-Dossier hatte Sa 15:30 falsch terminiert. Tipp wandert in 13.12.-Auswertung; hier als 'verschoben' void (stake zurueck, gewinn_faktor 0)."
             },
             {
               "markt": "Sieg Bayern Muenchen (90 Min)",
               "quote": 1.45,
               "kategorie": "value",
-              "status": "offen",
+              "status": "verschoben",
               "gewinn_faktor": 0.0,
-              "kommentar": "kein API-Match"
+              "kommentar": "Spiel verschoben: tatsaechlicher Anstoss So 13.12.2026 16:30 SNP Arena (bundesliga.com 2026/27 MD13) - 12.12.-Dossier hatte Sa 15:30 falsch terminiert. Tipp wandert in 13.12.-Auswertung; hier als 'verschoben' void (stake zurueck, gewinn_faktor 0)."
             },
             {
               "markt": "Ueber 2.5 Tore",
               "quote": 1.7,
               "kategorie": "wackel",
-              "status": "offen",
+              "status": "verschoben",
               "gewinn_faktor": 0.0,
-              "kommentar": "kein API-Match"
+              "kommentar": "Spiel verschoben: tatsaechlicher Anstoss So 13.12.2026 16:30 SNP Arena (bundesliga.com 2026/27 MD13) - 12.12.-Dossier hatte Sa 15:30 falsch terminiert. Tipp wandert in 13.12.-Auswertung; hier als 'verschoben' void (stake zurueck, gewinn_faktor 0)."
             }
           ]
         },
