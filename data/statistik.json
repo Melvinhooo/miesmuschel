@@ -1,5 +1,5 @@
 {
-  "letzte_berechnung": "2026-12-12T03:49:41+00:00",
+  "letzte_berechnung": "2026-12-13T02:22:55+00:00",
   "gesamt": {
     "tipps": 286,
     "gewonnen": 179,
@@ -12,15 +12,15 @@
     "roi_prozent": 36.5
   },
   "letzte_30_tage": {
-    "tipps": 100,
-    "gewonnen": 58,
-    "verloren": 36,
+    "tipps": 97,
+    "gewonnen": 57,
+    "verloren": 34,
     "push": 0,
     "offen": 6,
-    "einsatz": 94.0,
+    "einsatz": 91.0,
     "netto": 36.57,
-    "trefferquote": 61.7,
-    "roi_prozent": 38.9
+    "trefferquote": 62.6,
+    "roi_prozent": 40.2
   },
   "letzte_90_tage": {
     "tipps": 257,
@@ -3125,6 +3125,340 @@
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-12",
+      "gesamt": {
+        "tipps": 17,
+        "gewonnen": 9,
+        "verloren": 5,
+        "push": 0,
+        "offen": 3,
+        "einsatz": 14.0,
+        "netto": -0.24,
+        "trefferquote": 64.3,
+        "roi_prozent": -1.7
+      },
+      "spiele": [
+        {
+          "id": "2026-12-12-hof-bay",
+          "liga": "Bundesliga 2026/27 - 13. Spieltag",
+          "heim": "TSG 1899 Hoffenheim",
+          "gast": "FC Bayern Muenchen",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Bayern Muenchen oder Unentschieden (Doppelte Chance X2)",
+              "quote": 1.1,
+              "kategorie": "safe",
+              "status": "offen",
+              "gewinn_faktor": 0.0,
+              "kommentar": "kein API-Match"
+            },
+            {
+              "markt": "Sieg Bayern Muenchen (90 Min)",
+              "quote": 1.45,
+              "kategorie": "value",
+              "status": "offen",
+              "gewinn_faktor": 0.0,
+              "kommentar": "kein API-Match"
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.7,
+              "kategorie": "wackel",
+              "status": "offen",
+              "gewinn_faktor": 0.0,
+              "kommentar": "kein API-Match"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-stu-uni",
+          "liga": "Bundesliga 2026/27 - 13. Spieltag",
+          "heim": "VfB Stuttgart",
+          "gast": "1. FC Union Berlin",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg VfB Stuttgart (90 Min)",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.75,
+              "kommentar": ""
+            },
+            {
+              "markt": "Unter 2.5 Tore",
+              "quote": 1.95,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Nein",
+              "quote": 1.9,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-liv-lee",
+          "liga": "Premier League 2026/27 - Matchweek 15",
+          "heim": "Liverpool FC",
+          "gast": "Leeds United",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Liverpool oder Unentschieden (Doppelte Chance 1X)",
+              "quote": 1.08,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.08,
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Liverpool (90 Min)",
+              "quote": 1.35,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Backstop: Sieg verfehlt (Endstand 0:0)"
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.55,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-mc-che",
+          "liga": "Premier League 2026/27 - Matchweek 15",
+          "heim": "Manchester City",
+          "gast": "Chelsea FC",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Sieg Manchester City (90 Min)",
+              "quote": 1.95,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.55,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.55,
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.65,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.65,
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-mal-bar",
+          "liga": "LaLiga 2026/27 - Jornada 16",
+          "heim": "Malaga CF",
+          "gast": "FC Barcelona",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Barcelona oder Unentschieden (Doppelte Chance X2)",
+              "quote": 1.08,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.08,
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Barcelona (90 Min)",
+              "quote": 1.4,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.4,
+              "kommentar": "Backstop: Sieg bestaetigt (Endstand 0:6)"
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.5,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.5,
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-com-bol",
+          "liga": "Serie A 2026/27 - Giornata 15",
+          "heim": "Como 1907",
+          "gast": "Bologna FC",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.75,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.75,
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 2.0,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.0,
+              "kommentar": ""
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe-Kombi (Bayern Sieg + Stuttgart Sieg + Man City Sieg)",
+          "kategorie": "safe",
+          "gesamtquote": 4.95,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Bayern Muenchen (90 Min)",
+              "quote": 1.45,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg VfB Stuttgart (90 Min)",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Manchester City (90 Min)",
+              "quote": 1.95,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi (Liverpool Sieg + Barcelona Sieg + BTTS Ja Com-Bol + Ueber 3.5 Hof-Bay)",
+          "kategorie": "balance",
+          "gesamtquote": 7.61,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Liverpool (90 Min)",
+              "quote": 1.35,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sieg Barcelona (90 Min)",
+              "quote": 1.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 3.5 Tore",
+              "quote": 2.3,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko-Kombi (4 Tor-Total-Beine ohne Sieg-Outcome)",
+          "kategorie": "risk",
+          "gesamtquote": 18.03,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Ueber 3.5 Tore",
+              "quote": 2.3,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 3.5 Tore",
+              "quote": 2.2,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 3.5 Tore",
+              "quote": 2.3,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen - Ja",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Moonshot-Kombi (Como Sensations-Sieg + 3 Ueber 4.5 Shots)",
+          "kategorie": "moonshot",
+          "gesamtquote": 168.0,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Sieg Como 1907 (90 Min)",
+              "quote": 3.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 4.5 Tore",
+              "quote": 4.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 4.5 Tore",
+              "quote": 4.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 4.5 Tore",
+              "quote": 3.5,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-11",
       "gesamt": {

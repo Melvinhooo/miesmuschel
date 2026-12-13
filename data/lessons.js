@@ -4714,7 +4714,35 @@ window.__MIESMUSCHEL_LESSONS = {
       "lesson": "Schalke-Sieg @ 3.00 im Moonshot-Bein hat getroffen - 1:3 auswaerts beim HSV. Pattern: bei Aufsteiger-vs-Aufsteiger-Duellen (hier beide gerade in 1.BL) ist die nominale Underdog-Quote oft zu hoch, weil Buchmacher Heimfestungs-Logik mit Platz-14-vs-16-Aufsteiger-Gleichheit vermischen. 3.00 = 33% implied Prob, aber bei Aufsteiger-Duellen liegt die reale Varianz naeher an 40-45% je Team. Lehre: Aufsteiger-Duelle sollten MOONSHOT-Bein mit Underdog-Sieg aktiv tragen (nicht nur Favoriten-Sieg im DC-Safe-Modus). Auch bei: Promoted-vs-Promoted-Spielen in Serie A, LaLiga, Ligue 1 im Blick behalten - heute das 100x-Moonshot-Bein war die einzige Underdog-Gewinnchance.",
       "bezug_spiel_id": "2026-12-11-hsv-sch",
       "auto_generiert": false
+    },
+    {
+      "auto_generiert": false,
+      "datum": "2026-12-12",
+      "bezug_spiel_id": "2026-12-12-liv-lee",
+      "kategorie": "Korrelation / Ein-Spiel-Mehrfach-Killer (Lesson 8a)",
+      "lesson": "Liverpool 0:0 Leeds war der Kombi-Killer des Tages: Sieg-Liverpool-Bein killte die Balance-Kombi (7.61x, 8€), Ueber 3.5 Liv-Lee killte die Risiko-Kombi (18.03x, 2.50€), Ueber 4.5 Liv-Lee killte die Moonshot-Kombi (168x, 1€). Ein Anfield-0:0 gegen Aufsteiger ist zwar selten (DC 1X 77% Goldgrube), aber wenn es passiert verliert Liverpool in 3 verschiedenen Markt-Richtungen gleichzeitig. Lehre: wenn ein Spiel in 3+ Kombis auftaucht, sind die Kombis effektiv korreliert - mindestens 1 Kombi sollte Liv-Lee-frei sein (oder generell: max 2 Kombis pro Spiel, Moonshot ohne das Hochwahrscheinlichkeits-Favoriten-Spiel bauen)."
+    },
+    {
+      "auto_generiert": false,
+      "datum": "2026-12-12",
+      "bezug_spiel_id": "2026-12-12-liv-lee",
+      "kategorie": "DC-Save bei 0:0-Risiko (Lesson 8c)",
+      "lesson": "Liverpool DC 1X @ 1.08 gewann trotz 0:0-Blackout (+1.60€ Netto bei 20€ Einsatz). Direkter Sieg-Liverpool @ 1.35 (15€) verlor komplett. Markt-Goldgrube Doppelte Chance 1X (77.1% Hitrate / +51.9% ROI) hat wieder Save-Modus bewiesen - bei hauchduennem Favoriten-Spiel ist der Aufpreis vom direkten Sieg zur DC nicht Edge, sondern reine Varianz-Praemie. Lehre: bei Favoriten-Quoten unter 1.40 immer parallel DC als SAFE mitspielen - einzeln rettet DC schon 1 pro ~5 Ausfaellen der Sieg-Variante."
+    },
+    {
+      "auto_generiert": false,
+      "datum": "2026-12-12",
+      "bezug_spiel_id": "2026-12-12-mal-bar",
+      "kategorie": "Aufsteiger vs Titel-Favorit = volle Markt-Palette (Lesson 8g)",
+      "lesson": "Malaga 0:6 Barcelona: alle 3 Barca-Tipps gewonnen (DC X2 1.08, Sieg 1.40, Ueber 2.5 1.50). Barcelona-Auswaerts gegen LaLiga-Aufsteiger lieferte das volle Paket inkl. Ueber 4.5 (Moonshot-Bein). Pattern aus volle_analyse: HZ bereits 0:3 (Barcelona-HZ-Fuehrung), kein Comeback-Risiko, Klassen-Edge voll durchgedrueckt. Lehre: bei Aufsteiger-Heim + Titel-Anwaerter-Gast systematisch DC + Sieg + Ueber 2.5 + Ueber 3.5 als VALUE/Wackel mitnehmen (nicht nur 1-2 DCs). Gilt analog fuer Bundesliga/Premier/Serie A Aufsteiger-vs-Spitze-Konstellationen."
+    },
+    {
+      "auto_generiert": false,
+      "datum": "2026-12-12",
+      "bezug_spiel_id": "2026-12-12-mc-che",
+      "kategorie": "Top-vs-Top mit CL-Rueckenwind: BTTS+Ueber statt Sieg (Lesson 8f+8g)",
+      "lesson": "Man City 3:3 Chelsea: HZ 0:1 -> Endstand 3:3, Rueckkehr ins Remis in rotatiosfrischem Top-Spiel beider CL-Klubs (MD6 2-3 Tage zuvor). Sieg-Man-City @ 1.95 verloren (Chelsea fuehrte, City holte nur Remis). Aber BTTS Ja @ 1.55 gewann + Ueber 2.5 @ 1.65 gewann. Pattern: in Top-vs-Top mit 2-3 Tagen nach CL-MD-Rotation ist der direkte Sieg-Tipp unzuverlaessig - beide Teams rotieren Defensiv-Abteilungen staerker als Offensiv-Abteilungen. Lehre: bei Top-vs-Top-Paarungen beider CL-Klubs in 72h nach MD6 lieber BTTS Ja + Ueber 2.5 als direkte Sieg-Tipps auf einen der beiden - das rotierte Defensivgefuege liefert die Markt-Goldgruben zuverlaessiger als die Sieg-Variante."
     }
   ],
-  "stand": "2026-12-12 (Safety-Net Backstop Auswertung)"
+  "stand": "2026-12-13"
 };
