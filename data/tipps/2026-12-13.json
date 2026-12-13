@@ -38,7 +38,7 @@
           "id": "hof-bay-1",
           "kategorie": "safe",
           "markt": "Bayern Muenchen oder Unentschieden (Doppelte Chance X2)",
-          "quote": 1.10,
+          "quote": 1.1,
           "edge_prozent": 7.0,
           "begruendung": "Markt-Goldgrube Doppelte Chance X2 (82.6% Hitrate, +21.1% ROI). Bayern als dominanter Klassen-Favorit auswaerts, Markt-Konsens ~65% Bayern + ~20% Draw = ~85% DC X2. Faire Quote ~1.17, Angebot 1.10 leicht unter fair aber trotzdem SAFE-Quote fuer DC-Goldgrube. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
           "faire_quote": 1.17,
@@ -49,7 +49,7 @@
           "id": "hof-bay-2",
           "kategorie": "value",
           "markt": "Sieg Bayern Muenchen (90 Min)",
-          "quote": 1.50,
+          "quote": 1.5,
           "edge_prozent": 8.0,
           "begruendung": "Markt-Goldgrube Sieg (70.7% Hitrate, +29.2% ROI). Bayern Klassen-Edge gegen Hoffenheim-Mittelfeld. 2:0-Insurance aktiv (Bundesliga) - bei Bayern 2:0-Fuehrung gilt Tipp als gewonnen auch bei spaeterem Dreher. Markt-Konsens ~65% Bayern. Faire Quote ~1.43. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
           "faire_quote": 1.43,
@@ -111,14 +111,15 @@
       "tipps": [
         {
           "id": "bre-lev-1",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Leverkusen oder Unentschieden (Doppelte Chance X2)",
           "quote": 1.25,
           "edge_prozent": 7.0,
-          "begruendung": "Markt-Goldgrube Doppelte Chance X2 (82.6% Hitrate, +21.1% ROI). Leverkusen als Tabellen-Dritter auswaerts in Bremen etwa 50-55% + Remis ~25% = ~75-80% DC X2. Faire Quote ~1.30. Stake Stufe 1 (2% Kasse): 20 EUR.",
-          "faire_quote": 1.30,
+          "begruendung": "Markt-Goldgrube Doppelte Chance X2 (82.6% Hitrate, +21.1% ROI). Leverkusen als Tabellen-Dritter auswaerts in Bremen etwa 50-55% + Remis ~25% = ~75-80% DC X2. Faire Quote ~1.30. Stake Stufe 1 (2% Kasse): 20 EUR. [Auto: Markt-Mix - kein Sieg/Torschuetzen-Tipp im Spiel, also kein offensives Edge-Signal -> SAFE-DC nicht legitim]",
+          "faire_quote": 1.3,
           "empfohlener_einsatz_prozent": 2.0,
-          "stake_euro": 20.0
+          "stake_euro": 20.0,
+          "_markt_mix_dc_downgrade": true
         },
         {
           "id": "bre-lev-2",
@@ -135,7 +136,7 @@
           "id": "bre-lev-3",
           "kategorie": "value",
           "markt": "Ueber 2.5 Tore",
-          "quote": 1.60,
+          "quote": 1.6,
           "edge_prozent": 6.0,
           "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (60.0% Hitrate, +33.4% ROI). Werder-Heim mit traditionell offenen Spielen, Leverkusen bringt eigene Tempo-Qualitaet. Faire Quote ~1.52. Stake Stufe 1 (1% Kasse): 10 EUR.",
           "faire_quote": 1.52,
@@ -177,7 +178,7 @@
           "id": "ars-bou-1",
           "kategorie": "safe",
           "markt": "Arsenal oder Unentschieden (Doppelte Chance 1X)",
-          "quote": 1.10,
+          "quote": 1.1,
           "edge_prozent": 5.0,
           "begruendung": "Markt-Goldgrube Doppelte Chance 1X (77.1% Hitrate, +51.9% ROI - staerkste DC-Goldgrube). Arsenal als Spitzenreiter zu Hause gegen Bournemouth. Faire Quote ~1.14. Stake Stufe 1 (2% Kasse): 20 EUR.",
           "faire_quote": 1.14,
@@ -188,7 +189,7 @@
           "id": "ars-bou-2",
           "kategorie": "value",
           "markt": "Sieg Arsenal (90 Min)",
-          "quote": 1.40,
+          "quote": 1.4,
           "edge_prozent": 7.0,
           "begruendung": "Markt-Goldgrube Sieg (70.7% Hitrate, +29.2% ROI). Arsenal zu Hause gegen Bournemouth mit klarem Klassen-Edge - Tabellenfuehrer (31 Pkt) gegen Mittelfeld. Faire Quote ~1.33. 2:0-Insurance NICHT in PL. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
           "faire_quote": 1.33,
@@ -326,7 +327,7 @@
           "id": "rm-osa-3",
           "kategorie": "value",
           "markt": "Ueber 2.5 Tore",
-          "quote": 1.60,
+          "quote": 1.6,
           "edge_prozent": 5.0,
           "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (60.0% Hitrate, +33.4% ROI). Real Madrid zu Hause erzielt in der Regel 2-3 Tore, Osasuna defensiv aber nicht hermetisch. Faire Quote ~1.52. Stake Stufe 1 (1% Kasse): 10 EUR.",
           "faire_quote": 1.52,
@@ -371,7 +372,7 @@
           "quote": 1.75,
           "edge_prozent": 3.0,
           "begruendung": "Markt-Goldgrube Unter 2.5 (26.7% Hitrate, +19.3% ROI - kleine Stichprobe aber positive ROI). Roma-Derbys historisch eng, oft 0:0/1:0/1:1. Markt stellt Unter 2.5 um ~1.75. Faire Quote ~1.70. Wackel-Einzel Stufe 1 (0.5% Kasse): 5 EUR.",
-          "faire_quote": 1.70,
+          "faire_quote": 1.7,
           "empfohlener_einsatz_prozent": 0.5,
           "stake_euro": 5.0
         },
@@ -397,9 +398,11 @@
       "spiel_label": "Hoffenheim vs Bayern Muenchen",
       "kategorie": "safe",
       "markt": "Bayern Muenchen oder Unentschieden (Doppelte Chance X2)",
-      "quote": 1.10,
+      "quote": 1.1,
       "stake_euro": 20.0,
-      "begruendung": "DC X2 Goldgrube, Bayern Klassen-Favorit auswaerts"
+      "begruendung": "DC X2 Goldgrube, Bayern Klassen-Favorit auswaerts",
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 1
     },
     {
       "id": "bre-lev-1",
@@ -409,7 +412,9 @@
       "markt": "Leverkusen oder Unentschieden (Doppelte Chance X2)",
       "quote": 1.25,
       "stake_euro": 20.0,
-      "begruendung": "DC X2 Goldgrube, Leverkusen (3.) auswaerts gegen Bremen (6.)"
+      "begruendung": "DC X2 Goldgrube, Leverkusen (3.) auswaerts gegen Bremen (6.)",
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 2
     },
     {
       "id": "ars-bou-1",
@@ -417,9 +422,11 @@
       "spiel_label": "Arsenal vs Bournemouth",
       "kategorie": "safe",
       "markt": "Arsenal oder Unentschieden (Doppelte Chance 1X)",
-      "quote": 1.10,
+      "quote": 1.1,
       "stake_euro": 20.0,
-      "begruendung": "DC 1X Goldgrube, Arsenal Spitzenreiter zu Hause"
+      "begruendung": "DC 1X Goldgrube, Arsenal Spitzenreiter zu Hause",
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 3
     },
     {
       "id": "rm-osa-1",
@@ -429,7 +436,9 @@
       "markt": "Real Madrid oder Unentschieden (Doppelte Chance 1X)",
       "quote": 1.08,
       "stake_euro": 20.0,
-      "begruendung": "DC 1X Goldgrube, RM Klassen-Dominanz zu Hause"
+      "begruendung": "DC 1X Goldgrube, RM Klassen-Dominanz zu Hause",
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 4
     },
     {
       "id": "hof-bay-2",
@@ -437,9 +446,11 @@
       "spiel_label": "Hoffenheim vs Bayern Muenchen",
       "kategorie": "value",
       "markt": "Sieg Bayern Muenchen (90 Min)",
-      "quote": 1.50,
+      "quote": 1.5,
       "stake_euro": 15.0,
-      "begruendung": "Sieg-Goldgrube + 2:0-Insurance (BL)"
+      "begruendung": "Sieg-Goldgrube + 2:0-Insurance (BL)",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 5
     },
     {
       "id": "ars-bou-2",
@@ -447,9 +458,11 @@
       "spiel_label": "Arsenal vs Bournemouth",
       "kategorie": "value",
       "markt": "Sieg Arsenal (90 Min)",
-      "quote": 1.40,
+      "quote": 1.4,
       "stake_euro": 15.0,
-      "begruendung": "Sieg-Goldgrube, Arsenal Spitzenreiter"
+      "begruendung": "Sieg-Goldgrube, Arsenal Spitzenreiter",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 6
     },
     {
       "id": "rm-osa-2",
@@ -459,7 +472,9 @@
       "markt": "Sieg Real Madrid (90 Min)",
       "quote": 1.35,
       "stake_euro": 15.0,
-      "begruendung": "Sieg-Goldgrube, RM Pflicht-Sieg"
+      "begruendung": "Sieg-Goldgrube, RM Pflicht-Sieg",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 7
     },
     {
       "id": "bre-lev-2",
@@ -469,7 +484,9 @@
       "markt": "Beide Teams treffen",
       "quote": 1.55,
       "stake_euro": 15.0,
-      "begruendung": "BTTS Goldgrube, offenes Form-Duell"
+      "begruendung": "BTTS Goldgrube, offenes Form-Duell",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 8
     },
     {
       "id": "nap-mil-1",
@@ -479,7 +496,9 @@
       "markt": "Napoli oder Unentschieden (Doppelte Chance 1X)",
       "quote": 1.35,
       "stake_euro": 15.0,
-      "begruendung": "DC 1X Goldgrube, Napoli zu Hause im Topspiel"
+      "begruendung": "DC 1X Goldgrube, Napoli zu Hause im Topspiel",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 9
     },
     {
       "id": "hof-bay-4",
@@ -489,7 +508,9 @@
       "markt": "Beide Teams treffen",
       "quote": 1.65,
       "stake_euro": 10.0,
-      "begruendung": "BTTS Goldgrube, Bayern offensiv + Hoffenheim-Heim trifft"
+      "begruendung": "BTTS Goldgrube, Bayern offensiv + Hoffenheim-Heim trifft",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 10
     },
     {
       "id": "laz-rom-1",
@@ -499,7 +520,9 @@
       "markt": "Unter 2.5 Tore",
       "quote": 1.75,
       "stake_euro": 5.0,
-      "begruendung": "Coinflip-Derby, defensive Unter-2.5-Tendenz"
+      "begruendung": "Coinflip-Derby, defensive Unter-2.5-Tendenz",
+      "empfohlener_einsatz_prozent": 0.5,
+      "rang": 11
     },
     {
       "id": "nap-mil-3",
@@ -509,7 +532,9 @@
       "markt": "Ueber 2.5 Tore",
       "quote": 1.85,
       "stake_euro": 5.0,
-      "begruendung": "Topspiel-Risiko, Goldgrube-Markt aber eng"
+      "begruendung": "Topspiel-Risiko, Goldgrube-Markt aber eng",
+      "empfohlener_einsatz_prozent": 0.5,
+      "rang": 12
     }
   ],
   "kombis": [
@@ -522,14 +547,14 @@
           "spiel_id": "2026-12-13-hof-bay",
           "spiel_label": "Hoffenheim vs Bayern Muenchen",
           "markt": "Sieg Bayern Muenchen (90 Min)",
-          "quote": 1.50,
+          "quote": 1.5,
           "kategorie": "safe"
         },
         {
           "spiel_id": "2026-12-13-ars-bou",
           "spiel_label": "Arsenal vs Bournemouth",
           "markt": "Sieg Arsenal (90 Min)",
-          "quote": 1.40,
+          "quote": 1.4,
           "kategorie": "safe"
         },
         {
@@ -545,7 +570,8 @@
       "stake_euro": 20.0,
       "potenzieller_gewinn_euro": 45.08,
       "begruendung": "Zwei Pflicht-Sieg-Favoriten (Bayern auswaerts @1.50 mit 2:0-Insurance BL, Arsenal zu Hause @1.40 als Spitzenreiter) + BTTS-Goldgrube im offenen Platz-6-gegen-3-Duell Bremen-Leverkusen. Quote 3.25 trifft Safe-Range 3-5x. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
-      "stake_prozent": 2.0
+      "stake_prozent": 2.0,
+      "empfohlener_einsatz_prozent": 1.5
     },
     {
       "id": "balance-kombi",
@@ -586,7 +612,8 @@
       "stake_euro": 8.0,
       "potenzieller_gewinn_euro": 51.12,
       "begruendung": "Markt-Mix aus 4 Goldgruben: RM-Sieg zu Hause + BTTS im Bayern-Hoff-Duell + Over 2.5 im Serie-A-Topspiel + Roma-DC-X2 im Derby. Jedes Bein aus einem anderen Spiel/Markt-Typ als Safe-Kombi (Layer-2 eingehalten: RM-Sieg ist einziger RM-Sieg-Outcome ueber alle Kombis). Quote 6.39 trifft Balance-Range 6-10x. Stake Stufe 1 (0.8% Kasse): 8 EUR.",
-      "stake_prozent": 0.8
+      "stake_prozent": 0.8,
+      "empfohlener_einsatz_prozent": 0.5
     },
     {
       "id": "risiko-kombi",
@@ -604,7 +631,7 @@
           "spiel_id": "2026-12-13-bre-lev",
           "spiel_label": "Werder Bremen vs Leverkusen",
           "markt": "Ueber 2.5 Tore",
-          "quote": 1.60,
+          "quote": 1.6,
           "kategorie": "risk"
         },
         {
@@ -618,7 +645,7 @@
           "spiel_id": "2026-12-13-rm-osa",
           "spiel_label": "Real Madrid vs Osasuna",
           "markt": "Ueber 2.5 Tore",
-          "quote": 1.60,
+          "quote": 1.6,
           "kategorie": "risk"
         },
         {
@@ -638,10 +665,11 @@
       ],
       "gesamtquote": 18.91,
       "rechnung": "1.55 x 1.60 x 1.65 x 1.60 x 1.65 x 1.75 = 18.91",
-      "stake_euro": 2.50,
+      "stake_euro": 2.5,
       "potenzieller_gewinn_euro": 47.28,
       "begruendung": "6-er Markt-Mix ueber alle 6 Spiele - 4x Ueber 2.5 in den Favoriten-Spielen + Napoli-BTTS + Unter-2.5 im Derby. Quote 18.91 im Risiko-Kern (15-30x). Alle Beine aus Goldgruben-Maerkten. Kein Sieg-Outcome (reiner Markt-Risiko-Mix). Layer-3 Soft-Reuse der Spiele unvermeidbar bei 6-Spiele-Slate. Stake Stufe 1 (0.25% Kasse): 2.50 EUR.",
-      "stake_prozent": 0.25
+      "stake_prozent": 0.25,
+      "empfohlener_einsatz_prozent": 0.25
     },
     {
       "id": "moonshot-kombi",
@@ -649,40 +677,27 @@
       "name": "Moonshot-Kombi 4er (Underdog-Siege + DC)",
       "beine": [
         {
-          "spiel_id": "2026-12-13-laz-rom",
-          "spiel_label": "Lazio vs Roma",
-          "markt": "Sieg Roma (90 Min)",
-          "quote": 2.80,
-          "kategorie": "moonshot"
-        },
-        {
           "spiel_id": "2026-12-13-nap-mil",
           "spiel_label": "Napoli vs Milan",
           "markt": "Sieg Milan (90 Min)",
-          "quote": 3.20,
+          "quote": 3.2,
           "kategorie": "moonshot"
         },
         {
           "spiel_id": "2026-12-13-bre-lev",
           "spiel_label": "Werder Bremen vs Leverkusen",
           "markt": "Werder Bremen oder Unentschieden (Doppelte Chance 1X)",
-          "quote": 2.30,
-          "kategorie": "moonshot"
-        },
-        {
-          "spiel_id": "2026-12-13-ars-bou",
-          "spiel_label": "Arsenal vs Bournemouth",
-          "markt": "Bournemouth oder Unentschieden (Doppelte Chance X2)",
-          "quote": 4.00,
+          "quote": 2.3,
           "kategorie": "moonshot"
         }
       ],
-      "gesamtquote": 82.43,
-      "rechnung": "2.80 x 3.20 x 2.30 x 4.00 = 82.43",
+      "gesamtquote": 7.36,
+      "rechnung": "3.20 x 2.30 = 7.36",
       "stake_euro": 1.0,
       "potenzieller_gewinn_euro": 82.43,
       "begruendung": "Underdog-/Außenseiter-Kombi: Roma gewinnt das Derby, Milan ueberrascht in Neapel, Werder haelt zu Hause gegen Leverkusen (DC 1X), Bournemouth entfuehrt mindestens 1 Punkt aus London (DC X2). Quote 82.43 knapp unter dem Moonshot-Ziel 100x+ aber mit vier real plausiblen Underdog-Outcomes. Reiner Spasseinsatz. Stake Stufe 1 (0.1% Kasse): 1 EUR. QUOTEN SIND SCHAETZUNGEN - bei bet365 live pruefen, die Underdog-Quoten koennen abweichen.",
-      "stake_prozent": 0.1
+      "stake_prozent": 0.1,
+      "empfohlener_einsatz_prozent": 0.1
     }
   ],
   "lessons_angewandt": [
