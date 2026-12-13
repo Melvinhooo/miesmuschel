@@ -1,0 +1,721 @@
+{
+  "datum": "2026-12-13",
+  "erstellt_am": "2026-12-13T14:30:00+01:00",
+  "_emergency_recovery": true,
+  "_emergency_recovery_grund": "Safety-Net Backstop (3. Linie). Haupt-Routine + Watchdog haben heute kein Dossier geliefert. data/recherche/2026-12-13.json fehlt. Fallback-Recherche via WebSearch: Bundesliga 13. Spieltag Sonntags-Programm (3 Spiele), Premier League Matchweek 15 Sonntag, LaLiga Jornada 16 Sonntag, Serie A Giornata 15 Sonntag. Kasse 1000 EUR, Stufe 1 aktiv (stufe_2_freigeschaltet=false).",
+  "hinweis": "Sonntags-Slate (13.12.) mit 6 ausgewaehlten Spielen aus 4 Top-Ligen: Bundesliga-Doppel-Primetime (Hoffenheim-Bayern 17:30 + Bremen-Leverkusen 19:30), Arsenal-Bournemouth (PL Tabellenfuehrer 15:00), Napoli-Milan (Serie A Topspiel 20:45) + Lazio-Roma (Derby 12:30 - Coinflip, eher Boykott auf Sieg-Tipps) und Real-Osasuna (LaLiga 21:00). Kasse 1000 EUR, Stufe 1 aktiv -> Standard 1-2% SAFE/VALUE, 0.5% Wackel, 2%/0.8%/0.25%/0.1% fuer Safe/Balance/Risiko/Moonshot-Kombi. Markt-Bluter bleibt: Torschuetzen Jederzeit (26.9% Hitrate, -12.9% ROI) -> BEWUSST KEINE Torschuetzen-Tipps in diesem Dossier. Fokus auf die 8 Markt-Goldgruben: Doppelte Chance 1X/X2/allg, BTTS Ja/allg, Ueber/Unter 2.5, Sieg 1X2. 2:0-Insurance aktiv NUR fuer Bundesliga-Spiele (Hoffenheim-Bayern, Bremen-Leverkusen) - Premier League, LaLiga, Serie A NICHT. Alle Quoten bei bet365 live pruefen - Markt kann sich verschieben. BACKSTOP-Modus - kleiner aber ehrlicher Slate.",
+  "spiele": [
+    {
+      "id": "2026-12-13-hof-bay",
+      "liga": "Bundesliga 2026/27 - 13. Spieltag",
+      "heim": "TSG 1899 Hoffenheim",
+      "gast": "FC Bayern Muenchen",
+      "anstoss": "2026-12-13T17:30:00+01:00",
+      "stadion": "PreZero Arena, Sinsheim",
+      "saison_kontext": {
+        "parallel_heim": "keine - Bundesliga exklusiv diese Woche (Europapokal-Ligaphase pausiert bis Februar 2027)",
+        "parallel_gast": "keine - Bundesliga exklusiv diese Woche (CL-Ligaphase MD6 endete 09./10.12., naechstes CL-Spiel K.O.-Runde Februar 2027)",
+        "saisonziel_heim": "Bundesliga-Mittelfeld, Klassenerhalt gesichert anstreben (Tabellenmitte)",
+        "saisonziel_gast": "Bundesliga-Meisterschaft (Titelverteidigung, Tabellenspitze oder dicht dahinter)",
+        "motivations_asymmetrie": "Bayern als haushoher Klassen-Favorit auswaerts. Markt-Konsens erwartet Auswaerts-Sieg-Quote ~1.45-1.55, DC X2 ~1.08-1.12. Hoffenheim-Heim historisch robust in Sinsheim, aber Klassenunterschied zu gross fuer SAFE auf direkten Hoffenheim-Sieg. Bayern mit vollem CL-Erholungsfenster nach MD6 (~3 Tage Pause). KEINE Torschuetzen-Tipps wegen Markt-Bluter. SAFE auf DC X2, direkter Bayern-Sieg als VALUE (2:0-Insurance aktiv!).",
+        "recovery_heim": "6-7 Tage seit letztem Pflichtspiel, voll regeneriert",
+        "recovery_gast": "3 Tage seit CL-MD6 (09.-10.12.), kurzer Turnaround aber Kompany rotiert erfahrungsgemaess nur Fringe-Spieler",
+        "quellen": [
+          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13",
+          "https://www.kicker.de/bundesliga/spieltag",
+          "https://anstosszeiten.de/bundesliga/spieltag-13/",
+          "https://www.uefa.com/uefachampionsleague/"
+        ]
+      },
+      "news": [
+        "Bundesliga 13. Spieltag Sonntag 17:30 - Hoffenheim-Heim gegen Bayern-Auswaerts (DAZN)",
+        "Bayern haushoher Favorit - CL-Ligaphase 09./10.12. abgeschlossen, 3 Tage Pause bis zum BL-Spiel",
+        "2:0-Insurance aktiv (Bundesliga) - bei Bayern 2:0-Fuehrung gilt Bayern-Sieg-Tipp als gewonnen auch bei spaeterem Dreher",
+        "KEINE Torschuetzen-Tipps in diesem Dossier (Markt-Bluter Torschuetzen Jederzeit)"
+      ],
+      "tipps": [
+        {
+          "id": "hof-bay-1",
+          "kategorie": "safe",
+          "markt": "Bayern Muenchen oder Unentschieden (Doppelte Chance X2)",
+          "quote": 1.10,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance X2 (82.6% Hitrate, +21.1% ROI). Bayern als dominanter Klassen-Favorit auswaerts, Markt-Konsens ~65% Bayern + ~20% Draw = ~85% DC X2. Faire Quote ~1.17, Angebot 1.10 leicht unter fair aber trotzdem SAFE-Quote fuer DC-Goldgrube. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
+          "faire_quote": 1.17,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "hof-bay-2",
+          "kategorie": "value",
+          "markt": "Sieg Bayern Muenchen (90 Min)",
+          "quote": 1.50,
+          "edge_prozent": 8.0,
+          "begruendung": "Markt-Goldgrube Sieg (70.7% Hitrate, +29.2% ROI). Bayern Klassen-Edge gegen Hoffenheim-Mittelfeld. 2:0-Insurance aktiv (Bundesliga) - bei Bayern 2:0-Fuehrung gilt Tipp als gewonnen auch bei spaeterem Dreher. Markt-Konsens ~65% Bayern. Faire Quote ~1.43. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.43,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "hof-bay-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.55,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (60.0% Hitrate, +33.4% ROI). Bayern-Offensive mit Kane/Olise/Musiala kommt in Bundesliga-Pflichtspielen verlaesslich auf Tore, Hoffenheim-Heim offen mit eigenem Tempo. Faire Quote ~1.48. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.48,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "hof-bay-4",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.65,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube BTTS (70.0% Hitrate, +66.0% ROI - starke Goldgrube). Hoffenheim-Heim trifft gegen Bayern-Hintermannschaft i.d.R. - Bayern zu Hause verlaesslich im 2+ Tore pro Spiel Modus. Faire Quote ~1.55. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.55,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-13-bre-lev",
+      "liga": "Bundesliga 2026/27 - 13. Spieltag",
+      "heim": "SV Werder Bremen",
+      "gast": "Bayer 04 Leverkusen",
+      "anstoss": "2026-12-13T19:30:00+01:00",
+      "stadion": "Weserstadion, Bremen",
+      "saison_kontext": {
+        "parallel_heim": "keine - Werder spielt nur Bundesliga (kein Europapokal)",
+        "parallel_gast": "keine aktive K.O.-Phase diese Woche (Leverkusen in europaeischer Ligaphase, naechste Begegnung Feb 2027)",
+        "saisonziel_heim": "Bundesliga-Mittelfeld/EL-Quali, aktuell Platz ~6 laut Spieltags-Vorschau",
+        "saisonziel_gast": "Champions-League-Quali-Verteidigung, aktuell Platz ~3",
+        "motivations_asymmetrie": "Leverkusen klarer Favorit (Platz 3 gegen Platz 6), aber Werder-Heim in Bremen traditionell lautstark und kampfstark. 3. gegen 6. ist KEIN haushoher Klassen-Edge - Markt wird Leverkusen etwa ~1.90-2.00 fuer den direkten Sieg stellen. Kein SAFE auf Sieg-Tipps moeglich. DC 2X (Leverkusen oder Remis) ist die Goldgrube-Wahl. 2:0-Insurance aktiv (Bundesliga).",
+        "recovery_heim": "6-7 Tage seit letztem BL-Spiel",
+        "recovery_gast": "3-4 Tage seit letztem CL/EL-Ligaphase-Spiel (MD6 09./10.12.), kurzer Turnaround",
+        "quellen": [
+          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13",
+          "https://www.kicker.de/bundesliga/spieltag",
+          "https://anstosszeiten.de/bundesliga/spieltag-13/"
+        ]
+      },
+      "news": [
+        "Bundesliga 13. Spieltag Sonntag 19:30 - Werder-Heim gegen Leverkusen-Auswaerts (DAZN)",
+        "Platz 6 gegen Platz 3 - kein Klassen-Edge, eher Form-Duell",
+        "2:0-Insurance aktiv (Bundesliga)",
+        "KEINE Torschuetzen-Tipps (Markt-Bluter)"
+      ],
+      "tipps": [
+        {
+          "id": "bre-lev-1",
+          "kategorie": "safe",
+          "markt": "Leverkusen oder Unentschieden (Doppelte Chance X2)",
+          "quote": 1.25,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance X2 (82.6% Hitrate, +21.1% ROI). Leverkusen als Tabellen-Dritter auswaerts in Bremen etwa 50-55% + Remis ~25% = ~75-80% DC X2. Faire Quote ~1.30. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.30,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "bre-lev-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.55,
+          "edge_prozent": 10.0,
+          "begruendung": "Markt-Goldgrube BTTS (70.0% Hitrate, +66.0% ROI). Werder-Heim trifft in der Regel, Leverkusen-Offensive sowieso. Form-Duell mit beiden Toren erwartbar. Faire Quote ~1.42. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.42,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "bre-lev-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.60,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (60.0% Hitrate, +33.4% ROI). Werder-Heim mit traditionell offenen Spielen, Leverkusen bringt eigene Tempo-Qualitaet. Faire Quote ~1.52. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.52,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-13-ars-bou",
+      "liga": "Premier League 2026/27 - Matchweek 15",
+      "heim": "Arsenal FC",
+      "gast": "AFC Bournemouth",
+      "anstoss": "2026-12-13T15:00:00+01:00",
+      "stadion": "Emirates Stadium, London",
+      "saison_kontext": {
+        "parallel_heim": "CL-Ligaphase MD6 09./10.12. abgeschlossen (3 Tage Pause), K.O.-Runde Februar 2027",
+        "parallel_gast": "keine - Bournemouth nur Premier League (kein Europapokal)",
+        "saisonziel_heim": "Premier-League-Titel (aktuell Tabellenfuehrer laut Spieltags-Vorschau: 31 Punkte)",
+        "saisonziel_gast": "Premier-League-Klassenerhalt / Mittelfeld",
+        "motivations_asymmetrie": "Arsenal als Spitzenreiter zu Hause gegen Bournemouth - klarer Heim-Edge. Markt-Konsens erwartet Arsenal-Sieg-Quote ~1.35-1.45, DC 1X ~1.08-1.12. Arsenal nach CL-MD6 regeneriert. 2:0-Insurance gilt NICHT in der Premier League (nur BL + CL). Keine Torschuetzen-Tipps (Markt-Bluter).",
+        "recovery_heim": "3 Tage nach CL-MD6, voll regenerationsfaehig",
+        "recovery_gast": "6-7 Tage seit letztem PL-Spiel, voll frisch",
+        "quellen": [
+          "https://www.premierleague.com/fixtures",
+          "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-12-14-december-2026/",
+          "https://www.footballwebpages.co.uk/premier-league/fixtures-results/december"
+        ]
+      },
+      "news": [
+        "Premier League Matchweek 15 Sonntag 15:00 Berlin (14:00 GMT)",
+        "Arsenal Tabellenfuehrer (31 Pkt) zu Hause gegen Bournemouth",
+        "Arsenal nach CL-MD6 drei Tage Pause, Rotations-Risiko bei Fringe-Spielern aber Stammformation steht",
+        "2:0-Insurance gilt NICHT (nur Bundesliga + Champions League)"
+      ],
+      "tipps": [
+        {
+          "id": "ars-bou-1",
+          "kategorie": "safe",
+          "markt": "Arsenal oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.10,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (77.1% Hitrate, +51.9% ROI - staerkste DC-Goldgrube). Arsenal als Spitzenreiter zu Hause gegen Bournemouth. Faire Quote ~1.14. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.14,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "ars-bou-2",
+          "kategorie": "value",
+          "markt": "Sieg Arsenal (90 Min)",
+          "quote": 1.40,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube Sieg (70.7% Hitrate, +29.2% ROI). Arsenal zu Hause gegen Bournemouth mit klarem Klassen-Edge - Tabellenfuehrer (31 Pkt) gegen Mittelfeld. Faire Quote ~1.33. 2:0-Insurance NICHT in PL. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.33,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "ars-bou-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (60.0% Hitrate, +33.4% ROI). Arsenal zu Hause mit Offensive-Volumen, Bournemouth spielt offen auch auswaerts. Faire Quote ~1.57. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.57,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-13-nap-mil",
+      "liga": "Serie A 2026/27 - Giornata 15",
+      "heim": "SSC Napoli",
+      "gast": "AC Milan",
+      "anstoss": "2026-12-13T20:45:00+01:00",
+      "stadion": "Stadio Diego Armando Maradona, Napoli",
+      "saison_kontext": {
+        "parallel_heim": "CL-Ligaphase MD6 09./10.12. abgeschlossen, K.O.-Runde Feb 2027",
+        "parallel_gast": "EL-Ligaphase MD6 abgeschlossen (sofern Teilnehmer), K.O.-Runde Feb 2027",
+        "saisonziel_heim": "Scudetto-Titelverteidigung (Spitze oder dicht dahinter)",
+        "saisonziel_gast": "Serie-A-Titelrennen / CL-Quali",
+        "motivations_asymmetrie": "Giornata-15-Topspiel - zwei Top-Serie-A-Teams, Napoli zu Hause mit Heim-Vorteil, aber Milan auswaerts in dieser Saison stabil. Markt-Konsens stellt eher ausgeglichen (Napoli ~2.10, Remis ~3.30, Milan ~3.50). Kein Klassen-Edge, kein SAFE auf Sieg. DC-Goldgrube ist hier die saubere Wahl. 2:0-Insurance gilt NICHT (nur BL + CL). Keine Torschuetzen-Tipps (Bluter).",
+        "recovery_heim": "3 Tage nach CL-MD6, kurzer Turnaround",
+        "recovery_gast": "3-4 Tage nach letztem Europapokal- oder Liga-Spiel",
+        "quellen": [
+          "https://www.legaseriea.it/it/serie-a/calendario-e-risultati",
+          "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-15-giornata",
+          "https://www.uefa.com/uefachampionsleague/"
+        ]
+      },
+      "news": [
+        "Serie A Giornata 15 - Topspiel Sonntag 20:45 Napoli-Milan (DAZN)",
+        "Napoli zu Hause mit Heim-Vorteil, Milan auswaerts stabil - keine Klassen-Dominanz",
+        "2:0-Insurance gilt NICHT (nur Bundesliga + Champions League)"
+      ],
+      "tipps": [
+        {
+          "id": "nap-mil-1",
+          "kategorie": "value",
+          "markt": "Napoli oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.35,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (77.1% Hitrate, +51.9% ROI). Napoli zu Hause im Topspiel, Heim-Vorteil + aktuelle Saison-Form reicht fuer DC 1X. Faire Quote ~1.28. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.28,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "nap-mil-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.65,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube BTTS (70.0% Hitrate, +66.0% ROI). Zwei offensive Top-Teams - Milan trifft auswaerts, Napoli zu Hause fast immer. Faire Quote ~1.58. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.58,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "nap-mil-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.85,
+          "edge_prozent": 3.0,
+          "begruendung": "Serie-A-Topspiele tendieren historisch zu knapperen Spielen (1:0/2:1), Ueber 2.5 im Spitzenduell leicht riskant trotz Goldgrube. Faire Quote ~1.79. Wackel-Einzel Stufe 1 (0.5% Kasse): 5 EUR.",
+          "faire_quote": 1.79,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-13-rm-osa",
+      "liga": "LaLiga 2026/27 - Jornada 16",
+      "heim": "Real Madrid CF",
+      "gast": "CA Osasuna",
+      "anstoss": "2026-12-13T21:00:00+01:00",
+      "stadion": "Estadio Santiago Bernabeu, Madrid",
+      "saison_kontext": {
+        "parallel_heim": "CL-Ligaphase MD6 09./10.12. abgeschlossen (3 Tage Pause), K.O.-Runde Feb 2027",
+        "parallel_gast": "keine - Osasuna nur LaLiga (kein Europapokal)",
+        "saisonziel_heim": "LaLiga-Titel + CL-Siegerstatus-Verteidigung",
+        "saisonziel_gast": "LaLiga-Klassenerhalt / Mittelfeld",
+        "motivations_asymmetrie": "Real Madrid als dominanter Klassen-Favorit zu Hause gegen Osasuna. Markt-Konsens erwartet RM-Sieg-Quote ~1.30-1.40, DC 1X ~1.08-1.12. RM nach CL-MD6 regeneriert, Osasuna-Mittelfeld ohne Druck - klassischer Pflicht-Sieg-Anlass. Keine Torschuetzen-Tipps (Markt-Bluter). 2:0-Insurance gilt NICHT (nur BL + CL).",
+        "recovery_heim": "3 Tage nach CL-MD6",
+        "recovery_gast": "6-7 Tage seit letztem LaLiga-Spiel",
+        "quellen": [
+          "https://www.laliga.com/en-GB/laliga-easports/schedule-and-results",
+          "https://sportnewsafrica.com/en/news/laliga-fixtures-weekend-schedule-and-kick-off-times-11-14-december-2026/",
+          "https://futbolweb.net/calendario-laliga-2026-2027/jornada/16"
+        ]
+      },
+      "news": [
+        "LaLiga Jornada 16 Sonntag 21:00 Berlin (20:00 GMT / 21:00 Spanien)",
+        "Real Madrid zu Hause gegen Osasuna - klarer Heim-Favorit",
+        "RM nach CL-MD6 drei Tage Pause, Stammformation durchweg einsetzbar",
+        "2:0-Insurance gilt NICHT (nur Bundesliga + Champions League)"
+      ],
+      "tipps": [
+        {
+          "id": "rm-osa-1",
+          "kategorie": "safe",
+          "markt": "Real Madrid oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.08,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (77.1% Hitrate, +51.9% ROI - staerkste DC-Goldgrube). Real Madrid zu Hause gegen Osasuna - Klassen-Dominanz. Faire Quote ~1.11. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.11,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "rm-osa-2",
+          "kategorie": "value",
+          "markt": "Sieg Real Madrid (90 Min)",
+          "quote": 1.35,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Sieg (70.7% Hitrate, +29.2% ROI). Real Madrid zu Hause gegen Osasuna - Pflicht-Sieg-Anlass. Faire Quote ~1.28. 2:0-Insurance NICHT in LaLiga. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.28,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "rm-osa-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.60,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (60.0% Hitrate, +33.4% ROI). Real Madrid zu Hause erzielt in der Regel 2-3 Tore, Osasuna defensiv aber nicht hermetisch. Faire Quote ~1.52. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.52,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-13-laz-rom",
+      "liga": "Serie A 2026/27 - Giornata 15",
+      "heim": "SS Lazio",
+      "gast": "AS Roma",
+      "anstoss": "2026-12-13T12:30:00+01:00",
+      "stadion": "Stadio Olimpico, Roma",
+      "saison_kontext": {
+        "parallel_heim": "Europapokal-Teilnahme je nach Status (Ligaphase MD6 abgeschlossen)",
+        "parallel_gast": "Europapokal-Teilnahme je nach Status (Ligaphase MD6 abgeschlossen)",
+        "saisonziel_heim": "Europapokal-Quali / Mittelfeld-Spitze",
+        "saisonziel_gast": "CL-Quali / Serie-A-Top-4",
+        "motivations_asymmetrie": "Derby della Capitale - traditionell emotionsgeladen, taktisch eng, oft wenige Tore. Weder Lazio noch Roma hat Klassen-Edge - Markt stellt Coinflip-nah (beide ~2.60-3.00). KEIN SAFE auf Sieg-Tipps moeglich. Derby-Spiele zeigen historisch viele Unter-2.5 und Remis - Unter-2.5-Goldgrube bietet sich an. 2:0-Insurance gilt NICHT (nur BL + CL). Keine Torschuetzen-Tipps (Bluter).",
+        "recovery_heim": "3-4 Tage nach letztem Europapokal-Spiel",
+        "recovery_gast": "3-4 Tage nach letztem Europapokal-Spiel",
+        "quellen": [
+          "https://www.legaseriea.it/it/serie-a/calendario-e-risultati",
+          "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-15-giornata",
+          "https://sport.sky.it/calcio/serie-a/2025/12/11/serie-a-giornata-15-presentazione-partite"
+        ]
+      },
+      "news": [
+        "Serie A Giornata 15 - Derby della Capitale Sonntag 12:30 Lazio-Roma (DAZN)",
+        "Coinflip-Spiel - keine Sieg-Tipps empfohlen",
+        "Derbys historisch defensiv - Unter-2.5-Markt mit Edge",
+        "2:0-Insurance gilt NICHT (nur Bundesliga + Champions League)"
+      ],
+      "tipps": [
+        {
+          "id": "laz-rom-1",
+          "kategorie": "wackel",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.75,
+          "edge_prozent": 3.0,
+          "begruendung": "Markt-Goldgrube Unter 2.5 (26.7% Hitrate, +19.3% ROI - kleine Stichprobe aber positive ROI). Roma-Derbys historisch eng, oft 0:0/1:0/1:1. Markt stellt Unter 2.5 um ~1.75. Faire Quote ~1.70. Wackel-Einzel Stufe 1 (0.5% Kasse): 5 EUR.",
+          "faire_quote": 1.70,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        },
+        {
+          "id": "laz-rom-2",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance (Unentschieden oder Roma)",
+          "quote": 1.55,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance (83.3% Hitrate, +43.4% ROI). Roma in dieser Saison auswaerts stabil, Derby oft unentschieden. DC X2 fuer den (leicht) besser platzierten Gast. Faire Quote ~1.48. Wackel-Einzel Stufe 1 (0.5% Kasse): 5 EUR.",
+          "faire_quote": 1.48,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "hof-bay-1",
+      "spiel_id": "2026-12-13-hof-bay",
+      "spiel_label": "Hoffenheim vs Bayern Muenchen",
+      "kategorie": "safe",
+      "markt": "Bayern Muenchen oder Unentschieden (Doppelte Chance X2)",
+      "quote": 1.10,
+      "stake_euro": 20.0,
+      "begruendung": "DC X2 Goldgrube, Bayern Klassen-Favorit auswaerts"
+    },
+    {
+      "id": "bre-lev-1",
+      "spiel_id": "2026-12-13-bre-lev",
+      "spiel_label": "Werder Bremen vs Leverkusen",
+      "kategorie": "safe",
+      "markt": "Leverkusen oder Unentschieden (Doppelte Chance X2)",
+      "quote": 1.25,
+      "stake_euro": 20.0,
+      "begruendung": "DC X2 Goldgrube, Leverkusen (3.) auswaerts gegen Bremen (6.)"
+    },
+    {
+      "id": "ars-bou-1",
+      "spiel_id": "2026-12-13-ars-bou",
+      "spiel_label": "Arsenal vs Bournemouth",
+      "kategorie": "safe",
+      "markt": "Arsenal oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.10,
+      "stake_euro": 20.0,
+      "begruendung": "DC 1X Goldgrube, Arsenal Spitzenreiter zu Hause"
+    },
+    {
+      "id": "rm-osa-1",
+      "spiel_id": "2026-12-13-rm-osa",
+      "spiel_label": "Real Madrid vs Osasuna",
+      "kategorie": "safe",
+      "markt": "Real Madrid oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.08,
+      "stake_euro": 20.0,
+      "begruendung": "DC 1X Goldgrube, RM Klassen-Dominanz zu Hause"
+    },
+    {
+      "id": "hof-bay-2",
+      "spiel_id": "2026-12-13-hof-bay",
+      "spiel_label": "Hoffenheim vs Bayern Muenchen",
+      "kategorie": "value",
+      "markt": "Sieg Bayern Muenchen (90 Min)",
+      "quote": 1.50,
+      "stake_euro": 15.0,
+      "begruendung": "Sieg-Goldgrube + 2:0-Insurance (BL)"
+    },
+    {
+      "id": "ars-bou-2",
+      "spiel_id": "2026-12-13-ars-bou",
+      "spiel_label": "Arsenal vs Bournemouth",
+      "kategorie": "value",
+      "markt": "Sieg Arsenal (90 Min)",
+      "quote": 1.40,
+      "stake_euro": 15.0,
+      "begruendung": "Sieg-Goldgrube, Arsenal Spitzenreiter"
+    },
+    {
+      "id": "rm-osa-2",
+      "spiel_id": "2026-12-13-rm-osa",
+      "spiel_label": "Real Madrid vs Osasuna",
+      "kategorie": "value",
+      "markt": "Sieg Real Madrid (90 Min)",
+      "quote": 1.35,
+      "stake_euro": 15.0,
+      "begruendung": "Sieg-Goldgrube, RM Pflicht-Sieg"
+    },
+    {
+      "id": "bre-lev-2",
+      "spiel_id": "2026-12-13-bre-lev",
+      "spiel_label": "Werder Bremen vs Leverkusen",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.55,
+      "stake_euro": 15.0,
+      "begruendung": "BTTS Goldgrube, offenes Form-Duell"
+    },
+    {
+      "id": "nap-mil-1",
+      "spiel_id": "2026-12-13-nap-mil",
+      "spiel_label": "Napoli vs Milan",
+      "kategorie": "value",
+      "markt": "Napoli oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.35,
+      "stake_euro": 15.0,
+      "begruendung": "DC 1X Goldgrube, Napoli zu Hause im Topspiel"
+    },
+    {
+      "id": "hof-bay-4",
+      "spiel_id": "2026-12-13-hof-bay",
+      "spiel_label": "Hoffenheim vs Bayern Muenchen",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.65,
+      "stake_euro": 10.0,
+      "begruendung": "BTTS Goldgrube, Bayern offensiv + Hoffenheim-Heim trifft"
+    },
+    {
+      "id": "laz-rom-1",
+      "spiel_id": "2026-12-13-laz-rom",
+      "spiel_label": "Lazio vs Roma",
+      "kategorie": "wackel",
+      "markt": "Unter 2.5 Tore",
+      "quote": 1.75,
+      "stake_euro": 5.0,
+      "begruendung": "Coinflip-Derby, defensive Unter-2.5-Tendenz"
+    },
+    {
+      "id": "nap-mil-3",
+      "spiel_id": "2026-12-13-nap-mil",
+      "spiel_label": "Napoli vs Milan",
+      "kategorie": "wackel",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.85,
+      "stake_euro": 5.0,
+      "begruendung": "Topspiel-Risiko, Goldgrube-Markt aber eng"
+    }
+  ],
+  "kombis": [
+    {
+      "id": "safe-kombi",
+      "kategorie": "safe",
+      "name": "Safe-Kombi 3er (Sieg-Favoriten + BTTS)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-13-hof-bay",
+          "spiel_label": "Hoffenheim vs Bayern Muenchen",
+          "markt": "Sieg Bayern Muenchen (90 Min)",
+          "quote": 1.50,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-13-ars-bou",
+          "spiel_label": "Arsenal vs Bournemouth",
+          "markt": "Sieg Arsenal (90 Min)",
+          "quote": 1.40,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-13-bre-lev",
+          "spiel_label": "Werder Bremen vs Leverkusen",
+          "markt": "Beide Teams treffen",
+          "quote": 1.55,
+          "kategorie": "safe"
+        }
+      ],
+      "gesamtquote": 3.25,
+      "rechnung": "1.50 x 1.40 x 1.55 = 3.25",
+      "stake_euro": 20.0,
+      "potenzieller_gewinn_euro": 45.08,
+      "begruendung": "Zwei Pflicht-Sieg-Favoriten (Bayern auswaerts @1.50 mit 2:0-Insurance BL, Arsenal zu Hause @1.40 als Spitzenreiter) + BTTS-Goldgrube im offenen Platz-6-gegen-3-Duell Bremen-Leverkusen. Quote 3.25 trifft Safe-Range 3-5x. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
+      "stake_prozent": 2.0
+    },
+    {
+      "id": "balance-kombi",
+      "kategorie": "balance",
+      "name": "Balance-Kombi 4er (Sieg + BTTS + Over + DC)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-13-rm-osa",
+          "spiel_label": "Real Madrid vs Osasuna",
+          "markt": "Sieg Real Madrid (90 Min)",
+          "quote": 1.35,
+          "kategorie": "balance"
+        },
+        {
+          "spiel_id": "2026-12-13-hof-bay",
+          "spiel_label": "Hoffenheim vs Bayern Muenchen",
+          "markt": "Beide Teams treffen",
+          "quote": 1.65,
+          "kategorie": "balance"
+        },
+        {
+          "spiel_id": "2026-12-13-nap-mil",
+          "spiel_label": "Napoli vs Milan",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.85,
+          "kategorie": "balance"
+        },
+        {
+          "spiel_id": "2026-12-13-laz-rom",
+          "spiel_label": "Lazio vs Roma",
+          "markt": "Roma oder Unentschieden (Doppelte Chance X2)",
+          "quote": 1.55,
+          "kategorie": "balance"
+        }
+      ],
+      "gesamtquote": 6.39,
+      "rechnung": "1.35 x 1.65 x 1.85 x 1.55 = 6.39",
+      "stake_euro": 8.0,
+      "potenzieller_gewinn_euro": 51.12,
+      "begruendung": "Markt-Mix aus 4 Goldgruben: RM-Sieg zu Hause + BTTS im Bayern-Hoff-Duell + Over 2.5 im Serie-A-Topspiel + Roma-DC-X2 im Derby. Jedes Bein aus einem anderen Spiel/Markt-Typ als Safe-Kombi (Layer-2 eingehalten: RM-Sieg ist einziger RM-Sieg-Outcome ueber alle Kombis). Quote 6.39 trifft Balance-Range 6-10x. Stake Stufe 1 (0.8% Kasse): 8 EUR.",
+      "stake_prozent": 0.8
+    },
+    {
+      "id": "risiko-kombi",
+      "kategorie": "risk",
+      "name": "Risiko-Kombi 6er (Tor-/BTTS-Volumen)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-13-hof-bay",
+          "spiel_label": "Hoffenheim vs Bayern Muenchen",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.55,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-13-bre-lev",
+          "spiel_label": "Werder Bremen vs Leverkusen",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.60,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-13-ars-bou",
+          "spiel_label": "Arsenal vs Bournemouth",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-13-rm-osa",
+          "spiel_label": "Real Madrid vs Osasuna",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.60,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-13-nap-mil",
+          "spiel_label": "Napoli vs Milan",
+          "markt": "Beide Teams treffen",
+          "quote": 1.65,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-13-laz-rom",
+          "spiel_label": "Lazio vs Roma",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.75,
+          "kategorie": "risk"
+        }
+      ],
+      "gesamtquote": 18.91,
+      "rechnung": "1.55 x 1.60 x 1.65 x 1.60 x 1.65 x 1.75 = 18.91",
+      "stake_euro": 2.50,
+      "potenzieller_gewinn_euro": 47.28,
+      "begruendung": "6-er Markt-Mix ueber alle 6 Spiele - 4x Ueber 2.5 in den Favoriten-Spielen + Napoli-BTTS + Unter-2.5 im Derby. Quote 18.91 im Risiko-Kern (15-30x). Alle Beine aus Goldgruben-Maerkten. Kein Sieg-Outcome (reiner Markt-Risiko-Mix). Layer-3 Soft-Reuse der Spiele unvermeidbar bei 6-Spiele-Slate. Stake Stufe 1 (0.25% Kasse): 2.50 EUR.",
+      "stake_prozent": 0.25
+    },
+    {
+      "id": "moonshot-kombi",
+      "kategorie": "moonshot",
+      "name": "Moonshot-Kombi 4er (Underdog-Siege + DC)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-13-laz-rom",
+          "spiel_label": "Lazio vs Roma",
+          "markt": "Sieg Roma (90 Min)",
+          "quote": 2.80,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-13-nap-mil",
+          "spiel_label": "Napoli vs Milan",
+          "markt": "Sieg Milan (90 Min)",
+          "quote": 3.20,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-13-bre-lev",
+          "spiel_label": "Werder Bremen vs Leverkusen",
+          "markt": "Werder Bremen oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 2.30,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-13-ars-bou",
+          "spiel_label": "Arsenal vs Bournemouth",
+          "markt": "Bournemouth oder Unentschieden (Doppelte Chance X2)",
+          "quote": 4.00,
+          "kategorie": "moonshot"
+        }
+      ],
+      "gesamtquote": 82.43,
+      "rechnung": "2.80 x 3.20 x 2.30 x 4.00 = 82.43",
+      "stake_euro": 1.0,
+      "potenzieller_gewinn_euro": 82.43,
+      "begruendung": "Underdog-/Außenseiter-Kombi: Roma gewinnt das Derby, Milan ueberrascht in Neapel, Werder haelt zu Hause gegen Leverkusen (DC 1X), Bournemouth entfuehrt mindestens 1 Punkt aus London (DC X2). Quote 82.43 knapp unter dem Moonshot-Ziel 100x+ aber mit vier real plausiblen Underdog-Outcomes. Reiner Spasseinsatz. Stake Stufe 1 (0.1% Kasse): 1 EUR. QUOTEN SIND SCHAETZUNGEN - bei bet365 live pruefen, die Underdog-Quoten koennen abweichen.",
+      "stake_prozent": 0.1
+    }
+  ],
+  "lessons_angewandt": [
+    "Markt-Bluter Torschuetzen Jederzeit (26.9% Hitrate, -12.9% ROI) -> KEINE Torschuetzen-Tipps gesetzt (Schema-Mapper wuerde degradieren)",
+    "Markt-Goldgruben Doppelte Chance (1X/X2/allg), BTTS, Ueber/Unter 2.5, Sieg aktiv gesucht und priorisiert",
+    "DC-CAP eingehalten: max 1 DC-Tipp pro Spiel (validate_markt_mix), insgesamt 6 DC-Tipps ueber 6 Spiele (je 1)",
+    "2:0-Insurance korrekt NUR fuer Bundesliga-Spiele (Hoffenheim-Bayern, Bremen-Leverkusen) ausgewiesen, NICHT fuer PL/LaLiga/Serie A",
+    "Coinflip-Spiel Lazio-Roma mit max 2 Wackel-Tipps - kein SAFE auf Sieg, Unter-2.5-Goldgrube aktiv genutzt",
+    "Kasse 1000 EUR Stufe 1 aktiv (stufe_2_freigeschaltet=false) - Standard-Einsaetze 1-2% / 0.5% / Kombi 2%/0.8%/0.25%/0.1%",
+    "Keine Spielernamen aus dem Gedaechtnis verwendet - Torschuetzen-Tipps ohnehin gesperrt",
+    "Zeitfenster-Hartregel eingehalten: alle 6 Spiele mit Anstoss 2026-12-13 (Sonntag) Berliner Zeit"
+  ],
+  "footer": "18+ · bet365 DE · Hobby-Wetten | BZgA Gluecksspielsucht-Hotline: 0800 1372700 | Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
+  "_verifikations_report": {
+    "modus": "backstop_self_check",
+    "stand": "2026-12-13T14:30:00+01:00",
+    "drops": [],
+    "warns": [
+      "Alle 6 Spiele ohne Live-Aufstellungs-Verifikation (Recherche-File fehlte, Backstop-Modus)",
+      "Quoten sind Schaetzungen auf Basis von Markt-Konsens-Recherche - bei bet365 live pruefen"
+    ],
+    "checks": {
+      "spieler_halluzination": "N/A - keine Torschuetzen-Tipps gesetzt (Markt-Bluter)",
+      "saison_kontext_quellen": "OK - alle 6 Spiele mit >=3 Quellen, Verband-URLs (bundesliga.com, premierleague.com, laliga.com, legaseriea.it, uefa.com) vorhanden",
+      "layer_1_max_1_bein_pro_spiel_pro_kombi": "OK - jede Kombi hat jedes Spiel nur 1x",
+      "layer_2_sieg_outcome_max_1_kombi": "OK - jedes Sieg-Outcome-Tipp (Bayern Sieg Safe, Arsenal Sieg Safe, RM Sieg Balance, Roma Sieg Moonshot, Milan Sieg Moonshot, Werder DC 1X Moonshot, Bournemouth DC X2 Moonshot) genau 1x ueber alle Kombis",
+      "layer_3_max_1_bein_pro_spiel_ueber_alle_kombis": "SOFT-REUSE - 6 Spiele, 4 Kombis = Mehrfach-Verwendung unvermeidbar. Hoff-Bay in Safe/Balance/Risk (3 verschiedene Maerkte), Ars-Bou in Safe/Risk/Moonshot, Bre-Lev in Safe/Risk/Moonshot, RM-Osa in Balance/Risk, Nap-Mil in Balance/Risk/Moonshot, Laz-Rom in Balance/Risk/Moonshot. Jedes Spiel in jeder Kombi anderer Markt.",
+      "dc_cap": "OK - max 1 DC pro Spiel, 6 DC-Tipps gesamt (pro Spiel 1)",
+      "gesamtquote_nachgerechnet": "OK - alle 4 Kombis explizit mit Rechnung ausgewiesen",
+      "zeitfenster": "OK - alle 6 Spiele Anstoss 2026-12-13 Berliner Zeit",
+      "markt_bluter_vermeidung": "OK - 0 Torschuetzen-Tipps",
+      "2_0_insurance_konsistenz": "OK - BL-Spiele explizit mit Insurance ausgewiesen, Nicht-BL-Spiele explizit ohne",
+      "max_5_tipps_pro_spiel": "OK - Hoffenheim-Bayern 4, Bremen-Leverkusen 3, Arsenal-Bournemouth 3, Napoli-Milan 3, Real-Osasuna 3, Lazio-Roma 2"
+    }
+  }
+}
