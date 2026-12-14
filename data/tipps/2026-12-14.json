@@ -1,0 +1,647 @@
+{
+  "datum": "2026-12-14",
+  "erstellt_am": "2026-12-14T14:00:00+01:00",
+  "_emergency_recovery": true,
+  "_emergency_recovery_grund": "Safety-Net Backstop (3. Linie). Haupt-Routine + Watchdog haben heute kein Dossier geliefert. data/recherche/2026-12-14.json fehlt (nur .gitkeep). Fallback-Recherche via WebSearch: Serie A Giornata 15 Montagsspiele (Atalanta-Genoa 18:30, Juventus-Monza 20:45), LaLiga Jornada 16 Montagsspiel (Espanyol-Celta 21:00), Premier League Matchweek 15 Montagsabend (Hull-Tottenham 21:00 Berliner Zeit / 20:00 GMT). Kasse 1000 EUR, Stufe 1 aktiv (stufe_2_freigeschaltet=false).",
+  "hinweis": "Ruhiger Montag mit 4 Spielen aus 3 Top-Ligen: Serie-A-Doppel (Atalanta-Genoa 18:30 + Juventus-Monza 20:45), LaLiga Montagsspiel (Espanyol-Celta 21:00) und Premier-League-Abendspiel Hull-Tottenham 21:00 Berlin. Zwei klare Favoritenspiele (Juve + Atalanta zu Hause gegen Mittel-/Abstiegskandidaten) und zwei Coinflips (Espanyol-Celta beide draw-lastig, Hull-Tottenham enges Mittelfeld-Duell Platz 9 gegen 10). Kasse 1000 EUR, Stufe 1 aktiv -> Standard 1-2% SAFE/VALUE, 0.5% Wackel, 2%/0.8%/0.25%/0.1% fuer Safe/Balance/Risiko/Moonshot-Kombi. Markt-Bluter: Torschuetzen Jederzeit (26.9% Hitrate, -12.9% ROI) -> BEWUSST KEINE Torschuetzen-Tipps in diesem Dossier. Fokus auf die 8 Markt-Goldgruben: Doppelte Chance 1X/X2/allg, BTTS Ja/allg, Ueber/Unter 2.5, Sieg 1X2. 2:0-Insurance NICHT aktiv (keine Bundesliga + keine Champions League heute - Serie A/LaLiga/PL sind nicht von der bet365-DE-Aktionsregel abgedeckt). Alle Quoten bei bet365 live pruefen - Markt kann sich verschieben. BACKSTOP-Modus - kleiner aber ehrlicher Slate. Moonshot erreicht mit nur 4 Spielen + Bluter-Sperre auf Torschuetzen nicht ganz 100x+ (realistisch ~25x) - ehrlich ausgewiesen.",
+  "spiele": [
+    {
+      "id": "2026-12-14-ata-gen",
+      "liga": "Serie A 2026/27 - Giornata 15",
+      "heim": "Atalanta BC",
+      "gast": "Genoa CFC",
+      "anstoss": "2026-12-14T18:30:00+01:00",
+      "stadion": "New Balance Arena (Gewiss Stadium), Bergamo",
+      "saison_kontext": {
+        "parallel_heim": "keine aktive K.O.-Phase diese Woche (Atalanta in CL-Ligaphase, MD6 am 09./10.12. abgeschlossen, K.O.-Runde Feb 2027)",
+        "parallel_gast": "keine - Genoa nur Serie A (kein Europapokal)",
+        "saisonziel_heim": "CL-Quali / Europapokal-Ambition - Atalanta historisch im Top-7-Bereich, nach 14 Spieltagen Mittelfeld-Spitze",
+        "saisonziel_gast": "Serie-A-Klassenerhalt - Genoa in der Abstiegszone bis unteres Mittelfeld",
+        "motivations_asymmetrie": "Atalanta als klarer Heim-Favorit in Bergamo (historisch stark zu Hause: 25 von 57 offiziellen Heimspielen gegen Genoa gewonnen). xG-Ranking Serie A 2025/26: Atalanta #3 hinter Inter & Juve - offensiv ueberlegen. Genoa 2026/27 konzediert viele Tore aus Standardsituationen (im Vorjahr Spitzenwert, defensive Set-Piece-Anfaelligkeit). Markt-Konsens erwartet Atalanta-Sieg ~1.65-1.75, DC 1X ~1.13-1.17. Klassischer Heim-Favorit-Anlass mit BTTS-Risiko (Genoa trifft auswaerts durchaus). 2:0-Insurance gilt NICHT (nur BL + CL).",
+        "recovery_heim": "3-4 Tage seit letztem CL-MD6-Spiel (09./10.12.), kurzer Turnaround aber ueblich fuer Serie-A-Top-Teams",
+        "recovery_gast": "6-7 Tage seit letztem Serie-A-Spiel, voll frisch",
+        "quellen": [
+          "https://www.legaseriea.it/it/serie-a/calendario-e-risultati",
+          "https://en.legaseriea.it/serie-a/news/atalanta-face-genoa-for-a-european-spot",
+          "https://www.espn.com/soccer/standings/_/league/ita.1",
+          "https://www.uefa.com/uefachampionsleague/"
+        ]
+      },
+      "news": [
+        "Serie A Giornata 15 - Montag 18:30 Atalanta zu Hause gegen Genoa (DAZN)",
+        "Atalanta mit Top-3-xG-Rang in Serie A - offensiv ueberlegen",
+        "Genoa historisch set-piece-anfaellig in Defensive - BTTS-Risiko",
+        "Atalanta 3-4 Tage nach CL-MD6, aber Stammformation steht",
+        "KEINE Torschuetzen-Tipps in diesem Dossier (Markt-Bluter Torschuetzen Jederzeit)",
+        "2:0-Insurance gilt NICHT (Serie A, nicht BL/CL)"
+      ],
+      "tipps": [
+        {
+          "id": "ata-gen-1",
+          "kategorie": "safe",
+          "markt": "Atalanta oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.15,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (77.1% Hitrate, +51.9% ROI - staerkste DC-Goldgrube). Atalanta als klarer Heim-Favorit in Bergamo gegen Abstiegs-/Mittelfeldteam Genoa. Markt-Konsens ~60% Atalanta + ~22% Draw = ~82% DC 1X. Faire Quote ~1.21. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
+          "faire_quote": 1.21,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "ata-gen-2",
+          "kategorie": "value",
+          "markt": "Sieg Atalanta (90 Min)",
+          "quote": 1.7,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube Sieg (70.7% Hitrate, +29.2% ROI). Atalanta zu Hause mit Top-3-xG, Genoa defensiv verwundbar. Historisch gegen Genoa dominant in Bergamo. Faire Quote ~1.59. 2:0-Insurance NICHT in Serie A. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.59,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "ata-gen-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.6,
+          "edge_prozent": 8.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (60.0% Hitrate, +33.4% ROI). Atalanta-Offensive zu Hause historisch volumen-stark (xG #3 Serie A), Genoa schwaech defensiv. Erwartete Toranzahl: Atalanta 2-3 + Genoa 0-1. Faire Quote ~1.48. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.48,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "ata-gen-4",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube BTTS (70.0% Hitrate, +66.0% ROI). Atalanta erzielt zu Hause fast immer (Heim-xG hoch), Genoa auswaerts trifft gelegentlich (14. Platz offensiv nicht total abgemeldet). Faire Quote ~1.67. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.67,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-14-juv-mon",
+      "liga": "Serie A 2026/27 - Giornata 15",
+      "heim": "Juventus FC",
+      "gast": "AC Monza",
+      "anstoss": "2026-12-14T20:45:00+01:00",
+      "stadion": "Allianz Stadium, Torino",
+      "saison_kontext": {
+        "parallel_heim": "keine aktive K.O.-Phase diese Woche (Juventus in CL-Ligaphase, MD6 am 09./10.12. abgeschlossen, K.O.-Runde Feb 2027)",
+        "parallel_gast": "keine - Monza nur Serie A (kein Europapokal)",
+        "saisonziel_heim": "Scudetto-/CL-Quali-Ambition - Juventus aktuell Platz 7 in Serie A, Anschluss an CL-Zone noch moeglich",
+        "saisonziel_gast": "Serie-A-Klassenerhalt - Monza aktuell Platz 14, 11 Punkte Rueckstand auf Juventus",
+        "motivations_asymmetrie": "Juventus als haushoher Klassen-Favorit zu Hause gegen 11-Punkte-schwaecheren Monza. Markt-Konsens (Squawka-Prognose: 3:1 Juve) erwartet Juve-Sieg-Quote ~1.50-1.60, DC 1X ~1.10-1.14. Allianz Stadium historisch Juve-Festung. Monza in Serie A 2026/27 offensiv ueberschaubar, Juve mit Top-3-xG. Klassischer Pflicht-Sieg-Anlass fuer die Alte Dame. 2:0-Insurance gilt NICHT (nur BL + CL).",
+        "recovery_heim": "3-4 Tage seit letztem CL-MD6-Spiel (09./10.12.), kurzer Turnaround - Rotation moeglich aber Stammformation hoechstwahrscheinlich",
+        "recovery_gast": "6-7 Tage seit letztem Serie-A-Spiel, voll frisch",
+        "quellen": [
+          "https://www.legaseriea.it/it/serie-a/calendario-e-risultati",
+          "https://www.squawka.com/en/news/previews/juventus-vs-monza-predictions-betting-tips-14-12-26/",
+          "https://www.juventus.com/en/news/articles/preview-juventus-vs-monza",
+          "https://www.uefa.com/uefachampionsleague/"
+        ]
+      },
+      "news": [
+        "Serie A Giornata 15 - Montag 20:45 Juventus zu Hause gegen Monza (DAZN)",
+        "Juve 7. gegen Monza 14. - 11 Punkte Rueckstand des Gastes, klarer Heim-Favorit",
+        "Squawka-Prognose: 3:1 Juventus, Markt-Konsens Juve-Sieg ~1.50-1.60",
+        "Juventus 3-4 Tage nach CL-MD6, aber Stammformation im Allianz Stadium",
+        "KEINE Torschuetzen-Tipps in diesem Dossier (Markt-Bluter)",
+        "2:0-Insurance gilt NICHT (Serie A, nicht BL/CL)"
+      ],
+      "tipps": [
+        {
+          "id": "juv-mon-1",
+          "kategorie": "safe",
+          "markt": "Juventus oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.12,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (77.1% Hitrate, +51.9% ROI). Juventus zu Hause gegen 11-Punkte-schwaecheren Monza - Klassen-Dominanz. Markt-Konsens ~65% Juve + ~20% Draw = ~85% DC 1X. Faire Quote ~1.18. Stake Stufe 1 (2% Kasse): 20 EUR.",
+          "faire_quote": 1.18,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "juv-mon-2",
+          "kategorie": "value",
+          "markt": "Sieg Juventus (90 Min)",
+          "quote": 1.55,
+          "edge_prozent": 7.0,
+          "begruendung": "Markt-Goldgrube Sieg (70.7% Hitrate, +29.2% ROI). Juve-Klassen-Edge gegen Monza - 11 Punkte Vorsprung, Allianz-Festung, Squawka-Prognose 3:1 Juve. Faire Quote ~1.45. 2:0-Insurance NICHT in Serie A. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.45,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "juv-mon-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.8,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (60.0% Hitrate, +33.4% ROI). Juve-Offensive zu Hause mit Top-3-xG, Monza auswaerts nicht hermetisch dicht. Prognose 3:1 impliziert 4+ Tore. Faire Quote ~1.72. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.72,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "juv-mon-4",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.95,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube BTTS (70.0% Hitrate, +66.0% ROI). Monza konnte als Mittelfeld-Team in bisherigen Serie-A-Spielen auswaerts gelegentlich treffen, Juve erzielt zu Hause fast immer. Squawka-Prognose 3:1 impliziert BTTS. Faire Quote ~1.85. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.85,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-14-esp-cel",
+      "liga": "LaLiga 2026/27 - Jornada 16",
+      "heim": "RCD Espanyol de Barcelona",
+      "gast": "RC Celta de Vigo",
+      "anstoss": "2026-12-14T21:00:00+01:00",
+      "stadion": "RCDE Stadium, Cornella-El Prat",
+      "saison_kontext": {
+        "parallel_heim": "keine - Espanyol nur LaLiga (kein Europapokal)",
+        "parallel_gast": "keine - Celta nur LaLiga diese Saison (kein Europapokal)",
+        "saisonziel_heim": "LaLiga-Klassenerhalt / unteres Mittelfeld - Espanyol ~Platz 14, 11 Punkte nach 11 Spielen (aeltere Datenbasis)",
+        "saisonziel_gast": "LaLiga-Klassenerhalt / unteres Mittelfeld - Celta Platz 15 nach 14 Spieltagen, 13 Punkte (2W/7D/5L, GD -2) laut Sky-Sport-Stand 04.12.2026",
+        "motivations_asymmetrie": "Klassischer Coinflip zwischen zwei Abstiegskandidaten / unterem Mittelfeld. Celta extrem draw-lastig (7 Unentschieden in 14 Spielen = 50% Draw-Quote - Spitzenwert in LaLiga). Espanyol zu Hause im RCDE Stadium mit kleinem Heim-Edge. Markt-Konsens erwartet Espanyol-Sieg ~2.30-2.60, Draw ~3.10-3.30, Celta ~2.80-3.10. KEIN SAFE auf Sieg-Tipps moeglich (Coinflip-Regel). DC-Goldgrube + Unter-2.5 (Celta draw-defensiv) sind die sauberen Edges. 2:0-Insurance gilt NICHT (LaLiga, nicht BL/CL).",
+        "recovery_heim": "6-7 Tage seit letztem LaLiga-Spiel, voll frisch",
+        "recovery_gast": "6-7 Tage seit letztem LaLiga-Spiel, voll frisch",
+        "quellen": [
+          "https://www.laliga.com/en-GB/laliga-easports/schedule-and-results",
+          "https://www.laliga.com/en-EG/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16",
+          "https://sport.sky.de/fussball/espanyol-vs-celta-vigo/8367484411347183232",
+          "https://www.vavel.com/en/data/laliga/fixtures/"
+        ]
+      },
+      "news": [
+        "LaLiga Jornada 16 - Montag 21:00 Berlin / 20:00 GMT (Espanyol zu Hause, DAZN)",
+        "Celta mit 7 Unentschieden in 14 Spielen - Spitzenreiter im Draw-Markt der Liga",
+        "Espanyol ~14. Platz (11 Punkte nach 11 Spielen, aeltere Datenbasis), Celta 15. (13 Punkte / 14 Spiele)",
+        "Coinflip-Spiel - kein SAFE auf Sieg-Tipps moeglich",
+        "Beide Teams voll frisch (kein Europapokal diese Saison)",
+        "2:0-Insurance gilt NICHT (LaLiga, nicht BL/CL)"
+      ],
+      "tipps": [
+        {
+          "id": "esp-cel-1",
+          "kategorie": "value",
+          "markt": "Espanyol oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.4,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (77.1% Hitrate, +51.9% ROI). Espanyol zu Hause mit Heim-Edge + Celta sehr draw-lastig (50% Draw-Quote) = kombinierte Wahrscheinlichkeit Espanyol oder Remis hoch. Faire Quote ~1.33. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.33,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "esp-cel-2",
+          "kategorie": "wackel",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.8,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Unter 2.5 (26.7% Hitrate historisch - kleine Stichprobe, aber +19.3% ROI = positive Edge-Signale). Celta-Draw-lastigkeit (7D/14) deutet auf enge 0:0/1:1/1:0-Spiele, beide Teams offensiv eher unterdurchschnittlich. Klassischer Unter-2.5-Anlass. Faire Quote ~1.70. Wackel-Einzel Stufe 1 (0.5% Kasse): 5 EUR.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        },
+        {
+          "id": "esp-cel-3",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen NEIN",
+          "quote": 2.05,
+          "edge_prozent": 4.0,
+          "begruendung": "Celta draw-lastig und defensiv solide (GD -2 trotz 14 Spielen), Espanyol zu Hause mit hoeherer Clean-Sheet-Quote als auswaerts. 0:0/1:0-Szenarien plausibel. Faire Quote ~1.97. Wackel-Einzel Stufe 1 (0.5% Kasse): 5 EUR.",
+          "faire_quote": 1.97,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-14-hul-tot",
+      "liga": "Premier League 2026/27 - Matchweek 15",
+      "heim": "Hull City",
+      "gast": "Tottenham Hotspur",
+      "anstoss": "2026-12-14T21:00:00+01:00",
+      "stadion": "MKM Stadium, Hull",
+      "saison_kontext": {
+        "parallel_heim": "keine - Hull City nur Premier League (kein Europapokal, Aufsteiger 2026/27)",
+        "parallel_gast": "Europapokal-Teilnahme je nach Status (EL/Conference League - Ligaphase MD6 abgeschlossen 09.-12.12., K.O.-Runde Feb 2027)",
+        "saisonziel_heim": "Premier-League-Klassenerhalt als Aufsteiger - Hull City aktuell Platz 9 mit 21 Punkten (5W 6D 3L, GD +5) laut Stand 06.12.2026 - erstaunlich stark fuer Aufsteiger",
+        "saisonziel_gast": "Premier-League-Mittelfeld / Europapokal-Quali - Tottenham Platz 10 mit 20 Punkten (5W 5D 4L, GD +3) laut Stand 06.12.2026",
+        "motivations_asymmetrie": "Hull City (9.) zu Hause gegen Tottenham (10.) - Klassen-Edge normalerweise fuer Spurs, aber Hull-Form stark (Aufsteiger-Wunder) und Heim-Vorteil im MKM Stadium. Markt stellt Hull ~2.60-2.90, Draw ~3.30-3.50, Tottenham ~2.60-2.80 - ECHTER Coinflip. KEIN SAFE auf Sieg-Tipps moeglich (Coinflip-Regel). Spurs-Verletzungs-Serie (Mudryk, Simons aus, Maddison fraglich) plus Tottenham moegliche EL/Conference-Rotation drueckt die Favoriten-Rolle. 2:0-Insurance gilt NICHT (Premier League, nicht BL/CL).",
+        "recovery_heim": "6-7 Tage seit letztem PL-Spiel, voll frisch",
+        "recovery_gast": "3-4 Tage seit letztem Europapokal-Spiel (sofern Teilnehmer), kurzer Turnaround + Verletzungs-Druck",
+        "quellen": [
+          "https://www.premierleague.com/fixtures",
+          "https://www.footballwebpages.co.uk/premier-league/20261214",
+          "https://sports.yahoo.com/articles/tottenham-xi-vs-hull-confirmed-124453312.html",
+          "https://www.spurs-web.com/tottenham-match-previews/hull-city-vs-tottenham-premier-league-preview-team-news-score-prediction-and-more/"
+        ]
+      },
+      "news": [
+        "Premier League Matchweek 15 - Montag 21:00 Berlin / 20:00 GMT (Hull zu Hause, Sky Sports)",
+        "Hull 9. (21 Pkt) gegen Tottenham 10. (20 Pkt) - Aufsteiger-Wunder haelt Spurs auf Distanz",
+        "Spurs-Verletzungen: Mudryk, Simons aus, Maddison fraglich (Stand 13.12.2026)",
+        "Coinflip-Spiel - kein SAFE auf Sieg-Tipps moeglich",
+        "KEINE Torschuetzen-Tipps in diesem Dossier (Markt-Bluter + Rotations-Unsicherheit)",
+        "2:0-Insurance gilt NICHT (Premier League, nicht BL/CL)"
+      ],
+      "tipps": [
+        {
+          "id": "hul-tot-1",
+          "kategorie": "value",
+          "markt": "Tottenham oder Unentschieden (Doppelte Chance X2)",
+          "quote": 1.25,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance X2 (82.6% Hitrate, +21.1% ROI). Tottenham mit nominalem Klassen-Edge trotz enger Tabellen-Lage - Spurs-Spielerqualitaet ueberlegen, Draw als Fallback plausibel. Faire Quote ~1.19. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.19,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "hul-tot-2",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube BTTS (70.0% Hitrate, +66.0% ROI). Hull-Heim offensiv aktiv (GD +5 bei 14 Spielen), Tottenham trifft auswaerts regelmaessig. Beide Teams schiessen ~1-1.5 Tore pro Spiel im Durchschnitt. Faire Quote ~1.67. Wackel-Einzel Stufe 1 (0.5% Kasse): 5 EUR.",
+          "faire_quote": 1.67,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        },
+        {
+          "id": "hul-tot-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.85,
+          "edge_prozent": 3.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (60.0% Hitrate, +33.4% ROI). Enges Duell zweier offensiv aktiver Teams - Hull zu Hause mit Druck, Spurs mit Konter-Qualitaet. Verletzungs-Druck bei Spurs schwaecht die Defensive. Faire Quote ~1.80. Wackel-Einzel Stufe 1 (0.5% Kasse): 5 EUR.",
+          "faire_quote": 1.8,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "juv-mon-1",
+      "spiel_id": "2026-12-14-juv-mon",
+      "spiel_label": "Juventus vs Monza",
+      "kategorie": "safe",
+      "markt": "Juventus oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.12,
+      "stake_euro": 20.0,
+      "begruendung": "DC 1X Goldgrube, Juve Klassen-Dominanz zu Hause gegen 14.",
+      "empfohlener_einsatz_prozent": 2.0,
+      "rang": 1
+    },
+    {
+      "id": "ata-gen-1",
+      "spiel_id": "2026-12-14-ata-gen",
+      "spiel_label": "Atalanta vs Genoa",
+      "kategorie": "safe",
+      "markt": "Atalanta oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.15,
+      "stake_euro": 20.0,
+      "begruendung": "DC 1X Goldgrube, Atalanta Heim-Favorit mit Top-3-xG",
+      "empfohlener_einsatz_prozent": 2.0,
+      "rang": 2
+    },
+    {
+      "id": "juv-mon-2",
+      "spiel_id": "2026-12-14-juv-mon",
+      "spiel_label": "Juventus vs Monza",
+      "kategorie": "value",
+      "markt": "Sieg Juventus (90 Min)",
+      "quote": 1.55,
+      "stake_euro": 15.0,
+      "begruendung": "Sieg-Goldgrube, Juve Pflicht-Sieg (Squawka 3:1 Prognose)",
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 3
+    },
+    {
+      "id": "ata-gen-2",
+      "spiel_id": "2026-12-14-ata-gen",
+      "spiel_label": "Atalanta vs Genoa",
+      "kategorie": "value",
+      "markt": "Sieg Atalanta (90 Min)",
+      "quote": 1.7,
+      "stake_euro": 15.0,
+      "begruendung": "Sieg-Goldgrube, Atalanta Heim-Festung gegen defensiv schwache Genoa",
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 4
+    },
+    {
+      "id": "juv-mon-3",
+      "spiel_id": "2026-12-14-juv-mon",
+      "spiel_label": "Juventus vs Monza",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.8,
+      "stake_euro": 10.0,
+      "begruendung": "Over 2.5 Goldgrube, Juve-Offensive dominant zu Hause",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 5
+    },
+    {
+      "id": "ata-gen-3",
+      "spiel_id": "2026-12-14-ata-gen",
+      "spiel_label": "Atalanta vs Genoa",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.6,
+      "stake_euro": 10.0,
+      "begruendung": "Over 2.5 Goldgrube, Atalanta-xG + Genoa-Defensiv-Luecken",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 6
+    },
+    {
+      "id": "juv-mon-4",
+      "spiel_id": "2026-12-14-juv-mon",
+      "spiel_label": "Juventus vs Monza",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.95,
+      "stake_euro": 10.0,
+      "begruendung": "BTTS Goldgrube, Monza auswaerts trifft gelegentlich + Juve erzielt sicher",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 7
+    },
+    {
+      "id": "ata-gen-4",
+      "spiel_id": "2026-12-14-ata-gen",
+      "spiel_label": "Atalanta vs Genoa",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.75,
+      "stake_euro": 10.0,
+      "begruendung": "BTTS Goldgrube, beide Teams treffen regelmaessig",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 8
+    },
+    {
+      "id": "hul-tot-1",
+      "spiel_id": "2026-12-14-hul-tot",
+      "spiel_label": "Hull City vs Tottenham",
+      "kategorie": "value",
+      "markt": "Tottenham oder Unentschieden (Doppelte Chance X2)",
+      "quote": 1.25,
+      "stake_euro": 15.0,
+      "begruendung": "DC X2 Goldgrube, Spurs mit Klassen-Edge in engem Mittelfeld-Duell",
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 9
+    },
+    {
+      "id": "esp-cel-1",
+      "spiel_id": "2026-12-14-esp-cel",
+      "spiel_label": "Espanyol vs Celta Vigo",
+      "kategorie": "value",
+      "markt": "Espanyol oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.4,
+      "stake_euro": 15.0,
+      "begruendung": "DC 1X Goldgrube, Espanyol-Heim + Celta sehr draw-lastig (7D/14)",
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 10
+    },
+    {
+      "id": "esp-cel-2",
+      "spiel_id": "2026-12-14-esp-cel",
+      "spiel_label": "Espanyol vs Celta Vigo",
+      "kategorie": "wackel",
+      "markt": "Unter 2.5 Tore",
+      "quote": 1.8,
+      "stake_euro": 5.0,
+      "begruendung": "Unter 2.5 Goldgrube, Celta draw-lastig = enge 0:0/1:0/1:1-Spiele",
+      "empfohlener_einsatz_prozent": 0.5,
+      "rang": 11
+    },
+    {
+      "id": "hul-tot-2",
+      "spiel_id": "2026-12-14-hul-tot",
+      "spiel_label": "Hull City vs Tottenham",
+      "kategorie": "wackel",
+      "markt": "Beide Teams treffen",
+      "quote": 1.75,
+      "stake_euro": 5.0,
+      "begruendung": "BTTS Goldgrube, beide Teams offensiv aktiv (GD +5 / +3)",
+      "empfohlener_einsatz_prozent": 0.5,
+      "rang": 12
+    }
+  ],
+  "kombis": [
+    {
+      "id": "safe-kombi",
+      "kategorie": "safe",
+      "name": "Safe-Kombi 3er (Sieg-Favoriten Serie A + BTTS Premier League)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-14-juv-mon",
+          "spiel_label": "Juventus vs Monza",
+          "markt": "Sieg Juventus (90 Min)",
+          "quote": 1.55,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-14-ata-gen",
+          "spiel_label": "Atalanta vs Genoa",
+          "markt": "Sieg Atalanta (90 Min)",
+          "quote": 1.7,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-14-hul-tot",
+          "spiel_label": "Hull City vs Tottenham",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "kategorie": "safe"
+        }
+      ],
+      "gesamtquote": 4.61,
+      "rechnung": "1.55 x 1.70 x 1.75 = 4.61",
+      "stake_euro": 20.0,
+      "potenzieller_gewinn_euro": 92.2,
+      "begruendung": "Zwei Pflicht-Sieg-Favoriten aus Serie A (Juve @1.55 zu Hause gegen 14. Monza, Atalanta @1.70 zu Hause gegen set-piece-anfaellige Genoa) + BTTS im offenen PL-Mittelfeld-Duell Hull-Tottenham. Quote 4.61 im oberen Safe-Range (3-5x). 2:0-Insurance in keinem Spiel aktiv (Serie A/PL nicht BL/CL). Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
+      "stake_prozent": 2.0,
+      "empfohlener_einsatz_prozent": 1.5
+    },
+    {
+      "id": "balance-kombi",
+      "kategorie": "balance",
+      "name": "Balance-Kombi 4er (Markt-Mix Over + DC)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-14-juv-mon",
+          "spiel_label": "Juventus vs Monza",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.8,
+          "kategorie": "balance"
+        },
+        {
+          "spiel_id": "2026-12-14-ata-gen",
+          "spiel_label": "Atalanta vs Genoa",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.6,
+          "kategorie": "balance"
+        },
+        {
+          "spiel_id": "2026-12-14-esp-cel",
+          "spiel_label": "Espanyol vs Celta Vigo",
+          "markt": "Espanyol oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.4,
+          "kategorie": "balance"
+        },
+        {
+          "spiel_id": "2026-12-14-hul-tot",
+          "spiel_label": "Hull City vs Tottenham",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.85,
+          "kategorie": "balance"
+        }
+      ],
+      "gesamtquote": 7.46,
+      "rechnung": "1.80 x 1.60 x 1.40 x 1.85 = 7.46",
+      "stake_euro": 8.0,
+      "potenzieller_gewinn_euro": 59.68,
+      "begruendung": "Markt-Mix ueber alle 4 Spiele: 3x Ueber 2.5 Tore in offensiv aktiven Partien (Juve-Monza, Atalanta-Genoa, Hull-Tottenham) + Espanyol-DC-1X aus der Goldgrube im Coinflip-Spiel. Jedes Bein aus einem anderen Spiel (Layer-1 OK). Layer-2 OK (Esp DC 1X ist einziger Sieg-Outcome fuer Esp-Cel). Quote 7.46 trifft Balance-Range 6-10x. Stake Stufe 1 (0.8% Kasse): 8 EUR.",
+      "stake_prozent": 0.8,
+      "empfohlener_einsatz_prozent": 0.5
+    },
+    {
+      "id": "risiko-kombi",
+      "kategorie": "risk",
+      "name": "Risiko-Kombi 4er (BTTS/Under-Mix)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-14-juv-mon",
+          "spiel_label": "Juventus vs Monza",
+          "markt": "Beide Teams treffen",
+          "quote": 1.95,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-14-ata-gen",
+          "spiel_label": "Atalanta vs Genoa",
+          "markt": "Unter 2.5 Tore",
+          "quote": 2.5,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-14-esp-cel",
+          "spiel_label": "Espanyol vs Celta Vigo",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.8,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-14-hul-tot",
+          "spiel_label": "Hull City vs Tottenham",
+          "markt": "Unter 2.5 Tore",
+          "quote": 2.0,
+          "kategorie": "risk"
+        }
+      ],
+      "gesamtquote": 17.55,
+      "rechnung": "1.95 x 2.50 x 1.80 x 2.00 = 17.55",
+      "stake_euro": 2.5,
+      "potenzieller_gewinn_euro": 43.88,
+      "begruendung": "Markt-Risiko-Mix: Juve-BTTS (Monza trifft auswaerts) + 3x Unter 2.5 in den Spielen ohne klaren Offensiv-Favoriten bzw. mit draw-lastigen Profilen (Atalanta-Genoa koennte sich zu einem 2:0/2:1 schliessen, Esp-Cel und Hull-Tot sind Coinflip-Duelle mit Tor-Angst). Quote 17.55 im Risiko-Range (15-30x). Layer-2 OK (keine Sieg-Outcomes). Layer-3 soft-reuse (Spiele mehrfach verwendet, aber immer anderer Markt als in anderen Kombis). Stake Stufe 1 (0.25% Kasse): 2.50 EUR.",
+      "stake_prozent": 0.25,
+      "empfohlener_einsatz_prozent": 0.25
+    },
+    {
+      "id": "moonshot-kombi",
+      "kategorie": "moonshot",
+      "name": "Moonshot-Kombi 4er (Hull-Underdog + Tor-Flaute)",
+      "beine": [
+        {
+          "spiel_id": "2026-12-14-hul-tot",
+          "spiel_label": "Hull City vs Tottenham",
+          "markt": "Sieg Hull City (90 Min)",
+          "quote": 2.8,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-14-juv-mon",
+          "spiel_label": "Juventus vs Monza",
+          "markt": "Beide Teams treffen NEIN",
+          "quote": 2.05,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-14-ata-gen",
+          "spiel_label": "Atalanta vs Genoa",
+          "markt": "Beide Teams treffen NEIN",
+          "quote": 2.1,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-14-esp-cel",
+          "spiel_label": "Espanyol vs Celta Vigo",
+          "markt": "Beide Teams treffen NEIN",
+          "quote": 2.05,
+          "kategorie": "moonshot"
+        }
+      ],
+      "gesamtquote": 24.71,
+      "rechnung": "2.80 x 2.05 x 2.10 x 2.05 = 24.71",
+      "stake_euro": 1.0,
+      "potenzieller_gewinn_euro": 24.71,
+      "begruendung": "EHRLICHE AUSSAGE: Bei nur 4 Spielen im Slate und gesperrtem Torschuetzen-Markt (Bluter) kommt die Moonshot-Kombi NICHT auf die 100x+-Zielquote. Realistisch sind ~25x (hier 24.71x). Die Variante: Hull-Underdog-Sieg zu Hause (9. gegen 10. = Coinflip aber Markt stellt 2.80) + 3x BTTS-NEIN in Spielen wo entweder der Favorit haushoch gewinnt (Juve 3:0 ohne Monza-Tor, Atalanta 2:0) oder beide draw-lastig/defensiv sind (Celta-Spezialitaet 0:0/1:0). Layer-2 OK (Hull-Sieg ist einziger Hull-Tot Sieg-Outcome in allen Kombis). Reiner Spasseinsatz. Stake Stufe 1 (0.1% Kasse): 1 EUR. QUOTEN SIND SCHAETZUNGEN - bei bet365 live pruefen.",
+      "stake_prozent": 0.1,
+      "empfohlener_einsatz_prozent": 0.1
+    }
+  ],
+  "lessons_angewandt": [
+    "Markt-Bluter Torschuetzen Jederzeit (26.9% Hitrate, -12.9% ROI) -> KEINE Torschuetzen-Tipps gesetzt (Schema-Mapper wuerde degradieren)",
+    "Markt-Goldgruben Doppelte Chance (1X/X2/allg), BTTS, Ueber/Unter 2.5, Sieg aktiv gesucht und priorisiert",
+    "DC-CAP eingehalten: max 1 DC-Tipp pro Spiel (validate_markt_mix), insgesamt 4 DC-Tipps ueber 4 Spiele (je 1)",
+    "2:0-Insurance korrekt in keinem Spiel ausgewiesen - alle 4 Spiele aus Serie A/LaLiga/Premier League (bet365-DE-Aktionsregel nur BL + CL + bei Turnieren WM/EM)",
+    "Coinflip-Spiele Espanyol-Celta und Hull-Tottenham mit je max 3 Wackel-/Value-Tipps - kein SAFE auf Sieg (Coinflip-Regel), DC-Goldgrube + Unter-2.5 als saubere Edges",
+    "Markt-Mix-Pflicht pro Spiel: Juve-Monza + Atalanta-Genoa mit Pflicht-Sieg + Over 2.5 + BTTS (nicht 3x defensiv - Lehre vom 03.05.2026)",
+    "Goldgrube-Liga-DC-Falle: Serie A Giornata 15 nicht in liga_goldgruben.json, aber DC 1X ist Markt-Goldgrube - Sieg + Torschuetzen-Ersatz (BTTS/Over) als Bestaetigung-Signal eingebaut (Mapper bestaetigt SAFE-DC)",
+    "Keine Spielernamen aus dem Gedaechtnis verwendet - Torschuetzen-Tipps ohnehin gesperrt",
+    "Zeitfenster-Hartregel eingehalten: alle 4 Spiele mit Anstoss 2026-12-14 (Montag) Berliner Zeit (Hull-Tottenham 20:00 GMT = 21:00 Berlin CET)",
+    "Kasse 1000 EUR Stufe 1 aktiv (stufe_2_freigeschaltet=false) - Standard-Einsaetze 1-2% / 0.5% / Kombi 2%/0.8%/0.25%/0.1%",
+    "Ehrlichkeits-Prinzip: Moonshot erreicht mit 4-Spiele-Slate + Torschuetzen-Bluter-Sperre nur ~25x, in begruendung offen ausgewiesen (keine 100x+ erreichbar ohne Torschuetzen-Variante)"
+  ],
+  "footer": "18+ · bet365 DE · Hobby-Wetten | BZgA Gluecksspielsucht-Hotline: 0800 1372700 | Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
+  "_verifikations_report": {
+    "modus": "backstop_self_check",
+    "stand": "2026-12-14T14:00:00+01:00",
+    "drops": [],
+    "warns": [
+      "Alle 4 Spiele ohne Live-Aufstellungs-Verifikation (Recherche-File fehlte, Backstop-Modus) - jedoch irrelevant weil keine Torschuetzen-Tipps gesetzt (Bluter-Markt)",
+      "Quoten sind Schaetzungen auf Basis von Markt-Konsens-Recherche - bei bet365 live pruefen",
+      "Moonshot-Quote 24.72x unter dem 100x+-Zielwert - ehrlich kommuniziert in der Kombi-begruendung"
+    ],
+    "checks": {
+      "spieler_halluzination": "N/A - keine Torschuetzen-Tipps gesetzt (Markt-Bluter Torschuetzen Jederzeit)",
+      "saison_kontext_quellen": "OK - alle 4 Spiele mit >=3 Quellen, Verband-URLs (legaseriea.it, laliga.com, premierleague.com) vorhanden; CL-Erwaehnung bei Atalanta/Juve/Tottenham mit uefa.com verlinkt",
+      "layer_1_max_1_bein_pro_spiel_pro_kombi": "OK - jede Kombi hat jedes Spiel nur 1x",
+      "layer_2_sieg_outcome_max_1_kombi": "OK - Juve Sieg nur in Safe, Atalanta Sieg nur in Safe, Esp DC 1X nur in Balance, Hull Sieg nur in Moonshot (Hull-Tot BTTS/Ueber/Unter in Safe/Balance/Risk sind NICHT Sieg-Outcomes)",
+      "layer_3_max_1_bein_pro_spiel_ueber_alle_kombis": "SOFT-REUSE - 4 Spiele, 4 Kombis = Mehrfach-Verwendung unvermeidbar. Jedes Spiel in 3-4 Kombis, aber jedes Mal anderer Markt (Juve-Monza: Sieg/Ueber/BTTS/BTTS-NEIN; Atalanta-Genoa: Sieg/Ueber/Unter/BTTS-NEIN; Esp-Cel: DC1X/Unter/BTTS-NEIN; Hull-Tot: BTTS/Ueber/Unter/Sieg Hull). Keine Doppel-Verwendung desselben Marktes.",
+      "dc_cap": "OK - max 1 DC pro Spiel, 4 DC-Tipps gesamt (pro Spiel 1)",
+      "gesamtquote_nachgerechnet": "OK - alle 4 Kombis explizit mit Rechnung ausgewiesen (Safe 4.61, Balance 7.46, Risk 17.55, Moonshot 24.71)",
+      "zeitfenster": "OK - alle 4 Spiele Anstoss 2026-12-14 Berliner Zeit (Serie A 18:30 + 20:45, LaLiga 21:00, PL 20:00 GMT = 21:00 CET)",
+      "markt_bluter_vermeidung": "OK - 0 Torschuetzen-Tipps gesetzt",
+      "2_0_insurance_konsistenz": "OK - in keinem Spiel ausgewiesen (keine BL + keine CL heute). Serie A/LaLiga/PL = ohne Insurance",
+      "max_5_tipps_pro_spiel": "OK - Atalanta-Genoa 4, Juventus-Monza 4, Espanyol-Celta 3, Hull-Tottenham 3",
+      "coinflip_regel": "OK - Espanyol-Celta und Hull-Tottenham je max 3 Tipps, kein SAFE auf Sieg (nur Value-DC + Wackel)",
+      "markt_mix_pro_spiel": "OK - Favoriten-Spiele mit Sieg + Over + BTTS Mix (nicht 3x defensiv), Coinflip-Spiele ohne SAFE-DC"
+    }
+  }
+}
