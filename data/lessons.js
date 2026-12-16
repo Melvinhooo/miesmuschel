@@ -4814,7 +4814,31 @@ window.__MIESMUSCHEL_LESSONS = {
       "kategorie": "HR12-15-4 Celta-Draw-Streak-Validation + Late-Goal-Cluster-Fortsetzung Moriba 84' (8g-8f)",
       "lesson": "AUSWERTUNG 14.12.2026: Espanyol 1-1 Celta - 8. Remis fuer Celta in 15 Spielen (53% Draw-Quote). Javi Hernandez 16' (Esp), Moriba 84' (Celta, Equalizer). Draw-Spezialitaet-Pattern n=15 bestaetigt - Celta-Draw als eigene Mikro-Goldgrube etablieren (Quoten 3.10-3.30 regelmaessig hit). Zusaetzlich: Moriba-Tor 84' passt in den Spaet-Tor-Cluster der letzten Wochen (siehe HR10-19-3: 9/10 Spiele mit Tor Min 75+). Puado verschoss in der Nachspielzeit zwei Elfmeter im gleichen Versuch - Punkte verschenkt. Febas Rot (Gelb-Rot) beguenstigte Celtas Comeback. Lehre: Celta-Spielen defaultmaessig Draw @ 3.10+ + Unter 2.5 (Celta-Spiele unter 2.5 im Schnitt) als Mikro-Blueprint sichern. Lessons 06.11.-14.12. zum Spaet-Tor-Cluster bleibt aktiv; Moriba 84' = weiterer Datenpunkt.",
       "bezug_spiel_id": "2026-12-14-esp-cel"
+    },
+    {
+      "datum": "2026-12-16",
+      "kategorie": "HR12-16-1 Pokal-Elfm-Regel-Validation DC-1X-rettet-Remis-Sieg-verliert (8b-8e)",
+      "lesson": "AUSWERTUNG 15.12.2026: Bologna 1-1 Palermo nach 90 Min (Bologna gewinnt im Elfm, laut legaseriea.it 3:2 d.c.r.). DC 1X @ 1.10 gewonnen (Remis zaehlt als X), Sieg Bologna 90 Min @ 1.53 verloren - obwohl Bologna im Elfm durchkam. Lesson HR09-02-1 Coppa-DC-1X-staerker-als-direkter-Sieg direkt validiert, zusaetzlich HR08-25-1 Pokal-90-Min-Klassenfav-Sieg-kein-SAFE bestaetigt (wackel-Einstufung war richtig). 2:0-Insurance greift NICHT in Coppa Italia (bet365-DE Regel), zusaetzlich lag Bologna ohnehin nie 2:0 vorn - Sieg-Bologna-Fall strukturell ohne Sicherheitsnetz. Lehre: Pokal-K.-o.-Spiele in Coppa/DFB-Pokal/FA Cup -> IMMER DC 1X statt Sieg 90 Min, auch wenn Nominalquote fuer DC 1X duenn (hier 1.10 war fair).",
+      "bezug_spiel_id": "2026-12-15-bol-pal"
+    },
+    {
+      "datum": "2026-12-16",
+      "kategorie": "HR12-16-2 Pokal-Rotations-Risiko-realized Bologna-7-Wechsel-bis-84 (8h)",
+      "lesson": "AUSWERTUNG 15.12.2026: Bologna rotierte breit (Piccoli 62', Bernardeschi 64', Moro 71', Theate 76', El Azzouzi 76', Cambiaghi 76', Dovbyk 84'). 7 Wechsel bis 84' - genau das in saison_kontext.recovery_heim prognostizierte Rotations-Muster fuer Serie-A-Team in frueher Coppa-Italia-Runde nach EL-MD6 (4-5 Tage Pause). Konsequenz: Palermo konnte das 1:0 in der 62. Min durch Gabrielloni ausgleichen und das 1:1 ueber die Zeit bringen. Auch die Elfm-Serie litt (Pobega + Dovbyk verschossen - beide Rotations-Spieler). Lehre: parallel_heim = 'EL/CL-MD vor 3-5 Tagen' -> Pokal-Sieg-Tipp NIE SAFE, DC 1X OK, Torschuetzen nur mit bestaetigter Startelf.",
+      "bezug_spiel_id": "2026-12-15-bol-pal"
+    },
+    {
+      "datum": "2026-12-16",
+      "kategorie": "HR12-16-3 BTTS-Goldgrube-Pokal-Fortsetzung Palermo-20-20-Trefferserie (8c)",
+      "lesson": "AUSWERTUNG 15.12.2026: BTTS Ja @ 1.75 gewonnen - Mbangula 35' (Bologna) + Gabrielloni 62' (Palermo). Palermo-Serie 'getroffen in allen Pflichtspielen 2026/27' geht weiter: 20/20 (vor dem Spiel 19/19 laut Preview, heute Gabrielloni = Datenpunkt 20). Markt-Goldgrube BTTS (70.0% Hitrate, +66.0% ROI) ist in der Coppa-Italia-Ottavi-Serie konstant (Pokal-Achtelfinal-Lesson HR12-02-3: 4/4 BTTS Hit -> jetzt 5/5). Lehre: in Pokal-K.-o.-Phase mit Klassen-Unterschied (Serie A vs Serie B) ist BTTS-Trefferkonstanz-Edge stabiler als Ueber 2.5 (heute nur 2 Tore, Ueber 2.5 verloren) - BTTS > Ueber 2.5 als Pokal-Default.",
+      "bezug_spiel_id": "2026-12-15-bol-pal"
+    },
+    {
+      "datum": "2026-12-16",
+      "kategorie": "HR12-16-4 Volume-Backup-Stuermer-ohne-Boost-Case Palermo-Gabrielloni-Startelf (8i)",
+      "lesson": "AUSWERTUNG 15.12.2026: Palermo-Torschuetze Alessandro Gabrielloni (Startelf) trifft 62' - KEIN Tipp auf Palermo-Torschuetzen abgegeben (Markt-Bluter Torschuetzen Jederzeit -29.8% ROI + fehlende Startelf-Vorschau zum Routine-Zeitpunkt). Das war Startelf-Tor, kein Einwechslungs-Boost-Case. Lehre: bei Serie-B-Team gegen Serie-A-Favorit mit breiter Rotation ist der Palermo-Einzelschuetze (Volume-9er wie Gabrielloni/Pohjanpalo) ein offener Volume-Spot - trotzdem bleibt der Markt-Bluter-Block aktiv, bis ROI positiv dreht. Alternative waere 'Mannschaft Palermo trifft' / 'Palermo Ueber 0.5 Tore' gewesen (nicht als eigener Markt gefuehrt, aber BTTS deckt es eh ab). KEIN Policy-Change, nur Datenpunkt fuer Volume-Stuermer-Scan.",
+      "bezug_spiel_id": "2026-12-15-bol-pal"
     }
   ],
-  "stand": "2026-12-13"
+  "stand": "2026-12-16"
 };

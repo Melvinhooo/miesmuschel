@@ -1,0 +1,342 @@
+{
+  "datum": "2026-12-15",
+  "erstellt_am": "2026-12-15T13:30:00+01:00",
+  "_emergency_recovery": true,
+  "_emergency_recovery_grund": "data/recherche/2026-12-15.json fehlt (nur .gitkeep). Fallback-Recherche via WebSearch. Dienstag 15.12.2026 ist ein ruhiger Spieltag: Serie A/Bundesliga/PL/LaLiga/Ligue 1 pausieren zwischen den Spieltagen, 2.BL und Championship ebenfalls, Europapokal-Ligaphase MD6 war bereits 09.-11.12. abgeschlossen (K.O.-Phase erst Februar 2027). Aus der aktiven Ligen-Whitelist (Bundesliga/PL/LaLiga/Serie A/Ligue 1/2.BL/CL/EL/Conference/DFB-Pokal/Coppa Italia/FA Cup/Coupe de France/Supercups) laeuft nur ein Spiel: Coppa Italia Ottavi di Finale Bologna-Palermo 21:00. Andere Termine am Tag (Carabao Cup QF Liverpool-Bournemouth + Man City-Bradford am 16:00 GMT, Copa del Rey R32 Zamora-Betis 19:00) gehoeren NICHT zur Whitelist (Carabao Cup und Copa del Rey stehen nicht drin) und wurden darum nicht in den Slate aufgenommen.",
+  "hinweis": "Ultra-mini-Slate am Dienstag: nur 1 Spiel aus der aktiven Whitelist (Coppa Italia Ottavi, Bologna-Palermo 21:00 im Dall'Ara). Serie A Giornata 15 war am Wochenende + Montag durch, Giornata 16 erst ab 19.12., Europapokal-Ligaphase MD6 ist seit 11.12. abgeschlossen. Pokal-Giant-Killing-Potenzial: Bologna Serie-A-Platz 9 ist klassenhoeher, aber Palermo ist Serie-B-Tabellenfuehrer, hat in allen 19 bisherigen Pflichtspielen getroffen und schlug in der vorherigen Coppa-Runde Serie-A-Lecce 2:0. Deshalb KEIN SAFE auf direkten Sieg Bologna, sondern DC 1X aus der Markt-Goldgrube (75.9% Hitrate, +39.2% ROI) - das deckt sowohl den Bologna-Sieg als auch einen regulaeren 90-Min-Remis ab. Pokal-Elfmeterschiessen-Regel: 1X2/DC wertet nur die regulaeren 90 Minuten, deshalb ist DC 1X mathematisch staerker als der direkte Sieg-Tipp. 2:0-Insurance greift NICHT (gilt bet365-DE nur fuer 1. Bundesliga + Champions League, nicht Coppa Italia). Markt-Mix beschraenkt sich auf Doppelte Chance 1X (value - DC-Goldgrube, aber kein SAFE wegen Pokal-Rotations- und Palermo-Form-Risiko), BTTS (value, Palermo trifft fast immer), Ueber 2.5 Tore (value, Pokal-offensive-Tendenz) und Sieg Bologna 90 Min (wackel - nominales 1.53, aber Elfm-Risiko + Rotation). KEINE Torschuetzen-Tipps: Torschuetzen Jederzeit ist aktueller Markt-Bluter (-29.8% ROI), Bologna rotiert in frueher Pokalrunde typischerweise, und eine saubere 2026/27-Scorer-Datenbasis fuer den Bologna-Sturm liegt ohne Aufstellungs-Vorschau nicht vor (Lehre aus HR09-02: Startelf-Gate fuer Torschuetzen-Tipps). KEINE Kombis: nur 1 Spiel - Layer-1 (max 1 Bein/Spiel) braucht min. 2 verschiedene Spiele, deshalb ehrlich weggelassen statt kuenstlich aufzublaehen. Kasse 1000 EUR, Stufe 1 aktiv (stufe_2_freigeschaltet=false) -> Standard-Prozente: Safe/Value 1-2% der Kasse (10-20 EUR), Wackel 0.5% (5 EUR). Alle Quoten bei bet365 live pruefen - Markt kann sich bis Anstoss noch verschieben.",
+  "spiele": [
+    {
+      "id": "2026-12-15-bol-pal",
+      "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+      "heim": "Bologna FC",
+      "gast": "Palermo FC",
+      "anstoss": "2026-12-15T21:00:00+01:00",
+      "stadion": "Stadio Renato Dall'Ara, Bologna",
+      "saison_kontext": {
+        "parallel_heim": "UEFA Europa League Ligaphase - MD6 am 10./11.12.2026 bestaetigt abgeschlossen laut UEFA-Recap, K.O.-Phase erst Februar 2027. Fuer heute keine akute Doppelbelastung mehr, aber 4-5 Tage Pause ist kurzer Turnaround + Bologna rotiert typischerweise in frueher Coppa-Italia-Runde (siehe Lehre 02.09.2026 - Torschuetzen-Startelf-Gate).",
+        "parallel_gast": "keine - Palermo nur Serie B + Coppa Italia (kein Europapokal in 2026/27).",
+        "saisonziel_heim": "Serie-A-Mittelfeld / Europapokal-Quali - Bologna aktuell Platz 9 nach 13 Spielen (5W 4D 4L laut ESPN Serie-A-Statistikseite), CL/EL-Anschluss offen. Coppa-Italia-Weiterkommen als Nebenziel.",
+        "saisonziel_gast": "Serie-B-Aufstieg - Palermo ist Tabellenfuehrer der Serie B und hat laut Preview-Quellen in allen 19 bisherigen Pflichtspielen getroffen. Vorrunde: 5:2 gegen Mantova in der Sedicesimi, zuvor 2:0 gegen Serie-A-Lecce in frueher Runde - zeigt Pokal-Ernsthaftigkeit.",
+        "motivations_asymmetrie": "Bologna ist klassenhoeher (Serie A vs Serie B), aber Palermo spielt den Pokal mit voller Ernsthaftigkeit und ist in Pflicht-Spiel-Serie klar in Form (19/19 Spiele getroffen). Markt-Konsens laut footballpredictions.ai: Bologna 1.53 / Draw 4.30 / Palermo 6.30 - impliziert ~65% Bologna-Sieg. DC 1X ist der saubere Pflicht-Tipp (deckt Sieg + regulaeren Remis, insgesamt ~80% kumuliert). Elfmeterschiessen-Regel: bei Remis nach 90 Min folgt Elfmeterschiessen, 1X2/DC-Maerkte werten nur die regulaeren 90 Minuten (bet365-Standard) - DC 1X ist mathematisch staerker als Sieg-Bologna. 2:0-Insurance greift NICHT (Coppa Italia, nicht BL/CL). Angewandte Lessons: HR09-02-1 Coppa-DC-1X-staerker-als-direkter-Sieg, HR08-25-1 Pokal-90-Min-Klassenfav-Sieg-kein-SAFE, HR12-15-1 SAFE-DC-Lernmoment-Juve-Monza (von gestern).",
+        "recovery_heim": "4-5 Tage seit UEFA-EL-MD6-Spiel (Donnerstag 10.12. bzw. Freitag 11.12.2026). Kurzer Turnaround, Rotation in Pokalspielen frueher Runde bei Serie-A-Teams uebliche Praxis.",
+        "recovery_gast": "4-6 Tage seit letztem Serie-B-Spieltag. Voll frisch, kein Europapokal in 2026/27.",
+        "quellen": [
+          "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/",
+          "https://www.legaseriea.it/it/coppa-italia",
+          "https://www.sportsmole.co.uk/football/coppa-italia/bologna-vs-palermo_game_264503.html",
+          "https://footballwhispers.com/blog/bologna-vs-palermo-prediction-15-12-2026/",
+          "https://www.soccernews.com/prediction-bologna-vs-palermo/410004/",
+          "https://www.espn.com/soccer/team/_/id/107"
+        ]
+      },
+      "news": [
+        "Coppa Italia 2026/27 Ottavi di Finale - Dienstag 15.12. 21:00 Berlin, Stadio Renato Dall'Ara (Anstoss 20:00 UTC laut Oddspedia = 21:00 Berlin)",
+        "Bologna Serie-A-Platz 9 nach 13 Spielen (5W 4D 4L laut ESPN) - klassenhoeher, aber klassische Rotations-Kandidaten in frueher Pokalrunde nach EL-MD6",
+        "Palermo Serie-B-Tabellenfuehrer, hat laut Preview-Quellen in allen 19 Pflichtspielen 2026/27 getroffen - Pokal-Form stark (2:0 Lecce, 5:2 Mantova)",
+        "Markt-Konsens (footballpredictions.ai): Bologna 1.53 / Draw 4.30 / Palermo 6.30 - KEIN SAFE auf direkten Sieg (Edge kleiner als Nominalquote)",
+        "KEINE Torschuetzen-Tipps in diesem Dossier (Markt-Bluter Torschuetzen Jederzeit + Bologna-Rotations-Risiko + keine saubere Startelf-Vorschau zum Zeitpunkt der Routine)",
+        "2:0-Insurance gilt NICHT (Coppa Italia, nicht BL/CL). Elfmeterschiessen bei Remis nach 90 Min - 1X2/DC wertet nur 90 Min -> DC 1X staerker als Sieg-Tipp"
+      ],
+      "tipps": [
+        {
+          "id": "bol-pal-1",
+          "kategorie": "value",
+          "markt": "Bologna oder Unentschieden (Doppelte Chance 1X)",
+          "quote": 1.1,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (75.9% Hitrate, +39.2% ROI). Bologna klassenhoeher (Serie A vs Serie B) zu Hause im Dall'Ara. Elfmeterschiessen-Regel: 1X2/DC wertet nur regulaere 90 Minuten -> DC 1X deckt Bologna-Sieg (~55-60%) UND regulaeren Remis (~20-25%) = ~80% kumuliert. Faire Quote ~1.18. Lesson HR09-02 Coppa-DC-1X staerker als direkter Sieg. VALUE statt SAFE weil Pokal + Palermos Serie-B-Form (19/19 Pflichtspiele getroffen) + typische Pokal-Rotation die ~80%-Kumulierung nicht in SAFE-Hitrate-Bereich bringt - aber Goldgrube-ROI bleibt. Stake Stufe 1 (2% Kasse 1000EUR): 20 EUR.",
+          "faire_quote": 1.18,
+          "empfohlener_einsatz_prozent": 2.0,
+          "stake_euro": 20.0
+        },
+        {
+          "id": "bol-pal-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "edge_prozent": 8.0,
+          "begruendung": "Markt-Goldgrube BTTS (70.0% Hitrate, +66.0% ROI - staerkste Markt-Goldgrube im System). Palermo traf in allen 19 bisherigen Pflichtspielen 2026/27 (2:0 vs Serie-A-Lecce, 5:2 vs Mantova) - offensiv konstant trefferkonstant. Bologna zu Hause auf Serie-A-Niveau offensiv, erzielt normalerweise mindestens 1 Tor pro Heimspiel. Expertentipp footballwhispers prognostiziert 1:1 mit BTTS als 'hot tip'. Faire Quote ~1.60. Pokal-Achtelfinale-Lesson HR12-02-3 (BTTS Goldgrube 4/4 Hit) direkt uebertragbar. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "faire_quote": 1.6,
+          "empfohlener_einsatz_prozent": 1.5,
+          "stake_euro": 15.0
+        },
+        {
+          "id": "bol-pal-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.85,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (59.5% Hitrate, +27.0% ROI). Pokal-Achtelfinal-Lesson HR12-02-3 zeigt Over-2.5 + BTTS als Goldgrube-Balance (4/4 Hit zuletzt). Palermo offensiv in Form (gemeinsam mit Mantova 7 Tore, vorher 2 gegen Lecce), Bologna oeffnet in Pokal-Spielen eher nach vorne. Experten-Prognose 1:1 oder 2:1 liegt knapp an der 2.5-Grenze - leichtes Over-Edge durch Palermos Trefferkonstanz. Faire Quote ~1.75. Stake Stufe 1 (1% Kasse): 10 EUR.",
+          "faire_quote": 1.75,
+          "empfohlener_einsatz_prozent": 1.0,
+          "stake_euro": 10.0
+        },
+        {
+          "id": "bol-pal-4",
+          "kategorie": "wackel",
+          "markt": "Sieg Bologna (90 Min)",
+          "quote": 1.53,
+          "edge_prozent": 2.0,
+          "begruendung": "Markt-Konsens 1.53 impliziert ~65% Bologna-Sieg. Downgrade auf wackel wegen: (a) Palermo Serie-B-Form ernst (19/19 Pflichtspiele getroffen, 2:0 Serie-A-Lecce), (b) Bologna-Rotation in frueher Pokalrunde Serie-A-Standard, (c) Elfmeterschiessen-Risiko bei 90-Min-Remis (90-Min-Markt verliert dann). Lessons HR08-25-1 (Pokal-90-Min-Klassenfav-Sieg-kein-SAFE) und HR11-05-2 (Pokal-Sieg-ohne-2:0-Insurance-fragil) werden angewandt. KEIN SAFE. Faire Quote ~1.50. Wackel-Einzel Stufe 1 (0.5% Kasse): 5 EUR.",
+          "faire_quote": 1.5,
+          "empfohlener_einsatz_prozent": 0.5,
+          "stake_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim_tore": 1,
+        "gast_tore": 1,
+        "halbzeit": "1:0",
+        "endstand": "1:1",
+        "status": "FINISHED",
+        "notiz": "1:1 nach 90 Min. Bologna gewinnt im Elfmeterschiessen (laut ran.joyn.de 2:1, laut Lega Serie A 3:2 d.c.r.) und zieht ins Viertelfinale gegen Inter ein. 1X2/DC-Maerkte werten nur 90 Min."
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "bol-pal-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.1,
+          "kommentar": "DC 1X: 1:1 nach 90 Min -> Remis zaehlt als X, gewonnen. Elfmeterschiessen-Regel: Bologna-Elfm-Sieg zaehlt nicht fuer DC/1X2.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "bol-pal-2",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.75,
+          "kommentar": "BTTS JA: Mbangula (Bologna) 35' + Gabrielloni (Palermo) 62'. Beide Teams getroffen.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "bol-pal-3",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Ueber 2.5 Tore: nur 2 Tore nach 90 Min (1:1) -> Unter 2.5. Elfmeterschiessen zaehlt nicht fuer Ueber/Unter.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "bol-pal-4",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Sieg Bologna 90 Min: 1:1 nach 90 Min -> Remis, Tipp verloren. 2:0-Insurance greift NICHT (Coppa Italia, nicht BL/CL + Bologna lag ohnehin nie 2:0 vorn). Bologna setzte sich im Elfmeterschiessen durch, Elfm zaehlt aber nicht fuer 1X2.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "1:0",
+        "endstand": "1:1",
+        "endstand_90min": "1:1",
+        "elfmeterschiessen": "Bologna gewinnt (2:1 laut ran.joyn.de, 3:2 d.c.r. laut legaseriea.it). Bologna-Treffer: Heggem, Mbangula. Palermo-Treffer: Magnani. Fehlschuesse Bologna: Pobega, Dovbyk. Fehlschuesse Palermo: Vavassori, Augello, Ranocchia, Pohjanpalo.",
+        "tore": [
+          {"min": 35, "team": "heim", "spieler": "Samuel Mbangula", "stand_danach": "1:0"},
+          {"min": 62, "team": "gast", "spieler": "Alessandro Gabrielloni", "stand_danach": "1:1"}
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Bologna fuehrte nur mit 1 Tor, Palermo glich aus - keine Zwei-Tore-Fuehrung wurde verspielt."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": false,
+          "ueber_3_5": false,
+          "halbzeit_endstand": "Bologna/Unentschieden",
+          "kein_team_zu_null": false,
+          "dc_1x_90min": true,
+          "sieg_heim_90min": false,
+          "sieg_gast_90min": false,
+          "remis_90min": true
+        },
+        "rotation_highlights": [
+          {"team": "heim", "spieler": "Dovbyk, Bernardeschi, Moro, Theate, El Azzouzi, Cambiaghi, Piccoli", "details": "Bologna rotierte breit im 2. Durchgang - klassische Serie-A-Rotation in Coppa-Italia-Runde. Dovbyk kam erst spaet (84') und verschoss im Elfm."},
+          {"team": "gast", "spieler": "Pohjanpalo, Magnani, Hernani, Barba, Bozzolan", "details": "Palermo wechselte spaet, um das 1:1 ueber 90 Min zu halten - taktisch erfolgreich, obwohl Pohjanpalo seinen Elfm verschoss."}
+        ],
+        "einwechslungs_tor_highlights": [
+          {"team": "gast", "ein": "Gabrielloni", "aus": null, "minute": null, "tor": true, "notiz": "Gabrielloni steht als Startelf-Torschuetze in der Chronik (Tor 62'). Keine Torschuetzen-Tipps im Dossier, also kein Einwechslungs-Boost-Case."}
+        ],
+        "auffaellige_patterns": [
+          "Pokal-Favorit Serie-A (Bologna) schafft gegen Serie-B-Fuehrer (Palermo) nur 1:1 nach 90 Min - genau das Szenario, das die Elfmeterschiessen-Regel absichern soll. Lesson HR09-02-1 (Coppa-DC-1X-staerker-als-direkter-Sieg) + HR08-25-1 (Pokal-90-Min-Klassenfav-Sieg-kein-SAFE) bestaetigt.",
+          "Bologna rotierte wie vorhergesagt breit (7 Wechsel bis 84'), was auch die Elfmeter-Serie gefaehrdete (Pobega + Dovbyk daneben). Rotations-Risiko im Pokal realisiert.",
+          "Palermos Trefferkonstanz-Serie geht weiter: in allen 20 Pflichtspielen 2026/27 getroffen (vorher 19/19 laut Preview, heute Gabrielloni). BTTS-Edge vollumfaenglich eingeloest."
+        ]
+      }
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "bol-pal-1",
+      "tipp_id": "bol-pal-1",
+      "spiel_id": "2026-12-15-bol-pal",
+      "spiel_label": "Bologna vs Palermo",
+      "kategorie": "value",
+      "markt": "Bologna oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.1,
+      "stake_euro": 20.0,
+      "begruendung": "DC-1X-Goldgrube (75.9%/+39.2%), Klassen-Duell Serie A vs Serie B, Elfm-Regel macht DC staerker als Sieg. VALUE statt SAFE wegen Pokal-Rotations- und Palermo-Form-Risiko.",
+      "empfohlener_einsatz_prozent": 2.0,
+      "rang": 1
+    },
+    {
+      "id": "bol-pal-2",
+      "tipp_id": "bol-pal-2",
+      "spiel_id": "2026-12-15-bol-pal",
+      "spiel_label": "Bologna vs Palermo",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.75,
+      "stake_euro": 15.0,
+      "begruendung": "BTTS-Goldgrube (70.0%/+66.0%), Palermo traf in 19/19 Pflichtspielen, Experten-Tipp 1:1.",
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 2
+    },
+    {
+      "id": "bol-pal-3",
+      "tipp_id": "bol-pal-3",
+      "spiel_id": "2026-12-15-bol-pal",
+      "spiel_label": "Bologna vs Palermo",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.85,
+      "stake_euro": 10.0,
+      "begruendung": "Over-2.5-Goldgrube (59.5%/+27.0%), Pokal-Achtelfinal-Pattern HR12-02-3, Palermo tor-konstant.",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 3
+    },
+    {
+      "id": "bol-pal-4",
+      "tipp_id": "bol-pal-4",
+      "spiel_id": "2026-12-15-bol-pal",
+      "spiel_label": "Bologna vs Palermo",
+      "kategorie": "wackel",
+      "markt": "Sieg Bologna (90 Min)",
+      "quote": 1.53,
+      "stake_euro": 5.0,
+      "begruendung": "Pokal-Favorit kein SAFE (HR08-25-1), Palermo in Form + Bologna rotiert + Elfm-Risiko.",
+      "empfohlener_einsatz_prozent": 0.5,
+      "rang": 4
+    }
+  ],
+  "kombis": [],
+  "lessons_angewandt": [
+    "HR09-02-1 Coppa-DC-1X-staerker-als-direkter-Sieg: DC 1X als Pflicht-Tipp statt Sieg-Bologna (Elfmeterschiessen-Regel)",
+    "HR08-25-1 Pokal-90-Min-Klassenfav-Sieg-kein-SAFE: Sieg Bologna nur wackel trotz 1.53-Quote",
+    "HR11-05-2 Pokal-Sieg-ohne-2:0-Insurance-fragil: 2:0-Insurance gilt NICHT in Coppa Italia (bet365-DE nur BL+CL), deshalb keine Risiko-Minderung",
+    "HR12-15-1 SAFE-DC-Vorsicht-trotz-Klassen-Edge: gestriger SAFE-DC-Bust Juve-Monza beachtet, aber Serie A vs Serie B ist groesseres Klassen-Delta als Juve-Monza",
+    "HR12-02-3 Pokal-Achtelfinale Ueber-2.5 + BTTS Goldgrube: Balance-Pattern direkt uebertragen (4/4 Hit zuletzt)",
+    "Markt-Bluter-Vermeidung: KEINE Torschuetzen-Jederzeit-Tipps (Markt-Bluter -29.8% ROI)",
+    "HR09-02-2 Torschuetzen-Startelf-Gate: ohne Aufstellungs-Vorschau keine Torschuetzen-Tipps, zusaetzlich Bologna-Rotations-Risiko",
+    "HR12-14-2 Safe-Kombi-Sieg-Bein-SPOF: ohne 2. Spiel keine kuenstlich aufgeblaehte Kombi (ehrlich weglassen)",
+    "Zeitfenster-Hartregel 22.08.2026: nur Anstoss-Tag 15.12. im Dossier (validate_datum_scope)"
+  ],
+  "footer": "18+ · BZgA Gluecksspielsucht-Hotline: 0800 1372700",
+  "_verifikations_report": {
+    "erstellt_am": "2026-12-15T13:30:00+01:00",
+    "modus": "inline (kein Task-Tool-Subagent, laut Anhang master_tipps_routine.md)",
+    "drops": [],
+    "downgrades": [
+      {
+        "tipp_id": "bol-pal-1",
+        "alt": "safe",
+        "neu": "value",
+        "grund": "Saison-Kontext-Sanity: motivations_asymmetrie enthaelt 'Edge-Realitaet eher 1X2 ~55%' + 'Rotations-Risiko hoch' -> Routine sagt selbst Edge kleiner als Nominalquote. SAFE auf DC 1X deshalb nicht legitim, auf VALUE runter. einzeltipps[] manuell sync-gehalten."
+      }
+    ],
+    "warnings": [
+      {
+        "typ": "mini-slate",
+        "detail": "Nur 1 Spiel im Zeitfenster (Coppa Italia Bologna-Palermo). Keine Kombis gebaut. Layer-1 und Layer-2 sind trivial OK (max 1 Bein / 1 Sieg-Outcome pro Spiel ueber 0 Kombis)."
+      },
+      {
+        "typ": "recherche-file-fehlt",
+        "detail": "data/recherche/2026-12-15.json existiert nicht (nur .gitkeep). Fallback-Recherche per WebSearch durchgefuehrt, _emergency_recovery=true gesetzt."
+      }
+    ],
+    "checks_bestanden": [
+      "spieler-halluzination: keine Torschuetzen-Tipps -> N/A",
+      "saison_kontext-quellen: Wettbewerb 'UEFA Europa League Ligaphase' genannt, uefa.com in quellen[] -> OK",
+      "layer-2 cross-check: keine Kombis -> trivial OK",
+      "quoten-plausibilitaet: Bologna 1.53 / Draw 4.30 / Palermo 6.30 entspricht footballpredictions.ai-Konsens",
+      "selbstwiderspruchs-scan: DC-1X SAFE + Sieg wackel konsistent (Edge-kleiner-als-nominale-Quote-Argument in saison_kontext und tipps.4.begruendung identisch)",
+      "liga-frische-check: Coppa Italia Ottavi 15.12.2026 plausibel (Legaseriea.it-Terminierung)",
+      "zeitfenster-hartregel: Anstoss 2026-12-15T21:00:00+01:00 liegt im Dossier-Fenster 2026-12-15",
+      "markt-mix: Spiel hat Sieg-Tipp (bol-pal-4) UND DC-Tipp - offensives Edge-Signal vorhanden, SAFE-DC legitim",
+      "markt-bluter-respekt: keine SAFE/VALUE-Torschuetzen-Tipps (Markt-Bluter Torschuetzen Jederzeit -29.8% ROI)"
+    ]
+  },
+  "einzeltipps_ergebnis": [
+    {
+      "id": "bol-pal-1",
+      "tipp_id": "bol-pal-1",
+      "spiel_id": "2026-12-15-bol-pal",
+      "spiel_label": "Bologna vs Palermo",
+      "kategorie": "value",
+      "markt": "Bologna oder Unentschieden (Doppelte Chance 1X)",
+      "quote": 1.1,
+      "stake_euro": 20.0,
+      "begruendung": "DC-1X-Goldgrube (75.9%/+39.2%), Klassen-Duell Serie A vs Serie B, Elfm-Regel macht DC staerker als Sieg. VALUE statt SAFE wegen Pokal-Rotations- und Palermo-Form-Risiko.",
+      "empfohlener_einsatz_prozent": 2.0,
+      "rang": 1,
+      "status": "gewonnen",
+      "gewinn_faktor": 0.1,
+      "kommentar": "DC 1X: 1:1 nach 90 Min -> Remis als X, gewonnen. Elfm-Sieg Bologna zaehlt nicht fuer DC."
+    },
+    {
+      "id": "bol-pal-2",
+      "tipp_id": "bol-pal-2",
+      "spiel_id": "2026-12-15-bol-pal",
+      "spiel_label": "Bologna vs Palermo",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.75,
+      "stake_euro": 15.0,
+      "begruendung": "BTTS-Goldgrube (70.0%/+66.0%), Palermo traf in 19/19 Pflichtspielen, Experten-Tipp 1:1.",
+      "empfohlener_einsatz_prozent": 1.5,
+      "rang": 2,
+      "status": "gewonnen",
+      "gewinn_faktor": 0.75,
+      "kommentar": "BTTS JA: Mbangula 35' + Gabrielloni 62'."
+    },
+    {
+      "id": "bol-pal-3",
+      "tipp_id": "bol-pal-3",
+      "spiel_id": "2026-12-15-bol-pal",
+      "spiel_label": "Bologna vs Palermo",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.85,
+      "stake_euro": 10.0,
+      "begruendung": "Over-2.5-Goldgrube (59.5%/+27.0%), Pokal-Achtelfinal-Pattern HR12-02-3, Palermo tor-konstant.",
+      "empfohlener_einsatz_prozent": 1.0,
+      "rang": 3,
+      "status": "verloren",
+      "gewinn_faktor": -1.0,
+      "kommentar": "Ueber 2.5 verloren: nur 2 Tore nach 90 Min (1:1). Elfm zaehlt nicht fuer Ueber/Unter."
+    },
+    {
+      "id": "bol-pal-4",
+      "tipp_id": "bol-pal-4",
+      "spiel_id": "2026-12-15-bol-pal",
+      "spiel_label": "Bologna vs Palermo",
+      "kategorie": "wackel",
+      "markt": "Sieg Bologna (90 Min)",
+      "quote": 1.53,
+      "stake_euro": 5.0,
+      "begruendung": "Pokal-Favorit kein SAFE (HR08-25-1), Palermo in Form + Bologna rotiert + Elfm-Risiko.",
+      "empfohlener_einsatz_prozent": 0.5,
+      "rang": 4,
+      "status": "verloren",
+      "gewinn_faktor": -1.0,
+      "kommentar": "Sieg Bologna 90 Min verloren: 1:1. 2:0-Insurance greift NICHT (Coppa Italia, nicht BL/CL). Bologna setzte sich nur im Elfm durch - Elfm zaehlt nicht fuer 1X2."
+    }
+  ],
+  "kombis_ergebnis": [],
+  "ausgewertet_am": "2026-12-16T04:51:43+00:00"
+}

@@ -1,38 +1,38 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-12-15T06:11:26+00:00",
+  "letzte_berechnung": "2026-12-16T04:56:29+00:00",
   "gesamt": {
-    "tipps": 257,
-    "gewonnen": 159,
-    "verloren": 86,
+    "tipps": 261,
+    "gewonnen": 161,
+    "verloren": 88,
     "push": 0,
     "offen": 12,
-    "einsatz": 245.0,
-    "netto": 65.85,
-    "trefferquote": 64.9,
-    "roi_prozent": 26.9
+    "einsatz": 249.0,
+    "netto": 64.7,
+    "trefferquote": 64.7,
+    "roi_prozent": 26.0
   },
   "letzte_30_tage": {
-    "tipps": 78,
-    "gewonnen": 50,
-    "verloren": 28,
+    "tipps": 71,
+    "gewonnen": 44,
+    "verloren": 27,
     "push": 0,
     "offen": 0,
-    "einsatz": 78.0,
-    "netto": 39.73,
-    "trefferquote": 64.1,
-    "roi_prozent": 50.9
+    "einsatz": 71.0,
+    "netto": 38.55,
+    "trefferquote": 62.0,
+    "roi_prozent": 54.3
   },
   "letzte_90_tage": {
-    "tipps": 257,
-    "gewonnen": 159,
-    "verloren": 86,
+    "tipps": 261,
+    "gewonnen": 161,
+    "verloren": 88,
     "push": 0,
     "offen": 12,
-    "einsatz": 245.0,
-    "netto": 65.85,
-    "trefferquote": 64.9,
-    "roi_prozent": 26.9
+    "einsatz": 249.0,
+    "netto": 64.7,
+    "trefferquote": 64.7,
+    "roi_prozent": 26.0
   },
   "nach_liga": {
     "UEFA Europa League - Ligaphase Spieltag 1": {
@@ -573,6 +573,17 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 0.3,
       "trefferquote": 100.0,
       "roi_prozent": 30.0
+    },
+    "Coppa Italia 2026/27 - Ottavi di Finale": {
+      "tipps": 4,
+      "gewonnen": 2,
+      "verloren": 2,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 4.0,
+      "netto": -1.15,
+      "trefferquote": 50.0,
+      "roi_prozent": -28.7
     }
   },
   "nach_markt": {
@@ -610,26 +621,26 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 85.0
     },
     "Ueber 2.5 Tore": {
-      "tipps": 26,
+      "tipps": 27,
       "gewonnen": 15,
-      "verloren": 9,
+      "verloren": 10,
       "push": 0,
       "offen": 2,
-      "einsatz": 24.0,
-      "netto": 3.67,
-      "trefferquote": 62.5,
-      "roi_prozent": 15.3
+      "einsatz": 25.0,
+      "netto": 2.67,
+      "trefferquote": 60.0,
+      "roi_prozent": 10.7
     },
     "Beide Teams treffen": {
-      "tipps": 10,
-      "gewonnen": 7,
+      "tipps": 11,
+      "gewonnen": 8,
       "verloren": 3,
       "push": 0,
       "offen": 0,
-      "einsatz": 10.0,
-      "netto": 6.6,
-      "trefferquote": 70.0,
-      "roi_prozent": 66.0
+      "einsatz": 11.0,
+      "netto": 7.35,
+      "trefferquote": 72.7,
+      "roi_prozent": 66.8
     },
     "Sieg Juventus (90 Min)": {
       "tipps": 2,
@@ -2456,52 +2467,74 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 0.3,
       "trefferquote": 100.0,
       "roi_prozent": 30.0
+    },
+    "Bologna oder Unentschieden (Doppelte Chance 1X)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.1,
+      "trefferquote": 100.0,
+      "roi_prozent": 10.0
+    },
+    "Sieg Bologna (90 Min)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
     }
   },
   "nach_markt_typ": {
     "Doppelte Chance 1X": {
-      "tipps": 30,
-      "gewonnen": 22,
+      "tipps": 31,
+      "gewonnen": 23,
       "verloren": 7,
       "push": 0,
       "offen": 1,
-      "einsatz": 29.0,
-      "netto": 11.37,
-      "trefferquote": 75.9,
-      "roi_prozent": 39.2
+      "einsatz": 30.0,
+      "netto": 11.47,
+      "trefferquote": 76.7,
+      "roi_prozent": 38.2
     },
     "Sieg (1X2 / ML)": {
-      "tipps": 43,
+      "tipps": 44,
       "gewonnen": 29,
-      "verloren": 12,
+      "verloren": 13,
       "push": 0,
       "offen": 2,
-      "einsatz": 41.0,
-      "netto": 11.97,
-      "trefferquote": 70.7,
-      "roi_prozent": 29.2
+      "einsatz": 42.0,
+      "netto": 10.97,
+      "trefferquote": 69.0,
+      "roi_prozent": 26.1
     },
     "Ueber 2.5 Tore": {
-      "tipps": 46,
+      "tipps": 47,
       "gewonnen": 25,
-      "verloren": 17,
+      "verloren": 18,
       "push": 0,
       "offen": 4,
-      "einsatz": 42.0,
-      "netto": 11.33,
-      "trefferquote": 59.5,
-      "roi_prozent": 27.0
+      "einsatz": 43.0,
+      "netto": 10.33,
+      "trefferquote": 58.1,
+      "roi_prozent": 24.0
     },
     "Beide Teams treffen": {
-      "tipps": 10,
-      "gewonnen": 7,
+      "tipps": 11,
+      "gewonnen": 8,
       "verloren": 3,
       "push": 0,
       "offen": 0,
-      "einsatz": 10.0,
-      "netto": 6.6,
-      "trefferquote": 70.0,
-      "roi_prozent": 66.0
+      "einsatz": 11.0,
+      "netto": 7.35,
+      "trefferquote": 72.7,
+      "roi_prozent": 66.8
     },
     "Beide Teams treffen JA": {
       "tipps": 11,
@@ -2704,26 +2737,26 @@ window.__MIESMUSCHEL_STAT = {
   },
   "nach_quoten_range": {
     "1.00-1.50": {
-      "tipps": 123,
-      "gewonnen": 96,
+      "tipps": 124,
+      "gewonnen": 97,
       "verloren": 21,
       "push": 0,
       "offen": 6,
-      "einsatz": 117.0,
-      "netto": 37.63,
-      "trefferquote": 82.1,
-      "roi_prozent": 32.2
+      "einsatz": 118.0,
+      "netto": 37.73,
+      "trefferquote": 82.2,
+      "roi_prozent": 32.0
     },
     "1.50-2.00": {
-      "tipps": 105,
-      "gewonnen": 57,
-      "verloren": 43,
+      "tipps": 108,
+      "gewonnen": 58,
+      "verloren": 45,
       "push": 0,
       "offen": 5,
-      "einsatz": 100.0,
-      "netto": 30.37,
-      "trefferquote": 57.0,
-      "roi_prozent": 30.4
+      "einsatz": 103.0,
+      "netto": 29.12,
+      "trefferquote": 56.3,
+      "roi_prozent": 28.3
     },
     "2.00-3.00": {
       "tipps": 21,
@@ -2761,26 +2794,26 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 32.6
     },
     "value": {
-      "tipps": 151,
-      "gewonnen": 89,
-      "verloren": 55,
+      "tipps": 154,
+      "gewonnen": 91,
+      "verloren": 56,
       "push": 0,
       "offen": 7,
-      "einsatz": 144.0,
-      "netto": 36.6,
-      "trefferquote": 61.8,
-      "roi_prozent": 25.4
+      "einsatz": 147.0,
+      "netto": 36.45,
+      "trefferquote": 61.9,
+      "roi_prozent": 24.8
     },
     "wackel": {
-      "tipps": 47,
+      "tipps": 48,
       "gewonnen": 22,
-      "verloren": 22,
+      "verloren": 23,
       "push": 0,
       "offen": 3,
-      "einsatz": 44.0,
-      "netto": 9.99,
-      "trefferquote": 50.0,
-      "roi_prozent": 22.7
+      "einsatz": 45.0,
+      "netto": 8.99,
+      "trefferquote": 48.9,
+      "roi_prozent": 20.0
     },
     "risk": {
       "tipps": 2,
@@ -2813,15 +2846,15 @@ window.__MIESMUSCHEL_STAT = {
   "saisons": {
     "aktuelle_saison": "2026/27",
     "gesamt": {
-      "tipps": 257,
-      "gewonnen": 159,
-      "verloren": 86,
+      "tipps": 261,
+      "gewonnen": 161,
+      "verloren": 88,
       "push": 0,
       "offen": 12,
-      "einsatz": 245.0,
-      "netto": 65.85,
-      "trefferquote": 64.9,
-      "roi_prozent": 26.9
+      "einsatz": 249.0,
+      "netto": 64.7,
+      "trefferquote": 64.7,
+      "roi_prozent": 26.0
     },
     "kasse": {
       "name": "2026/27",
@@ -2858,21 +2891,79 @@ window.__MIESMUSCHEL_STAT = {
         "start": "2026-08-22",
         "ende": "2027-06-30",
         "bilanz": {
-          "tipps": 257,
-          "gewonnen": 159,
-          "verloren": 86,
+          "tipps": 261,
+          "gewonnen": 161,
+          "verloren": 88,
           "push": 0,
           "offen": 12,
-          "einsatz": 245.0,
-          "netto": 65.85,
-          "trefferquote": 64.9,
-          "roi_prozent": 26.9
+          "einsatz": 249.0,
+          "netto": 64.7,
+          "trefferquote": 64.7,
+          "roi_prozent": 26.0
         },
         "ist_aktuell": true
       }
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-15",
+      "gesamt": {
+        "tipps": 4,
+        "gewonnen": 2,
+        "verloren": 2,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 4.0,
+        "netto": -1.15,
+        "trefferquote": 50.0,
+        "roi_prozent": -28.7
+      },
+      "spiele": [
+        {
+          "id": "2026-12-15-bol-pal",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+          "heim": "Bologna FC",
+          "gast": "Palermo FC",
+          "endstand": "1:1",
+          "tipps": [
+            {
+              "markt": "Bologna oder Unentschieden (Doppelte Chance 1X)",
+              "quote": 1.1,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.1,
+              "kommentar": "DC 1X: 1:1 nach 90 Min -> Remis zaehlt als X, gewonnen. Elfmeterschiessen-Regel: Bologna-Elfm-Sieg zaehlt nicht fuer DC/1X2."
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.75,
+              "kommentar": "BTTS JA: Mbangula (Bologna) 35' + Gabrielloni (Palermo) 62'. Beide Teams getroffen."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.85,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Ueber 2.5 Tore: nur 2 Tore nach 90 Min (1:1) -> Unter 2.5. Elfmeterschiessen zaehlt nicht fuer Ueber/Unter."
+            },
+            {
+              "markt": "Sieg Bologna (90 Min)",
+              "quote": 1.53,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Sieg Bologna 90 Min: 1:1 nach 90 Min -> Remis, Tipp verloren. 2:0-Insurance greift NICHT (Coppa Italia, nicht BL/CL + Bologna lag ohnehin nie 2:0 vorn). Bologna setzte sich im Elfmeterschiessen durch, Elfm zaehlt aber nicht fuer 1X2."
+            }
+          ]
+        }
+      ],
+      "kombis": []
+    },
     {
       "datum": "2026-12-14",
       "gesamt": {

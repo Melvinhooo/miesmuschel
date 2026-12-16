@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-14",
+  "stand": "2026-12-16",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -578,6 +578,15 @@
       "hinweis": "Nicht mehr als Fiorentina-Torschuetze tippen. Wechsel im Sommer 2026 nach Como. Fiorentina-Angriff 2026/27 unter Vanoli/Pellegrino-Beto-Gonçalves umgebaut. Aufgefallen beim Watchdog-Lauf 2026-12-07 (Fiorentina-Cagliari-Preview) - Eurosport-Preview bestaetigt: 'in estate l attacco ha perso Kean, passato al Como, e Gudmundsson, finito alla Lazio'.",
       "quelle": "https://www.eurosport.it/scommesse/fiorentina-cagliari-pronostico-7-12-2026/",
       "stand": "2026-12-07"
+    },
+    {
+      "spieler": "Alessandro Gabrielloni",
+      "von": "Como 1907",
+      "nach": "Palermo FC (Leihe bis 30.06.2027)",
+      "datum": "2026-08-29",
+      "hinweis": "Italienischer Stuermer per Sommer-Leihfenster 2026 von Como zu Palermo. Backup/Partner neben Pohjanpalo in der Serie B. NIE mehr als Como-Spieler tippen bis Sommer 2027. Bestaetigt beim Auswerten Coppa Italia Ottavi 15.12.2026 (Tor 62' gegen Bologna).",
+      "quelle": "https://www.tuttomercatoweb.com/serie-b/palermo-fatta-gabrielloni-como-domani-visite-mediche-2267215",
+      "stand": "2026-12-16"
     }
   ],
   "zugaenge_neue_optionen": [
@@ -1206,6 +1215,24 @@
       "hinweis": "Ablosefrei zu Villa, Ersatz fuer Onana (Knie-OP). Ex-Bayern-Mittelfeld, Box-to-Box-Volumen. 08.12.2026 traf er 36' vs PSG (CL MD6 1:1). Villa-Mittelfeld-Torschuetzen-Option in Set-Pieces-/Nachsetz-Situationen.",
       "quelle": "https://www.thestar.com.my/sport/football/2026/08/27/soccer-villa-sign-germany-midfielder-goretzka-on-free-transfer",
       "stand": "2026-12-09"
+    },
+    {
+      "spieler": "Alessandro Gabrielloni",
+      "nach": "Palermo FC",
+      "von": "Como 1907 (Leihe bis 30.06.2027)",
+      "datum": "2026-08-29",
+      "hinweis": "Startelf-Stuermer bei Palermo (Serie B). Trefferkonstanz: Tor in Coppa-Italia-Ottavi 15.12.2026 gegen Bologna (62'). Neben Pohjanpalo ein Volume-9er, falls Serie-B-Pokal-Tipps mal in Whitelist aufgenommen werden.",
+      "quelle": "https://www.flashscoreusa.com/player/gabrielloni-alessandro/xzWqt9uL/",
+      "stand": "2026-12-16"
+    },
+    {
+      "spieler": "Samuel Mbangula",
+      "nach": "Bologna FC",
+      "von": "SV Werder Bremen (Leihe mit Kaufoption)",
+      "datum": "2026-09-01",
+      "hinweis": "Belgischer Fluegel seit Sep 2026 bei Bologna (Leihe mit Kaufoption von Bremen, ex-Juve). Startelf-Torschuetze in Coppa-Italia-Ottavi 15.12.2026 gegen Palermo (35'). Als Bologna-Torschuetzen-Option im Pokal nutzbar.",
+      "quelle": "https://www.bolognafc.it/en/samuel-mbangula-joins-the-rossoblu/",
+      "stand": "2026-12-16"
     }
   ],
   "trainer_2026_27": [
