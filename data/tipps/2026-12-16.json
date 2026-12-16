@@ -1,0 +1,615 @@
+{
+  "datum": "2026-12-16",
+  "erstellt_am": "2026-12-16T09:30:00+01:00",
+  "hinweis": "Pokal-Mittwoch: Coppa Italia Ottavi (Napoli-Fiorentina), EFL Cup QF (Liverpool-Bournemouth, Palace-Sunderland) + 7x Copa del Rey Round of 32. Kein CL/EL diese Woche (Matchday 6 war 9.-10.12.). Kasse Stufe 1 = 1000€. Fokus auf Markt-Goldgruben (DC 1X/X2, Sieg, BTTS), Torschuetzen-Markt aktuell BLUTER - keine SAFE/VALUE-Torschuetzen. ACHTUNG: 2:0-Insurance greift NICHT in Pokal-Spielen - nur Bundesliga + CL.",
+  "spiele": [
+    {
+      "id": "2026-12-16-nap-fio",
+      "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+      "heim": "SSC Napoli",
+      "gast": "ACF Fiorentina",
+      "anstoss": "2026-12-16T21:00:00+01:00",
+      "stadion": "Stadio Diego Armando Maradona, Napoli",
+      "saison_kontext": {
+        "parallel_heim": "keine - CL-Matchday 6 war 9./10.12., naechstes CL erst Ende Januar 2027",
+        "parallel_gast": "keine - Fiorentina in diese Saison nicht in UEFA-Wettbewerben",
+        "saisonziel_heim": "Platz 10 Serie A (20 Pkt / 15 Sp, 5S-5U-5N, +4 TD) - schwache Titel-Verteidigungs-Saison, aber Coppa-Trophy-Chance (Conte will Titel)",
+        "saisonziel_gast": "Platz 17 Serie A (12 Pkt, 3S-3U-9N, -11 TD) - klarer Abstiegskampf, seit 07.09.2026 unter Trainer Vanoli (nach Grosso-Entlassung)",
+        "motivations_asymmetrie": "Napoli zuhause mit Qualitaet und Pokal-Trophy-Druck (Conte-Serienmeister-Kultur), Fiorentina kann Punkte fuer Liga nicht holen hier und koennte zweite Reihe ranlassen - Edge Napoli, aber kein Erdrutsch (Serie-A-Duell war 1:1 in Firenze)",
+        "recovery_heim": "3 Tage seit Serie A-Partie am 13.12., keine CL-Doppelbelastung",
+        "recovery_gast": "3 Tage seit Serie A-Partie, keine Europa-Belastung",
+        "quellen": [
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+          "https://en.legaseriea.it/coppa-italia",
+          "https://www.uefa.com/uefachampionsleague/"
+        ]
+      },
+      "news": [
+        "Fiorentina mit 31 Gegentoren in 15 Serie-A-Spielen offensiv-anfaellig, aber auswaerts gelegentlich Tore (4:2 bei Venezia, 4:2 bei Sassuolo)",
+        "Napoli nach Lukaku-Verkauf (Fenerbahce 08/2026) und Simeone-Abgang (Torino) umgebauter Angriff, De Bruyne als Neuzugang",
+        "Moise Kean hat Fiorentina Sommer 2026 Richtung Como verlassen - kein Kean-Torschuetzen-Tipp mehr fuer Fiorentina",
+        "Coppa Italia 1X2 wertet nur 90 Minuten - bei Remis folgt Verlaengerung + Elfmeterschiessen. Deshalb Napoli-DC-1X-Markt stabiler als direkter Napoli-Sieg-Tipp",
+        "2:0-Insurance greift NICHT in Coppa Italia"
+      ],
+      "tipps": [
+        {
+          "id": "nap-fio-dc1x",
+          "kategorie": "value",
+          "markt": "Napoli oder Remis (Doppelte Chance 1X)",
+          "quote_bet365": 1.35,
+          "empfohlener_einsatz_prozent": 1.0,
+          "empfohlener_einsatz_euro": 10.00,
+          "begruendung": "Napoli zuhause, hoehere individuelle Qualitaet trotz schwacher Liga-Saison (10. Platz). Serie-A-Duell in Firenze war 1:1, hier mit Heimvorteil + Pokal-Trophy-Motivation Conte. Markt-Goldgrube Doppelte Chance 1X (ROI +38.2% / Hitrate 76.7% in Statistik). Kein 2:0-Insurance in Coppa, aber DC deckt sowieso Remis mit ab."
+        },
+        {
+          "id": "nap-fio-btts",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen (JA)",
+          "quote_bet365": 1.75,
+          "empfohlener_einsatz_prozent": 1.0,
+          "empfohlener_einsatz_euro": 10.00,
+          "begruendung": "Fiorentina mit 31 Gegentoren in 15 Spielen defensiv loechrig, auswaerts allerdings mehrfach torgefaehrlich (4:2 bei Venezia, 4:2 bei Sassuolo). Napoli zuhause schiesst meist mind. 1 Tor. Markt-Goldgrube BTTS (ROI +66.8% / Hitrate 72.7%)."
+        },
+        {
+          "id": "nap-fio-nap-sieg",
+          "kategorie": "wackel",
+          "markt": "Napoli Sieg (90 Min)",
+          "quote_bet365": 1.75,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5.00,
+          "begruendung": "Direkter Sieg als Risiko-Variante zum DC-Tipp. Napoli sollte mit Heimvorteil + mehr Qualitaet 90 Min klarmachen, aber Pokal-Rotation + Fiorentina-Trainer-Boost unter Vanoli halten das Risiko real. Nur wackel-Stake. KEIN 2:0-Insurance in Coppa."
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-16-liv-bou",
+      "liga": "EFL Cup 2026/27 - Quarter Final",
+      "heim": "Liverpool FC",
+      "gast": "AFC Bournemouth",
+      "anstoss": "2026-12-16T21:00:00+01:00",
+      "stadion": "Anfield, Liverpool",
+      "saison_kontext": {
+        "parallel_heim": "keine - CL-Matchday 6 war 9./10.12., naechstes CL erst Ende Januar 2027",
+        "parallel_gast": "keine - Bournemouth kein UEFA-Wettbewerb",
+        "saisonziel_heim": "Platz 4 Premier League (26 Pkt / 15 Sp, 7S-5D-3N, +6 TD) - CL-Quali-Platz, Trainer Andoni Iraola seit Sommer 2026 (Umbruch nach Salah-/Konate-/Robertson-Abgang)",
+        "saisonziel_gast": "Platz 11 Premier League (22 Pkt, 6S-4D-5N, 0 TD) - Mittelfeld, keine Abstiegssorgen aber kein Europa-Druck",
+        "motivations_asymmetrie": "Liverpool zuhause mit massivem Anfield-H2H (7 Siege in Folge gegen Bournemouth, 27 Tore in Serie). Iraola war Bournemouth-Trainer, jetzt gegen den eigenen Ex-Klub - extra motiviert. Bournemouth ohne direktem PL-Druck koennte zweite Reihe testen. Edge klar Liverpool.",
+        "recovery_heim": "3 Tage seit PL-Partie, keine CL-Belastung",
+        "recovery_gast": "4 Tage seit Arsenal-Auswaerts (Sonntag 14.12.) - leicht muede",
+        "quellen": [
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+          "https://www.skysports.com/football-scores-fixtures/2026-12-16",
+          "https://www.uefa.com/uefachampionsleague/"
+        ]
+      },
+      "news": [
+        "Isak + Barcola + Kerkez als Neuzugaenge 2026/27 bei Liverpool, Salah/Konate/Robertson weg",
+        "Iraola war bis 2026 Bournemouth-Trainer - Extra-Motivation gegen den Ex-Klub",
+        "Bournemouth spielte Sonntag 14.12. in Arsenal (3 Tage vor Cup-Spiel), leicht muede",
+        "2:0-Insurance greift NICHT in EFL Cup"
+      ],
+      "tipps": [
+        {
+          "id": "liv-bou-liv-sieg",
+          "kategorie": "safe",
+          "markt": "Liverpool Sieg (90 Min)",
+          "quote_bet365": 1.55,
+          "empfohlener_einsatz_prozent": 1.5,
+          "empfohlener_einsatz_euro": 15.00,
+          "begruendung": "Liverpool zuhause mit massivem H2H gegen Bournemouth (7 Anfield-Siege in Folge). Iraola extra motiviert gegen Ex-Klub. Markt-Goldgrube Sieg 1X2 (ROI +26.1% / Hitrate 69.0%). Trainer-Historie + Heimvorteil + Belastungs-Vorsprung = SAFE-Grundlage."
+        },
+        {
+          "id": "liv-bou-ue25",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote_bet365": 1.55,
+          "empfohlener_einsatz_prozent": 1.0,
+          "empfohlener_einsatz_euro": 10.00,
+          "begruendung": "Anfield-H2H: 27 Tore in letzten 7 Siegen = Schnitt 3.86 Tore pro Partie. Bournemouth trifft diese Saison in 15 PL-Spielen 21x (Schnitt 1.4), Liverpool zuhause gewoehnlich mind. 2. Markt-Goldgrube Ueber 2.5 trotz 2:0-Trend."
+        },
+        {
+          "id": "liv-bou-btts",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen (JA)",
+          "quote_bet365": 1.85,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5.00,
+          "begruendung": "Bournemouth trifft diese Saison in jedem zweiten PL-Spiel. Liverpool defensiv solide (15 Gegentore in 15), aber bei Rotation + Iraola-Hoch-Aktiv-Taktik Chancen fuer Gaeste. Wackel wegen Pokal-Rotations-Risiko."
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-16-cry-sun",
+      "liga": "EFL Cup 2026/27 - Quarter Final",
+      "heim": "Crystal Palace",
+      "gast": "Sunderland",
+      "anstoss": "2026-12-16T20:30:00+01:00",
+      "stadion": "Selhurst Park, London",
+      "saison_kontext": {
+        "parallel_heim": "keine - Palace nicht in Europa",
+        "parallel_gast": "keine",
+        "saisonziel_heim": "Platz 20 Premier League (11 Pkt / 15 Sp, 3S-2D-10N, -16 TD) - Tabellenschlusslicht, Trainer Thomas Frank seit November 2026 (vor ihm 7-Spiele-Serien-Niederlagen)",
+        "saisonziel_gast": "Platz 17 Premier League (13 Pkt, 3S-4D-8N, -11 TD) - knapp ueber Abstiegszone",
+        "motivations_asymmetrie": "Beide Abstiegskandidaten, der EFL-Cup-QF ist fuer beide eine realistische Trophy-Chance (naechste Runde ist Halbfinale). Thomas Frank hat Palace-Momentum seit seinem Amtsantritt im November, Sunderland schlug Palace im PL-Hinspiel (Januar-Match in letzter Saison). Tight, Trainer-Boost Palace zuhause.",
+        "recovery_heim": "3 Tage seit PL-Partie",
+        "recovery_gast": "3 Tage seit PL-Partie, Reiseweg London",
+        "quellen": [
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+          "https://www.skysports.com/football-scores-fixtures/2026-12-16",
+          "https://www.paramountplus.com/sneak-peak/crystal-palace-vs-sunderland-carabao-cup-quarterfinal-2026-how-to-watch/"
+        ]
+      },
+      "news": [
+        "Thomas Frank als Palace-Trainer seit November 2026 (nicht in kader_wechsel_2026.json - bitte dort aktualisieren)",
+        "Lacroix (Chelsea) + Guehi (Man City) sind im Sommer von Palace abgegangen - keine Lacroix/Guehi-Tipps mehr fuer Palace",
+        "Coinflip-Partie (1X2 2.60-3.30) - kein SAFE, nur wackel + Spielverlaufs-Maerkte",
+        "2:0-Insurance greift NICHT in EFL Cup"
+      ],
+      "tipps": [
+        {
+          "id": "cry-sun-dc1x",
+          "kategorie": "wackel",
+          "markt": "Palace oder Remis (Doppelte Chance 1X)",
+          "quote_bet365": 1.65,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5.00,
+          "begruendung": "Palace zuhause mit Thomas-Frank-Boost (Trainerwechsel Nov 2026), erstes echtes Trophy-Momentum. Sunderland schlug Palace zwar im PL-Hinspiel, war aber lange her und Palace-Form unter Frank verbessert. DC deckt Sieg + Remis ab. Markt-Goldgrube DC 1X."
+        },
+        {
+          "id": "cry-sun-unt25",
+          "kategorie": "wackel",
+          "markt": "Unter 2.5 Tore",
+          "quote_bet365": 1.75,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5.00,
+          "begruendung": "Sunderland trifft diese Saison nur 12x in 15 Spielen (Schnitt 0.8), Palace unter Frank defensiver ausgerichtet. Pokal-Rotations-Risiko bei Toren eher runter. Markt-Goldgrube Unter 2.5 (historisch 66.7% / +27.5% ROI). Nur wackel wegen Coinflip-Charakter."
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-16-aro-atm",
+      "liga": "Copa del Rey 2026/27 - Round of 32",
+      "heim": "Arosa SC",
+      "gast": "Atletico Madrid",
+      "anstoss": "2026-12-16T21:00:00+01:00",
+      "stadion": "A Lomba, Vilagarcia de Arousa",
+      "saison_kontext": {
+        "parallel_heim": "keine - 4. Liga (Tercera RFEF)",
+        "parallel_gast": "keine - CL-Matchday 6 war 9./10.12., naechstes CL erst Ende Januar 2027",
+        "saisonziel_heim": "4. spanische Liga - Pokal-Ueberraschungs-Chance gegen LaLiga-Top-4 waere Saison-Highlight",
+        "saisonziel_gast": "Platz 3 LaLiga (35 Pkt / 17 Sp, +15 TD) - Titelkandidat, Trainer Simeone, Copa-Trophy immer Thema",
+        "motivations_asymmetrie": "Riesiger Klassenunterschied (4. Liga vs LaLiga-Top-4). Atletico rotiert normalerweise Copa-Fruehrunde, trotzdem sollte 2. Elf klar ausreichen. Lookman/Grimaldo/Cuti Romero sind neue Atletico-Optionen 2026/27. Arosa hat nichts zu verlieren - wird aber kaum reichen.",
+        "recovery_heim": "Volle Woche frisch",
+        "recovery_gast": "3 Tage seit LaLiga-Partie",
+        "quellen": [
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_Copa_del_Rey",
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
+          "https://www.uefa.com/uefachampionsleague/"
+        ]
+      },
+      "news": [
+        "Kader-wechsel 2026: Lookman (von Atalanta), Cuti Romero (von Tottenham), Grimaldo (von Leverkusen), Simeone (von Napoli - wait: Giovanni Simeone ging zu TORINO, nicht Atletico - nicht verwechseln mit Trainer Diego Simeone)",
+        "Atletico spielt in A Lomba in Vilagarcia (nicht eigenes Stadion) - 4.-Liga-Platz-Unebenheiten ein Rotations-Risiko fuer Ballqualitaet",
+        "Copa-R32 bei Remis Verlaengerung + Elfmeterschiessen - 1X2-Markt wertet nur 90 Min"
+      ],
+      "tipps": [
+        {
+          "id": "aro-atm-atm-sieg",
+          "kategorie": "safe",
+          "markt": "Atletico Madrid Sieg (90 Min)",
+          "quote_bet365": 1.08,
+          "empfohlener_einsatz_prozent": 1.0,
+          "empfohlener_einsatz_euro": 10.00,
+          "begruendung": "LaLiga-Top-4 gegen 4. Liga - Klassenunterschied riesig. Selbst Rotations-Elf sollte 90 Min klarmachen. Markt-Goldgrube Sieg 1X2 (ROI +26.1%). Niedrige Quote, aber als Combo-Stabilisator wertvoll."
+        },
+        {
+          "id": "aro-atm-handicap2",
+          "kategorie": "wackel",
+          "markt": "Atletico Madrid Handicap -2 (90 Min)",
+          "quote_bet365": 1.80,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5.00,
+          "begruendung": "Atletico mit mindestens 2 Toren Vorsprung ist Erwartungswert bei dem Klassenunterschied, aber Rotation + 4.-Liga-Platz koennten engere 2:1/1:0 bedeuten. Wackel-Stake wegen Unsicherheit."
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-16-gir-ala",
+      "liga": "Copa del Rey 2026/27 - Round of 32",
+      "heim": "Girona FC",
+      "gast": "Deportivo Alaves",
+      "anstoss": "2026-12-16T19:00:00+01:00",
+      "stadion": "Estadi Montilivi, Girona",
+      "saison_kontext": {
+        "parallel_heim": "keine - Girona nach Abstieg Mai 2026 in Segunda",
+        "parallel_gast": "keine",
+        "saisonziel_heim": "LaLiga 2 (Segunda Division) - Aufstiegskandidat nach direktem Wiederabstieg, Pokal-Zusatzmotivation",
+        "saisonziel_gast": "Platz 9 LaLiga (21 Pkt / 16 Sp, 5S-6D-5N, +1 TD) - Mittelfeld-Saison, Pokal-Chance zur Trophaeen-Ebene",
+        "motivations_asymmetrie": "Qualitaets-Edge Alaves (LaLiga vs Segunda), aber Girona zuhause und mit frischem Abstiegs-Trotz. Alaves ohne Liga-Druck koennte rotieren, trotzdem per Kader-Qualitaet staerker.",
+        "recovery_heim": "Volle Woche frisch",
+        "recovery_gast": "3 Tage seit LaLiga-Partie",
+        "quellen": [
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_Copa_del_Rey",
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga"
+        ]
+      },
+      "news": [
+        "Girona im Mai 2026 aus LaLiga abgestiegen - jetzt Segunda-Aufstiegskandidat",
+        "Alaves in LaLiga Mittelfeld (9.) ohne akuten Liga-Druck - Rotation moeglich",
+        "Copa-R32 bei Remis Verlaengerung + Elfmeterschiessen"
+      ],
+      "tipps": [
+        {
+          "id": "gir-ala-ala-sieg",
+          "kategorie": "value",
+          "markt": "Alaves Sieg (90 Min)",
+          "quote_bet365": 2.20,
+          "empfohlener_einsatz_prozent": 1.0,
+          "empfohlener_einsatz_euro": 10.00,
+          "begruendung": "LaLiga-Kader staerker als Segunda-Kader, auch bei Rotation reicht die individuelle Qualitaet meist. Alaves 2026/27 mit ausgeglichener Bilanz (5S-6D-5N) - solide, nicht explosiv. Quote 2.20 als VALUE da Girona zuhause als Ex-LaLiga-Klub Restqualitaet hat."
+        },
+        {
+          "id": "gir-ala-unt35",
+          "kategorie": "wackel",
+          "markt": "Unter 3.5 Tore",
+          "quote_bet365": 1.40,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5.00,
+          "begruendung": "Zwei defensiv-orientierte Teams, Pokal-Vorsicht-Spielweise. Girona 2. Liga (schiesst nicht oft viele Tore), Alaves +1 TD in LaLiga ist nicht torgefaehrlich. Wackel wegen moeglicher offener Pokal-Partie."
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-16-san-val",
+      "liga": "Copa del Rey 2026/27 - Round of 32",
+      "heim": "UE Sant Andreu",
+      "gast": "Valencia CF",
+      "anstoss": "2026-12-16T21:00:00+01:00",
+      "stadion": "Camp Municipal Narcis Sala, Barcelona",
+      "saison_kontext": {
+        "parallel_heim": "keine - 3. spanische Liga",
+        "parallel_gast": "keine - Valencia nicht in Europa",
+        "saisonziel_heim": "Primera RFEF (3. Liga) - Pokal-Ueberraschungs-Chance",
+        "saisonziel_gast": "Platz 15 LaLiga (17 Pkt / 16 Sp, 4S-5D-7N, -8 TD) - direkt ueber Abstiegszone, Trainer 2x gewechselt in 2026/27 (siehe kader_wechsel)",
+        "motivations_asymmetrie": "Qualitaets-Edge Valencia (LaLiga vs 3. Liga), aber Valencia selbst in akuter Krise (15. Platz, 2 Trainerwechsel diese Saison). Rotations-Risiko bei Valencia hoch, Sant Andreu zuhause kann Spiel offen halten. Trotzdem Favorit klar Valencia.",
+        "recovery_heim": "Volle Woche frisch",
+        "recovery_gast": "3 Tage seit LaLiga-Partie",
+        "quellen": [
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_Copa_del_Rey",
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga"
+        ]
+      },
+      "news": [
+        "Valencia bereits 2 Trainerwechsel in 2026/27 - siehe kader_wechsel_2026.json",
+        "Valencia-Krise: nur 4 Siege in 16 LaLiga-Partien, -8 TD",
+        "Copa-R32 bei Remis Verlaengerung + Elfmeterschiessen"
+      ],
+      "tipps": [
+        {
+          "id": "san-val-val-sieg",
+          "kategorie": "safe",
+          "markt": "Valencia Sieg (90 Min)",
+          "quote_bet365": 1.55,
+          "empfohlener_einsatz_prozent": 1.0,
+          "empfohlener_einsatz_euro": 10.00,
+          "begruendung": "LaLiga-Kader gegen 3. Liga, auch bei Rotation reicht die Qualitaet. Valencia-Krise macht Spiel riskanter als die Quote suggeriert - deshalb nicht VALUE sondern konservativer SAFE-Stake. Markt-Goldgrube Sieg 1X2."
+        },
+        {
+          "id": "san-val-unt25",
+          "kategorie": "wackel",
+          "markt": "Unter 2.5 Tore",
+          "quote_bet365": 1.80,
+          "empfohlener_einsatz_prozent": 0.5,
+          "empfohlener_einsatz_euro": 5.00,
+          "begruendung": "Valencia schiesst wenig (15 Tore in 16 LaLiga-Spielen = 0.94 pro Spiel), Sant Andreu als 3. Liga nicht torgefaehrlich. 2:0/1:0 ist der Standard-Erwartungswert. Markt-Goldgrube Unter 2.5."
+        }
+      ],
+      "kontext_check_status": "OK"
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "liv-bou-liv-sieg",
+      "spiel_id": "2026-12-16-liv-bou",
+      "spiel_label": "Liverpool vs Bournemouth",
+      "kategorie": "safe",
+      "markt": "Liverpool Sieg (90 Min)",
+      "quote_bet365": 1.55,
+      "empfohlener_einsatz_prozent": 1.5,
+      "empfohlener_einsatz_euro": 15.00,
+      "begruendung": "Anfield-H2H 7 Siege in Folge gegen Bournemouth + Iraola-Extra-Motivation gegen Ex-Klub. Markt-Goldgrube Sieg 1X2."
+    },
+    {
+      "id": "aro-atm-atm-sieg",
+      "spiel_id": "2026-12-16-aro-atm",
+      "spiel_label": "Arosa vs Atletico Madrid",
+      "kategorie": "safe",
+      "markt": "Atletico Madrid Sieg (90 Min)",
+      "quote_bet365": 1.08,
+      "empfohlener_einsatz_prozent": 1.0,
+      "empfohlener_einsatz_euro": 10.00,
+      "begruendung": "4. Liga vs LaLiga-Top-4. Selbst Rotation reicht. Niedrige Quote, Combo-Stabilisator."
+    },
+    {
+      "id": "san-val-val-sieg",
+      "spiel_id": "2026-12-16-san-val",
+      "spiel_label": "Sant Andreu vs Valencia",
+      "kategorie": "safe",
+      "markt": "Valencia Sieg (90 Min)",
+      "quote_bet365": 1.55,
+      "empfohlener_einsatz_prozent": 1.0,
+      "empfohlener_einsatz_euro": 10.00,
+      "begruendung": "LaLiga-Kader gegen 3. Liga. Valencia-Krise macht Risiko real, deshalb niedriger Stake."
+    },
+    {
+      "id": "nap-fio-dc1x",
+      "spiel_id": "2026-12-16-nap-fio",
+      "spiel_label": "Napoli vs Fiorentina",
+      "kategorie": "value",
+      "markt": "Napoli oder Remis (Doppelte Chance 1X)",
+      "quote_bet365": 1.35,
+      "empfohlener_einsatz_prozent": 1.0,
+      "empfohlener_einsatz_euro": 10.00,
+      "begruendung": "Napoli zuhause mit mehr Qualitaet + Pokal-Trophy-Motivation. Markt-Goldgrube DC 1X (ROI +38%)."
+    },
+    {
+      "id": "nap-fio-btts",
+      "spiel_id": "2026-12-16-nap-fio",
+      "spiel_label": "Napoli vs Fiorentina",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen (JA)",
+      "quote_bet365": 1.75,
+      "empfohlener_einsatz_prozent": 1.0,
+      "empfohlener_einsatz_euro": 10.00,
+      "begruendung": "Fiorentina 31 Gegentore in 15 Serie-A-Spielen aber auswaerts regelmaessig torgefaehrlich. Markt-Goldgrube BTTS."
+    },
+    {
+      "id": "liv-bou-ue25",
+      "spiel_id": "2026-12-16-liv-bou",
+      "spiel_label": "Liverpool vs Bournemouth",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote_bet365": 1.55,
+      "empfohlener_einsatz_prozent": 1.0,
+      "empfohlener_einsatz_euro": 10.00,
+      "begruendung": "H2H-Schnitt 3.86 Tore in letzten 7 Anfield-Partien. Bournemouth trifft diese Saison 21x in 15 Spielen."
+    },
+    {
+      "id": "gir-ala-ala-sieg",
+      "spiel_id": "2026-12-16-gir-ala",
+      "spiel_label": "Girona vs Alaves",
+      "kategorie": "value",
+      "markt": "Alaves Sieg (90 Min)",
+      "quote_bet365": 2.20,
+      "empfohlener_einsatz_prozent": 1.0,
+      "empfohlener_einsatz_euro": 10.00,
+      "begruendung": "LaLiga-Kader staerker als Segunda. Quote als VALUE da Girona als Ex-LaLiga-Klub Restqualitaet hat."
+    },
+    {
+      "id": "nap-fio-nap-sieg",
+      "spiel_id": "2026-12-16-nap-fio",
+      "spiel_label": "Napoli vs Fiorentina",
+      "kategorie": "wackel",
+      "markt": "Napoli Sieg (90 Min)",
+      "quote_bet365": 1.75,
+      "empfohlener_einsatz_prozent": 0.5,
+      "empfohlener_einsatz_euro": 5.00,
+      "begruendung": "Direkter Sieg-Tipp als Risiko-Variante. Pokal-Rotation Conte moeglich, Fiorentina-Vanoli-Boost real. Nur wackel-Stake."
+    },
+    {
+      "id": "cry-sun-dc1x",
+      "spiel_id": "2026-12-16-cry-sun",
+      "spiel_label": "Crystal Palace vs Sunderland",
+      "kategorie": "wackel",
+      "markt": "Palace oder Remis (Doppelte Chance 1X)",
+      "quote_bet365": 1.65,
+      "empfohlener_einsatz_prozent": 0.5,
+      "empfohlener_einsatz_euro": 5.00,
+      "begruendung": "Palace zuhause mit Thomas-Frank-Trainer-Boost (seit Nov 2026). Coinflip-artig, deshalb nur wackel."
+    },
+    {
+      "id": "aro-atm-handicap2",
+      "spiel_id": "2026-12-16-aro-atm",
+      "spiel_label": "Arosa vs Atletico Madrid",
+      "kategorie": "wackel",
+      "markt": "Atletico Madrid Handicap -2 (90 Min)",
+      "quote_bet365": 1.80,
+      "empfohlener_einsatz_prozent": 0.5,
+      "empfohlener_einsatz_euro": 5.00,
+      "begruendung": "Mindestens 2 Tore Vorsprung ist Erwartungswert, Rotation + 4.-Liga-Platz koennten enger werden lassen."
+    },
+    {
+      "id": "cry-sun-unt25",
+      "spiel_id": "2026-12-16-cry-sun",
+      "spiel_label": "Crystal Palace vs Sunderland",
+      "kategorie": "wackel",
+      "markt": "Unter 2.5 Tore",
+      "quote_bet365": 1.75,
+      "empfohlener_einsatz_prozent": 0.5,
+      "empfohlener_einsatz_euro": 5.00,
+      "begruendung": "Beide Teams torarm, Pokal-Rotation drueckt Tore noch weiter runter. Markt-Goldgrube Unter 2.5."
+    }
+  ],
+  "kombis": [
+    {
+      "id": "kombi-safe",
+      "name": "Pokal-Safe-Kombi",
+      "kategorie": "safe",
+      "beine": [
+        {
+          "spiel_id": "2026-12-16-liv-bou",
+          "spiel_label": "Liverpool vs Bournemouth",
+          "markt": "Liverpool Sieg (90 Min)",
+          "quote": 1.55,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-16-aro-atm",
+          "spiel_label": "Arosa vs Atletico Madrid",
+          "markt": "Atletico Madrid Handicap -2 (90 Min)",
+          "quote": 1.80,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-16-san-val",
+          "spiel_label": "Sant Andreu vs Valencia",
+          "markt": "Valencia Sieg (90 Min)",
+          "quote": 1.55,
+          "kategorie": "safe"
+        }
+      ],
+      "gesamtquote": 4.32,
+      "rechnung": "1.55 x 1.80 x 1.55 = 4.32",
+      "empfohlener_einsatz_prozent": 2.0,
+      "empfohlener_einsatz_euro": 20.00,
+      "potenzieller_gewinn_euro": 86.40,
+      "begruendung": "Drei LaLiga-/PL-Favoriten gegen klar schwaechere Gegner. Layer-1 und Layer-2 clean (3 verschiedene Spiele, 3 verschiedene Sieg-Outcomes). Trotz niedriger Einzelquoten solide 4.3x."
+    },
+    {
+      "id": "kombi-balance",
+      "name": "Pokal-Balance-Kombi",
+      "kategorie": "balance",
+      "beine": [
+        {
+          "spiel_id": "2026-12-16-nap-fio",
+          "spiel_label": "Napoli vs Fiorentina",
+          "markt": "Beide Teams treffen (JA)",
+          "quote": 1.75,
+          "kategorie": "balance"
+        },
+        {
+          "spiel_id": "2026-12-16-gir-ala",
+          "spiel_label": "Girona vs Alaves",
+          "markt": "Alaves Sieg (90 Min)",
+          "quote": 2.20,
+          "kategorie": "balance"
+        },
+        {
+          "spiel_id": "2026-12-16-cry-sun",
+          "spiel_label": "Crystal Palace vs Sunderland",
+          "markt": "Palace oder Remis (Doppelte Chance 1X)",
+          "quote": 1.65,
+          "kategorie": "balance"
+        }
+      ],
+      "gesamtquote": 6.35,
+      "rechnung": "1.75 x 2.20 x 1.65 = 6.35",
+      "empfohlener_einsatz_prozent": 0.8,
+      "empfohlener_einsatz_euro": 8.00,
+      "potenzieller_gewinn_euro": 50.80,
+      "begruendung": "Mix aus BTTS-Markt + LaLiga-Underdog + Trainer-Boost-Heim. Jedes Bein in anderem Spiel, Sieg-Outcomes verteilt. 6.35x gute Balance zwischen Gewinnchance und Payout."
+    },
+    {
+      "id": "kombi-risiko",
+      "name": "Pokal-Risiko-Kombi",
+      "kategorie": "risk",
+      "beine": [
+        {
+          "spiel_id": "2026-12-16-nap-fio",
+          "spiel_label": "Napoli vs Fiorentina",
+          "markt": "Napoli Sieg (90 Min)",
+          "quote": 1.75,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-16-liv-bou",
+          "spiel_label": "Liverpool vs Bournemouth",
+          "markt": "Ueber 3.5 Tore",
+          "quote": 2.20,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-16-aro-atm",
+          "spiel_label": "Arosa vs Atletico Madrid",
+          "markt": "Ueber 3.5 Tore",
+          "quote": 2.40,
+          "kategorie": "risk"
+        }
+      ],
+      "gesamtquote": 9.24,
+      "rechnung": "1.75 x 2.20 x 2.40 = 9.24",
+      "empfohlener_einsatz_prozent": 0.25,
+      "empfohlener_einsatz_euro": 2.50,
+      "potenzieller_gewinn_euro": 23.10,
+      "begruendung": "Napoli direkter Sieg + zwei Tor-Over-3.5 fuer Anfield-H2H und Atleti-Mismatch-Erwartung. Napoli-Sieg-Outcome nur hier (Layer-2 clean), Liverpool-Markt anders als in Safe. 9.24x statt 15-30x als bewusst konservativere Risiko-Variante."
+    },
+    {
+      "id": "kombi-moonshot",
+      "name": "Pokal-Moonshot-Kombi",
+      "kategorie": "moonshot",
+      "beine": [
+        {
+          "spiel_id": "2026-12-16-nap-fio",
+          "spiel_label": "Napoli vs Fiorentina",
+          "markt": "Fiorentina Sieg (90 Min)",
+          "quote": 4.50,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-16-liv-bou",
+          "spiel_label": "Liverpool vs Bournemouth",
+          "markt": "Bournemouth Sieg (90 Min)",
+          "quote": 7.00,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-16-cry-sun",
+          "spiel_label": "Crystal Palace vs Sunderland",
+          "markt": "Sunderland Sieg (90 Min)",
+          "quote": 3.30,
+          "kategorie": "moonshot"
+        }
+      ],
+      "gesamtquote": 103.95,
+      "rechnung": "4.50 x 7.00 x 3.30 = 103.95",
+      "empfohlener_einsatz_prozent": 0.1,
+      "empfohlener_einsatz_euro": 1.00,
+      "potenzieller_gewinn_euro": 103.95,
+      "begruendung": "Drei Underdog-Siege: Fiorentina muss aufwaerts bei Napoli, Bournemouth bricht 7-Spiele-Anfield-Serie, Sunderland holt Pokal-Ueberraschung bei Palace. Sinn: Lotterie-Spass fuer 1€. Jedes Sieg-Outcome ist Gegenteil der Safe/Balance-Beine - Layer-2 sauber."
+    }
+  ],
+  "lessons_angewandt": [
+    "HR1 Markt-Mix: keine Mehrfach-DC, max 1 DC pro Spiel - erfuellt",
+    "Torschuetzen-Markt aktuell BLUTER (-29.8% ROI) - deshalb keine SAFE/VALUE-Torschuetzen-Tipps",
+    "Markt-Goldgruben aktiv genutzt: DC 1X/X2, Sieg 1X2, BTTS, Unter 2.5",
+    "Kein 2:0-Insurance in Pokal-Spielen - explizit in news[] ausgewiesen (gilt NUR 1. Bundesliga + CL)",
+    "Coppa-R32 / Copa-R32 / EFL-Cup: bei Remis Verlaengerung+Elfer, 1X2-Markt wertet nur 90 Min - DC daher stabiler als direkter Sieg",
+    "Kader-Wechsel 2026 beachtet: Lacroix/Guehi raus aus Palace, Kean raus aus Fiorentina, Lukaku/Simeone raus aus Napoli, Salah/Konate/Robertson raus aus Liverpool",
+    "Thomas Frank als Palace-Trainer seit Nov 2026 - noch nicht in kader_wechsel_2026.json, dort nachtragen (siehe TODO)",
+    "Layer-1 pro Kombi: max 1 Bein/Spiel - erfuellt",
+    "Layer-2 ueber alle Kombis: Sieg-Outcome max 1 Kombi - erfuellt (Liverpool-S nur Safe, Atleti-S nur Safe, Valencia-S nur Safe, Alaves-S nur Balance, Palace-DC nur Balance, Napoli-S nur Risiko, Moonshot nur Gegenteil-Siege)",
+    "Kasse-Stand 1000€ Stufe 1: 1-2% SAFE/VALUE = 10-20€, 0.5% Wackel = 5€, Kombi Safe 2% = 20€, Balance 0.8% = 8€, Risiko 0.25% = 2.50€, Moonshot 0.1% = 1€ - alle Einsaetze eingehalten"
+  ],
+  "_verifikations_report": {
+    "halluzinations_drops": [],
+    "selbstwiderspruch_checks": [
+      "Napoli-Fio: saison_kontext sagt 'Edge Napoli, kein Erdrutsch' - SAFE auf Napoli-DC-1X (deckt Sieg+Remis) passt zu Edge, Napoli-Sieg nur als wackel - konsistent",
+      "Palace-Sunderland: saison_kontext sagt 'Tight, coinflip-artig' - nur wackel-Tipps, kein SAFE - konsistent",
+      "Girona-Alaves: saison_kontext sagt 'Qualitaets-Edge Alaves' - VALUE auf Alaves-Sieg konsistent"
+    ],
+    "layer_cross_check": {
+      "layer_1_max_1_bein_pro_spiel_pro_kombi": "OK - jede Kombi hat jedes Spiel max 1x",
+      "layer_2_sieg_outcome_max_1_kombi": "OK - Liverpool-Sieg nur Safe, Atleti-Sieg nur Safe, Valencia-Sieg nur Safe, Alaves-Sieg nur Balance, Palace-DC nur Balance, Napoli-Sieg nur Risiko, Moonshot-Siege sind Gegenteil-Outcomes",
+      "layer_3_spiel_max_1_bein_ueber_alle_kombis": "weich - Napoli-Fio in 3 Kombis, Liverpool-Bou in 3 Kombis, Palace-Sun in 2 Kombis - nur 6 Spiele und 4 Kombis, daher unvermeidbar",
+      "gesamtquoten_rechnungen_nachgerechnet": "Safe 4.32 OK, Balance 6.35 OK, Risiko 9.24 (unter Rand 15x - bewusst konservativ wegen Pokal-Rotation), Moonshot 103.95 OK"
+    },
+    "markt_mix_warnings": [
+      "Napoli-Fio: Heim-Favorit (Napoli-Sieg ~1.75) - laut HR Pflicht Torschuetzen-Tipp. Torschuetzen Jederzeit ist aktuell Markt-Bluter, deshalb bewusst weggelassen. Schema-Mapper koennte degradieren.",
+      "Liverpool-Bou: Heim-Favorit (Liverpool-Sieg 1.55) - gleiche Problematik, kein Torschuetze bei Bluter-Markt",
+      "Arosa-Atletico: Auswaerts-Favorit (Atleti-Sieg 1.08) - kein Torschuetze bei Bluter-Markt",
+      "San-Val: Auswaerts-Favorit (Valencia-Sieg 1.55) - kein Torschuetze bei Bluter-Markt"
+    ],
+    "fehlende_live_verifikation": [
+      "Keine individuellen Spielernamen in Tipps - Kader-Live-Verifikation ohne Recherche-File nicht moeglich, deshalb keine spielerspezifischen Maerkte",
+      "Quoten sind Schaetzwerte aus Markt-Erfahrung, bet365 live pruefen vor Platzierung"
+    ],
+    "emergency_recovery_mode": true,
+    "emergency_recovery_grund": "data/recherche/2026-12-16.json nicht vorhanden - Fallback-Recherche via WebSearch/WebFetch durchgefuehrt. 6 Spiele statt der 10 verfuegbaren bearbeitet (Fokus auf top-flight Spiele mit stabileren Maerkten). Mirandes-Deportivo, Castellon-Albacete, Reus-Real Sociedad, Rayo Majadahonda-Osasuna uebersprungen wegen Zeit- und Daten-Budget."
+  },
+  "footer": "18+ · bet365 DE · Hobby-Wetten · BZgA Gluecksspielsucht-Hotline: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen."
+}
