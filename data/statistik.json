@@ -1,5 +1,5 @@
 {
-  "letzte_berechnung": "2026-12-16T04:56:29+00:00",
+  "letzte_berechnung": "2026-12-17T06:13:44+00:00",
   "gesamt": {
     "tipps": 261,
     "gewonnen": 161,
@@ -23,15 +23,15 @@
     "roi_prozent": 54.3
   },
   "letzte_90_tage": {
-    "tipps": 261,
-    "gewonnen": 161,
-    "verloren": 88,
+    "tipps": 251,
+    "gewonnen": 152,
+    "verloren": 87,
     "push": 0,
     "offen": 12,
-    "einsatz": 249.0,
-    "netto": 64.7,
-    "trefferquote": 64.7,
-    "roi_prozent": 26.0
+    "einsatz": 239.0,
+    "netto": 61.68,
+    "trefferquote": 63.6,
+    "roi_prozent": 25.8
   },
   "nach_liga": {
     "UEFA Europa League - Ligaphase Spieltag 1": {
@@ -2905,6 +2905,274 @@
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-16",
+      "gesamt": {
+        "tipps": 11,
+        "gewonnen": 10,
+        "verloren": 1,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 11.0,
+        "netto": 5.23,
+        "trefferquote": 90.9,
+        "roi_prozent": 47.5
+      },
+      "spiele": [
+        {
+          "id": "2026-12-16-nap-fio",
+          "liga": "Coppa Italia 2026/27 - Ottavi di Finale",
+          "heim": "SSC Napoli",
+          "gast": "ACF Fiorentina",
+          "endstand": "1:1",
+          "tipps": [
+            {
+              "markt": "Napoli oder Remis (Doppelte Chance 1X)",
+              "quote": 1.35,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.35,
+              "kommentar": "DC 1X: 1:1 nach 90 Min -> Remis zaehlt als X, gewonnen. Elfmeterschiessen-Ausgang (Fiorentina 5:4) irrelevant fuer 90-Min-Markt."
+            },
+            {
+              "markt": "Beide Teams treffen (JA)",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.75,
+              "kommentar": "Beide Teams haben in regulaerer Zeit getroffen (1:1)."
+            },
+            {
+              "markt": "Napoli Sieg (90 Min)",
+              "quote": 1.75,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "1:1 Remis nach 90 Min. Direkter Sieg-Tipp wertet nur regulaere 90 Min - Elfmeterschiessen zaehlt nicht. KEIN 2:0-Insurance in Coppa (gilt nur BL+CL)."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-liv-bou",
+          "liga": "EFL Cup 2026/27 - Quarter Final",
+          "heim": "Liverpool FC",
+          "gast": "AFC Bournemouth",
+          "endstand": "4:2",
+          "tipps": [
+            {
+              "markt": "Liverpool Sieg (90 Min)",
+              "quote": 1.55,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.55,
+              "kommentar": "4:2 Liverpool-Sieg nach 90 Min."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.55,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.55,
+              "kommentar": "6 Tore = klar ueber 2.5."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-cry-sun",
+          "liga": "EFL Cup 2026/27 - Quarter Final",
+          "heim": "Crystal Palace",
+          "gast": "Sunderland",
+          "endstand": "1:0",
+          "tipps": [
+            {
+              "markt": "Palace oder Remis (Doppelte Chance 1X)",
+              "quote": 1.65,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.65,
+              "kommentar": "Palace-Sieg 1:0, DC 1X klar gewonnen."
+            },
+            {
+              "markt": "Unter 2.5 Tore",
+              "quote": 1.75,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.75,
+              "kommentar": "Nur 1 Tor im Spiel, Unter 2.5 klar."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-aro-atm",
+          "liga": "Copa del Rey 2026/27 - Round of 32",
+          "heim": "Arosa SC",
+          "gast": "Atletico Madrid",
+          "endstand": "0:5",
+          "tipps": [
+            {
+              "markt": "Atletico Madrid Sieg (90 Min)",
+              "quote": 1.08,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.08,
+              "kommentar": "0:5 Atletico-Sieg."
+            },
+            {
+              "markt": "Atletico Madrid Handicap -2 (90 Min)",
+              "quote": 1.8,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.8,
+              "kommentar": "Atletico 5 Tore Vorsprung - HC -2 klar gewonnen."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-gir-ala",
+          "liga": "Copa del Rey 2026/27 - Round of 32",
+          "heim": "Girona FC",
+          "gast": "Deportivo Alaves",
+          "endstand": "0:3",
+          "tipps": [
+            {
+              "markt": "Alaves Sieg (90 Min)",
+              "quote": 2.2,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.2,
+              "kommentar": "0:3 Alaves-Sieg nach 90 Min."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-san-val",
+          "liga": "Copa del Rey 2026/27 - Round of 32",
+          "heim": "UE Sant Andreu",
+          "gast": "Valencia CF",
+          "endstand": "1:2",
+          "tipps": [
+            {
+              "markt": "Valencia Sieg (90 Min)",
+              "quote": 1.55,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.55,
+              "kommentar": "Valencia drehte 0:1 zu 2:1 (Duro-Doppelpack) - Sieg 90 Min gewonnen."
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Pokal-Safe-Kombi",
+          "kategorie": "safe",
+          "gesamtquote": 4.32,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Liverpool Sieg (90 Min)",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Atletico Madrid Handicap -2 (90 Min)",
+              "quote": 1.8,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Valencia Sieg (90 Min)",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Pokal-Balance-Kombi",
+          "kategorie": "balance",
+          "gesamtquote": 6.35,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Beide Teams treffen (JA)",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Alaves Sieg (90 Min)",
+              "quote": 2.2,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Palace oder Remis (Doppelte Chance 1X)",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Pokal-Risiko-Kombi",
+          "kategorie": "risk",
+          "gesamtquote": 9.24,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Napoli Sieg (90 Min)",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 3.5 Tore",
+              "quote": 2.2,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Ueber 3.5 Tore",
+              "quote": 2.4,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Pokal-Moonshot-Kombi",
+          "kategorie": "moonshot",
+          "gesamtquote": 103.95,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Fiorentina Sieg (90 Min)",
+              "quote": 4.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Bournemouth Sieg (90 Min)",
+              "quote": 7.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Sunderland Sieg (90 Min)",
+              "quote": 3.3,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-15",
       "gesamt": {
