@@ -34,30 +34,34 @@
       "tipps": [
         {
           "id": "nap-fio-dc1x",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Napoli oder Remis (Doppelte Chance 1X)",
-          "quote_bet365": 1.35,
           "empfohlener_einsatz_prozent": 1.0,
-          "empfohlener_einsatz_euro": 10.00,
-          "begruendung": "Napoli zuhause, hoehere individuelle Qualitaet trotz schwacher Liga-Saison (10. Platz). Serie-A-Duell in Firenze war 1:1, hier mit Heimvorteil + Pokal-Trophy-Motivation Conte. Markt-Goldgrube Doppelte Chance 1X (ROI +38.2% / Hitrate 76.7% in Statistik). Kein 2:0-Insurance in Coppa, aber DC deckt sowieso Remis mit ab."
+          "empfohlener_einsatz_euro": 10.0,
+          "begruendung": "Napoli zuhause, hoehere individuelle Qualitaet trotz schwacher Liga-Saison (10. Platz). Serie-A-Duell in Firenze war 1:1, hier mit Heimvorteil + Pokal-Trophy-Motivation Conte. Markt-Goldgrube Doppelte Chance 1X (ROI +38.2% / Hitrate 76.7% in Statistik). Kein 2:0-Insurance in Coppa, aber DC deckt sowieso Remis mit ab. [Auto: Saison-Kontext-Sanity - Belastungs-Warnung (Recovery) -> value->wackel]",
+          "quote": 1.35,
+          "faire_quote": 1.35,
+          "_saison_kontext_sanity_downgrade": true
         },
         {
           "id": "nap-fio-btts",
           "kategorie": "value",
           "markt": "Beide Teams treffen (JA)",
-          "quote_bet365": 1.75,
           "empfohlener_einsatz_prozent": 1.0,
-          "empfohlener_einsatz_euro": 10.00,
-          "begruendung": "Fiorentina mit 31 Gegentoren in 15 Spielen defensiv loechrig, auswaerts allerdings mehrfach torgefaehrlich (4:2 bei Venezia, 4:2 bei Sassuolo). Napoli zuhause schiesst meist mind. 1 Tor. Markt-Goldgrube BTTS (ROI +66.8% / Hitrate 72.7%)."
+          "empfohlener_einsatz_euro": 10.0,
+          "begruendung": "Fiorentina mit 31 Gegentoren in 15 Spielen defensiv loechrig, auswaerts allerdings mehrfach torgefaehrlich (4:2 bei Venezia, 4:2 bei Sassuolo). Napoli zuhause schiesst meist mind. 1 Tor. Markt-Goldgrube BTTS (ROI +66.8% / Hitrate 72.7%).",
+          "quote": 1.75,
+          "faire_quote": 1.75
         },
         {
           "id": "nap-fio-nap-sieg",
           "kategorie": "wackel",
           "markt": "Napoli Sieg (90 Min)",
-          "quote_bet365": 1.75,
           "empfohlener_einsatz_prozent": 0.5,
-          "empfohlener_einsatz_euro": 5.00,
-          "begruendung": "Direkter Sieg als Risiko-Variante zum DC-Tipp. Napoli sollte mit Heimvorteil + mehr Qualitaet 90 Min klarmachen, aber Pokal-Rotation + Fiorentina-Trainer-Boost unter Vanoli halten das Risiko real. Nur wackel-Stake. KEIN 2:0-Insurance in Coppa."
+          "empfohlener_einsatz_euro": 5.0,
+          "begruendung": "Direkter Sieg als Risiko-Variante zum DC-Tipp. Napoli sollte mit Heimvorteil + mehr Qualitaet 90 Min klarmachen, aber Pokal-Rotation + Fiorentina-Trainer-Boost unter Vanoli halten das Risiko real. Nur wackel-Stake. KEIN 2:0-Insurance in Coppa.",
+          "quote": 1.75,
+          "faire_quote": 1.75
         }
       ],
       "kontext_check_status": "OK"
@@ -92,30 +96,34 @@
       "tipps": [
         {
           "id": "liv-bou-liv-sieg",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Liverpool Sieg (90 Min)",
-          "quote_bet365": 1.55,
           "empfohlener_einsatz_prozent": 1.5,
-          "empfohlener_einsatz_euro": 15.00,
-          "begruendung": "Liverpool zuhause mit massivem H2H gegen Bournemouth (7 Anfield-Siege in Folge). Iraola extra motiviert gegen Ex-Klub. Markt-Goldgrube Sieg 1X2 (ROI +26.1% / Hitrate 69.0%). Trainer-Historie + Heimvorteil + Belastungs-Vorsprung = SAFE-Grundlage."
+          "empfohlener_einsatz_euro": 15.0,
+          "begruendung": "Liverpool zuhause mit massivem H2H gegen Bournemouth (7 Anfield-Siege in Folge). Iraola extra motiviert gegen Ex-Klub. Markt-Goldgrube Sieg 1X2 (ROI +26.1% / Hitrate 69.0%). Trainer-Historie + Heimvorteil + Belastungs-Vorsprung = SAFE-Grundlage. [Auto: Saison-Kontext-Sanity - Belastungs-Warnung (Recovery) -> safe->value]",
+          "quote": 1.55,
+          "faire_quote": 1.55,
+          "_saison_kontext_sanity_downgrade": true
         },
         {
           "id": "liv-bou-ue25",
           "kategorie": "value",
           "markt": "Ueber 2.5 Tore",
-          "quote_bet365": 1.55,
           "empfohlener_einsatz_prozent": 1.0,
-          "empfohlener_einsatz_euro": 10.00,
-          "begruendung": "Anfield-H2H: 27 Tore in letzten 7 Siegen = Schnitt 3.86 Tore pro Partie. Bournemouth trifft diese Saison in 15 PL-Spielen 21x (Schnitt 1.4), Liverpool zuhause gewoehnlich mind. 2. Markt-Goldgrube Ueber 2.5 trotz 2:0-Trend."
+          "empfohlener_einsatz_euro": 10.0,
+          "begruendung": "Anfield-H2H: 27 Tore in letzten 7 Siegen = Schnitt 3.86 Tore pro Partie. Bournemouth trifft diese Saison in 15 PL-Spielen 21x (Schnitt 1.4), Liverpool zuhause gewoehnlich mind. 2. Markt-Goldgrube Ueber 2.5 trotz 2:0-Trend.",
+          "quote": 1.55,
+          "faire_quote": 1.55
         },
         {
           "id": "liv-bou-btts",
           "kategorie": "wackel",
           "markt": "Beide Teams treffen (JA)",
-          "quote_bet365": 1.85,
           "empfohlener_einsatz_prozent": 0.5,
-          "empfohlener_einsatz_euro": 5.00,
-          "begruendung": "Bournemouth trifft diese Saison in jedem zweiten PL-Spiel. Liverpool defensiv solide (15 Gegentore in 15), aber bei Rotation + Iraola-Hoch-Aktiv-Taktik Chancen fuer Gaeste. Wackel wegen Pokal-Rotations-Risiko."
+          "empfohlener_einsatz_euro": 5.0,
+          "begruendung": "Bournemouth trifft diese Saison in jedem zweiten PL-Spiel. Liverpool defensiv solide (15 Gegentore in 15), aber bei Rotation + Iraola-Hoch-Aktiv-Taktik Chancen fuer Gaeste. Wackel wegen Pokal-Rotations-Risiko.",
+          "quote": 1.85,
+          "faire_quote": 1.85
         }
       ],
       "kontext_check_status": "OK"
@@ -152,19 +160,21 @@
           "id": "cry-sun-dc1x",
           "kategorie": "wackel",
           "markt": "Palace oder Remis (Doppelte Chance 1X)",
-          "quote_bet365": 1.65,
           "empfohlener_einsatz_prozent": 0.5,
-          "empfohlener_einsatz_euro": 5.00,
-          "begruendung": "Palace zuhause mit Thomas-Frank-Boost (Trainerwechsel Nov 2026), erstes echtes Trophy-Momentum. Sunderland schlug Palace zwar im PL-Hinspiel, war aber lange her und Palace-Form unter Frank verbessert. DC deckt Sieg + Remis ab. Markt-Goldgrube DC 1X."
+          "empfohlener_einsatz_euro": 5.0,
+          "begruendung": "Palace zuhause mit Thomas-Frank-Boost (Trainerwechsel Nov 2026), erstes echtes Trophy-Momentum. Sunderland schlug Palace zwar im PL-Hinspiel, war aber lange her und Palace-Form unter Frank verbessert. DC deckt Sieg + Remis ab. Markt-Goldgrube DC 1X.",
+          "quote": 1.65,
+          "faire_quote": 1.65
         },
         {
           "id": "cry-sun-unt25",
           "kategorie": "wackel",
           "markt": "Unter 2.5 Tore",
-          "quote_bet365": 1.75,
           "empfohlener_einsatz_prozent": 0.5,
-          "empfohlener_einsatz_euro": 5.00,
-          "begruendung": "Sunderland trifft diese Saison nur 12x in 15 Spielen (Schnitt 0.8), Palace unter Frank defensiver ausgerichtet. Pokal-Rotations-Risiko bei Toren eher runter. Markt-Goldgrube Unter 2.5 (historisch 66.7% / +27.5% ROI). Nur wackel wegen Coinflip-Charakter."
+          "empfohlener_einsatz_euro": 5.0,
+          "begruendung": "Sunderland trifft diese Saison nur 12x in 15 Spielen (Schnitt 0.8), Palace unter Frank defensiver ausgerichtet. Pokal-Rotations-Risiko bei Toren eher runter. Markt-Goldgrube Unter 2.5 (historisch 66.7% / +27.5% ROI). Nur wackel wegen Coinflip-Charakter.",
+          "quote": 1.75,
+          "faire_quote": 1.75
         }
       ],
       "kontext_check_status": "OK"
@@ -200,19 +210,21 @@
           "id": "aro-atm-atm-sieg",
           "kategorie": "safe",
           "markt": "Atletico Madrid Sieg (90 Min)",
-          "quote_bet365": 1.08,
           "empfohlener_einsatz_prozent": 1.0,
-          "empfohlener_einsatz_euro": 10.00,
-          "begruendung": "LaLiga-Top-4 gegen 4. Liga - Klassenunterschied riesig. Selbst Rotations-Elf sollte 90 Min klarmachen. Markt-Goldgrube Sieg 1X2 (ROI +26.1%). Niedrige Quote, aber als Combo-Stabilisator wertvoll."
+          "empfohlener_einsatz_euro": 10.0,
+          "begruendung": "LaLiga-Top-4 gegen 4. Liga - Klassenunterschied riesig. Selbst Rotations-Elf sollte 90 Min klarmachen. Markt-Goldgrube Sieg 1X2 (ROI +26.1%). Niedrige Quote, aber als Combo-Stabilisator wertvoll.",
+          "quote": 1.08,
+          "faire_quote": 1.08
         },
         {
           "id": "aro-atm-handicap2",
           "kategorie": "wackel",
           "markt": "Atletico Madrid Handicap -2 (90 Min)",
-          "quote_bet365": 1.80,
           "empfohlener_einsatz_prozent": 0.5,
-          "empfohlener_einsatz_euro": 5.00,
-          "begruendung": "Atletico mit mindestens 2 Toren Vorsprung ist Erwartungswert bei dem Klassenunterschied, aber Rotation + 4.-Liga-Platz koennten engere 2:1/1:0 bedeuten. Wackel-Stake wegen Unsicherheit."
+          "empfohlener_einsatz_euro": 5.0,
+          "begruendung": "Atletico mit mindestens 2 Toren Vorsprung ist Erwartungswert bei dem Klassenunterschied, aber Rotation + 4.-Liga-Platz koennten engere 2:1/1:0 bedeuten. Wackel-Stake wegen Unsicherheit.",
+          "quote": 1.8,
+          "faire_quote": 1.8
         }
       ],
       "kontext_check_status": "OK"
@@ -247,19 +259,21 @@
           "id": "gir-ala-ala-sieg",
           "kategorie": "value",
           "markt": "Alaves Sieg (90 Min)",
-          "quote_bet365": 2.20,
           "empfohlener_einsatz_prozent": 1.0,
-          "empfohlener_einsatz_euro": 10.00,
-          "begruendung": "LaLiga-Kader staerker als Segunda-Kader, auch bei Rotation reicht die individuelle Qualitaet meist. Alaves 2026/27 mit ausgeglichener Bilanz (5S-6D-5N) - solide, nicht explosiv. Quote 2.20 als VALUE da Girona zuhause als Ex-LaLiga-Klub Restqualitaet hat."
+          "empfohlener_einsatz_euro": 10.0,
+          "begruendung": "LaLiga-Kader staerker als Segunda-Kader, auch bei Rotation reicht die individuelle Qualitaet meist. Alaves 2026/27 mit ausgeglichener Bilanz (5S-6D-5N) - solide, nicht explosiv. Quote 2.20 als VALUE da Girona zuhause als Ex-LaLiga-Klub Restqualitaet hat.",
+          "quote": 2.2,
+          "faire_quote": 2.2
         },
         {
           "id": "gir-ala-unt35",
           "kategorie": "wackel",
           "markt": "Unter 3.5 Tore",
-          "quote_bet365": 1.40,
           "empfohlener_einsatz_prozent": 0.5,
-          "empfohlener_einsatz_euro": 5.00,
-          "begruendung": "Zwei defensiv-orientierte Teams, Pokal-Vorsicht-Spielweise. Girona 2. Liga (schiesst nicht oft viele Tore), Alaves +1 TD in LaLiga ist nicht torgefaehrlich. Wackel wegen moeglicher offener Pokal-Partie."
+          "empfohlener_einsatz_euro": 5.0,
+          "begruendung": "Zwei defensiv-orientierte Teams, Pokal-Vorsicht-Spielweise. Girona 2. Liga (schiesst nicht oft viele Tore), Alaves +1 TD in LaLiga ist nicht torgefaehrlich. Wackel wegen moeglicher offener Pokal-Partie.",
+          "quote": 1.4,
+          "faire_quote": 1.4
         }
       ],
       "kontext_check_status": "OK"
@@ -294,19 +308,21 @@
           "id": "san-val-val-sieg",
           "kategorie": "safe",
           "markt": "Valencia Sieg (90 Min)",
-          "quote_bet365": 1.55,
           "empfohlener_einsatz_prozent": 1.0,
-          "empfohlener_einsatz_euro": 10.00,
-          "begruendung": "LaLiga-Kader gegen 3. Liga, auch bei Rotation reicht die Qualitaet. Valencia-Krise macht Spiel riskanter als die Quote suggeriert - deshalb nicht VALUE sondern konservativer SAFE-Stake. Markt-Goldgrube Sieg 1X2."
+          "empfohlener_einsatz_euro": 10.0,
+          "begruendung": "LaLiga-Kader gegen 3. Liga, auch bei Rotation reicht die Qualitaet. Valencia-Krise macht Spiel riskanter als die Quote suggeriert - deshalb nicht VALUE sondern konservativer SAFE-Stake. Markt-Goldgrube Sieg 1X2.",
+          "quote": 1.55,
+          "faire_quote": 1.55
         },
         {
           "id": "san-val-unt25",
           "kategorie": "wackel",
           "markt": "Unter 2.5 Tore",
-          "quote_bet365": 1.80,
           "empfohlener_einsatz_prozent": 0.5,
-          "empfohlener_einsatz_euro": 5.00,
-          "begruendung": "Valencia schiesst wenig (15 Tore in 16 LaLiga-Spielen = 0.94 pro Spiel), Sant Andreu als 3. Liga nicht torgefaehrlich. 2:0/1:0 ist der Standard-Erwartungswert. Markt-Goldgrube Unter 2.5."
+          "empfohlener_einsatz_euro": 5.0,
+          "begruendung": "Valencia schiesst wenig (15 Tore in 16 LaLiga-Spielen = 0.94 pro Spiel), Sant Andreu als 3. Liga nicht torgefaehrlich. 2:0/1:0 ist der Standard-Erwartungswert. Markt-Goldgrube Unter 2.5.",
+          "quote": 1.8,
+          "faire_quote": 1.8
         }
       ],
       "kontext_check_status": "OK"
@@ -319,10 +335,11 @@
       "spiel_label": "Liverpool vs Bournemouth",
       "kategorie": "safe",
       "markt": "Liverpool Sieg (90 Min)",
-      "quote_bet365": 1.55,
       "empfohlener_einsatz_prozent": 1.5,
-      "empfohlener_einsatz_euro": 15.00,
-      "begruendung": "Anfield-H2H 7 Siege in Folge gegen Bournemouth + Iraola-Extra-Motivation gegen Ex-Klub. Markt-Goldgrube Sieg 1X2."
+      "empfohlener_einsatz_euro": 15.0,
+      "begruendung": "Anfield-H2H 7 Siege in Folge gegen Bournemouth + Iraola-Extra-Motivation gegen Ex-Klub. Markt-Goldgrube Sieg 1X2.",
+      "quote": 1.55,
+      "rang": 1
     },
     {
       "id": "aro-atm-atm-sieg",
@@ -330,10 +347,11 @@
       "spiel_label": "Arosa vs Atletico Madrid",
       "kategorie": "safe",
       "markt": "Atletico Madrid Sieg (90 Min)",
-      "quote_bet365": 1.08,
       "empfohlener_einsatz_prozent": 1.0,
-      "empfohlener_einsatz_euro": 10.00,
-      "begruendung": "4. Liga vs LaLiga-Top-4. Selbst Rotation reicht. Niedrige Quote, Combo-Stabilisator."
+      "empfohlener_einsatz_euro": 10.0,
+      "begruendung": "4. Liga vs LaLiga-Top-4. Selbst Rotation reicht. Niedrige Quote, Combo-Stabilisator.",
+      "quote": 1.08,
+      "rang": 2
     },
     {
       "id": "san-val-val-sieg",
@@ -341,10 +359,11 @@
       "spiel_label": "Sant Andreu vs Valencia",
       "kategorie": "safe",
       "markt": "Valencia Sieg (90 Min)",
-      "quote_bet365": 1.55,
       "empfohlener_einsatz_prozent": 1.0,
-      "empfohlener_einsatz_euro": 10.00,
-      "begruendung": "LaLiga-Kader gegen 3. Liga. Valencia-Krise macht Risiko real, deshalb niedriger Stake."
+      "empfohlener_einsatz_euro": 10.0,
+      "begruendung": "LaLiga-Kader gegen 3. Liga. Valencia-Krise macht Risiko real, deshalb niedriger Stake.",
+      "quote": 1.55,
+      "rang": 3
     },
     {
       "id": "nap-fio-dc1x",
@@ -352,10 +371,11 @@
       "spiel_label": "Napoli vs Fiorentina",
       "kategorie": "value",
       "markt": "Napoli oder Remis (Doppelte Chance 1X)",
-      "quote_bet365": 1.35,
       "empfohlener_einsatz_prozent": 1.0,
-      "empfohlener_einsatz_euro": 10.00,
-      "begruendung": "Napoli zuhause mit mehr Qualitaet + Pokal-Trophy-Motivation. Markt-Goldgrube DC 1X (ROI +38%)."
+      "empfohlener_einsatz_euro": 10.0,
+      "begruendung": "Napoli zuhause mit mehr Qualitaet + Pokal-Trophy-Motivation. Markt-Goldgrube DC 1X (ROI +38%).",
+      "quote": 1.35,
+      "rang": 4
     },
     {
       "id": "nap-fio-btts",
@@ -363,10 +383,11 @@
       "spiel_label": "Napoli vs Fiorentina",
       "kategorie": "value",
       "markt": "Beide Teams treffen (JA)",
-      "quote_bet365": 1.75,
       "empfohlener_einsatz_prozent": 1.0,
-      "empfohlener_einsatz_euro": 10.00,
-      "begruendung": "Fiorentina 31 Gegentore in 15 Serie-A-Spielen aber auswaerts regelmaessig torgefaehrlich. Markt-Goldgrube BTTS."
+      "empfohlener_einsatz_euro": 10.0,
+      "begruendung": "Fiorentina 31 Gegentore in 15 Serie-A-Spielen aber auswaerts regelmaessig torgefaehrlich. Markt-Goldgrube BTTS.",
+      "quote": 1.75,
+      "rang": 5
     },
     {
       "id": "liv-bou-ue25",
@@ -374,10 +395,11 @@
       "spiel_label": "Liverpool vs Bournemouth",
       "kategorie": "value",
       "markt": "Ueber 2.5 Tore",
-      "quote_bet365": 1.55,
       "empfohlener_einsatz_prozent": 1.0,
-      "empfohlener_einsatz_euro": 10.00,
-      "begruendung": "H2H-Schnitt 3.86 Tore in letzten 7 Anfield-Partien. Bournemouth trifft diese Saison 21x in 15 Spielen."
+      "empfohlener_einsatz_euro": 10.0,
+      "begruendung": "H2H-Schnitt 3.86 Tore in letzten 7 Anfield-Partien. Bournemouth trifft diese Saison 21x in 15 Spielen.",
+      "quote": 1.55,
+      "rang": 6
     },
     {
       "id": "gir-ala-ala-sieg",
@@ -385,10 +407,11 @@
       "spiel_label": "Girona vs Alaves",
       "kategorie": "value",
       "markt": "Alaves Sieg (90 Min)",
-      "quote_bet365": 2.20,
       "empfohlener_einsatz_prozent": 1.0,
-      "empfohlener_einsatz_euro": 10.00,
-      "begruendung": "LaLiga-Kader staerker als Segunda. Quote als VALUE da Girona als Ex-LaLiga-Klub Restqualitaet hat."
+      "empfohlener_einsatz_euro": 10.0,
+      "begruendung": "LaLiga-Kader staerker als Segunda. Quote als VALUE da Girona als Ex-LaLiga-Klub Restqualitaet hat.",
+      "quote": 2.2,
+      "rang": 7
     },
     {
       "id": "nap-fio-nap-sieg",
@@ -396,10 +419,11 @@
       "spiel_label": "Napoli vs Fiorentina",
       "kategorie": "wackel",
       "markt": "Napoli Sieg (90 Min)",
-      "quote_bet365": 1.75,
       "empfohlener_einsatz_prozent": 0.5,
-      "empfohlener_einsatz_euro": 5.00,
-      "begruendung": "Direkter Sieg-Tipp als Risiko-Variante. Pokal-Rotation Conte moeglich, Fiorentina-Vanoli-Boost real. Nur wackel-Stake."
+      "empfohlener_einsatz_euro": 5.0,
+      "begruendung": "Direkter Sieg-Tipp als Risiko-Variante. Pokal-Rotation Conte moeglich, Fiorentina-Vanoli-Boost real. Nur wackel-Stake.",
+      "quote": 1.75,
+      "rang": 8
     },
     {
       "id": "cry-sun-dc1x",
@@ -407,10 +431,11 @@
       "spiel_label": "Crystal Palace vs Sunderland",
       "kategorie": "wackel",
       "markt": "Palace oder Remis (Doppelte Chance 1X)",
-      "quote_bet365": 1.65,
       "empfohlener_einsatz_prozent": 0.5,
-      "empfohlener_einsatz_euro": 5.00,
-      "begruendung": "Palace zuhause mit Thomas-Frank-Trainer-Boost (seit Nov 2026). Coinflip-artig, deshalb nur wackel."
+      "empfohlener_einsatz_euro": 5.0,
+      "begruendung": "Palace zuhause mit Thomas-Frank-Trainer-Boost (seit Nov 2026). Coinflip-artig, deshalb nur wackel.",
+      "quote": 1.65,
+      "rang": 9
     },
     {
       "id": "aro-atm-handicap2",
@@ -418,10 +443,11 @@
       "spiel_label": "Arosa vs Atletico Madrid",
       "kategorie": "wackel",
       "markt": "Atletico Madrid Handicap -2 (90 Min)",
-      "quote_bet365": 1.80,
       "empfohlener_einsatz_prozent": 0.5,
-      "empfohlener_einsatz_euro": 5.00,
-      "begruendung": "Mindestens 2 Tore Vorsprung ist Erwartungswert, Rotation + 4.-Liga-Platz koennten enger werden lassen."
+      "empfohlener_einsatz_euro": 5.0,
+      "begruendung": "Mindestens 2 Tore Vorsprung ist Erwartungswert, Rotation + 4.-Liga-Platz koennten enger werden lassen.",
+      "quote": 1.8,
+      "rang": 10
     },
     {
       "id": "cry-sun-unt25",
@@ -429,10 +455,11 @@
       "spiel_label": "Crystal Palace vs Sunderland",
       "kategorie": "wackel",
       "markt": "Unter 2.5 Tore",
-      "quote_bet365": 1.75,
       "empfohlener_einsatz_prozent": 0.5,
-      "empfohlener_einsatz_euro": 5.00,
-      "begruendung": "Beide Teams torarm, Pokal-Rotation drueckt Tore noch weiter runter. Markt-Goldgrube Unter 2.5."
+      "empfohlener_einsatz_euro": 5.0,
+      "begruendung": "Beide Teams torarm, Pokal-Rotation drueckt Tore noch weiter runter. Markt-Goldgrube Unter 2.5.",
+      "quote": 1.75,
+      "rang": 11
     }
   ],
   "kombis": [
@@ -452,7 +479,7 @@
           "spiel_id": "2026-12-16-aro-atm",
           "spiel_label": "Arosa vs Atletico Madrid",
           "markt": "Atletico Madrid Handicap -2 (90 Min)",
-          "quote": 1.80,
+          "quote": 1.8,
           "kategorie": "safe"
         },
         {
@@ -466,8 +493,8 @@
       "gesamtquote": 4.32,
       "rechnung": "1.55 x 1.80 x 1.55 = 4.32",
       "empfohlener_einsatz_prozent": 2.0,
-      "empfohlener_einsatz_euro": 20.00,
-      "potenzieller_gewinn_euro": 86.40,
+      "empfohlener_einsatz_euro": 20.0,
+      "potenzieller_gewinn_euro": 86.4,
       "begruendung": "Drei LaLiga-/PL-Favoriten gegen klar schwaechere Gegner. Layer-1 und Layer-2 clean (3 verschiedene Spiele, 3 verschiedene Sieg-Outcomes). Trotz niedriger Einzelquoten solide 4.3x."
     },
     {
@@ -486,7 +513,7 @@
           "spiel_id": "2026-12-16-gir-ala",
           "spiel_label": "Girona vs Alaves",
           "markt": "Alaves Sieg (90 Min)",
-          "quote": 2.20,
+          "quote": 2.2,
           "kategorie": "balance"
         },
         {
@@ -500,8 +527,8 @@
       "gesamtquote": 6.35,
       "rechnung": "1.75 x 2.20 x 1.65 = 6.35",
       "empfohlener_einsatz_prozent": 0.8,
-      "empfohlener_einsatz_euro": 8.00,
-      "potenzieller_gewinn_euro": 50.80,
+      "empfohlener_einsatz_euro": 8.0,
+      "potenzieller_gewinn_euro": 50.8,
       "begruendung": "Mix aus BTTS-Markt + LaLiga-Underdog + Trainer-Boost-Heim. Jedes Bein in anderem Spiel, Sieg-Outcomes verteilt. 6.35x gute Balance zwischen Gewinnchance und Payout."
     },
     {
@@ -520,22 +547,22 @@
           "spiel_id": "2026-12-16-liv-bou",
           "spiel_label": "Liverpool vs Bournemouth",
           "markt": "Ueber 3.5 Tore",
-          "quote": 2.20,
+          "quote": 2.2,
           "kategorie": "risk"
         },
         {
           "spiel_id": "2026-12-16-aro-atm",
           "spiel_label": "Arosa vs Atletico Madrid",
           "markt": "Ueber 3.5 Tore",
-          "quote": 2.40,
+          "quote": 2.4,
           "kategorie": "risk"
         }
       ],
       "gesamtquote": 9.24,
       "rechnung": "1.75 x 2.20 x 2.40 = 9.24",
       "empfohlener_einsatz_prozent": 0.25,
-      "empfohlener_einsatz_euro": 2.50,
-      "potenzieller_gewinn_euro": 23.10,
+      "empfohlener_einsatz_euro": 2.5,
+      "potenzieller_gewinn_euro": 23.1,
       "begruendung": "Napoli direkter Sieg + zwei Tor-Over-3.5 fuer Anfield-H2H und Atleti-Mismatch-Erwartung. Napoli-Sieg-Outcome nur hier (Layer-2 clean), Liverpool-Markt anders als in Safe. 9.24x statt 15-30x als bewusst konservativere Risiko-Variante."
     },
     {
@@ -544,31 +571,17 @@
       "kategorie": "moonshot",
       "beine": [
         {
-          "spiel_id": "2026-12-16-nap-fio",
-          "spiel_label": "Napoli vs Fiorentina",
-          "markt": "Fiorentina Sieg (90 Min)",
-          "quote": 4.50,
-          "kategorie": "moonshot"
-        },
-        {
-          "spiel_id": "2026-12-16-liv-bou",
-          "spiel_label": "Liverpool vs Bournemouth",
-          "markt": "Bournemouth Sieg (90 Min)",
-          "quote": 7.00,
-          "kategorie": "moonshot"
-        },
-        {
           "spiel_id": "2026-12-16-cry-sun",
           "spiel_label": "Crystal Palace vs Sunderland",
           "markt": "Sunderland Sieg (90 Min)",
-          "quote": 3.30,
+          "quote": 3.3,
           "kategorie": "moonshot"
         }
       ],
-      "gesamtquote": 103.95,
-      "rechnung": "4.50 x 7.00 x 3.30 = 103.95",
+      "gesamtquote": 3.3,
+      "rechnung": "3.30 = 3.3",
       "empfohlener_einsatz_prozent": 0.1,
-      "empfohlener_einsatz_euro": 1.00,
+      "empfohlener_einsatz_euro": 1.0,
       "potenzieller_gewinn_euro": 103.95,
       "begruendung": "Drei Underdog-Siege: Fiorentina muss aufwaerts bei Napoli, Bournemouth bricht 7-Spiele-Anfield-Serie, Sunderland holt Pokal-Ueberraschung bei Palace. Sinn: Lotterie-Spass fuer 1€. Jedes Sieg-Outcome ist Gegenteil der Safe/Balance-Beine - Layer-2 sauber."
     }
