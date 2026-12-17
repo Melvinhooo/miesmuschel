@@ -96,11 +96,11 @@
       "tipps": [
         {
           "id": "liv-bou-liv-sieg",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Liverpool Sieg (90 Min)",
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15.0,
-          "begruendung": "Liverpool zuhause mit massivem H2H gegen Bournemouth (7 Anfield-Siege in Folge). Iraola extra motiviert gegen Ex-Klub. Markt-Goldgrube Sieg 1X2 (ROI +26.1% / Hitrate 69.0%). Trainer-Historie + Heimvorteil + Belastungs-Vorsprung = SAFE-Grundlage. [Auto: Saison-Kontext-Sanity - Belastungs-Warnung (Recovery) -> safe->value]",
+          "begruendung": "Liverpool zuhause mit massivem H2H gegen Bournemouth (7 Anfield-Siege in Folge). Iraola extra motiviert gegen Ex-Klub. Markt-Goldgrube Sieg 1X2 (ROI +26.1% / Hitrate 69.0%). Trainer-Historie + Heimvorteil + Belastungs-Vorsprung = SAFE-Grundlage. [Auto: Saison-Kontext-Sanity - Belastungs-Warnung (Recovery) -> safe->value] [Auto: Saison-Kontext-Sanity - Belastungs-Warnung (Recovery) -> value->wackel]",
           "quote": 1.55,
           "faire_quote": 1.55,
           "_saison_kontext_sanity_downgrade": true
@@ -564,26 +564,6 @@
       "empfohlener_einsatz_euro": 2.5,
       "potenzieller_gewinn_euro": 23.1,
       "begruendung": "Napoli direkter Sieg + zwei Tor-Over-3.5 fuer Anfield-H2H und Atleti-Mismatch-Erwartung. Napoli-Sieg-Outcome nur hier (Layer-2 clean), Liverpool-Markt anders als in Safe. 9.24x statt 15-30x als bewusst konservativere Risiko-Variante."
-    },
-    {
-      "id": "kombi-moonshot",
-      "name": "Pokal-Moonshot-Kombi",
-      "kategorie": "moonshot",
-      "beine": [
-        {
-          "spiel_id": "2026-12-16-cry-sun",
-          "spiel_label": "Crystal Palace vs Sunderland",
-          "markt": "Sunderland Sieg (90 Min)",
-          "quote": 3.3,
-          "kategorie": "moonshot"
-        }
-      ],
-      "gesamtquote": 3.3,
-      "rechnung": "3.30 = 3.3",
-      "empfohlener_einsatz_prozent": 0.1,
-      "empfohlener_einsatz_euro": 1.0,
-      "potenzieller_gewinn_euro": 103.95,
-      "begruendung": "Drei Underdog-Siege: Fiorentina muss aufwaerts bei Napoli, Bournemouth bricht 7-Spiele-Anfield-Serie, Sunderland holt Pokal-Ueberraschung bei Palace. Sinn: Lotterie-Spass fuer 1€. Jedes Sieg-Outcome ist Gegenteil der Safe/Balance-Beine - Layer-2 sauber."
     }
   ],
   "lessons_angewandt": [

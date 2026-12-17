@@ -242,14 +242,15 @@
       "tipps": [
         {
           "id": "scf-vfb-1",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Freiburg oder Remis (Doppelte Chance 1X)",
           "quote": 1.4,
           "edge_prozent": 4.0,
-          "begruendung": "DC 1X Goldgrube (77%/+38% ROI). Freiburg-Heim + Stuttgart-Woltemade-Aderlass. Stufe-1-SAFE 2 Prozent = 20 EUR.",
+          "begruendung": "DC 1X Goldgrube (77%/+38% ROI). Freiburg-Heim + Stuttgart-Woltemade-Aderlass. Stufe-1-SAFE 2 Prozent = 20 EUR. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> safe->value]",
           "faire_quote": 1.35,
           "empfohlener_einsatz_prozent": 2.0,
-          "einsatz_euro": 20.0
+          "einsatz_euro": 20.0,
+          "_saison_kontext_sanity_downgrade": true
         },
         {
           "id": "scf-vfb-2",
@@ -307,14 +308,15 @@
       "tipps": [
         {
           "id": "fcu-hof-1",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Union oder Remis (Doppelte Chance 1X)",
           "quote": 1.45,
           "edge_prozent": 4.0,
-          "begruendung": "DC 1X Goldgrube (77%/+38% ROI). Union-Heim-Pattern + Hoffenheim-Auswaerts-Schwaeche historisch. Stufe-1-VALUE 1.5 Prozent = 15 EUR.",
+          "begruendung": "DC 1X Goldgrube (77%/+38% ROI). Union-Heim-Pattern + Hoffenheim-Auswaerts-Schwaeche historisch. Stufe-1-VALUE 1.5 Prozent = 15 EUR. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> value->wackel]",
           "faire_quote": 1.39,
           "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0
+          "einsatz_euro": 15.0,
+          "_saison_kontext_sanity_downgrade": true
         },
         {
           "id": "fcu-hof-2",
@@ -635,14 +637,15 @@
       "tipps": [
         {
           "id": "bar-rso-1",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Barcelona oder Remis (Doppelte Chance 1X)",
           "quote": 1.08,
           "edge_prozent": 2.0,
-          "begruendung": "DC 1X Goldgrube (77%/+38%). Heim + Klassenunterschied. Stufe-1-SAFE 2 Prozent = 20 EUR.",
+          "begruendung": "DC 1X Goldgrube (77%/+38%). Heim + Klassenunterschied. Stufe-1-SAFE 2 Prozent = 20 EUR. [Auto: Markt-Mix - kein Sieg/Torschuetzen-Tipp im Spiel, also kein offensives Edge-Signal -> SAFE-DC nicht legitim]",
           "faire_quote": 1.06,
           "empfohlener_einsatz_prozent": 2.0,
-          "einsatz_euro": 20.0
+          "einsatz_euro": 20.0,
+          "_markt_mix_dc_downgrade": true
         },
         {
           "id": "bar-rso-2",
