@@ -4866,8 +4866,35 @@ window.__MIESMUSCHEL_LESSONS = {
       "lesson": "AUSWERTUNG 16.12.2026: Risiko-Kombi (9.24x, 2.50€) verloren. 3 Beine: Napoli-Sieg-90-Min (VERLOREN - 1:1 Remis), Liverpool-Ueber-3.5 (gewonnen, 4:2), Arosa-Ueber-3.5 (gewonnen, 0:5). Die beiden Tor-Beine haetten 2.20*2.40 = 5.28x getragen. Haette das Napoli-Sieg-Bein stattdessen Napoli-DC-1X (1.35) oder BTTS (1.75) getragen, waere die Kombi mit 7.1x bzw 9.24x durchgelaufen. Lesson: In Risiko-Kombis fuer Pokal-Runden KEIN direktes-Sieg-Bein eines 'Edge-aber-nicht-Erdrutsch'-Favoriten einbauen - die Elfmeter-Regel sprengt den Kombi-Return. DC 1X oder BTTS statt direktem Sieg bei Pokal-Favoriten in Kombis mit > 1 Bein. Die Safe-Kombi (Liverpool-Sieg + Atleti-HC-2 + Valencia-Sieg) hat gezogen (4.32x, 20€ -> 86.40€) - dort waren die Siege Klassen-Mismatches (Anfield-H2H, LaLiga-vs-4.Liga, LaLiga-vs-3.Liga), kein Coinflip.",
       "bezug_spiel_id": "2026-12-16-nap-fio",
       "angewendet_bei": []
+    },
+    {
+      "datum": "2026-12-18",
+      "kategorie": "HR12-18-1 Markt-Pattern-CL-Final-Spieltag-Ueber-2.5-Pflicht (8g)",
+      "lesson": "AUSWERTUNG 17.12.2026 CL-Ligaphase Spieltag 6: 6 von 7 Spielen gingen ueber 2.5 Tore (Kauno-Freiburg 0:3, Monaco-Lincoln 6:0, Ajax-Getafe 1:2, Atalanta-Mjaellby 4:0, Braga-Egnatia 4:2, Crvena-Trabzon 2:1 - nur Panathinaikos-Brighton 1:1 unter). Durchschnitt 3.3 Tore/Spiel. Pattern: Final-Spieltag mit Qualifikations-Druck fuer mind. ein Team zwingt offenen Fussball - 'Showdown-Offensive'. Lehre: an finalen CL/EL/Conference-Ligaphase-Spieltagen Ueber 2.5 systematisch pricen, auch bei vorsichtigeren Favoriten-Konstellationen. Ueber 2.5 bleibt Markt-Goldgrube (ROI +27.3% / HR 60.9% bei n=50).",
+      "bezug_spiel_id": null,
+      "angewendet_bei": []
+    },
+    {
+      "datum": "2026-12-18",
+      "kategorie": "HR12-18-2 Ajax-Fall-SAFE-Sieg-durch-fruehe-Rote-Karte (8a/8e)",
+      "lesson": "AUSWERTUNG 17.12.2026: Ajax 1:2 Getafe. SAFE-Tipp 'Ajax Sieg' @ 1.55 (15€) + SAFE-Tipp 'Ajax DC 1X' @ 1.17 (10€) beide verloren -> 25€ Verlust aus diesem Spiel. Ursache: Tolu Arokodare sah fruehe Rote Karte (~5. Minute laut Reports), Ajax spielte 85 Min in Unterzahl. Ajax fuehrte dennoch bis zur 83., dann Risco + Romero in 4 Minuten. Zusaetzlich: Ajax-Sieg war Kombi-Bein in Safe-Kombi (20€, 3.40x) -> Kombi-Safe hat damit auch verloren. Lehre: SAFE-Heim-Sieg-Tipps 1.55-1.70 bei Qualifikations-Druck haben nennenswertes Risiko durch personelle Zwischenfaelle. Konsequenz: wenn ein SAFE-Sieg-Tipp sowohl in Kombi-Safe als auch Top-Einzel als auch DC-Sichere-Bank gleichzeitig steht, Klumpenrisiko in Dossier sichtbar machen (3 Formate = 25€+20€ = 45€ Gesamtrisiko aus einem Spiel). Kein mechanischer Downgrade, aber transparente Markierung 'Klumpenrisiko Spiel X' in lessons_angewandt.",
+      "bezug_spiel_id": "2026-12-17-aja-get",
+      "angewendet_bei": []
+    },
+    {
+      "datum": "2026-12-18",
+      "kategorie": "HR12-18-3 BTTS-NEIN-bei-Amateur-Gegner-ohne-Spielrhythmus (8e/8g)",
+      "lesson": "AUSWERTUNG 17.12.2026: 3 BTTS-NEIN-Tipps gesetzt, 2 gewonnen (Kauno 0:3 / Lincoln 0:6), 1 verloren Mjaellby-BTTS-JA (Atalanta 4:0, Mjaellby ohne Tor). Pattern: Amateur/Semi-Profi-Gegner (Kauno, Lincoln, Mjaellby) gegen Bundesliga/Ligue-1/Serie-A-Niveau traf alle NICHT. Litauen + Schweden hatten Winterpause, Gibraltar ist Semi-Profi - alle in Bergamo/Monaco/Kaunas ohne Torerfolg. Lehre: BTTS-NEIN (nicht-Goldgrube BTTS-JA) ist bei klarem Amateur-vs-Top5-Mismatch + Winterpause-Gegner systematisch unterbepreist. Vorsicht beim umgekehrten Tipp: Mjaellby-BTTS-JA @ 1.95 war Fehlgriff, obwohl im Preview 'auswaerts gelegentlich torgefaehrlich' stand - Winterpause-Rhythmus bricht Scoring. Konsequenz: BTTS-JA bei Gegnern aus Liga-Winterpause und Amateur-Spielniveau NICHT als VALUE pricen, eher als wackel oder weglassen.",
+      "bezug_spiel_id": "2026-12-17-ata-mja",
+      "angewendet_bei": []
+    },
+    {
+      "datum": "2026-12-18",
+      "kategorie": "HR12-18-4 DC-X2-Goldgrube-bestaetigt-Pana-Bri (8c/8i)",
+      "lesson": "AUSWERTUNG 17.12.2026: Panathinaikos 1:1 Brighton - DC X2 @ 1.35 (10€) gewonnen. Markt-Goldgrube Doppelte Chance X2 (ROI +16.4% / HR 86.4% bei n=23) weiter bestaetigt. Brighton fiel durch VAR-aberkanntes Spaet-Tor um den Sieg, aber Remis-Rechnung hat die DC X2 gedeckt. Lehre: in CL/EL/Conference-Auswaerts-Spielen eines PL-Klubs bei einem griechischen/osteuropaeischen Heimklub mit lauter Kurve -> DC X2 als Standard-Pricing statt Sieg-Tipp. Spar das Volltor-Risiko aus Athen-Atmosphaere. Konsequenz: Routinen sollen bei PL/LaLiga/Serie-A-Auswaerts in Sueden/Osten systematisch DC X2 als ersten Wurf statt direkter Sieg. Ueberpruefung in naechster 30d-Fenster: Erwartung HR bleibt bei >=80%.",
+      "bezug_spiel_id": "2026-12-17-pan-bri",
+      "angewendet_bei": []
     }
   ],
-  "stand": "2026-12-17T06:13:44Z"
-}
-;
+  "stand": "2026-12-18T06:15:00+00:00"
+};
