@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-16",
+  "stand": "2026-12-19",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -587,6 +587,14 @@
       "hinweis": "Italienischer Stuermer per Sommer-Leihfenster 2026 von Como zu Palermo. Backup/Partner neben Pohjanpalo in der Serie B. NIE mehr als Como-Spieler tippen bis Sommer 2027. Bestaetigt beim Auswerten Coppa Italia Ottavi 15.12.2026 (Tor 62' gegen Bologna).",
       "quelle": "https://www.tuttomercatoweb.com/serie-b/palermo-fatta-gabrielloni-como-domani-visite-mediche-2267215",
       "stand": "2026-12-16"
+    },
+    {
+      "spieler": "Davide Frattesi",
+      "von": "FC Internazionale Milano",
+      "nach": "SS Lazio",
+      "datum": "2026-08-14",
+      "hinweis": "Aufgefallen bei Auswertung 18.12.2026: Frattesi trifft fuer Lazio beim 2:6 in Frosinone (Serie A 16. Giornata). Leihe mit Kaufoption, offiziell seit 14.08.2026. NICHT mehr als Inter-Spieler tippen. Mittelfeldspieler mit Tor-Volumen - fuer Lazio-Torschuetzen-Tipps aktive Option, sobald Torschuetzen-Markt aus dem Bluter kommt.",
+      "quelle": "https://www.inter.it/en/news/transfer-loan-frattesi-lazio-2026"
     }
   ],
   "zugaenge_neue_optionen": [
@@ -1233,6 +1241,14 @@
       "hinweis": "Belgischer Fluegel seit Sep 2026 bei Bologna (Leihe mit Kaufoption von Bremen, ex-Juve). Startelf-Torschuetze in Coppa-Italia-Ottavi 15.12.2026 gegen Palermo (35'). Als Bologna-Torschuetzen-Option im Pokal nutzbar.",
       "quelle": "https://www.bolognafc.it/en/samuel-mbangula-joins-the-rossoblu/",
       "stand": "2026-12-16"
+    },
+    {
+      "spieler": "Davide Frattesi",
+      "nach": "SS Lazio",
+      "von": "FC Internazionale Milano",
+      "datum": "2026-08-14",
+      "hinweis": "Aufgefallen bei Auswertung 18.12.2026: Frattesi trifft fuer Lazio beim 2:6 in Frosinone (Serie A 16. Giornata, 2. Halbzeit). Mittelfeldspieler mit Scoring-Volumen, in Rom unter Gattuso im System. Fuer Lazio-Torschuetzen-Tipps Option, wenn Torschuetzen-Markt aus dem Markt-Bluter rotiert.",
+      "quelle": "https://www.inter.it/en/news/transfer-loan-frattesi-lazio-2026"
     }
   ],
   "trainer_2026_27": [
