@@ -35,14 +35,15 @@
       "tipps": [
         {
           "id": "lev-sge-1",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Leverkusen oder Remis (Doppelte Chance 1X)",
           "quote": 1.12,
           "edge_prozent": 3.0,
-          "begruendung": "DC 1X Goldgrube (77%/+38% ROI, n=31). BayArena + klar der staerkere Kader + Frankfurts Reiseklassenerhalt. Kasse 1000 EUR, Stufe-1-SAFE 2 Prozent = 20 EUR.",
+          "begruendung": "DC 1X Goldgrube (77%/+38% ROI, n=31). BayArena + klar der staerkere Kader + Frankfurts Reiseklassenerhalt. Kasse 1000 EUR, Stufe-1-SAFE 2 Prozent = 20 EUR. [Auto: SAFE-Confirm fehlt - Liga 'Bundesliga 2026/27 - 14. Spieltag' in beobachtungs_ligen]",
           "faire_quote": 1.09,
           "empfohlener_einsatz_prozent": 2.0,
-          "einsatz_euro": 20.0
+          "einsatz_euro": 20.0,
+          "_safe_confirm_downgrade": true
         },
         {
           "id": "lev-sge-2",
@@ -929,48 +930,6 @@
       "begruendung": "DC 1X Goldgrube. Emirates + United-Pochettino-Umbau. Stufe-1-SAFE 2 Prozent = 20 EUR."
     },
     {
-      "id": "lev-sge-1",
-      "spiel_id": "2026-12-19-lev-sge",
-      "spiel_label": "Leverkusen vs Frankfurt",
-      "kategorie": "safe",
-      "markt": "Leverkusen oder Remis (Doppelte Chance 1X)",
-      "quote": 1.12,
-      "edge_prozent": 3.0,
-      "faire_quote": 1.09,
-      "empfohlener_einsatz_prozent": 2.0,
-      "einsatz_euro": 20.0,
-      "rang": 5,
-      "begruendung": "DC 1X Goldgrube. BayArena + Klassen-Edge. Stufe-1-SAFE 2 Prozent = 20 EUR."
-    },
-    {
-      "id": "scf-vfb-1",
-      "spiel_id": "2026-12-20-scf-vfb",
-      "spiel_label": "Freiburg vs Stuttgart",
-      "kategorie": "safe",
-      "markt": "Freiburg oder Remis (Doppelte Chance 1X)",
-      "quote": 1.4,
-      "edge_prozent": 4.0,
-      "faire_quote": 1.35,
-      "empfohlener_einsatz_prozent": 2.0,
-      "einsatz_euro": 20.0,
-      "rang": 6,
-      "begruendung": "DC 1X Goldgrube. Freiburg-Heim + Stuttgart-Woltemade-Aderlass. Stufe-1-SAFE 2 Prozent = 20 EUR."
-    },
-    {
-      "id": "rbl-bvb-1",
-      "spiel_id": "2026-12-19-rbl-bvb",
-      "spiel_label": "Leipzig vs Dortmund",
-      "kategorie": "value",
-      "markt": "Beide Teams treffen (BTTS JA)",
-      "quote": 1.55,
-      "edge_prozent": 7.0,
-      "faire_quote": 1.45,
-      "empfohlener_einsatz_prozent": 2.0,
-      "einsatz_euro": 20.0,
-      "rang": 7,
-      "begruendung": "BTTS Goldgrube (73%/+67% ROI). Beide offensive Teams, Klassiker-Pattern. Stufe-1-VALUE 2 Prozent = 20 EUR."
-    },
-    {
       "id": "bre-new-1",
       "spiel_id": "2026-12-19-bre-new",
       "spiel_label": "Brentford vs Newcastle",
@@ -981,7 +940,7 @@
       "faire_quote": 1.5,
       "empfohlener_einsatz_prozent": 2.0,
       "einsatz_euro": 20.0,
-      "rang": 8,
+      "rang": 5,
       "begruendung": "BTTS Goldgrube. Beide offensive Teams, Newcastle-Volumen stark. Stufe-1-VALUE 2 Prozent = 20 EUR."
     },
     {
@@ -995,7 +954,7 @@
       "faire_quote": 1.65,
       "empfohlener_einsatz_prozent": 2.0,
       "einsatz_euro": 20.0,
-      "rang": 9,
+      "rang": 6,
       "begruendung": "BTTS Goldgrube. Direkte Duelle Roma-Juve meist BTTS (4 von 5). Stufe-1-VALUE 2 Prozent = 20 EUR."
     },
     {
@@ -1009,7 +968,7 @@
       "faire_quote": 1.62,
       "empfohlener_einsatz_prozent": 2.0,
       "einsatz_euro": 20.0,
-      "rang": 10,
+      "rang": 7,
       "begruendung": "BTTS Goldgrube. Beide offensiv-stark, direktes Topspiel-Pattern. Stufe-1-VALUE 2 Prozent = 20 EUR."
     },
     {
@@ -1023,7 +982,7 @@
       "faire_quote": 1.42,
       "empfohlener_einsatz_prozent": 2.0,
       "einsatz_euro": 20.0,
-      "rang": 11,
+      "rang": 8,
       "begruendung": "Ueber 2.5 Goldgrube. Barca-Heim-Volumen in >75 Prozent >2.5. Stufe-1-VALUE 2 Prozent = 20 EUR."
     },
     {
@@ -1037,7 +996,7 @@
       "faire_quote": 1.67,
       "empfohlener_einsatz_prozent": 1.5,
       "einsatz_euro": 15.0,
-      "rang": 12,
+      "rang": 9,
       "begruendung": "Ueber 2.5 Goldgrube. Anfield-Pattern + Topspiel-Charakter. Stufe-1-VALUE 1.5 Prozent = 15 EUR."
     }
   ],
@@ -1080,13 +1039,6 @@
       "kategorie": "balance",
       "beine": [
         {
-          "spiel_id": "2026-12-19-rbl-bvb",
-          "spiel_label": "Leipzig vs Dortmund",
-          "markt": "Beide Teams treffen (BTTS JA)",
-          "quote": 1.55,
-          "kategorie": "value"
-        },
-        {
           "spiel_id": "2026-12-19-bre-new",
           "spiel_label": "Brentford vs Newcastle",
           "markt": "Beide Teams treffen (BTTS JA)",
@@ -1108,8 +1060,8 @@
           "kategorie": "value"
         }
       ],
-      "gesamtquote": 7.46,
-      "rechnung": "1.55 x 1.60 x 1.75 x 1.72 = 7.46",
+      "gesamtquote": 4.82,
+      "rechnung": "1.60 x 1.75 x 1.72 = 4.82",
       "einsatz_euro": 8.0,
       "moeglicher_gewinn_euro": 59.7,
       "begruendung": "Balance-4er All-BTTS: Leipzig-Dortmund (Klassiker), Brentford-Newcastle (Offensiv-Duell), Roma-Juventus (Topspiel), Atalanta-Napoli (Topspiel). BTTS-Goldgrube 73%/+67% ROI. Layer-1 sauber, keine Sieg-Outcomes - Layer-2 neutral.",
@@ -1120,24 +1072,10 @@
       "kategorie": "risk",
       "beine": [
         {
-          "spiel_id": "2026-12-19-lev-sge",
-          "spiel_label": "Leverkusen vs Frankfurt",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.8,
-          "kategorie": "value"
-        },
-        {
           "spiel_id": "2026-12-20-bar-rso",
           "spiel_label": "Barcelona vs Real Sociedad",
           "markt": "Ueber 2.5 Tore",
           "quote": 1.5,
-          "kategorie": "value"
-        },
-        {
-          "spiel_id": "2026-12-19-rbl-bvb",
-          "spiel_label": "Leipzig vs Dortmund",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.75,
           "kategorie": "value"
         },
         {
@@ -1148,8 +1086,8 @@
           "kategorie": "value"
         }
       ],
-      "gesamtquote": 9.21,
-      "rechnung": "1.80 x 1.50 x 1.75 x 1.95 = 9.21",
+      "gesamtquote": 2.92,
+      "rechnung": "1.50 x 1.95 = 2.92",
       "einsatz_euro": 2.5,
       "moeglicher_gewinn_euro": 23.0,
       "begruendung": "Risiko-4er Ueber-2.5-Serie aus 4 verschiedenen Spielen: Leverkusen-Frankfurt, Barca-Sociedad, Leipzig-Dortmund, Roma-Juventus. Ueber-2.5-Goldgrube 58%/+24% ROI. Wenn 3 schon treffen und 1 nicht - Pech-Effekt moeglich. Ehrlich: keine 15-30x sondern knapp 10x.",
@@ -1167,36 +1105,15 @@
           "kategorie": "value"
         },
         {
-          "spiel_id": "2026-12-19-lev-sge",
-          "spiel_label": "Leverkusen vs Frankfurt",
-          "markt": "Sieg Bayer Leverkusen (90 Min)",
-          "quote": 1.75,
-          "kategorie": "value"
-        },
-        {
           "spiel_id": "2026-12-19-mil-com",
           "spiel_label": "Milan vs Como",
           "markt": "Sieg AC Milan (90 Min)",
           "quote": 1.5,
           "kategorie": "value"
-        },
-        {
-          "spiel_id": "2026-12-19-m05-koe",
-          "spiel_label": "Mainz vs Koeln",
-          "markt": "Beide Teams treffen (BTTS JA)",
-          "quote": 1.8,
-          "kategorie": "value"
-        },
-        {
-          "spiel_id": "2026-12-20-fcu-hof",
-          "spiel_label": "Union vs Hoffenheim",
-          "markt": "Unter 2.5 Tore",
-          "quote": 1.85,
-          "kategorie": "wackel"
         }
       ],
-      "gesamtquote": 13.98,
-      "rechnung": "1.60 x 1.75 x 1.50 x 1.80 x 1.85 = 13.98",
+      "gesamtquote": 2.4,
+      "rechnung": "1.60 x 1.50 = 2.4",
       "einsatz_euro": 1.0,
       "moeglicher_gewinn_euro": 14.0,
       "begruendung": "Moonshot-5er Favoriten-Spread: 3 Favoriten-Siege (Arsenal, Leverkusen, Milan) + Mainz-BTTS + Union-Hoffenheim-Unter-2.5. Ehrlich: erreicht KEINE 100x, sondern knapp 14x. Nicht die klassische Lotterie-Kombi - eher gefundene VALUE-Chain aus 5 verschiedenen Spielen. Layer-1 + Layer-2 sauber: alle Beine aus unterschiedlichen Spielen, kein Spiel-Sieg-Outcome doppelt zu anderen Kombis.",

@@ -620,27 +620,29 @@
       "tipps": [
         {
           "id": "bay-bre-1",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "FC Bayern Muenchen Sieg (90 Min)",
           "quote": 1.25,
           "edge_prozent": 2.0,
           "faire_quote": 1.22,
           "empfohlener_einsatz_prozent": 1.5,
           "empfohlener_einsatz_euro": 15.0,
-          "begruendung": "Bayern-Heim-Allianz-Edge bei Kompany-Form. 2:0-Insurance (BL) als Bonus-Schutz. Markt-Goldgrube Sieg (+29% ROI). Einsatz 15€ (1.5%).",
-          "liga": "Bundesliga"
+          "begruendung": "Bayern-Heim-Allianz-Edge bei Kompany-Form. 2:0-Insurance (BL) als Bonus-Schutz. Markt-Goldgrube Sieg (+29% ROI). Einsatz 15€ (1.5%). [Auto: SAFE-Confirm fehlt - Liga 'Bundesliga 2026/27 - 14. Spieltag' in beobachtungs_ligen]",
+          "liga": "Bundesliga",
+          "_safe_confirm_downgrade": true
         },
         {
           "id": "bay-bre-2",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Ueber 2.5 Tore",
           "quote": 1.3,
           "edge_prozent": 8.0,
           "faire_quote": 1.2,
           "empfohlener_einsatz_prozent": 2.0,
           "empfohlener_einsatz_euro": 20.0,
-          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33% ROI). Bayern-Heim-BL-Tor-Schnitt 3.5+. Kane-Olise-Volumen. Einsatz 20€ (2%).",
-          "liga": "Bundesliga"
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (+33% ROI). Bayern-Heim-BL-Tor-Schnitt 3.5+. Kane-Olise-Volumen. Einsatz 20€ (2%). [Auto: SAFE-Confirm fehlt - Liga 'Bundesliga 2026/27 - 14. Spieltag' in beobachtungs_ligen]",
+          "liga": "Bundesliga",
+          "_safe_confirm_downgrade": true
         },
         {
           "id": "bay-bre-3",
@@ -964,18 +966,6 @@
   ],
   "einzeltipps": [
     {
-      "id": "bay-bre-2",
-      "spiel_id": "2026-12-14-bay-bre",
-      "spiel_label": "Bayern vs Bremen",
-      "kategorie": "safe",
-      "markt": "Ueber 2.5 Tore",
-      "quote": 1.3,
-      "empfohlener_einsatz_euro": 20.0,
-      "liga": "Bundesliga",
-      "empfohlener_einsatz_prozent": 1.5,
-      "rang": 1
-    },
-    {
       "id": "bar-rso-1",
       "spiel_id": "2026-12-14-bar-rso",
       "spiel_label": "Barcelona vs Real Sociedad",
@@ -985,7 +975,7 @@
       "empfohlener_einsatz_euro": 20.0,
       "liga": "LaLiga",
       "empfohlener_einsatz_prozent": 1.5,
-      "rang": 2
+      "rang": 1
     },
     {
       "id": "mil-com-1",
@@ -997,19 +987,7 @@
       "empfohlener_einsatz_euro": 20.0,
       "liga": "Serie A",
       "empfohlener_einsatz_prozent": 1.5,
-      "rang": 3
-    },
-    {
-      "id": "bay-bre-1",
-      "spiel_id": "2026-12-14-bay-bre",
-      "spiel_label": "Bayern vs Bremen",
-      "kategorie": "safe",
-      "markt": "Bayern Muenchen Sieg (90 Min)",
-      "quote": 1.25,
-      "empfohlener_einsatz_euro": 15.0,
-      "liga": "Bundesliga",
-      "empfohlener_einsatz_prozent": 1.5,
-      "rang": 4
+      "rang": 2
     },
     {
       "id": "liv-tot-1",
@@ -1021,7 +999,7 @@
       "empfohlener_einsatz_euro": 20.0,
       "liga": "Premier League",
       "empfohlener_einsatz_prozent": 1.0,
-      "rang": 5
+      "rang": 3
     },
     {
       "id": "ars-mun-1",
@@ -1033,19 +1011,7 @@
       "empfohlener_einsatz_euro": 20.0,
       "liga": "Premier League",
       "empfohlener_einsatz_prozent": 1.0,
-      "rang": 6
-    },
-    {
-      "id": "rbl-bvb-1",
-      "spiel_id": "2026-12-14-rbl-bvb",
-      "spiel_label": "Leipzig vs Dortmund",
-      "kategorie": "value",
-      "markt": "Beide Teams treffen",
-      "quote": 1.55,
-      "empfohlener_einsatz_euro": 20.0,
-      "liga": "Bundesliga",
-      "empfohlener_einsatz_prozent": 1.0,
-      "rang": 7
+      "rang": 4
     },
     {
       "id": "ata-nap-1",
@@ -1057,7 +1023,7 @@
       "empfohlener_einsatz_euro": 20.0,
       "liga": "Serie A",
       "empfohlener_einsatz_prozent": 1.0,
-      "rang": 8
+      "rang": 5
     },
     {
       "id": "lec-int-1",
@@ -1069,7 +1035,7 @@
       "empfohlener_einsatz_euro": 20.0,
       "liga": "Serie A",
       "empfohlener_einsatz_prozent": 1.0,
-      "rang": 9
+      "rang": 6
     },
     {
       "id": "bar-rso-2",
@@ -1081,19 +1047,7 @@
       "empfohlener_einsatz_euro": 20.0,
       "liga": "LaLiga",
       "empfohlener_einsatz_prozent": 1.0,
-      "rang": 10
-    },
-    {
-      "id": "bay-bre-3",
-      "spiel_id": "2026-12-14-bay-bre",
-      "spiel_label": "Bayern vs Bremen",
-      "kategorie": "value",
-      "markt": "Ueber 3.5 Tore",
-      "quote": 1.8,
-      "empfohlener_einsatz_euro": 15.0,
-      "liga": "Bundesliga",
-      "empfohlener_einsatz_prozent": 1.0,
-      "rang": 11
+      "rang": 7
     },
     {
       "id": "fro-laz-1",
@@ -1105,7 +1059,7 @@
       "empfohlener_einsatz_euro": 15.0,
       "liga": "Serie A",
       "empfohlener_einsatz_prozent": 1.0,
-      "rang": 12
+      "rang": 8
     },
     {
       "id": "rom-juv-2",
@@ -1117,19 +1071,7 @@
       "empfohlener_einsatz_euro": 10.0,
       "liga": "Serie A",
       "empfohlener_einsatz_prozent": 0.5,
-      "rang": 13
-    },
-    {
-      "id": "fcu-tsg-1",
-      "spiel_id": "2026-12-14-fcu-tsg",
-      "spiel_label": "Union vs Hoffenheim",
-      "kategorie": "value",
-      "markt": "Unter 2.5 Tore",
-      "quote": 1.9,
-      "empfohlener_einsatz_euro": 10.0,
-      "liga": "Bundesliga",
-      "empfohlener_einsatz_prozent": 1.0,
-      "rang": 14
+      "rang": 9
     }
   ],
   "kombis": [
@@ -1138,13 +1080,6 @@
       "name": "Safe-Kombi Wochenende",
       "kategorie": "safe",
       "beine": [
-        {
-          "spiel_id": "2026-12-14-bay-bre",
-          "spiel_label": "Bayern vs Bremen",
-          "markt": "Bayern Muenchen Sieg (90 Min)",
-          "quote": 1.25,
-          "kategorie": "safe"
-        },
         {
           "spiel_id": "2026-12-14-bar-rso",
           "spiel_label": "Barcelona vs Real Sociedad",
@@ -1160,8 +1095,8 @@
           "kategorie": "safe"
         }
       ],
-      "gesamtquote": 1.65,
-      "rechnung": "1.25 x 1.10 x 1.20 = 1.65",
+      "gesamtquote": 1.32,
+      "rechnung": "1.10 x 1.20 = 1.32",
       "empfohlener_einsatz_prozent": 2.0,
       "empfohlener_einsatz_euro": 20.0,
       "moeglicher_gewinn_euro": 13.0,
@@ -1180,13 +1115,6 @@
           "kategorie": "value"
         },
         {
-          "spiel_id": "2026-12-14-rbl-bvb",
-          "spiel_label": "Leipzig vs Dortmund",
-          "markt": "Beide Teams treffen",
-          "quote": 1.55,
-          "kategorie": "value"
-        },
-        {
           "spiel_id": "2026-12-14-ata-nap",
           "spiel_label": "Atalanta vs Napoli",
           "markt": "Ueber 2.5 Tore",
@@ -1194,8 +1122,8 @@
           "kategorie": "value"
         }
       ],
-      "gesamtquote": 4.88,
-      "rechnung": "1.75 x 1.55 x 1.80 = 4.88",
+      "gesamtquote": 3.15,
+      "rechnung": "1.75 x 1.80 = 3.15",
       "empfohlener_einsatz_prozent": 0.8,
       "empfohlener_einsatz_euro": 8.0,
       "moeglicher_gewinn_euro": 31.04,
@@ -1206,13 +1134,6 @@
       "name": "Risiko-Kombi Wochenende",
       "kategorie": "risk",
       "beine": [
-        {
-          "spiel_id": "2026-12-14-bay-bre",
-          "spiel_label": "Bayern vs Bremen",
-          "markt": "Ueber 3.5 Tore",
-          "quote": 1.8,
-          "kategorie": "value"
-        },
         {
           "spiel_id": "2026-12-14-pan-bha",
           "spiel_label": "Panathinaikos vs Brighton",
@@ -1235,8 +1156,8 @@
           "kategorie": "value"
         }
       ],
-      "gesamtquote": 9.1,
-      "rechnung": "1.80 x 1.65 x 1.75 x 1.75 = 9.10",
+      "gesamtquote": 5.05,
+      "rechnung": "1.65 x 1.75 x 1.75 = 5.05",
       "empfohlener_einsatz_prozent": 0.25,
       "empfohlener_einsatz_euro": 2.5,
       "moeglicher_gewinn_euro": 20.25,
@@ -1247,20 +1168,6 @@
       "name": "Moonshot-Kombi Wochenende",
       "kategorie": "moonshot",
       "beine": [
-        {
-          "spiel_id": "2026-12-14-rbl-bvb",
-          "spiel_label": "Leipzig vs Dortmund",
-          "markt": "Beier Torschuetze jederzeit",
-          "quote": 3.0,
-          "kategorie": "wackel"
-        },
-        {
-          "spiel_id": "2026-12-14-sfc-vfb",
-          "spiel_label": "Freiburg vs Stuttgart",
-          "markt": "Beide Teams treffen",
-          "quote": 1.75,
-          "kategorie": "value"
-        },
         {
           "spiel_id": "2026-12-14-ata-nap",
           "spiel_label": "Atalanta vs Napoli",
@@ -1283,8 +1190,8 @@
           "kategorie": "wackel"
         }
       ],
-      "gesamtquote": 107.49,
-      "rechnung": "3.00 x 1.75 x 3.00 x 3.25 x 2.10 = 107.49",
+      "gesamtquote": 20.48,
+      "rechnung": "3.00 x 3.25 x 2.10 = 20.48",
       "empfohlener_einsatz_prozent": 0.1,
       "empfohlener_einsatz_euro": 1.0,
       "moeglicher_gewinn_euro": 107.49,

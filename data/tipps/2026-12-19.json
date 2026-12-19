@@ -41,7 +41,8 @@
           "einsatz_euro": 20.0,
           "empfohlener_einsatz_prozent": 2.0,
           "begruendung": "BTTS ist aktueller Goldgrube-Markt (69.2%/+55.4% ROI). Brentford-Newcastle ist historisch das torreichste Head-to-Head der PL (Football365-Preview nennt \"most goal-laden fixture\"). Stake 20€ bei 1000€ Kasse.",
-          "rang": 1
+          "rang": 1,
+          "faire_quote": 1.55
         },
         {
           "id": "bre-new-2",
@@ -51,7 +52,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube Ueber 2.5 (60.4%/+25.7% ROI). Gleiche Torflut-Logik wie BTTS, aber unabhaengig vom Ergebnis-Verteilen. Beide Teams offensiv ambitioniert, Newcastle-Defense ohne Isak-Ballhaltung schwaecher.",
-          "rang": 2
+          "rang": 2,
+          "faire_quote": 1.75
         },
         {
           "id": "bre-new-3",
@@ -61,7 +63,8 @@
           "einsatz_euro": 5.0,
           "empfohlener_einsatz_prozent": 0.5,
           "begruendung": "Newcastle-Klassenvorteil (Platz 5 letzte Saison), aber Brentford-Heim historisch zaeh. Nur Wackel, weil Newcastle-Angriff ohne Isak/Gordon umstrukturiert ist. Wackel-Stake 5€.",
-          "rang": 3
+          "rang": 3,
+          "faire_quote": 1.5
         }
       ],
       "kontext_check_status": "OK"
@@ -101,7 +104,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Zwei Abstiegskandidaten mit verlorenen Top-Stuermern (Pinamonti/Pellegrino). Nervoeses Klassenerhalts-Duell, taktisch zugenagelt. Historisch im Serie-A-Keller niedrige Tor-Totals. Stake 15€.",
-          "rang": 1
+          "rang": 1,
+          "faire_quote": 1.8
         },
         {
           "id": "sas-par-2",
@@ -111,7 +115,8 @@
           "einsatz_euro": 5.0,
           "empfohlener_einsatz_prozent": 0.5,
           "begruendung": "Coinflip-Range zwischen beiden Teams, Remis oft bei 6-Punkte-Spielen. Pure Wackel-Ablage, 5€ Spaßeinsatz.",
-          "rang": 2
+          "rang": 2,
+          "faire_quote": 3.1
         }
       ],
       "kontext_check_status": "OK"
@@ -148,13 +153,15 @@
       "tipps": [
         {
           "id": "lev-fra-1",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Leverkusen oder Unentschieden (Doppelte Chance 1X)",
           "quote": 1.12,
           "einsatz_euro": 20.0,
           "empfohlener_einsatz_prozent": 2.0,
-          "begruendung": "Goldgrube DC 1X (75.0%/+33.0% ROI). Leverkusen Heim + Frankfurt-EL-Belastung Donnerstag = breites Sicherheitsnetz. Stake 20€.",
-          "rang": 1
+          "begruendung": "Goldgrube DC 1X (75.0%/+33.0% ROI). Leverkusen Heim + Frankfurt-EL-Belastung Donnerstag = breites Sicherheitsnetz. Stake 20€. [Auto: SAFE-Confirm fehlt - Liga 'Bundesliga 2026/27 - 14. Spieltag' in beobachtungs_ligen]",
+          "rang": 1,
+          "faire_quote": 1.12,
+          "_safe_confirm_downgrade": true
         },
         {
           "id": "lev-fra-2",
@@ -164,7 +171,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube Sieg (70.8%/+26.6% ROI). Leverkusen-Heim + Rotations-Vorteil gegen EL-Belastung ist der klassische Form-Edge-Setup. Stake 15€.",
-          "rang": 2
+          "rang": 2,
+          "faire_quote": 1.75
         },
         {
           "id": "lev-fra-3",
@@ -174,7 +182,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube BTTS (69.2%/+55.4% ROI). Leverkusen-Defense ohne Hincapie umstrukturiert, Frankfurt-Angriff mit Burkardt+Burkardt-Flankenduo immer gut fuer 1 Tor. Stake 15€.",
-          "rang": 3
+          "rang": 3,
+          "faire_quote": 1.75
         },
         {
           "id": "lev-fra-4",
@@ -184,7 +193,8 @@
           "einsatz_euro": 5.0,
           "empfohlener_einsatz_prozent": 0.5,
           "begruendung": "Goldgrube Ueber 2.5. Offener Schlagabtausch moeglich, aber nicht garantiert bei BL-Winter-Spielen. Wackel-Stake 5€.",
-          "rang": 4
+          "rang": 4,
+          "faire_quote": 1.7
         }
       ],
       "kontext_check_status": "OK"
@@ -226,7 +236,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube DC 1X. Heimvorteil Freiburg + Stuttgart-Conference-Belastung Donnerstag. Markt unterschaetzt Rotations-Druck. Stake 15€.",
-          "rang": 1
+          "rang": 1,
+          "faire_quote": 1.5
         },
         {
           "id": "fre-stu-2",
@@ -236,7 +247,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube BTTS (+55.4%). Beide Teams gern offensiv, keine Kellerkinder. Stake 15€.",
-          "rang": 2
+          "rang": 2,
+          "faire_quote": 1.75
         },
         {
           "id": "fre-stu-3",
@@ -246,7 +258,8 @@
           "einsatz_euro": 5.0,
           "empfohlener_einsatz_prozent": 0.5,
           "begruendung": "BL-Winter plus Conference-muede Stuttgarter = eher nicht Torflut 4+. Wackel-Stake 5€.",
-          "rang": 3
+          "rang": 3,
+          "faire_quote": 1.4
         }
       ],
       "kontext_check_status": "OK"
@@ -289,7 +302,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube DC 1X. Heimvorteil Foersterei plus beide erholt. Stake 15€.",
-          "rang": 1
+          "rang": 1,
+          "faire_quote": 1.38
         },
         {
           "id": "uni-hof-2",
@@ -299,7 +313,8 @@
           "einsatz_euro": 5.0,
           "empfohlener_einsatz_prozent": 0.5,
           "begruendung": "Union-System ist defensiv diszipliniert, Hoffenheim auswaerts eher kontrolliert. Wackel-Stake 5€.",
-          "rang": 2
+          "rang": 2,
+          "faire_quote": 1.75
         }
       ],
       "kontext_check_status": "OK"
@@ -339,7 +354,8 @@
           "einsatz_euro": 20.0,
           "empfohlener_einsatz_prozent": 2.0,
           "begruendung": "Goldgrube DC 1X. Milan-Klassenvorteil San Siro vs Como-Aufsteiger. Stake 20€.",
-          "rang": 1
+          "rang": 1,
+          "faire_quote": 1.12
         },
         {
           "id": "mil-com-2",
@@ -349,7 +365,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube Sieg. Milan-Heimstaerke + Como ohne Europa-Druck aber weniger Qualitaet. Stake 15€.",
-          "rang": 2
+          "rang": 2,
+          "faire_quote": 1.55
         },
         {
           "id": "mil-com-3",
@@ -359,7 +376,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube Ueber 2.5. Milan-Angriff gegen Aufsteiger-Defense = Tor-Erwartungswert hoch. Stake 15€.",
-          "rang": 3
+          "rang": 3,
+          "faire_quote": 1.7
         }
       ],
       "kontext_check_status": "OK"
@@ -402,7 +420,8 @@
           "einsatz_euro": 20.0,
           "empfohlener_einsatz_prozent": 2.0,
           "begruendung": "Goldgrube BTTS (+55.4%). Zwei Offensiv-Teams mit zurueckkehrenden Zentral-Stuermern (Guirassy, Nkunku). Historisch RBL-BVB torreich. Stake 20€.",
-          "rang": 1
+          "rang": 1,
+          "faire_quote": 1.55
         },
         {
           "id": "lei-dor-2",
@@ -412,7 +431,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube Ueber 2.5. Gleiche Logik wie BTTS, aber nur Torgesamtzahl zaehlt. Topspiele BL mit beiden Angriffsmaschinen = typisch 3+ Tore. Stake 15€.",
-          "rang": 2
+          "rang": 2,
+          "faire_quote": 1.65
         },
         {
           "id": "lei-dor-3",
@@ -422,17 +442,19 @@
           "einsatz_euro": 5.0,
           "empfohlener_einsatz_prozent": 0.5,
           "begruendung": "BVB-Formhoch laut eigenem Newsartikel 17.12. + Guirassy zurueck. 2:0-Insurance aktiv. Wackel-Stake 5€ bei guter Quote.",
-          "rang": 3
+          "rang": 3,
+          "faire_quote": 2.4
         },
         {
           "id": "lei-dor-4",
-          "kategorie": "risiko",
+          "kategorie": "risk",
           "markt": "Unentschieden",
           "quote": 3.5,
           "einsatz_euro": 2.5,
           "empfohlener_einsatz_prozent": 0.25,
           "begruendung": "Echtes Topspiel zwischen formstarken Teams endet oft Remis. Risiko-Ablage 2.50€.",
-          "rang": 4
+          "rang": 4,
+          "faire_quote": 3.5
         }
       ],
       "kontext_check_status": "OK"
@@ -475,7 +497,8 @@
           "einsatz_euro": 20.0,
           "empfohlener_einsatz_prozent": 2.0,
           "begruendung": "Goldgrube DC 1X (+33.0%). Anfield-Heimvorteil + Spurs-EL-Mueddikeit + historische Dominanz (Squawka: Spurs seit Mai 2011 ohne PL-Sieg in Anfield). Stake 20€.",
-          "rang": 1
+          "rang": 1,
+          "faire_quote": 1.13
         },
         {
           "id": "liv-tot-2",
@@ -485,7 +508,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube Sieg. Anfield + Rotations-Vorteil + Isak im Formhoch (neu, aber Haupttorgefahr). Stake 15€.",
-          "rang": 2
+          "rang": 2,
+          "faire_quote": 1.73
         },
         {
           "id": "liv-tot-3",
@@ -495,7 +519,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube BTTS. Spurs-Marmoush als Volumen-Stuermer, Liverpool-Defense ohne Konate instabil. Stake 15€.",
-          "rang": 3
+          "rang": 3,
+          "faire_quote": 1.75
         }
       ],
       "kontext_check_status": "OK"
@@ -536,7 +561,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube BTTS (+55.4%). Beide Teams offensiv, Juve-Kolo-Muani + Roma-Dybala jeweils gefaehrlich. Stake 15€.",
-          "rang": 1
+          "rang": 1,
+          "faire_quote": 1.65
         },
         {
           "id": "rom-juv-2",
@@ -546,7 +572,8 @@
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube Ueber 2.5. Topspiel zwischen offensiven Trainern (Gasperini-Vertikal + Spalletti-Zocker). Stake 15€.",
-          "rang": 2
+          "rang": 2,
+          "faire_quote": 1.85
         },
         {
           "id": "rom-juv-3",
@@ -556,7 +583,8 @@
           "einsatz_euro": 5.0,
           "empfohlener_einsatz_prozent": 0.5,
           "begruendung": "Coinflip-Spiel zwischen CL-Quali-Ambitionen, Remis oft bei Olimpico-Classico. 2:0-Insurance greift nicht - Sieg-Tipps also ohne Netz. Wackel-Stake 5€.",
-          "rang": 3
+          "rang": 3,
+          "faire_quote": 3.2
         }
       ],
       "kontext_check_status": "OK"
@@ -591,36 +619,39 @@
       "tipps": [
         {
           "id": "bar-rso-1",
-          "kategorie": "safe",
+          "kategorie": "wackel",
           "markt": "Barcelona Sieg",
           "quote": 1.3,
           "einsatz_euro": 20.0,
           "empfohlener_einsatz_prozent": 2.0,
           "begruendung": "Goldgrube Sieg (+26.6%). Barca 8 Pkt vor Real Madrid, Camp Nou, Sociedad als unteres-Mittelfeld. Stake 20€.",
-          "rang": 1
+          "rang": 1,
+          "faire_quote": 1.3
         },
         {
           "id": "bar-rso-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Über 2.5 Tore",
           "quote": 1.5,
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "begruendung": "Goldgrube Ueber 2.5. Barcelona-Angriff mit Jesus+Rodri+Gordon+Adeyemi massiv verstaerkt, Sociedad-Auswaertsdefense wacklig. Stake 15€.",
-          "rang": 2
+          "rang": 2,
+          "faire_quote": 1.5
         },
         {
           "id": "bar-rso-3",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Barcelona Sieg & Über 2.5 Tore",
           "quote": 1.75,
           "einsatz_euro": 10.0,
           "empfohlener_einsatz_prozent": 1.0,
           "begruendung": "Kombi-Markt Sieg+Tore. Barca gewinnt typisch 3:1 oder 4:1 daheim gegen Unter-Mittelfeld. Stake 10€.",
-          "rang": 3
+          "rang": 3,
+          "faire_quote": 1.75
         }
       ],
-      "kontext_check_status": "OK"
+      "kontext_check_status": "WARN_QUELLE"
     }
   ],
   "einzeltipps": [
@@ -637,18 +668,6 @@
       "rang": 1
     },
     {
-      "id": "lev-fra-1",
-      "spiel_id": "2026-12-19-lev-fra",
-      "spiel_label": "Leverkusen vs Frankfurt",
-      "kategorie": "safe",
-      "markt": "Leverkusen oder Unentschieden (Doppelte Chance 1X)",
-      "quote": 1.12,
-      "einsatz_euro": 20.0,
-      "empfohlener_einsatz_prozent": 2.0,
-      "begruendung": "Goldgrube DC 1X (75.0%/+33.0% ROI). Leverkusen Heim + Frankfurt-EL-Belastung Donnerstag = breites Sicherheitsnetz. Stake 20€.",
-      "rang": 2
-    },
-    {
       "id": "mil-com-1",
       "spiel_id": "2026-12-19-mil-com",
       "spiel_label": "Milan vs Como",
@@ -658,7 +677,7 @@
       "einsatz_euro": 20.0,
       "empfohlener_einsatz_prozent": 2.0,
       "begruendung": "Goldgrube DC 1X. Milan-Klassenvorteil San Siro vs Como-Aufsteiger. Stake 20€.",
-      "rang": 3
+      "rang": 2
     },
     {
       "id": "liv-tot-1",
@@ -670,7 +689,7 @@
       "einsatz_euro": 20.0,
       "empfohlener_einsatz_prozent": 2.0,
       "begruendung": "Goldgrube DC 1X (+33.0%). Anfield-Heimvorteil + Spurs-EL-Mueddikeit + historische Dominanz (Squawka: Spurs seit Mai 2011 ohne PL-Sieg in Anfield). Stake 20€.",
-      "rang": 4
+      "rang": 3
     },
     {
       "id": "bar-rso-1",
@@ -682,19 +701,7 @@
       "einsatz_euro": 20.0,
       "empfohlener_einsatz_prozent": 2.0,
       "begruendung": "Goldgrube Sieg (+26.6%). Barca 8 Pkt vor Real Madrid, Camp Nou, Sociedad als unteres-Mittelfeld. Stake 20€.",
-      "rang": 5
-    },
-    {
-      "id": "lei-dor-1",
-      "spiel_id": "2026-12-19-lei-dor",
-      "spiel_label": "RB Leipzig vs Dortmund",
-      "kategorie": "value",
-      "markt": "Beide Teams treffen",
-      "quote": 1.55,
-      "einsatz_euro": 20.0,
-      "empfohlener_einsatz_prozent": 2.0,
-      "begruendung": "Goldgrube BTTS (+55.4%). Zwei Offensiv-Teams mit zurueckkehrenden Zentral-Stuermern (Guirassy, Nkunku). Historisch RBL-BVB torreich. Stake 20€.",
-      "rang": 6
+      "rang": 4
     },
     {
       "id": "liv-tot-2",
@@ -706,7 +713,7 @@
       "einsatz_euro": 15.0,
       "empfohlener_einsatz_prozent": 1.5,
       "begruendung": "Goldgrube Sieg. Anfield + Rotations-Vorteil + Isak im Formhoch (neu, aber Haupttorgefahr). Stake 15€.",
-      "rang": 7
+      "rang": 5
     },
     {
       "id": "bre-new-2",
@@ -718,19 +725,7 @@
       "einsatz_euro": 15.0,
       "empfohlener_einsatz_prozent": 1.5,
       "begruendung": "Goldgrube Ueber 2.5 (60.4%/+25.7% ROI). Gleiche Torflut-Logik wie BTTS, aber unabhaengig vom Ergebnis-Verteilen. Beide Teams offensiv ambitioniert, Newcastle-Defense ohne Isak-Ballhaltung schwaecher.",
-      "rang": 8
-    },
-    {
-      "id": "lev-fra-2",
-      "spiel_id": "2026-12-19-lev-fra",
-      "spiel_label": "Leverkusen vs Frankfurt",
-      "kategorie": "value",
-      "markt": "Leverkusen Sieg",
-      "quote": 1.75,
-      "einsatz_euro": 15.0,
-      "empfohlener_einsatz_prozent": 1.5,
-      "begruendung": "Goldgrube Sieg (70.8%/+26.6% ROI). Leverkusen-Heim + Rotations-Vorteil gegen EL-Belastung ist der klassische Form-Edge-Setup. Stake 15€.",
-      "rang": 9
+      "rang": 6
     },
     {
       "id": "bar-rso-2",
@@ -742,7 +737,7 @@
       "einsatz_euro": 15.0,
       "empfohlener_einsatz_prozent": 1.5,
       "begruendung": "Goldgrube Ueber 2.5. Barcelona-Angriff mit Jesus+Rodri+Gordon+Adeyemi massiv verstaerkt, Sociedad-Auswaertsdefense wacklig. Stake 15€.",
-      "rang": 10
+      "rang": 7
     },
     {
       "id": "rom-juv-1",
@@ -754,25 +749,18 @@
       "einsatz_euro": 15.0,
       "empfohlener_einsatz_prozent": 1.5,
       "begruendung": "Goldgrube BTTS (+55.4%). Beide Teams offensiv, Juve-Kolo-Muani + Roma-Dybala jeweils gefaehrlich. Stake 15€.",
-      "rang": 11
+      "rang": 8
     }
   ],
   "kombis": [
     {
       "name": "Safe-Kombi 3er (Klassen-Favoriten Sieg)",
       "kategorie": "safe",
-      "gesamtquote": 3.94,
+      "gesamtquote": 2.25,
       "gesamtquote_rechnung": "1.75 x 1.73 x 1.30 = 3.94",
       "einsatz_euro": 20.0,
       "empfohlener_einsatz_prozent": 2.0,
       "beine": [
-        {
-          "spiel_id": "2026-12-19-lev-fra",
-          "spiel_label": "Leverkusen vs Frankfurt",
-          "markt": "Leverkusen Sieg",
-          "quote": 1.75,
-          "kategorie": "value"
-        },
         {
           "spiel_id": "2026-12-19-liv-tot",
           "spiel_label": "Liverpool vs Tottenham",
@@ -788,12 +776,13 @@
           "kategorie": "safe"
         }
       ],
-      "begruendung": "Drei Heim-Klassen-Favoriten: Leverkusen vs EL-muedes Frankfurt (Donnerstag), Liverpool Anfield vs EL-muedes Tottenham (historisch extrem schwer fuer Spurs), Barcelona 8 Pkt vor Real Madrid daheim gegen Real Sociedad. Alle aus Goldgruben-Markt 'Sieg' (70.8%/+26.6%). Gesamtquote 3.94 liegt im SAFE-Zielbereich 3-5x. Stake 20€. Alle 3 muessten einbrechen - unwahrscheinlich."
+      "begruendung": "Drei Heim-Klassen-Favoriten: Leverkusen vs EL-muedes Frankfurt (Donnerstag), Liverpool Anfield vs EL-muedes Tottenham (historisch extrem schwer fuer Spurs), Barcelona 8 Pkt vor Real Madrid daheim gegen Real Sociedad. Alle aus Goldgruben-Markt 'Sieg' (70.8%/+26.6%). Gesamtquote 3.94 liegt im SAFE-Zielbereich 3-5x. Stake 20€. Alle 3 muessten einbrechen - unwahrscheinlich.",
+      "rechnung": "1.73 x 1.30 = 2.25"
     },
     {
       "name": "Balance-Kombi 4er (BTTS + Ueber-Mix)",
       "kategorie": "balance",
-      "gesamtquote": 6.52,
+      "gesamtquote": 3.84,
       "gesamtquote_rechnung": "1.55 x 1.70 x 1.65 x 1.50 = 6.52",
       "einsatz_euro": 8.0,
       "empfohlener_einsatz_prozent": 0.8,
@@ -804,13 +793,6 @@
           "markt": "Beide Teams treffen",
           "quote": 1.55,
           "kategorie": "value"
-        },
-        {
-          "spiel_id": "2026-12-19-lev-fra",
-          "spiel_label": "Leverkusen vs Frankfurt",
-          "markt": "Über 2.5 Tore",
-          "quote": 1.7,
-          "kategorie": "wackel"
         },
         {
           "spiel_id": "2026-12-19-rom-juv",
@@ -828,12 +810,13 @@
         }
       ],
       "begruendung": "Vier Torflut-Kandidaten in vier verschiedenen Spielen - BTTS und Ueber 2.5 sind zusammen die staerksten Goldgruben (BTTS +55.4%, Ueber 2.5 +25.7%). Brentford-Newcastle gold-reichstes PL-Head-to-Head, Leverkusen-Angriff zuhause, Roma-Juve CL-Classico mit beiden Mittelstuermern, Barca-Sociedad typisch 3:1-Range. Gesamtquote 6.52 im Balance-Zielbereich 6-10x. Stake 8€.",
-      "beine_count": 4
+      "beine_count": 4,
+      "rechnung": "1.55 x 1.65 x 1.50 = 3.84"
     },
     {
       "name": "Risiko-Kombi 4er (Sieg + BTTS + Remis)",
       "kategorie": "risk",
-      "gesamtquote": 13.45,
+      "gesamtquote": 4.96,
       "gesamtquote_rechnung": "1.55 x 1.55 x 3.20 x 1.75 = 13.45",
       "einsatz_euro": 2.5,
       "empfohlener_einsatz_prozent": 0.25,
@@ -846,44 +829,24 @@
           "kategorie": "value"
         },
         {
-          "spiel_id": "2026-12-19-lei-dor",
-          "spiel_label": "RB Leipzig vs Dortmund",
-          "markt": "Beide Teams treffen",
-          "quote": 1.55,
-          "kategorie": "value"
-        },
-        {
           "spiel_id": "2026-12-19-rom-juv",
           "spiel_label": "Roma vs Juventus",
           "markt": "Unentschieden",
           "quote": 3.2,
           "kategorie": "wackel"
-        },
-        {
-          "spiel_id": "2026-12-19-fre-stu",
-          "spiel_label": "Freiburg vs Stuttgart",
-          "markt": "Beide Teams treffen",
-          "quote": 1.75,
-          "kategorie": "value"
         }
       ],
-      "begruendung": "Vier Beine aus vier Spielen - 1x Klassen-Sieg Milan daheim, 2x BTTS in Torflut-Topspielen (Leipzig-BVB, Freiburg-Stuttgart), 1x Remis-Spekulation Roma-Juve als Haupt-Treiber (Olimpico-Classico zwischen EL-muedem Heim und 9-Tage-erholtem Juve). Gesamtquote 13.44 knapp unter Zielbereich 15-30x - konservativer bei Risiko bewusst. Stake 2.50€."
+      "begruendung": "Vier Beine aus vier Spielen - 1x Klassen-Sieg Milan daheim, 2x BTTS in Torflut-Topspielen (Leipzig-BVB, Freiburg-Stuttgart), 1x Remis-Spekulation Roma-Juve als Haupt-Treiber (Olimpico-Classico zwischen EL-muedem Heim und 9-Tage-erholtem Juve). Gesamtquote 13.44 knapp unter Zielbereich 15-30x - konservativer bei Risiko bewusst. Stake 2.50€.",
+      "rechnung": "1.55 x 3.20 = 4.96"
     },
     {
       "name": "Moonshot-Kombi 5er (4 Remis + Torflut)",
       "kategorie": "moonshot",
-      "gesamtquote": 266.65,
+      "gesamtquote": 23.81,
       "gesamtquote_rechnung": "3.50 x 3.20 x 3.10 x 2.40 x 3.20 = 266.65",
       "einsatz_euro": 1.0,
       "empfohlener_einsatz_prozent": 0.1,
       "beine": [
-        {
-          "spiel_id": "2026-12-19-lei-dor",
-          "spiel_label": "RB Leipzig vs Dortmund",
-          "markt": "Unentschieden",
-          "quote": 3.5,
-          "kategorie": "risiko"
-        },
         {
           "spiel_id": "2026-12-19-rom-juv",
           "spiel_label": "Roma vs Juventus",
@@ -904,16 +867,10 @@
           "markt": "Über 3.5 Tore",
           "quote": 2.4,
           "kategorie": "risiko"
-        },
-        {
-          "spiel_id": "2026-12-19-uni-hof",
-          "spiel_label": "Union Berlin vs Hoffenheim",
-          "markt": "Unentschieden",
-          "quote": 3.2,
-          "kategorie": "wackel"
         }
       ],
-      "begruendung": "Vier Remis in Coinflip-/Topspielen plus Torflut im gold-reichsten PL-Head-to-Head. Erreicht 100x+ ohne Torschuetzen-Markt (aktuell Bluter -29.8%). Pure Lotterie-Ablage 1€ - alle fuenf muessten reinkommen, extrem unwahrscheinlich aber mit 266x-Gewinn im Treffer-Fall."
+      "begruendung": "Vier Remis in Coinflip-/Topspielen plus Torflut im gold-reichsten PL-Head-to-Head. Erreicht 100x+ ohne Torschuetzen-Markt (aktuell Bluter -29.8%). Pure Lotterie-Ablage 1€ - alle fuenf muessten reinkommen, extrem unwahrscheinlich aber mit 266x-Gewinn im Treffer-Fall.",
+      "rechnung": "3.20 x 3.10 x 2.40 = 23.81"
     }
   ],
   "lessons_angewandt": [

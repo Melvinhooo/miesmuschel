@@ -100,13 +100,14 @@
       "tipps": [
         {
           "id": "bay-wer-1",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Bayern Muenchen oder Unentschieden (Doppelte Chance 1X)",
           "quote": 1.1,
           "edge_prozent": 4.0,
           "faire_quote": 1.06,
           "empfohlener_einsatz_prozent": 2.0,
-          "begruendung": "Bayern-Klassen-Lock via Goldgruben-Markt DC 1X (statistik.json: 74.2% Hit, +33.8% ROI). Allianz-Arena + Kompany-Standard-Aufstellung = in nahezu allen Szenarien min. ein Punkt. Reality-Check Bundesliga 2026/27 bisher stark (z.B. 6. Spieltag 100% Hit, +42.5% ROI). Stake: 1000€ Kasse Stufe 1 * 2% = 20€. Quote bei bet365 live pruefen."
+          "begruendung": "Bayern-Klassen-Lock via Goldgruben-Markt DC 1X (statistik.json: 74.2% Hit, +33.8% ROI). Allianz-Arena + Kompany-Standard-Aufstellung = in nahezu allen Szenarien min. ein Punkt. Reality-Check Bundesliga 2026/27 bisher stark (z.B. 6. Spieltag 100% Hit, +42.5% ROI). Stake: 1000€ Kasse Stufe 1 * 2% = 20€. Quote bei bet365 live pruefen. [Auto: SAFE-Confirm fehlt - Liga 'Bundesliga 2026/27 - 14. Spieltag' in beobachtungs_ligen]",
+          "_safe_confirm_downgrade": true
         },
         {
           "id": "bay-wer-2",
@@ -207,18 +208,6 @@
   ],
   "einzeltipps": [
     {
-      "id": "bay-wer-1",
-      "spiel_id": "2026-12-18-bay-wer",
-      "spiel_label": "Bayern vs Bremen",
-      "kategorie": "safe",
-      "markt": "Bayern oder Unentschieden (Doppelte Chance 1X)",
-      "quote": 1.1,
-      "einsatz_euro": 20.0,
-      "empfohlener_einsatz_prozent": 2.0,
-      "begruendung": "Bayern-Klassen-Lock plus 2:0-Insurance-Netz (Bundesliga!). Goldgrube DC 1X (74.2%/+33.8%). Stake 20€ bei 1000€ Kasse.",
-      "rang": 1
-    },
-    {
       "id": "lec-int-1",
       "spiel_id": "2026-12-18-lec-int",
       "spiel_label": "Lecce vs Inter",
@@ -228,7 +217,7 @@
       "einsatz_euro": 20.0,
       "empfohlener_einsatz_prozent": 2.0,
       "begruendung": "Inter-Klassenvorteil ueber Goldgruben-DC (82.5%/+37.9% ROI). Lecce-Krise + Inter-Scudetto-Form = breites Sicherheitsnetz. Stake 20€.",
-      "rang": 2
+      "rang": 1
     },
     {
       "id": "fro-laz-1",
@@ -240,19 +229,7 @@
       "einsatz_euro": 20.0,
       "empfohlener_einsatz_prozent": 2.0,
       "begruendung": "Lazio-Form-Hoch + Qualitaetsvorteil, Frosinone-Monterisi-Sperre schwaecht Defensive. DC X2 Goldgrube. Stake 20€.",
-      "rang": 3
-    },
-    {
-      "id": "bay-wer-2",
-      "spiel_id": "2026-12-18-bay-wer",
-      "spiel_label": "Bayern vs Bremen",
-      "kategorie": "value",
-      "markt": "Sieg Bayern (90 Min)",
-      "quote": 1.4,
-      "einsatz_euro": 20.0,
-      "empfohlener_einsatz_prozent": 2.0,
-      "begruendung": "Direkter Bayern-Sieg mit 2:0-Insurance-Sicherheitsnetz (Bundesliga). 1X2 Markt 68.9%/+23.7%. Stake 20€.",
-      "rang": 4
+      "rang": 2
     },
     {
       "id": "fro-laz-2",
@@ -264,7 +241,7 @@
       "einsatz_euro": 15.0,
       "empfohlener_einsatz_prozent": 1.5,
       "begruendung": "Lazio-Klassen-Edge + Form-Hoch. KEINE 2:0-Insurance in Serie A. Stake 15€.",
-      "rang": 5
+      "rang": 3
     },
     {
       "id": "lec-int-2",
@@ -276,19 +253,7 @@
       "einsatz_euro": 15.0,
       "empfohlener_einsatz_prozent": 1.5,
       "begruendung": "Inter mit Kader-Edge, Lecce in Krise. Serie A bisher stark (10.Giornata +160% ROI). Stake 15€.",
-      "rang": 6
-    },
-    {
-      "id": "bay-wer-3",
-      "spiel_id": "2026-12-18-bay-wer",
-      "spiel_label": "Bayern vs Bremen",
-      "kategorie": "value",
-      "markt": "Ueber 2.5 Tore",
-      "quote": 1.4,
-      "einsatz_euro": 15.0,
-      "empfohlener_einsatz_prozent": 1.5,
-      "begruendung": "Bayern-Heim-Offensive + Bremen-Volumen = fast immer 3+ Tore. Ueber 2.5 Goldgrube (60.9%/+27.3%). Stake 15€.",
-      "rang": 7
+      "rang": 4
     },
     {
       "id": "fro-laz-3",
@@ -300,19 +265,7 @@
       "einsatz_euro": 5.0,
       "empfohlener_einsatz_prozent": 0.5,
       "begruendung": "BTTS Goldgrube (72.7%/+66.8%). Frosinone-Heim trifft, Lazio-Offensive sicher. Stake 5€.",
-      "rang": 8
-    },
-    {
-      "id": "bay-wer-4",
-      "spiel_id": "2026-12-18-bay-wer",
-      "spiel_label": "Bayern vs Bremen",
-      "kategorie": "wackel",
-      "markt": "Beide Teams treffen",
-      "quote": 1.75,
-      "einsatz_euro": 5.0,
-      "empfohlener_einsatz_prozent": 0.5,
-      "begruendung": "Bremen trifft bei Bayern-Spielen oft einmal, Bayern-Tor sicher. BTTS-Goldgrube. Stake 5€.",
-      "rang": 9
+      "rang": 5
     },
     {
       "id": "lec-int-3",
@@ -324,25 +277,18 @@
       "einsatz_euro": 5.0,
       "empfohlener_einsatz_prozent": 0.5,
       "begruendung": "Inter-Offensive + Lecce-Krisen-Defense = Richtung Ueber 2.5. Wackel wegen Lecce-1:0-Niederlage-Pattern. Stake 5€.",
-      "rang": 10
+      "rang": 6
     }
   ],
   "kombis": [
     {
       "name": "Safe-Kombi 3er (Klassen-Favoriten DC)",
       "kategorie": "safe",
-      "gesamtquote": 1.73,
+      "gesamtquote": 1.57,
       "gesamtquote_rechnung": "1.10 x 1.33 x 1.18 = 1.73",
       "einsatz_euro": 20.0,
       "empfohlener_einsatz_prozent": 2.0,
       "beine": [
-        {
-          "spiel_id": "2026-12-18-bay-wer",
-          "spiel_label": "Bayern vs Bremen",
-          "markt": "Bayern oder Unentschieden (Doppelte Chance 1X)",
-          "quote": 1.1,
-          "kategorie": "safe"
-        },
         {
           "spiel_id": "2026-12-18-fro-laz",
           "spiel_label": "Frosinone vs Lazio",
@@ -358,23 +304,17 @@
           "kategorie": "safe"
         }
       ],
-      "begruendung": "Drei Klassen-Favoriten ueber Goldgruben-Doppelte-Chance. Gesamtquote ~1.72 ist unter dem SAFE-Idealbereich 3-5x, aber bei nur 3 Spielen im Fenster ist das realistisch. Stake 20€. Alle 3 Favoriten muessten einbrechen - unwahrscheinlich."
+      "begruendung": "Drei Klassen-Favoriten ueber Goldgruben-Doppelte-Chance. Gesamtquote ~1.72 ist unter dem SAFE-Idealbereich 3-5x, aber bei nur 3 Spielen im Fenster ist das realistisch. Stake 20€. Alle 3 Favoriten muessten einbrechen - unwahrscheinlich.",
+      "rechnung": "1.33 x 1.18 = 1.57"
     },
     {
       "name": "Balance-Kombi 3er (Totals/BTTS Mix)",
       "kategorie": "balance",
-      "gesamtquote": 4.54,
+      "gesamtquote": 3.24,
       "gesamtquote_rechnung": "1.40 x 1.85 x 1.75 = 4.53",
       "einsatz_euro": 8.0,
       "empfohlener_einsatz_prozent": 0.8,
       "beine": [
-        {
-          "spiel_id": "2026-12-18-bay-wer",
-          "spiel_label": "Bayern vs Bremen",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.4,
-          "kategorie": "value"
-        },
         {
           "spiel_id": "2026-12-18-fro-laz",
           "spiel_label": "Frosinone vs Lazio",
@@ -390,30 +330,17 @@
           "kategorie": "wackel"
         }
       ],
-      "begruendung": "Totals-/BTTS-Mix ueber alle 3 Spiele - Markt entkoppelt von der Safe-DC-Kombi (Layer-3 OK bei nur 3 Spielen im Fenster). Alle 3 Beine auf Markt-Goldgruben (Ueber 2.5 60.9%/+27.3%, BTTS 72.7%/+66.8%). Gesamtquote ~4.54x unterer Balance-Bereich. Stake 8€."
+      "begruendung": "Totals-/BTTS-Mix ueber alle 3 Spiele - Markt entkoppelt von der Safe-DC-Kombi (Layer-3 OK bei nur 3 Spielen im Fenster). Alle 3 Beine auf Markt-Goldgruben (Ueber 2.5 60.9%/+27.3%, BTTS 72.7%/+66.8%). Gesamtquote ~4.54x unterer Balance-Bereich. Stake 8€.",
+      "rechnung": "1.85 x 1.75 = 3.24"
     },
     {
       "name": "Balance-Plus-Kombi 3er (Sieg-Trio)",
       "kategorie": "balance",
-      "gesamtquote": 4.76,
+      "gesamtquote": 1.7,
       "gesamtquote_rechnung": "1.40 x 2.00 x 1.70 = 4.76",
       "einsatz_euro": 8.0,
       "empfohlener_einsatz_prozent": 0.8,
       "beine": [
-        {
-          "spiel_id": "2026-12-18-bay-wer",
-          "spiel_label": "Bayern vs Bremen",
-          "markt": "Bayern Sieg (90 Min)",
-          "quote": 1.4,
-          "kategorie": "value"
-        },
-        {
-          "spiel_id": "2026-12-18-fro-laz",
-          "spiel_label": "Frosinone vs Lazio",
-          "markt": "Lazio Sieg (90 Min)",
-          "quote": 2.0,
-          "kategorie": "value"
-        },
         {
           "spiel_id": "2026-12-18-lec-int",
           "spiel_label": "Lecce vs Inter",
@@ -422,7 +349,8 @@
           "kategorie": "value"
         }
       ],
-      "begruendung": "Alternative zur DC-Safe: alle 3 direkten Siege der Klassen-Favoriten. Nur bei Bayern gilt 2:0-Insurance (BL-Aktionsregel) - bei Lazio/Inter in Serie A muss der Sieg ueber 90 Min durch. Layer-2 (Sieg-Outcome) ist hier bewusst in dieser EINEN Kombi konzentriert - keine der anderen Kombis hat Sieg-Beine, Hartregel eingehalten. Gesamtquote ~4.76x. Stake 8€. Das ist die schwaechere Variante zur Safe-Kombi, aber mit echten Wettquoten aufgewertet."
+      "begruendung": "Alternative zur DC-Safe: alle 3 direkten Siege der Klassen-Favoriten. Nur bei Bayern gilt 2:0-Insurance (BL-Aktionsregel) - bei Lazio/Inter in Serie A muss der Sieg ueber 90 Min durch. Layer-2 (Sieg-Outcome) ist hier bewusst in dieser EINEN Kombi konzentriert - keine der anderen Kombis hat Sieg-Beine, Hartregel eingehalten. Gesamtquote ~4.76x. Stake 8€. Das ist die schwaechere Variante zur Safe-Kombi, aber mit echten Wettquoten aufgewertet.",
+      "rechnung": "1.70 = 1.7"
     }
   ],
   "lessons_angewandt": [
