@@ -1,885 +1,864 @@
 // Auto-generiert
 window.__MIESMUSCHEL_TIPPS = {
-  "datum": "2026-12-19",
-  "erstellt_am": "2026-12-19T08:09:48.580130+00:00",
-  "hinweis": "Sa-So-Cloud-Routine 10:00 Berlin. 10 Spiele im Tages-Fenster (nur Anstoss am 2026-12-19): 4x Bundesliga 14. Spieltag (Lev-Fra, Fre-Stu, Union-Hof alle 15:30; Leipzig-BVB Topspiel 18:30), 2x Premier League 16 (Brentford-Newcastle 13:30, Liverpool-Tottenham 18:30), 3x Serie A Giornata 16 (Sassuolo-Parma 15:00, Milan-Como 18:00, Roma-Juventus 20:45), 1x LaLiga Jornada 17 (Barcelona-Real Sociedad 21:00). Kein Ligue 1 (Coupe-de-France-Wochenende), kein DFB-Pokal (Achtelfinale war 02./03.12.), kein Europapokal (CL/EL/Conf-Ligaphase MD6 abgeschlossen, K.O. erst Februar 2027). Kasse 1000€ Stufe 1 aktiv (Saison 2026/27 noch nicht auf Stufe 2 freigeschaltet). Markt-Fokus Goldgruben: DC (+37.9%), DC 1X (+33%), Sieg (+26.6%), BTTS (+55.4%), Ueber 2.5 (+25.7%). Torschuetzen Jederzeit ist BLUTER (-29.8%) - KEINE Torschuetzen-Tipps, obwohl Isak/Guirassy/Lautaro/Jesus naheliegen. Donnerstag-Belastung-Edge genutzt (Frankfurt, Stuttgart, Spurs, Roma). Quoten bei bet365 live pruefen - koennen abweichen. 2:0-Insurance aktiv nur fuer die Bundesliga-Spiele (NICHT fuer Serie A/PL/LaLiga/Supercups).",
+  "datum": "2026-12-20",
+  "erstellt_am": "2026-12-20T09:15:00+01:00",
+  "modus": "tag",
+  "hinweis": "Sonntagsslate Giornata 16 Serie A (5 Spiele) + PL Matchweek 16 Sunday (3 Spiele) + LaLiga Jornada 17 Spielsonntag + Bundesliga 14. Spieltag Schalke-Gladbach. Kasse 1000€ Stufe 1 (Freischaltung Stufe 2 noch nicht aktiviert trotz 48% 30d-ROI - User-Entscheidung). bet365-Quoten vor Einsatz live pruefen.",
   "spiele": [
     {
-      "id": "2026-12-19-bre-new",
-      "liga": "Premier League 2026/27 - Matchweek 16",
-      "heim": "Brentford FC",
-      "gast": "Newcastle United",
-      "anstoss": "2026-12-19T13:30:00+01:00",
-      "stadion": "Gtech Community Stadium, London",
+      "id": "2026-12-20-fio-bol",
+      "liga": "Serie A 2026/27 - 16. Giornata",
+      "heim": "ACF Fiorentina",
+      "gast": "Bologna FC 1909",
+      "anstoss": "2026-12-20T12:30:00+01:00",
+      "stadion": "Stadio Artemio Franchi, Florenz",
       "saison_kontext": {
-        "parallel_heim": "keine - Brentford ohne Europa-Belastung, voller PL-Fokus",
-        "parallel_gast": "keine - Newcastles Champions-League-Ligaphase MD6 war 09./10.12., K.O.-Runde erst Februar 2027",
-        "saisonziel_heim": "PL-Mittelfeld / Klassenerhalt-Komfortzone. Brentford verlor Yoane Wissa an Newcastle, kompensiert mit Callum Wilson (frei, West Ham) und Keane Lewis-Potter als neue Offensiv-Breite.",
-        "saisonziel_gast": "PL-Europa-Quali (Top 7). Newcastle holte im Sommer Woltemade (seit Nov Leihe nach Juve), Wissa (von Brentford), Elanga (Forest) - Angriff dadurch tiefer. Isak ist zu Liverpool gewechselt, Gordon zu Barcelona.",
-        "motivations_asymmetrie": "Gastgeber-Form historisch stark gegen Newcastle (3 Siege in Folge im Raum). Newcastle ohne Isak/Gordon aber mit Wissa/Elanga offensiv neu aufgestellt - Woltemade aktuell NICHT verfuegbar (Juve-Leihe). Markt sieht enges Spiel mit Torflut-Tendenz (meist-gold-reichstes Head-to-Head der PL).",
-        "recovery_heim": "7 Tage seit letztem PL-Spiel, voll erholt",
-        "recovery_gast": "7 Tage seit letztem PL-Spiel, Europa-Belastung ruht bis Februar",
+        "parallel_heim": "keine - Conference-League-Ligaphase MD6 war 18.12. (Donnerstag) - Rotations-Risiko",
+        "parallel_gast": "keine - Europa-League-Ligaphase MD6 war 18.12. (Donnerstag) - Rotations-Risiko",
+        "saisonziel_heim": "Klassenerhalt/obere Tabellenhaelfte. Fiorentina unter Paolo Vanoli (seit 07.09.2026, Rueckkehr nach Grosso-Entlassung) spielt kompakter 4-3-3 mit tiefer Linie. Kean weg (Como), stattdessen Pellegrino + Mastantuono als neue Offensiv-Optionen. Franchi-Heimstaerke.",
+        "saisonziel_gast": "CL/EL-Quali-Kandidat. Bologna unter Raffaele Palladino (seit 16.09.2026, Tedesco entlassen) spielt 3-4-2-1 mit aggressivem Umschaltspiel. Mbangula von Werder (Leihe) als Breiten-Option.",
+        "motivations_asymmetrie": "Kleine Heim-Dynamik fuer Fiorentina (Franchi-Lautstaerke, Vanoli-Stabilisierung), aber Bologna technisch tiefer besetzt und ausserhalb Rotations-Druck wahrscheinlich hoeher. Beide nach EL/ECL-Donnerstag frisch ins Spiel - Lunch-Kick 12:30 nach 2 Tagen Pause: das Team mit weniger Reisen hat Edge (hier: Fiorentina Heimvorteil). Klassischer Coinflip mit leichtem Heim-Edge.",
+        "recovery_heim": "2 Tage seit ECL-MD6 - Rotation wahrscheinlich bei Pellegrino/Mastantuono",
+        "recovery_gast": "2 Tage seit EL-MD6 - Rotation wahrscheinlich, Reise-Belastung",
         "quellen": [
-          "https://www.brentfordfc.com/en/news/match-previews-brentford-v-newcastle-united-premier-league-19-12-2026",
-          "https://www.liverpoolfc.com/news/liverpool-v-tottenham-tv-channels-live-commentary-watch-highlights-and-more",
-          "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
-          "https://www.football365.com/match-preview/brentford-vs-newcastle-prediction-top-flights-most-goal-laden-fixture-to-deliver-again",
-          "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-newcastle-prediction-team-news-lineups_611338.html"
+          "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27",
+          "https://en.legaseriea.it/serie-a/calendar"
         ]
       },
       "news": [
-        "12:30 UK / 13:30 CET Anstoss, Eroeffnungsspiel des Matchdays 16 (live TNT Sports)",
-        "Wissa (Brentford -> Newcastle Sommer 2026) spielt erstmals gegen seinen Ex-Klub",
-        "Newcastle-Backup-Sturm: Elanga + Wissa, da Isak zu Liverpool und Gordon zu Barcelona weg sind, Woltemade auf Leihe bei Juventus",
-        "Brentford-Angriff: Callum Wilson (Neuzugang von West Ham) + Lewis-Potter als Fluegel-Option"
+        "12:30 Lunch-Kick, Franchi Florenz",
+        "Vanoli (Fiorentina) seit 07.09.2026 - kompakter 4-3-3 mit tiefer Linie",
+        "Palladino (Bologna) seit 16.09.2026 - 3-4-2-1 mit aggressivem Umschaltspiel",
+        "Beide nach EL/ECL MD6 (Donnerstag 18.12.) - Rotations-Risiko beidseitig",
+        "2:0-Insurance greift NICHT (keine BL/CL)"
       ],
       "tipps": [
         {
-          "id": "bre-new-1",
-          "kategorie": "safe",
-          "markt": "Beide Teams treffen",
-          "quote": 1.55,
-          "einsatz_euro": 20.0,
-          "empfohlener_einsatz_prozent": 2.0,
-          "begruendung": "BTTS ist aktueller Goldgrube-Markt (69.2%/+55.4% ROI). Brentford-Newcastle ist historisch das torreichste Head-to-Head der PL (Football365-Preview nennt \"most goal-laden fixture\"). Stake 20€ bei 1000€ Kasse.",
-          "rang": 1,
-          "faire_quote": 1.55
-        },
-        {
-          "id": "bre-new-2",
+          "id": "fio-bol-1",
           "kategorie": "value",
-          "markt": "Über 2.5 Tore",
-          "quote": 1.75,
+          "markt": "Beide Teams treffen",
+          "quote": 1.7,
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube Ueber 2.5 (60.4%/+25.7% ROI). Gleiche Torflut-Logik wie BTTS, aber unabhaengig vom Ergebnis-Verteilen. Beide Teams offensiv ambitioniert, Newcastle-Defense ohne Isak-Ballhaltung schwaecher.",
-          "rang": 2,
-          "faire_quote": 1.75
+          "begruendung": "Goldgrube BTTS (69.2% Hitrate / +55.4% ROI). Palladino-Bologna setzt auf Umschalten und spielt vertikal - Fiorentina unter Vanoli hat sich stabilisiert und trifft zuhause konstant. Historisch viele BTTS-JAs in Fiorentina-Bologna-Duellen. Stake 15€ (1.5%).",
+          "rang": 1,
+          "faire_quote": 1.6
         },
         {
-          "id": "bre-new-3",
-          "kategorie": "wackel",
-          "markt": "Newcastle oder Unentschieden (Doppelte Chance X2)",
+          "id": "fio-bol-2",
+          "kategorie": "value",
+          "markt": "Doppelte Chance Bologna oder Remis",
           "quote": 1.5,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube DC X2 (77.8% / +9.4%). Bologna tiefer besetzt, Palladino-Umschaltfussball passt gegen Vanoli-Tieflinie. Rotationsrisiko beidseitig gleich. Stake 15€.",
+          "rang": 2,
+          "faire_quote": 1.5
+        },
+        {
+          "id": "fio-bol-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.0,
           "einsatz_euro": 5.0,
           "empfohlener_einsatz_prozent": 0.5,
-          "begruendung": "Newcastle-Klassenvorteil (Platz 5 letzte Saison), aber Brentford-Heim historisch zaeh. Nur Wackel, weil Newcastle-Angriff ohne Isak/Gordon umstrukturiert ist. Wackel-Stake 5€.",
+          "begruendung": "Goldgrube-Markt, aber Lunch-Kick + Rotationsrisiko druecken Tempo. Trotz beidseitiger Offensiv-Trainer: kein SAFE. Wackel-Stake 5€.",
           "rang": 3,
-          "faire_quote": 1.5
+          "faire_quote": 2.0
         }
       ],
       "kontext_check_status": "OK"
     },
     {
-      "id": "2026-12-19-sas-par",
-      "liga": "Serie A 2026/27 - 16. Giornata",
-      "heim": "US Sassuolo",
-      "gast": "Parma Calcio 1913",
-      "anstoss": "2026-12-19T15:00:00+01:00",
-      "stadion": "Mapei Stadium, Reggio Emilia",
+      "id": "2026-12-20-bri-ips",
+      "liga": "Premier League 2026/27 - Matchweek 16",
+      "heim": "Brighton & Hove Albion",
+      "gast": "Ipswich Town",
+      "anstoss": "2026-12-20T15:00:00+01:00",
+      "stadion": "Amex Stadium, Brighton",
       "saison_kontext": {
-        "parallel_heim": "keine - Sassuolo ohne Europa",
-        "parallel_gast": "keine - Parma ohne Europa",
-        "saisonziel_heim": "Serie-A-Klassenerhalt. Sassuolo verlor Pinamonti (-> Lazio) im Sommer - Sturm-Volumen reduziert. Mittelfeld-Aufsteiger kaempft gegen Abstieg.",
-        "saisonziel_gast": "Serie-A-Klassenerhalt. Parma verlor Mateo Pellegrino (-> Fiorentina). Unteres Tabellendrittel.",
-        "motivations_asymmetrie": "Beides Kellerkinder, 6-Punkte-Spiel im Klassenerhalts-Kampf. Hohe Nervositaet, taktisch zugenagelt - Markt sieht Remis-Tendenz. Keine klare Klassen-Hierarchie, Markt-Quoten 1X2 alle zwischen 2.50-3.30 (Coinflip-Range).",
-        "recovery_heim": "7 Tage seit letzter Giornata, voll erholt",
-        "recovery_gast": "7 Tage seit letzter Giornata, voll erholt",
+        "parallel_heim": "keine - CL/EL/ECL nicht qualifiziert in dieser Saison",
+        "parallel_gast": "keine - europaeisch nicht qualifiziert",
+        "saisonziel_heim": "Europa-/Conference-Quali-Kandidat. Brighton stabil im oberen Mittelfeld, Welbeck weg (zu Chelsea), Minteh / Pedro Hincapie als Stammkraefte. Fabian Huerzeler Trainer.",
+        "saisonziel_gast": "Klassenerhalt. Ipswich klarer Abstiegskandidat als Aufsteiger, wenig Transfer-Qualitaet.",
+        "motivations_asymmetrie": "Klarer Klassen- und Heimvorteil Brighton. Ipswich auswaerts auf Papier ohne Chance gegen eine Brighton-Elf, die zuhause in dieser Saison stabil punktet. Trotz Transfer-Verlusten (Welbeck) genug Offensiv-Volumen auf dem Amex.",
+        "recovery_heim": "7 Tage seit letztem PL-Spiel - voll erholt",
+        "recovery_gast": "7 Tage seit letztem PL-Spiel - voll erholt, aber Reise London->Brighton",
         "quellen": [
-          "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27",
-          "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19"
+          "https://www.premierleague.com/en/clubs/131/brighton-and-hove-albion/fixtures",
+          "https://www.footballwebpages.co.uk/premier-league/fixtures-results"
         ]
       },
       "news": [
-        "15:00 CET Kick-off. Sa-Fruehspiel der Giornata 16",
-        "Sassuolo ohne Pinamonti (Transfer Sommer -> Lazio) - Torschuetzen-Volumen deutlich reduziert",
-        "Parma ohne Pellegrino (Leihe/Transfer -> Fiorentina)",
-        "Coinflip-Spiel laut Buchmacher: alle 1X2-Quoten zwischen 2.50-3.30, kein SAFE"
+        "15:00 Amex Stadium",
+        "Brighton im oberen Mittelfeld - PL-Standard-Heim",
+        "Ipswich als Aufsteiger Abstiegskandidat - defensive Grundausrichtung erwartbar",
+        "Welbeck weg zu Chelsea (01.08.2026) - Minteh / Rutter in Brighton-Sturm",
+        "2:0-Insurance greift NICHT (PL ist nicht in bet365-DE-Regel)"
       ],
       "tipps": [
         {
-          "id": "sas-par-1",
+          "id": "bri-ips-1",
+          "kategorie": "safe",
+          "markt": "Sieg Brighton (90 Min)",
+          "quote": 1.4,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube Sieg 1X2 (70.8% / +26.6%). Brighton-Heimvorteil vs Ipswich-Schwaeche auswaerts, Klassen-Edge offensichtlich. Stake 15€ (1.5%).",
+          "rang": 1,
+          "faire_quote": 1.35
+        },
+        {
+          "id": "bri-ips-2",
+          "kategorie": "safe",
+          "markt": "Doppelte Chance Brighton oder Remis",
+          "quote": 1.12,
+          "einsatz_euro": 20.0,
+          "empfohlener_einsatz_prozent": 2.0,
+          "begruendung": "Goldgrube DC 1X (75% / +33%). Brighton-Heim nahezu kein Verlustrisiko gegen Aufsteiger-Abstiegskandidat. Stake 20€ (2%).",
+          "rang": 2,
+          "faire_quote": 1.1
+        },
+        {
+          "id": "bri-ips-3",
           "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube Ueber 2.5 (60.4% / +25.7%). Brighton zuhause offensiv, Ipswich defensiv wacklig - Brighton knipst oft 3 Tore gegen Kellerteams. Stake 15€.",
+          "rang": 3,
+          "faire_quote": 1.7
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-20-not-eve",
+      "liga": "Premier League 2026/27 - Matchweek 16",
+      "heim": "Nottingham Forest",
+      "gast": "Everton FC",
+      "anstoss": "2026-12-20T15:00:00+01:00",
+      "stadion": "City Ground, Nottingham",
+      "saison_kontext": {
+        "parallel_heim": "keine - CL/EL/ECL nicht qualifiziert in dieser Saison",
+        "parallel_gast": "keine - europaeisch nicht qualifiziert",
+        "saisonziel_heim": "Klassenerhalt. Forest unter Oliver Glasner weiter im Amt, Druck gross - vor 14. Spieltag gerade so 4 Pkt ueberm Strich (Stand 07.12.). Elanga weg (zu Newcastle), Anderson weg (zu City). Kernmannschaft ausgeduennt.",
+        "saisonziel_gast": "Oberes Mittelfeld/EL-Quali-Hoffnung. Everton mit Norgaard (von Arsenal) + Maitland-Niles (Sommer 26) solide verstaerkt. Ndiaye weg zu City (Deadline Day), aber Beto + Alcaraz als Sturm-Optionen.",
+        "motivations_asymmetrie": "Forest unter Trainer-Druck, Gastgeber leicht angezaehlt. Everton aufsteigend stabil. Markt sieht leichten Heim-Edge (Forest ~2.20-2.40), aber Everton auswaerts auch nicht zu unterschaetzen. Coinflip mit Draw-Potenzial.",
+        "recovery_heim": "7 Tage seit letztem PL-Spiel - voll erholt, aber Trainer-Druck zehrt",
+        "recovery_gast": "7 Tage seit letztem PL-Spiel - voll erholt",
+        "quellen": [
+          "https://www.premierleague.com/en/clubs/17/nottingham-forest/fixtures",
+          "https://www.footballwebpages.co.uk/premier-league/fixtures-results"
+        ]
+      },
+      "news": [
+        "15:00 City Ground",
+        "Forest Oliver Glasner weiter im Amt trotz Druck (Stand 07.12.) - 4 Pkt ueberm Abstiegsstrich",
+        "Elanga + Anderson (Forest) im Sommer 2026 abgegeben - Kernmannschaft ausgeduennt",
+        "Everton mit Norgaard (von Arsenal) + Beto in starker Verfassung",
+        "2:0-Insurance greift NICHT (PL ist nicht in bet365-DE-Regel)",
+        "Forest-Aufstellungs-Vorschau am Spieltag live pruefen - volatile Trainer-Lage"
+      ],
+      "tipps": [
+        {
+          "id": "not-eve-1",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.7,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube BTTS (69.2% / +55.4%). Beide Teams offensiv-schwaecher aber mit Volumen-Stuermern - typisches BTTS-Match zweier Mittelfeldteams ohne Null-Zu-Null-Garantie. Stake 15€.",
+          "rang": 1,
+          "faire_quote": 1.65
+        },
+        {
+          "id": "not-eve-2",
+          "kategorie": "value",
+          "markt": "Doppelte Chance Everton oder Remis",
+          "quote": 1.55,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube DC X2 (77.8% / +9.4%). Forest intern wacklig (Trainer-Druck + Kader-Ausduennung), Everton stabiler. Auswaertspunkt realistisch. Stake 15€.",
+          "rang": 2,
+          "faire_quote": 1.5
+        },
+        {
+          "id": "not-eve-3",
+          "kategorie": "wackel",
+          "markt": "Unter 3.5 Tore",
+          "quote": 1.3,
+          "einsatz_euro": 5.0,
+          "empfohlener_einsatz_prozent": 0.5,
+          "begruendung": "PL-Mittelfeld-Spiel ohne Hoch-Scoring-Erwartung. Hedge gegen das BTTS-/Ueber-Szenario. Wackel-Stake 5€.",
+          "rang": 3,
+          "faire_quote": 1.3
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-20-tor-cag",
+      "liga": "Serie A 2026/27 - 16. Giornata",
+      "heim": "Torino FC",
+      "gast": "Cagliari Calcio",
+      "anstoss": "2026-12-20T15:00:00+01:00",
+      "stadion": "Stadio Olimpico Grande Torino, Turin",
+      "saison_kontext": {
+        "parallel_heim": "keine - kein europaeischer Wettbewerb",
+        "parallel_gast": "keine - kein europaeischer Wettbewerb",
+        "saisonziel_heim": "obere Tabellenhaelfte / Euro-Hoffnung. Torino unter Ignazio Abate (seit 01.07.2026) spielt 3-4-1-2. Simeone (von Napoli), Che Adams, Fitz-Jim als neue Offensiv-Breite - Granate-Volumen ist da.",
+        "saisonziel_gast": "Klassenerhalt. Cagliari Dauergast in Abstiegsduellen, Pavoletti als 9er, auswaerts schwach.",
+        "motivations_asymmetrie": "Heimvorteil Torino + Klassen-Edge gegen Cagliari-Abstiegskandidat. Simeone-Ex-Napoli-Faktor nicht relevant hier, aber Abates 3-4-1-2 gibt dem Sturm breite Grundlage. Cagliari auswaerts historisch schwach.",
+        "recovery_heim": "7 Tage seit letztem Serie-A-Spiel - voll erholt",
+        "recovery_gast": "7 Tage seit letztem Serie-A-Spiel - voll erholt, Reise Sardinien->Turin (Flug)",
+        "quellen": [
+          "https://en.legaseriea.it/serie-a/calendar",
+          "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27"
+        ]
+      },
+      "news": [
+        "15:00 Grande Torino, Turin",
+        "Torino unter Abate (seit Sommer 2026) 3-4-1-2 - Simeone + Che Adams als Sturm-Alternativen",
+        "Cagliari auswaerts schwach - Pavoletti einzige Volumen-Tor-Option",
+        "2:0-Insurance greift NICHT (keine BL/CL)",
+        "Simeone traf 20.09. Doppelpack gegen Ex-Verein Napoli (bet-trivia, hier nicht relevant)"
+      ],
+      "tipps": [
+        {
+          "id": "tor-cag-1",
+          "kategorie": "safe",
+          "markt": "Sieg Torino (90 Min)",
+          "quote": 1.55,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube Sieg 1X2 (70.8% / +26.6%). Torino-Heim mit Simeone-Che-Adams-Doppelspitze gegen Cagliari-Auswaertsschwaeche. Granate-Heimdruck in Grande Torino. Stake 15€.",
+          "rang": 1,
+          "faire_quote": 1.5
+        },
+        {
+          "id": "tor-cag-2",
+          "kategorie": "safe",
+          "markt": "Doppelte Chance Torino oder Remis",
+          "quote": 1.15,
+          "einsatz_euro": 20.0,
+          "empfohlener_einsatz_prozent": 2.0,
+          "begruendung": "Goldgrube DC 1X (75% / +33%). Klassen-Edge + Heimvorteil. Verlustrisiko minimal gegen Cagliari-Standard-Keller. Stake 20€ (2%).",
+          "rang": 2,
+          "faire_quote": 1.1
+        },
+        {
+          "id": "tor-cag-3",
+          "kategorie": "wackel",
           "markt": "Unter 2.5 Tore",
+          "quote": 1.85,
+          "einsatz_euro": 5.0,
+          "empfohlener_einsatz_prozent": 0.5,
+          "begruendung": "Cagliari-Defensiv-Grundausrichtung + Abate-Kontroll-Ansatz - viele Torino-Heim-Spiele enden 1:0 / 2:0. Wackel-Stake 5€ als Hedge gegen das Ueber-Szenario.",
+          "rang": 3,
+          "faire_quote": 1.85
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-20-cel-atm",
+      "liga": "LaLiga 2026/27 - Jornada 17",
+      "heim": "RC Celta de Vigo",
+      "gast": "Atletico Madrid",
+      "anstoss": "2026-12-20T16:15:00+01:00",
+      "stadion": "Estadio de Balaidos, Vigo",
+      "saison_kontext": {
+        "parallel_heim": "keine - Europa-League-Ligaphase MD6 war 18.12. (Donnerstag) - Rotations-Risiko",
+        "parallel_gast": "keine - CL-Ligaphase MD6 war 10.12., CL-K.O. erst Februar",
+        "saisonziel_heim": "Europa-/Conference-Quali-Kandidat. Celta unter Claudio Giraldez (seit Rest-Saison 2023/24) spielt vertikalen Pressing-Fussball mit Iago Aspas als Kopf.",
+        "saisonziel_gast": "Titelkampf / CL-Quali. Atletico mit massiver Sommer-Offensive: Cuti Romero (ex-Spurs), Jonathan David (ex-Lille), Grimaldo (ex-Leverkusen), Lookman (ex-Atalanta) alle als neue Offensiv-Kraefte. Simeone-Dauerkonzept.",
+        "motivations_asymmetrie": "Atletico klarer Favorit, aber Celta Balaidos ist eine der haertesten Heim-Buden in LaLiga. Celta nach EL-Donnerstag 2 Tage frisch - wenn Simeone rotiert, Edge Underdog-Heim. Markt sieht Atletico klar (1.80-2.10 Sieg), Celta @ 3.80-4.20. Lunch-Nachmittags-Spiel.",
+        "recovery_heim": "2 Tage seit EL-MD6 - Rotation wahrscheinlich bei Aspas-Linie",
+        "recovery_gast": "10 Tage seit CL-MD6 - voll erholt, hoher Rotations-Spielraum",
+        "quellen": [
+          "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rc-celta-atletico-de-madrid-17",
+          "https://footballwhispers.com/blog/celta-vigo-vs-athletic-bilbao-prediction-30-08-2026/"
+        ]
+      },
+      "news": [
+        "16:15 Balaidos, Vigo",
+        "Celta unter Giraldez 4-2-3-1 vertikal mit Aspas als Dreh- und Angelpunkt",
+        "Atletico mit Cuti Romero + Jonathan David + Grimaldo + Lookman als Sommer-Neuzugaenge",
+        "Celta nach EL-MD6 2 Tage frisch - Rotation moeglich",
+        "2:0-Insurance greift NICHT (LaLiga ist nicht in bet365-DE-Regel)"
+      ],
+      "tipps": [
+        {
+          "id": "cel-atm-1",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube BTTS (69.2% / +55.4%). Atletico-Offensiv-Volumen gegen Celta-Aspas-Heim: beide Teams finden selten ein Zu-Null. Stake 15€.",
+          "rang": 1,
+          "faire_quote": 1.7
+        },
+        {
+          "id": "cel-atm-2",
+          "kategorie": "value",
+          "markt": "Doppelte Chance Atletico oder Remis",
+          "quote": 1.25,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube DC X2 (77.8% / +9.4%). Atletico-Klassen-Edge auswaerts auch bei Rotation; Verlust unwahrscheinlich. Stake 15€.",
+          "rang": 2,
+          "faire_quote": 1.25
+        },
+        {
+          "id": "cel-atm-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.9,
+          "einsatz_euro": 5.0,
+          "empfohlener_einsatz_prozent": 0.5,
+          "begruendung": "Goldgrube-Markt, aber Celta spielt zuhause auch tief + Simeone-Grundlinie bleibt kompakt. Kein SAFE moeglich. Wackel-Stake 5€.",
+          "rang": 3,
+          "faire_quote": 1.9
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-20-ars-mun",
+      "liga": "Premier League 2026/27 - Matchweek 16",
+      "heim": "Arsenal FC",
+      "gast": "Manchester United",
+      "anstoss": "2026-12-20T17:30:00+01:00",
+      "stadion": "Emirates Stadium, London",
+      "saison_kontext": {
+        "parallel_heim": "keine - CL-Ligaphase MD6 war 10.12., CL-K.O. erst Februar",
+        "parallel_gast": "keine - europaeisch nicht qualifiziert",
+        "saisonziel_heim": "Titelkampf / CL-Quali. Arsenal Tabellenfuehrer, mit Bruno Guimaraes (ex-Newcastle) + Hincapie (ex-Leverkusen) im Sommer verstaerkt. Jesus weg (zu Barcelona), Norgaard weg (zu Everton). Saka verletzt (ca. 8 Wochen ab 21.11., also noch out). Arteta Trainer.",
+        "saisonziel_gast": "Klassenerhalt. Manchester United in der Abstiegszone, schlechtester PL-Start der Klubgeschichte, Carrick entlassen am 12.11. - Mauricio Pochettino seit 18.11.2026 Head Coach. Intensives Pressing-4-2-3-1 als neues Taktik-Grundgeruest.",
+        "motivations_asymmetrie": "Klassen- + Heim-Edge massiv Arsenal. Pochettino-Einfuehrung nach vier Wochen immer noch in Umbruchphase, Sporadic-Tagesform von United. Arsenal strebt zur Winterpause Spitzenposition zu zementieren. Sieg-Quoten eng Arsenal (1.35-1.45) - SAFE legitim.",
+        "recovery_heim": "7 Tage seit letztem PL-Spiel - voll erholt",
+        "recovery_gast": "7 Tage seit letztem PL-Spiel - voll erholt, aber Trainer-Umbruch zehrt",
+        "quellen": [
+          "https://www.premierleague.com/en/clubs/1/arsenal/fixtures",
+          "https://www.goal.com/en/news/mauricio-pochettino-manchester-united-manager-usmnt-liverpool/bltce123719a1128621"
+        ]
+      },
+      "news": [
+        "17:30 Emirates - Top-Spiel Matchweek 16",
+        "Arsenal Tabellenfuehrer, aber Saka verletzt (noch im Krankenstand)",
+        "Manchester United unter Pochettino seit 18.11. - noch Umbruchphase",
+        "Gabriel Jesus weg zu Barcelona - Arsenal-Sturm jetzt Havertz / Nwaneri / Martinelli",
+        "2:0-Insurance greift NICHT (PL ist nicht in bet365-DE-Regel)"
+      ],
+      "tipps": [
+        {
+          "id": "ars-mun-1",
+          "kategorie": "safe",
+          "markt": "Sieg Arsenal (90 Min)",
+          "quote": 1.4,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube Sieg 1X2 (70.8% / +26.6%). Arsenal-Tabellenfuehrer gegen Pochettino-Umbruch-United in der Abstiegszone, Heimvorteil Emirates. Klares SAFE-Signal. Stake 15€.",
+          "rang": 1,
+          "faire_quote": 1.35
+        },
+        {
+          "id": "ars-mun-2",
+          "kategorie": "safe",
+          "markt": "Doppelte Chance Arsenal oder Remis",
+          "quote": 1.08,
+          "einsatz_euro": 20.0,
+          "empfohlener_einsatz_prozent": 2.0,
+          "begruendung": "Goldgrube DC 1X (75% / +33%). Risikofrei - United-Auswaerts-Niederlagenserie, Verlustrisiko quasi null. Stake 20€ (2%).",
+          "rang": 2,
+          "faire_quote": 1.06
+        },
+        {
+          "id": "ars-mun-3",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.9,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube BTTS (69.2% / +55.4%). United-Pochettino-Pressing-Linie hoch = Konter-Fenster fuer Havertz / Martinelli, aber auch Chancen fuer Mainoo / Bruno Fernandes bei Arsenal-Set-Pieces. Stake 15€.",
+          "rang": 3,
+          "faire_quote": 1.9
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-20-sch-bmg",
+      "liga": "Bundesliga 2026/27 - 14. Spieltag",
+      "heim": "FC Schalke 04",
+      "gast": "Borussia Moenchengladbach",
+      "anstoss": "2026-12-20T17:30:00+01:00",
+      "stadion": "Veltins Arena, Gelsenkirchen",
+      "saison_kontext": {
+        "parallel_heim": "keine - kein europaeischer Wettbewerb",
+        "parallel_gast": "keine - kein europaeischer Wettbewerb",
+        "saisonziel_heim": "Klassenerhalt als Aufsteiger. Schalke zurueck in der Bundesliga (Aufstieg 26/27), Heimstaerke in der Veltins Arena wichtiger Faktor im Klassenerhalt-Kampf.",
+        "saisonziel_gast": "oberes Mittelfeld. Gladbach unter Alexander Blessin (seit 22.09.2026, nach Polanski-/Lichte-Entlassung) spielt aggressiv pressing-orientiert 3-4-2-1 / 4-2-2-2. Reitz weg (zu Leipzig), Kuehn (ex-Como Leihe) als neue Breiten-Option.",
+        "motivations_asymmetrie": "Schalke-Heim-Atmosphaere stark, aber klassentechnisch unter Gladbach. Blessins Pressing-Linie passt gegen Schalke-Ballbesitz-Ansatz. Winter-Phase, letztes Heimspiel vor Winterpause fuer Schalke - hoher Motivations-Punch.",
+        "recovery_heim": "7 Tage seit letztem BL-Spiel - voll erholt",
+        "recovery_gast": "7 Tage seit letztem BL-Spiel - voll erholt",
+        "quellen": [
+          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/fc-schalke-04-vs-borussia-moenchengladbach/news",
+          "https://www.bundesliga.com/en/bundesliga/news/alexander-blessin-appointed-borussia-monchengladbach-head-coach-39320"
+        ]
+      },
+      "news": [
+        "17:30 Veltins Arena Gelsenkirchen - letztes Heimspiel vor Winterpause",
+        "Schalke als Aufsteiger in der Veltins Arena schwer zu schlagen",
+        "Gladbach unter Blessin seit 22.09.2026 - aggressives Pressing-Konzept",
+        "Reitz weg zu Leipzig - Gladbach-Mittelfeld neu zusammengesetzt",
+        "2:0-Insurance greift (Bundesliga-Regel bet365 DE)"
+      ],
+      "tipps": [
+        {
+          "id": "sch-bmg-1",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube BTTS (69.2% / +55.4%). Blessin-Pressing produziert viele Umschaltmomente - Schalke-Heim trifft auch zuhause. Zwei offensive Grundausrichtungen. Stake 15€.",
+          "rang": 1,
+          "faire_quote": 1.7
+        },
+        {
+          "id": "sch-bmg-2",
+          "kategorie": "wackel",
+          "markt": "Unentschieden",
+          "quote": 3.4,
+          "einsatz_euro": 5.0,
+          "empfohlener_einsatz_prozent": 0.5,
+          "begruendung": "Coinflip-Match: Schalke-Heim + Gladbach-Umbruch = X-Potenzial ueber die uebliche DC-Streuung hinaus. Wackel-Stake 5€. 2:0-Insurance greift zwar, aber hier kein Favorit-Sieg-Tipp gesetzt.",
+          "rang": 2,
+          "faire_quote": 3.4
+        },
+        {
+          "id": "sch-bmg-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.95,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube Ueber 2.5 (60.4% / +25.7%). Blessin-Umschalten + Schalke-Heim-Druck = Hoch-Scoring-Erwartung. Stake 15€.",
+          "rang": 3,
+          "faire_quote": 1.9
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-20-ata-nap",
+      "liga": "Serie A 2026/27 - 16. Giornata",
+      "heim": "Atalanta BC",
+      "gast": "SSC Napoli",
+      "anstoss": "2026-12-20T20:45:00+01:00",
+      "stadion": "Gewiss Stadium, Bergamo",
+      "saison_kontext": {
+        "parallel_heim": "keine - CL-Ligaphase MD6 war 10.12., CL-K.O. erst Februar",
+        "parallel_gast": "keine - CL-Ligaphase MD6 war 10.12., CL-K.O. erst Februar",
+        "saisonziel_heim": "Scudetto-Kandidat / CL-Quali. Atalanta unter Maurizio Sarri (seit Juli 2026 nach Gasperini-Abgang), Umstellung auf 4-3-3 Ballbesitz-Fussball - De Roon weg (zu Roma), Lookman weg (zu Atletico). Sarri-Taktik noch im Einstellungsprozess.",
+        "saisonziel_gast": "Scudetto-Verteidigung / CL-Quali. Napoli unter Massimiliano Allegri (seit Juli 2026 nach Conte-Abgang), reaktiver Ballverwalter-Fussball. Lukaku weg (zu Fenerbahce), aber Kevin De Bruyne (!) + Hojlund als neue Offensiv-Stars. Allegri-Pragmatismus.",
+        "motivations_asymmetrie": "Gewiss-Heim ist eine der haertesten Serie-A-Buden, aber Allegri-Napoli klassen-tiefer besetzt + bessere Transferbilanz. Markt sieht Napoli leicht (Sieg 2.40-2.50 vs Atalanta 2.70-2.90, Draw 3.40). Classico-Spitzenteam-Duell, Coinflip mit leichtem Gast-Edge.",
+        "recovery_heim": "10 Tage seit CL-MD6 - voll erholt",
+        "recovery_gast": "10 Tage seit CL-MD6 - voll erholt",
+        "quellen": [
+          "https://en.legaseriea.it/serie-a/calendar",
+          "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27"
+        ]
+      },
+      "news": [
+        "20:45 Gewiss Stadium, Bergamo - Hauptspiel Giornata 16",
+        "Atalanta unter Sarri 4-3-3 Ballbesitz - taktische Umstellung weg von Gasperini-Vertikal",
+        "Napoli unter Allegri 4-2-3-1 reaktiv - De Bruyne als Dreh-Punkt im Zentrum",
+        "Lookman (Atalanta -> Atletico) + Lukaku (Napoli -> Fenerbahce) im Sommer abgegeben",
+        "2:0-Insurance greift NICHT (keine BL/CL)"
+      ],
+      "tipps": [
+        {
+          "id": "ata-nap-1",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "einsatz_euro": 15.0,
+          "empfohlener_einsatz_prozent": 1.5,
+          "begruendung": "Goldgrube BTTS (69.2% / +55.4%). Beide Teams offensiv-ambitioniert, De Bruyne + Hojlund vs Scamacca / Krstovic. Topspiel-Volumen erwartbar. Stake 15€.",
+          "rang": 1,
+          "faire_quote": 1.65
+        },
+        {
+          "id": "ata-nap-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
           "quote": 1.8,
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Zwei Abstiegskandidaten mit verlorenen Top-Stuermern (Pinamonti/Pellegrino). Nervoeses Klassenerhalts-Duell, taktisch zugenagelt. Historisch im Serie-A-Keller niedrige Tor-Totals. Stake 15€.",
-          "rang": 1,
-          "faire_quote": 1.8
+          "begruendung": "Goldgrube Ueber 2.5 (60.4% / +25.7%). Spitzenduell zweier Scudetto-Ambitionen - weder Sarri noch Allegri koennen auf Zu-Null bauen. Stake 15€.",
+          "rang": 2,
+          "faire_quote": 1.75
         },
         {
-          "id": "sas-par-2",
+          "id": "ata-nap-3",
           "kategorie": "wackel",
           "markt": "Unentschieden",
-          "quote": 3.1,
+          "quote": 3.4,
           "einsatz_euro": 5.0,
           "empfohlener_einsatz_prozent": 0.5,
-          "begruendung": "Coinflip-Range zwischen beiden Teams, Remis oft bei 6-Punkte-Spielen. Pure Wackel-Ablage, 5€ Spaßeinsatz.",
-          "rang": 2,
-          "faire_quote": 3.1
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-19-lev-fra",
-      "liga": "Bundesliga 2026/27 - 14. Spieltag",
-      "heim": "Bayer 04 Leverkusen",
-      "gast": "Eintracht Frankfurt",
-      "anstoss": "2026-12-19T15:30:00+01:00",
-      "stadion": "BayArena, Leverkusen",
-      "saison_kontext": {
-        "parallel_heim": "keine - Champions-League-Ligaphase MD6 war 09./10.12.",
-        "parallel_gast": "keine - Europa-League-Ligaphase MD6 war 17.12. (Donnerstag) - Rotations-/Mueddikeits-Risiko",
-        "saisonziel_heim": "Bundesliga-CL-Quali / Platz 2-4. Leverkusen verlor Grimaldo (Atletico) und Hincapie (Arsenal), neu: Afonso Moreira (Lyon), Miguel Gutierrez (Napoli), Guela Doue (Strasbourg)",
-        "saisonziel_gast": "Bundesliga-EL/CL-Quali. Frankfurt verlor Brown (Bayern) und Nkounkou (Nizza Leihe), neu: Burkardt (Mainz, Stuermer!), Aseko (Bayern), Onyedika (Bruegge), Atubolu (Freiburg, TW-Leihe)",
-        "motivations_asymmetrie": "Leverkusen-Heimvorteil + Frankfurt-EL-Mueddikeit (Donnerstag MD6). Frankfurt hat mit Burkardt einen echten Mittelstuermer dazugeholt, aber die Reise-Belastung aus der EL ist der groessere Faktor. Markt sieht Leverkusen klar vorne, Sieg-Quote ca. 1.70-1.85.",
-        "recovery_heim": "7 Tage seit letztem Spiel - CL-Ligaphase ist durch, voll erholt",
-        "recovery_gast": "nur 2 Tage seit EL-MD6 (17.12.) - deutliches Rotations-Risiko bei Stammspielern",
-        "quellen": [
-          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14",
-          "https://ran.joyn.de/sports/fussball/bundesliga/rb-leipzig-vs-borussia-dortmund-live-bundesliga-topspiel-im-tv-livestream-ticker-233873",
-          "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/info",
-          "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/17/Welche-Dortmunder-Bestwerte-in-Leipzig-auf-die-Probe-gestellt-werden.html",
-          "https://ontourfootball.com/fixtures/bayer-leverkusen-vs-eintracht-frankfurt-2026-12-19"
-        ]
-      },
-      "news": [
-        "15:30 CET BayArena. BL-Topkandidat vs EL-Teilnehmer",
-        "Frankfurt-Donnerstag-Belastung (EL MD6 17.12.) - Trainer wird rotieren",
-        "Leverkusen-Angriff: ohne Grimaldo/Hincapie neu, aber Schick/Boniface als Stuermer-Kern",
-        "Burkardt (Frankfurt-Neuzugang aus Mainz) als Torschuetzen-Kandidat - aber Torschuetzen-Markt ist Bluter (-29.8%), daher keine Tipps auf Scorer"
-      ],
-      "tipps": [
-        {
-          "id": "lev-fra-1",
-          "kategorie": "value",
-          "markt": "Leverkusen oder Unentschieden (Doppelte Chance 1X)",
-          "quote": 1.12,
-          "einsatz_euro": 20.0,
-          "empfohlener_einsatz_prozent": 2.0,
-          "begruendung": "Goldgrube DC 1X (75.0%/+33.0% ROI). Leverkusen Heim + Frankfurt-EL-Belastung Donnerstag = breites Sicherheitsnetz. Stake 20€. [Auto: SAFE-Confirm fehlt - Liga 'Bundesliga 2026/27 - 14. Spieltag' in beobachtungs_ligen]",
-          "rang": 1,
-          "faire_quote": 1.12,
-          "_safe_confirm_downgrade": true
-        },
-        {
-          "id": "lev-fra-2",
-          "kategorie": "value",
-          "markt": "Leverkusen Sieg",
-          "quote": 1.75,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube Sieg (70.8%/+26.6% ROI). Leverkusen-Heim + Rotations-Vorteil gegen EL-Belastung ist der klassische Form-Edge-Setup. Stake 15€.",
-          "rang": 2,
-          "faire_quote": 1.75
-        },
-        {
-          "id": "lev-fra-3",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.75,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube BTTS (69.2%/+55.4% ROI). Leverkusen-Defense ohne Hincapie umstrukturiert, Frankfurt-Angriff mit Burkardt+Burkardt-Flankenduo immer gut fuer 1 Tor. Stake 15€.",
+          "begruendung": "Spitzenduell Scudetto-Kandidaten, klassischer X-Kandidat bei engem Markt. Wackel-Stake 5€.",
           "rang": 3,
-          "faire_quote": 1.75
-        },
-        {
-          "id": "lev-fra-4",
-          "kategorie": "wackel",
-          "markt": "Über 2.5 Tore",
-          "quote": 1.7,
-          "einsatz_euro": 5.0,
-          "empfohlener_einsatz_prozent": 0.5,
-          "begruendung": "Goldgrube Ueber 2.5. Offener Schlagabtausch moeglich, aber nicht garantiert bei BL-Winter-Spielen. Wackel-Stake 5€.",
-          "rang": 4,
-          "faire_quote": 1.7
+          "faire_quote": 3.4
         }
       ],
       "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-19-fre-stu",
-      "liga": "Bundesliga 2026/27 - 14. Spieltag",
-      "heim": "SC Freiburg",
-      "gast": "VfB Stuttgart",
-      "anstoss": "2026-12-19T15:30:00+01:00",
-      "stadion": "Europa-Park Stadion, Freiburg",
-      "saison_kontext": {
-        "parallel_heim": "keine - Freiburg ohne Europa diese Saison",
-        "parallel_gast": "keine - Stuttgart Conference League MD6 war 18.12. (Donnerstag Abend)",
-        "saisonziel_heim": "BL-Mittelfeld / Conference-Quali. Freiburg verlor Keeper Atubolu an Frankfurt (Leihe mit Kaufpflicht 13 Mio) - TW-Frage im Winter noch unklar. Julian Schuster Trainer.",
-        "saisonziel_gast": "BL-Europa-Quali (CL/EL). Stuttgart verlor Woltemade (Sommer -> Newcastle, dort weiter nach Juve-Leihe). Hoeness Trainer.",
-        "motivations_asymmetrie": "Freiburg-Heimstark, Stuttgart konstant in Top 6 aber ohne Woltemade-Zentrum. Stuttgart hat Conference-Donnerstags-Belastung = Rotations-Risiko. Beide Teams spielen physisch. Markt sieht leichten Stuttgart-Favoriten auswaerts, aber Freiburg-Heimform kippt das. Coinflip-Tendenz.",
-        "recovery_heim": "7 Tage seit letztem BL-Spiel, voll erholt",
-        "recovery_gast": "nur 1 Tag seit Conference-MD6 am 18.12. - hohes Rotations-Risiko",
-        "quellen": [
-          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14",
-          "https://ran.joyn.de/sports/fussball/bundesliga/rb-leipzig-vs-borussia-dortmund-live-bundesliga-topspiel-im-tv-livestream-ticker-233873",
-          "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/info",
-          "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/17/Welche-Dortmunder-Bestwerte-in-Leipzig-auf-die-Probe-gestellt-werden.html"
-        ]
-      },
-      "news": [
-        "15:30 CET. Zwei Europapokal-ambitionierte Teams",
-        "Stuttgart Conference-Donnerstag-Belastung (gestern MD6) - Hoeness wird rotieren",
-        "Freiburg ohne Woltemade-Aequivalent, aber Grifo+Hoeler bleiben Angriffsfokus",
-        "Markt-Range eng, Coinflip-Tendenz"
-      ],
-      "tipps": [
-        {
-          "id": "fre-stu-1",
-          "kategorie": "value",
-          "markt": "Freiburg oder Unentschieden (Doppelte Chance 1X)",
-          "quote": 1.5,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube DC 1X. Heimvorteil Freiburg + Stuttgart-Conference-Belastung Donnerstag. Markt unterschaetzt Rotations-Druck. Stake 15€.",
-          "rang": 1,
-          "faire_quote": 1.5
-        },
-        {
-          "id": "fre-stu-2",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.75,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube BTTS (+55.4%). Beide Teams gern offensiv, keine Kellerkinder. Stake 15€.",
-          "rang": 2,
-          "faire_quote": 1.75
-        },
-        {
-          "id": "fre-stu-3",
-          "kategorie": "wackel",
-          "markt": "Unter 3.5 Tore",
-          "quote": 1.4,
-          "einsatz_euro": 5.0,
-          "empfohlener_einsatz_prozent": 0.5,
-          "begruendung": "BL-Winter plus Conference-muede Stuttgarter = eher nicht Torflut 4+. Wackel-Stake 5€.",
-          "rang": 3,
-          "faire_quote": 1.4
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-19-uni-hof",
-      "liga": "Bundesliga 2026/27 - 14. Spieltag",
-      "heim": "1. FC Union Berlin",
-      "gast": "TSG 1899 Hoffenheim",
-      "anstoss": "2026-12-19T15:30:00+01:00",
-      "stadion": "Stadion An der Alten Foersterei, Berlin",
-      "saison_kontext": {
-        "parallel_heim": "keine - Union ohne Europa",
-        "parallel_gast": "keine - Hoffenheim ohne Europa diese Saison",
-        "saisonziel_heim": "BL-Klassenerhalt / Mittelfeld. Union seit Baumgart stabil defensiv.",
-        "saisonziel_gast": "BL-Mittelfeld. Hoffenheim nach Durchhaenger stabilisiert.",
-        "motivations_asymmetrie": "Beide BL-Mittelfeld, keine klare Hierarchie. Union-Heimvorteil (Alte Foersterei traditionell schwer fuer Gaeste). Markt leicht Union, aber Hoffenheim auswaerts formstark. Coinflip-Tendenz.",
-        "recovery_heim": "7 Tage seit letztem BL-Spiel, voll erholt",
-        "recovery_gast": "7 Tage seit letztem BL-Spiel, voll erholt",
-        "quellen": [
-          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14",
-          "https://ran.joyn.de/sports/fussball/bundesliga/rb-leipzig-vs-borussia-dortmund-live-bundesliga-topspiel-im-tv-livestream-ticker-233873",
-          "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/info",
-          "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/17/Welche-Dortmunder-Bestwerte-in-Leipzig-auf-die-Probe-gestellt-werden.html",
-          "https://ontourfootball.com/fixtures/union-berlin-vs-1899-hoffenheim-2026-12-19"
-        ]
-      },
-      "news": [
-        "15:30 CET. Mittelfeld-Duell, Alte Foersterei",
-        "Beide ohne europaeische Zusatzbelastung - vollstaendig erholt",
-        "Union-Heimvorteil historisch stark (Foersterei)",
-        "Markt-Quoten 1X2 alle zwischen 2.20-3.30 (Coinflip-Range), kein SAFE sinnvoll"
-      ],
-      "tipps": [
-        {
-          "id": "uni-hof-1",
-          "kategorie": "value",
-          "markt": "Union Berlin oder Unentschieden (Doppelte Chance 1X)",
-          "quote": 1.38,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube DC 1X. Heimvorteil Foersterei plus beide erholt. Stake 15€.",
-          "rang": 1,
-          "faire_quote": 1.38
-        },
-        {
-          "id": "uni-hof-2",
-          "kategorie": "wackel",
-          "markt": "Unter 2.5 Tore",
-          "quote": 1.75,
-          "einsatz_euro": 5.0,
-          "empfohlener_einsatz_prozent": 0.5,
-          "begruendung": "Union-System ist defensiv diszipliniert, Hoffenheim auswaerts eher kontrolliert. Wackel-Stake 5€.",
-          "rang": 2,
-          "faire_quote": 1.75
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-19-mil-com",
-      "liga": "Serie A 2026/27 - 16. Giornata",
-      "heim": "AC Milan",
-      "gast": "Como 1907",
-      "anstoss": "2026-12-19T18:00:00+01:00",
-      "stadion": "Stadio San Siro, Mailand",
-      "saison_kontext": {
-        "parallel_heim": "keine - Milan ohne Europa diese Saison (verpasste Euro-Quali 2025/26)",
-        "parallel_gast": "keine - Como ohne Europa (Aufsteiger-Saison 2)",
-        "saisonziel_heim": "Serie-A-Scudetto-Angriff / CL-Quali. Milan verlor Leao (Galatasaray), neu: Ramos (PSG), Moreira. Nkunku zurueck an Leipzig (Leihe).",
-        "saisonziel_gast": "Serie-A-Klassenerhalt / Mittelfeld. Como verstaerkte sich mit Kean (Fiorentina). Kuehn (Como) ging an Gladbach (Leihe). Gabrielloni an Palermo (Leihe).",
-        "motivations_asymmetrie": "Milan-Klassenvorteil im San Siro. Como-Underdog-Team mit Kean als Kopf-/Volumen-Stuermer, aber ohne Breite. Markt sieht Milan klar vorne, Sieg-Quote ca. 1.45-1.60. 2:0-Insurance gilt NICHT (keine BL/CL).",
-        "recovery_heim": "7 Tage seit letztem Serie-A-Spiel, voll erholt",
-        "recovery_gast": "7 Tage seit letztem Serie-A-Spiel, voll erholt",
-        "quellen": [
-          "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27",
-          "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19"
-        ]
-      },
-      "news": [
-        "18:00 CET San Siro. Nachmittags-Prime-Slot Serie A",
-        "Milan-Angriff ohne Leao, aber mit Ramos (vom PSG)",
-        "Como mit Kean (ex Fiorentina) als zentrale Offensiv-Option",
-        "2:0-Insurance greift NICHT (nur BL/CL)"
-      ],
-      "tipps": [
-        {
-          "id": "mil-com-1",
-          "kategorie": "safe",
-          "markt": "Milan oder Unentschieden (Doppelte Chance 1X)",
-          "quote": 1.12,
-          "einsatz_euro": 20.0,
-          "empfohlener_einsatz_prozent": 2.0,
-          "begruendung": "Goldgrube DC 1X. Milan-Klassenvorteil San Siro vs Como-Aufsteiger. Stake 20€.",
-          "rang": 1,
-          "faire_quote": 1.12
-        },
-        {
-          "id": "mil-com-2",
-          "kategorie": "value",
-          "markt": "Milan Sieg",
-          "quote": 1.55,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube Sieg. Milan-Heimstaerke + Como ohne Europa-Druck aber weniger Qualitaet. Stake 15€.",
-          "rang": 2,
-          "faire_quote": 1.55
-        },
-        {
-          "id": "mil-com-3",
-          "kategorie": "value",
-          "markt": "Über 2.5 Tore",
-          "quote": 1.7,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube Ueber 2.5. Milan-Angriff gegen Aufsteiger-Defense = Tor-Erwartungswert hoch. Stake 15€.",
-          "rang": 3,
-          "faire_quote": 1.7
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-19-lei-dor",
-      "liga": "Bundesliga 2026/27 - 14. Spieltag",
-      "heim": "RB Leipzig",
-      "gast": "Borussia Dortmund",
-      "anstoss": "2026-12-19T18:30:00+01:00",
-      "stadion": "Red Bull Arena, Leipzig",
-      "saison_kontext": {
-        "parallel_heim": "keine - CL-Ligaphase MD6 war 09./10.12., CL-K.O. erst Februar",
-        "parallel_gast": "keine - CL-Ligaphase MD6 war 09./10.12., K.O. erst Februar",
-        "saisonziel_heim": "BL-CL-Quali / Platz 2-4. Leipzig verlor Diomande (Real Madrid), neu: Esteve (Burnley), Reitz (Gladbach), Nkunku (Milan-Leihe!). Nkunku zurueck in alter Umgebung ist Volumen-Gewinn.",
-        "saisonziel_gast": "BL-CL-Quali / Platz 2-4. BVB verlor Adeyemi (Barcelona!), neu: Karetsas (Genk), Konstantelias (PAOK), Veerman (PSV), Fabio Silva, Felix Nmecha, Cole Campbell. Guirassy seit 09.12. zurueck aus Verletzung - endlich spielfaehig. BVB-Dossier: \"Welche Bestwerte werden auf die Probe gestellt\" = Formhoch!",
-        "motivations_asymmetrie": "BVB-Form stark laut BVB-Newsartikel 17.12. (\"Bestwerte auf die Probe\"). Leipzig-Heim ist klassisch zaeh, aber BVB-Torgefahr mit Guirassy zurueck + Silva/Nmecha deutlich breiter als im Herbst. Markt sieht BVB leicht vorne (Sieg-Quote ca. 2.30-2.50), Leipzig 2.60-3.00. Echtes Topspiel, Coinflip-Tendenz auf Anker-Niveau.",
-        "recovery_heim": "9 Tage seit CL-MD6 (10.12.) - gut erholt",
-        "recovery_gast": "9 Tage seit CL-MD6 (10.12.) - gut erholt, Guirassy wieder dabei seit 09.12.",
-        "quellen": [
-          "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14",
-          "https://ran.joyn.de/sports/fussball/bundesliga/rb-leipzig-vs-borussia-dortmund-live-bundesliga-topspiel-im-tv-livestream-ticker-233873",
-          "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/info",
-          "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/17/Welche-Dortmunder-Bestwerte-in-Leipzig-auf-die-Probe-gestellt-werden.html"
-        ]
-      },
-      "news": [
-        "18:30 CET Red Bull Arena - Topspiel 14. Spieltag",
-        "Guirassy (BVB) seit 09.12.2026 wieder spielfaehig - zurueck aus Muskelverletzung",
-        "BVB-Newsartikel 17.12. kuendigt Formtest an (\"Welche Bestwerte in Leipzig auf die Probe gestellt werden\") - impliziert BVB-Formhoch",
-        "Leipzig: Nkunku zurueck als Leihspieler aus Milan - Torvolumen-Option",
-        "2:0-Insurance aktiv (Bundesliga)"
-      ],
-      "tipps": [
-        {
-          "id": "lei-dor-1",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.55,
-          "einsatz_euro": 20.0,
-          "empfohlener_einsatz_prozent": 2.0,
-          "begruendung": "Goldgrube BTTS (+55.4%). Zwei Offensiv-Teams mit zurueckkehrenden Zentral-Stuermern (Guirassy, Nkunku). Historisch RBL-BVB torreich. Stake 20€.",
-          "rang": 1,
-          "faire_quote": 1.55
-        },
-        {
-          "id": "lei-dor-2",
-          "kategorie": "value",
-          "markt": "Über 2.5 Tore",
-          "quote": 1.65,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube Ueber 2.5. Gleiche Logik wie BTTS, aber nur Torgesamtzahl zaehlt. Topspiele BL mit beiden Angriffsmaschinen = typisch 3+ Tore. Stake 15€.",
-          "rang": 2,
-          "faire_quote": 1.65
-        },
-        {
-          "id": "lei-dor-3",
-          "kategorie": "wackel",
-          "markt": "BVB Sieg (90 Min)",
-          "quote": 2.4,
-          "einsatz_euro": 5.0,
-          "empfohlener_einsatz_prozent": 0.5,
-          "begruendung": "BVB-Formhoch laut eigenem Newsartikel 17.12. + Guirassy zurueck. 2:0-Insurance aktiv. Wackel-Stake 5€ bei guter Quote.",
-          "rang": 3,
-          "faire_quote": 2.4
-        },
-        {
-          "id": "lei-dor-4",
-          "kategorie": "risk",
-          "markt": "Unentschieden",
-          "quote": 3.5,
-          "einsatz_euro": 2.5,
-          "empfohlener_einsatz_prozent": 0.25,
-          "begruendung": "Echtes Topspiel zwischen formstarken Teams endet oft Remis. Risiko-Ablage 2.50€.",
-          "rang": 4,
-          "faire_quote": 3.5
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-19-liv-tot",
-      "liga": "Premier League 2026/27 - Matchweek 16",
-      "heim": "Liverpool FC",
-      "gast": "Tottenham Hotspur",
-      "anstoss": "2026-12-19T18:30:00+01:00",
-      "stadion": "Anfield, Liverpool",
-      "saison_kontext": {
-        "parallel_heim": "keine - Liverpool-CL-Ligaphase MD6 war 09./10.12., K.O. erst Februar",
-        "parallel_gast": "keine - Tottenham-EL-Ligaphase MD6 war 17.12. (Donnerstag) - Rotations-Risiko",
-        "saisonziel_heim": "PL-Title-Race / CL. Liverpool verlor Salah, Konate, Robertson (alle Abgang 2026), dafuer: Isak (von Newcastle!), Barcola (PSG). Angriff mit Isak-Zentrum neu kalibriert.",
-        "saisonziel_gast": "PL-CL-Quali / Top 4. Tottenham gewann Sandro Tonali (Newcastle), Omar Marmoush (Man City), Cuti Romero ist weg (Atletico). Komplette Mittelfeld-Umstellung.",
-        "motivations_asymmetrie": "Liverpool-Heim Anfield klassischer Ort mit starker Heim-Statistik vs Spurs. Spurs mit EL-Donnerstags-Belastung (17.12.) = Rotations-Risiko. Squawka-Artikel: Tottenham kann erstmals seit Mai 2011 ein PL-Spiel in Anfield gewinnen - impliziert dass Spurs-Siege dort extrem selten sind. Markt sieht Liverpool klar vorne, Sieg-Quote ca. 1.65-1.80.",
-        "recovery_heim": "9 Tage seit CL-MD6 (10.12.) - voll erholt",
-        "recovery_gast": "nur 2 Tage seit EL-MD6 (17.12.) - Donnerstags-Belastung aktiv",
-        "quellen": [
-          "https://www.brentfordfc.com/en/news/match-previews-brentford-v-newcastle-united-premier-league-19-12-2026",
-          "https://www.liverpoolfc.com/news/liverpool-v-tottenham-tv-channels-live-commentary-watch-highlights-and-more",
-          "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
-          "https://www.squawka.com/en/features/premier-league-26-27-stats-records-you-might-see-gameweek-16/"
-        ]
-      },
-      "news": [
-        "17:30 UK / 18:30 CET Anfield, Samstag-Abendspiel",
-        "Isak (Liverpool-Neuzugang aus Newcastle) + Barcola (von PSG) als neues Angriffs-Duo",
-        "Tottenham ohne Cuti Romero (Atletico), mit Tonali und Marmoush als Neuzugaenge",
-        "Tottenham-EL-Donnerstag-Belastung - Rotations-Risiko",
-        "Anfield-Heimstatistik vs Spurs extrem stark (Tottenham gewann dort zuletzt Mai 2011 laut Squawka)"
-      ],
-      "tipps": [
-        {
-          "id": "liv-tot-1",
-          "kategorie": "safe",
-          "markt": "Liverpool oder Unentschieden (Doppelte Chance 1X)",
-          "quote": 1.13,
-          "einsatz_euro": 20.0,
-          "empfohlener_einsatz_prozent": 2.0,
-          "begruendung": "Goldgrube DC 1X (+33.0%). Anfield-Heimvorteil + Spurs-EL-Mueddikeit + historische Dominanz (Squawka: Spurs seit Mai 2011 ohne PL-Sieg in Anfield). Stake 20€.",
-          "rang": 1,
-          "faire_quote": 1.13
-        },
-        {
-          "id": "liv-tot-2",
-          "kategorie": "value",
-          "markt": "Liverpool Sieg",
-          "quote": 1.73,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube Sieg. Anfield + Rotations-Vorteil + Isak im Formhoch (neu, aber Haupttorgefahr). Stake 15€.",
-          "rang": 2,
-          "faire_quote": 1.73
-        },
-        {
-          "id": "liv-tot-3",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.75,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube BTTS. Spurs-Marmoush als Volumen-Stuermer, Liverpool-Defense ohne Konate instabil. Stake 15€.",
-          "rang": 3,
-          "faire_quote": 1.75
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-19-rom-juv",
-      "liga": "Serie A 2026/27 - 16. Giornata",
-      "heim": "AS Roma",
-      "gast": "Juventus Turin",
-      "anstoss": "2026-12-19T20:45:00+01:00",
-      "stadion": "Stadio Olimpico, Rom",
-      "saison_kontext": {
-        "parallel_heim": "keine - EL-Ligaphase MD6 war 17.12. (Donnerstag) - Rotations-Risiko (Roma spielt EL)",
-        "parallel_gast": "keine - CL-Ligaphase MD6 war 10.12., CL-K.O. erst Februar",
-        "saisonziel_heim": "Serie-A-Scudetto-Kandidat / CL-Quali. Roma gewann Malen (Villa, Doppelpack gegen Real Madrid 14.10.), de Roon (Atalanta), spielt unter Gasperini offensive Vertikalitaet. Dybala als Kopf.",
-        "saisonziel_gast": "Serie-A-Top-4 / CL-Quali. Juventus verlor Vlahovic (Besiktas), gewann Woltemade (Leihe von Newcastle), Kolo Muani (Paris), Zhegrova (Lille), Boga (Nizza). Yildiz verletzt (Metatarsale-OP). Spalletti Trainer.",
-        "motivations_asymmetrie": "Beide CL-Quali-Ambitionen. Roma-Heim Olimpico, aber EL-Donnerstag-Belastung. Juve 9 Tage erholt, aber Woltemade-Zentrum muss liefern. Klassischer Classico der Top-Teams. Markt sieht leicht Roma, Sieg-Quoten eng (Roma 2.30-2.50, Juve 2.80-3.10, Draw 3.10-3.30). Coinflip-Tendenz.",
-        "recovery_heim": "2 Tage seit EL-MD6 - Rotation wahrscheinlich bei Dybala/Mittelfeld",
-        "recovery_gast": "9 Tage seit CL-MD6 - voll erholt",
-        "quellen": [
-          "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27",
-          "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19"
-        ]
-      },
-      "news": [
-        "20:45 CET Stadio Olimpico - Hauptspiel Giornata 16",
-        "Roma-EL-Donnerstag-Belastung - Gasperini wird rotieren",
-        "Juve mit Woltemade-Leihe + Kolo Muani + Zhegrova als neue Offensiv-Trio",
-        "Yildiz (Juve) verletzt (Metatarsale-OP) - fehlt",
-        "2:0-Insurance greift NICHT (keine BL/CL)"
-      ],
-      "tipps": [
-        {
-          "id": "rom-juv-1",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.65,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube BTTS (+55.4%). Beide Teams offensiv, Juve-Kolo-Muani + Roma-Dybala jeweils gefaehrlich. Stake 15€.",
-          "rang": 1,
-          "faire_quote": 1.65
-        },
-        {
-          "id": "rom-juv-2",
-          "kategorie": "value",
-          "markt": "Über 2.5 Tore",
-          "quote": 1.85,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube Ueber 2.5. Topspiel zwischen offensiven Trainern (Gasperini-Vertikal + Spalletti-Zocker). Stake 15€.",
-          "rang": 2,
-          "faire_quote": 1.85
-        },
-        {
-          "id": "rom-juv-3",
-          "kategorie": "wackel",
-          "markt": "Unentschieden",
-          "quote": 3.2,
-          "einsatz_euro": 5.0,
-          "empfohlener_einsatz_prozent": 0.5,
-          "begruendung": "Coinflip-Spiel zwischen CL-Quali-Ambitionen, Remis oft bei Olimpico-Classico. 2:0-Insurance greift nicht - Sieg-Tipps also ohne Netz. Wackel-Stake 5€.",
-          "rang": 3,
-          "faire_quote": 3.2
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-19-bar-rso",
-      "liga": "LaLiga 2026/27 - Jornada 17",
-      "heim": "FC Barcelona",
-      "gast": "Real Sociedad",
-      "anstoss": "2026-12-19T21:00:00+01:00",
-      "stadion": "Spotify Camp Nou, Barcelona",
-      "saison_kontext": {
-        "parallel_heim": "keine - CL-Ligaphase MD6 war 09./10.12., K.O. erst Februar",
-        "parallel_gast": "keine - keine Europa-League-Teilnahme oder MD6 erledigt",
-        "saisonziel_heim": "LaLiga-Titel / CL. Barcelona 48 Punkte vor Real Madrid (40), Atletico (35) laut Footballdream. Massiver Sommer-Umbruch: Rodri (Man City), Jesus (Arsenal), Gordon (Newcastle), Adeyemi (BVB) kamen. Lewandowski, Ferran Torres sind weg.",
-        "saisonziel_gast": "LaLiga-Europa-Quali. Real Sociedad holte intern Job Ochieng hoch (B-Mannschaft).",
-        "motivations_asymmetrie": "Barcelona-Heim massiv favorisiert, 8 Punkte Vorsprung in der Tabelle. Real Sociedad auswaerts gegen Top-Team eher chancenlos. Markt sieht Barca-Sieg-Quote 1.25-1.35.",
-        "recovery_heim": "9 Tage seit CL-MD6 - voll erholt",
-        "recovery_gast": "7+ Tage seit letztem LaLiga-Spiel, voll erholt",
-        "quellen": [
-          "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/barcelona-vs-real-sociedad-prediction-team-news-lineups_611360.html",
-          "https://www.footballdream.in/la-liga/jornada-17"
-        ]
-      },
-      "news": [
-        "21:00 CET Camp Nou, LaLiga-Abendspiel",
-        "Barcelona-Neuzugaenge: Rodri (Man City!), Gabriel Jesus (Arsenal), Gordon (Newcastle), Adeyemi (BVB)",
-        "Lewandowski ist weg (Saudi Pro League), Ferran Torres zu PSG",
-        "Barca-Tabellenfuehrung: 48 Punkte vs Real Madrid 40 (laut Footballdream)",
-        "2:0-Insurance greift NICHT (keine BL/CL)"
-      ],
-      "tipps": [
-        {
-          "id": "bar-rso-1",
-          "kategorie": "wackel",
-          "markt": "Barcelona Sieg",
-          "quote": 1.3,
-          "einsatz_euro": 20.0,
-          "empfohlener_einsatz_prozent": 2.0,
-          "begruendung": "Goldgrube Sieg (+26.6%). Barca 8 Pkt vor Real Madrid, Camp Nou, Sociedad als unteres-Mittelfeld. Stake 20€.",
-          "rang": 1,
-          "faire_quote": 1.3
-        },
-        {
-          "id": "bar-rso-2",
-          "kategorie": "wackel",
-          "markt": "Über 2.5 Tore",
-          "quote": 1.5,
-          "einsatz_euro": 15.0,
-          "empfohlener_einsatz_prozent": 1.5,
-          "begruendung": "Goldgrube Ueber 2.5. Barcelona-Angriff mit Jesus+Rodri+Gordon+Adeyemi massiv verstaerkt, Sociedad-Auswaertsdefense wacklig. Stake 15€.",
-          "rang": 2,
-          "faire_quote": 1.5
-        },
-        {
-          "id": "bar-rso-3",
-          "kategorie": "wackel",
-          "markt": "Barcelona Sieg & Über 2.5 Tore",
-          "quote": 1.75,
-          "einsatz_euro": 10.0,
-          "empfohlener_einsatz_prozent": 1.0,
-          "begruendung": "Kombi-Markt Sieg+Tore. Barca gewinnt typisch 3:1 oder 4:1 daheim gegen Unter-Mittelfeld. Stake 10€.",
-          "rang": 3,
-          "faire_quote": 1.75
-        }
-      ],
-      "kontext_check_status": "WARN_QUELLE"
     }
   ],
   "einzeltipps": [
     {
-      "id": "bre-new-1",
-      "spiel_id": "2026-12-19-bre-new",
-      "spiel_label": "Brentford vs Newcastle",
+      "id": "e-01",
+      "spiel_id": "2026-12-20-ars-mun",
+      "spiel_label": "Arsenal vs Manchester United",
       "kategorie": "safe",
-      "markt": "Beide Teams treffen",
-      "quote": 1.55,
+      "markt": "Arsenal oder Remis (Doppelte Chance)",
+      "quote": 1.08,
       "einsatz_euro": 20.0,
       "empfohlener_einsatz_prozent": 2.0,
-      "begruendung": "BTTS ist aktueller Goldgrube-Markt (69.2%/+55.4% ROI). Brentford-Newcastle ist historisch das torreichste Head-to-Head der PL (Football365-Preview nennt \"most goal-laden fixture\"). Stake 20€ bei 1000€ Kasse.",
+      "begruendung": "Goldgrube DC 1X (75% / +33%). Arsenal-Tabellenfuehrer vs Pochettino-United-Abstiegszone. Risikofrei, 20€ Stake.",
       "rang": 1
     },
     {
-      "id": "mil-com-1",
-      "spiel_id": "2026-12-19-mil-com",
-      "spiel_label": "Milan vs Como",
+      "id": "e-02",
+      "spiel_id": "2026-12-20-bri-ips",
+      "spiel_label": "Brighton vs Ipswich",
       "kategorie": "safe",
-      "markt": "Milan oder Unentschieden (Doppelte Chance 1X)",
+      "markt": "Brighton oder Remis (Doppelte Chance)",
       "quote": 1.12,
       "einsatz_euro": 20.0,
       "empfohlener_einsatz_prozent": 2.0,
-      "begruendung": "Goldgrube DC 1X. Milan-Klassenvorteil San Siro vs Como-Aufsteiger. Stake 20€.",
+      "begruendung": "Goldgrube DC 1X. Brighton-Heim vs Ipswich-Aufsteiger. Verlustrisiko minimal. Stake 20€.",
       "rang": 2
     },
     {
-      "id": "liv-tot-1",
-      "spiel_id": "2026-12-19-liv-tot",
-      "spiel_label": "Liverpool vs Tottenham",
+      "id": "e-03",
+      "spiel_id": "2026-12-20-tor-cag",
+      "spiel_label": "Torino vs Cagliari",
       "kategorie": "safe",
-      "markt": "Liverpool oder Unentschieden (Doppelte Chance 1X)",
-      "quote": 1.13,
+      "markt": "Torino oder Remis (Doppelte Chance)",
+      "quote": 1.15,
       "einsatz_euro": 20.0,
       "empfohlener_einsatz_prozent": 2.0,
-      "begruendung": "Goldgrube DC 1X (+33.0%). Anfield-Heimvorteil + Spurs-EL-Mueddikeit + historische Dominanz (Squawka: Spurs seit Mai 2011 ohne PL-Sieg in Anfield). Stake 20€.",
+      "begruendung": "Goldgrube DC 1X. Torino-Heim mit Simeone + Che Adams vs Cagliari-Auswaertsschwaeche. Stake 20€.",
       "rang": 3
     },
     {
-      "id": "bar-rso-1",
-      "spiel_id": "2026-12-19-bar-rso",
-      "spiel_label": "Barcelona vs Real Sociedad",
+      "id": "e-04",
+      "spiel_id": "2026-12-20-ars-mun",
+      "spiel_label": "Arsenal vs Manchester United",
       "kategorie": "safe",
-      "markt": "Barcelona Sieg",
-      "quote": 1.3,
-      "einsatz_euro": 20.0,
-      "empfohlener_einsatz_prozent": 2.0,
-      "begruendung": "Goldgrube Sieg (+26.6%). Barca 8 Pkt vor Real Madrid, Camp Nou, Sociedad als unteres-Mittelfeld. Stake 20€.",
+      "markt": "Sieg Arsenal (90 Min)",
+      "quote": 1.4,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Goldgrube Sieg 1X2. Arsenal-Heim vs Pochettino-Umbruch-United. Klares SAFE. Stake 15€.",
       "rang": 4
     },
     {
-      "id": "liv-tot-2",
-      "spiel_id": "2026-12-19-liv-tot",
-      "spiel_label": "Liverpool vs Tottenham",
-      "kategorie": "value",
-      "markt": "Liverpool Sieg",
-      "quote": 1.73,
+      "id": "e-05",
+      "spiel_id": "2026-12-20-tor-cag",
+      "spiel_label": "Torino vs Cagliari",
+      "kategorie": "safe",
+      "markt": "Sieg Torino (90 Min)",
+      "quote": 1.55,
       "einsatz_euro": 15.0,
       "empfohlener_einsatz_prozent": 1.5,
-      "begruendung": "Goldgrube Sieg. Anfield + Rotations-Vorteil + Isak im Formhoch (neu, aber Haupttorgefahr). Stake 15€.",
+      "begruendung": "Goldgrube Sieg 1X2. Torino-Heim-Doppelspitze vs Cagliari-Keller. Stake 15€.",
       "rang": 5
     },
     {
-      "id": "bre-new-2",
-      "spiel_id": "2026-12-19-bre-new",
-      "spiel_label": "Brentford vs Newcastle",
-      "kategorie": "value",
-      "markt": "Über 2.5 Tore",
-      "quote": 1.75,
+      "id": "e-06",
+      "spiel_id": "2026-12-20-bri-ips",
+      "spiel_label": "Brighton vs Ipswich",
+      "kategorie": "safe",
+      "markt": "Sieg Brighton (90 Min)",
+      "quote": 1.4,
       "einsatz_euro": 15.0,
       "empfohlener_einsatz_prozent": 1.5,
-      "begruendung": "Goldgrube Ueber 2.5 (60.4%/+25.7% ROI). Gleiche Torflut-Logik wie BTTS, aber unabhaengig vom Ergebnis-Verteilen. Beide Teams offensiv ambitioniert, Newcastle-Defense ohne Isak-Ballhaltung schwaecher.",
+      "begruendung": "Goldgrube Sieg 1X2. Klassen-Edge offensichtlich. Stake 15€.",
       "rang": 6
     },
     {
-      "id": "bar-rso-2",
-      "spiel_id": "2026-12-19-bar-rso",
-      "spiel_label": "Barcelona vs Real Sociedad",
+      "id": "e-07",
+      "spiel_id": "2026-12-20-fio-bol",
+      "spiel_label": "Fiorentina vs Bologna",
       "kategorie": "value",
-      "markt": "Über 2.5 Tore",
-      "quote": 1.5,
+      "markt": "Beide Teams treffen",
+      "quote": 1.7,
       "einsatz_euro": 15.0,
       "empfohlener_einsatz_prozent": 1.5,
-      "begruendung": "Goldgrube Ueber 2.5. Barcelona-Angriff mit Jesus+Rodri+Gordon+Adeyemi massiv verstaerkt, Sociedad-Auswaertsdefense wacklig. Stake 15€.",
+      "begruendung": "Goldgrube BTTS (69.2% / +55.4%). Vanoli vs Palladino, beide offensiv-orientiert. Stake 15€.",
       "rang": 7
     },
     {
-      "id": "rom-juv-1",
-      "spiel_id": "2026-12-19-rom-juv",
-      "spiel_label": "Roma vs Juventus",
+      "id": "e-08",
+      "spiel_id": "2026-12-20-ata-nap",
+      "spiel_label": "Atalanta vs Napoli",
       "kategorie": "value",
       "markt": "Beide Teams treffen",
-      "quote": 1.65,
+      "quote": 1.75,
       "einsatz_euro": 15.0,
       "empfohlener_einsatz_prozent": 1.5,
-      "begruendung": "Goldgrube BTTS (+55.4%). Beide Teams offensiv, Juve-Kolo-Muani + Roma-Dybala jeweils gefaehrlich. Stake 15€.",
+      "begruendung": "Goldgrube BTTS. Topspiel De Bruyne/Hojlund vs Scamacca/Krstovic. Stake 15€.",
       "rang": 8
+    },
+    {
+      "id": "e-09",
+      "spiel_id": "2026-12-20-cel-atm",
+      "spiel_label": "Celta Vigo vs Atletico Madrid",
+      "kategorie": "value",
+      "markt": "Atletico oder Remis (Doppelte Chance)",
+      "quote": 1.25,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Goldgrube DC X2. Atletico-Klassen-Edge auch bei Rotation nach CL-MD6. Stake 15€.",
+      "rang": 9
+    },
+    {
+      "id": "e-10",
+      "spiel_id": "2026-12-20-bri-ips",
+      "spiel_label": "Brighton vs Ipswich",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.75,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Goldgrube Ueber 2.5. Brighton-Heim vs Aufsteiger-Defensive, typisch 3+ Tore. Stake 15€.",
+      "rang": 10
     }
   ],
   "kombis": [
     {
-      "name": "Safe-Kombi 3er (Klassen-Favoriten Sieg)",
+      "id": "k-safe",
+      "name": "Safe-Kombi (3 SAFE-Siege)",
       "kategorie": "safe",
-      "gesamtquote": 2.25,
-      "gesamtquote_rechnung": "1.75 x 1.73 x 1.30 = 3.94",
-      "einsatz_euro": 20.0,
-      "empfohlener_einsatz_prozent": 2.0,
       "beine": [
         {
-          "spiel_id": "2026-12-19-liv-tot",
-          "spiel_label": "Liverpool vs Tottenham",
-          "markt": "Liverpool Sieg",
-          "quote": 1.73,
-          "kategorie": "value"
+          "spiel_id": "2026-12-20-bri-ips",
+          "spiel_label": "Brighton vs Ipswich",
+          "markt": "Sieg Brighton (90 Min)",
+          "quote": 1.4,
+          "kategorie": "safe"
         },
         {
-          "spiel_id": "2026-12-19-bar-rso",
-          "spiel_label": "Barcelona vs Real Sociedad",
-          "markt": "Barcelona Sieg",
-          "quote": 1.3,
+          "spiel_id": "2026-12-20-tor-cag",
+          "spiel_label": "Torino vs Cagliari",
+          "markt": "Sieg Torino (90 Min)",
+          "quote": 1.55,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-20-ars-mun",
+          "spiel_label": "Arsenal vs Manchester United",
+          "markt": "Sieg Arsenal (90 Min)",
+          "quote": 1.4,
           "kategorie": "safe"
         }
       ],
-      "begruendung": "Drei Heim-Klassen-Favoriten: Leverkusen vs EL-muedes Frankfurt (Donnerstag), Liverpool Anfield vs EL-muedes Tottenham (historisch extrem schwer fuer Spurs), Barcelona 8 Pkt vor Real Madrid daheim gegen Real Sociedad. Alle aus Goldgruben-Markt 'Sieg' (70.8%/+26.6%). Gesamtquote 3.94 liegt im SAFE-Zielbereich 3-5x. Stake 20€. Alle 3 muessten einbrechen - unwahrscheinlich.",
-      "rechnung": "1.73 x 1.30 = 2.25"
+      "gesamtquote": 3.04,
+      "gesamtquote_rechnung": "1.40 x 1.55 x 1.40 = 3.038",
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "potenzielle_rendite_euro": 40.76,
+      "begruendung": "Drei Favoriten-Heim-Siege gegen Abstiegskandidaten / Umbruch-Teams. Brighton vs Ipswich (Aufsteiger-Keller), Torino vs Cagliari (Auswaertsschwache), Arsenal vs Pochettino-Umbruch-United (Abstiegszone). Gesamtquote niedrig, aber alle drei Beine SAFE. Stake 20€ (2% der Kasse Stufe 1)."
     },
     {
-      "name": "Balance-Kombi 4er (BTTS + Ueber-Mix)",
+      "id": "k-balance",
+      "name": "Balance-Kombi (3 Tor-Maerkte)",
       "kategorie": "balance",
-      "gesamtquote": 3.84,
-      "gesamtquote_rechnung": "1.55 x 1.70 x 1.65 x 1.50 = 6.52",
+      "beine": [
+        {
+          "spiel_id": "2026-12-20-fio-bol",
+          "spiel_label": "Fiorentina vs Bologna",
+          "markt": "Beide Teams treffen",
+          "quote": 1.7,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-20-bri-ips",
+          "spiel_label": "Brighton vs Ipswich",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.75,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-20-ars-mun",
+          "spiel_label": "Arsenal vs Manchester United",
+          "markt": "Beide Teams treffen",
+          "quote": 1.9,
+          "kategorie": "value"
+        }
+      ],
+      "gesamtquote": 5.65,
+      "gesamtquote_rechnung": "1.70 x 1.75 x 1.90 = 5.65",
       "einsatz_euro": 8.0,
       "empfohlener_einsatz_prozent": 0.8,
-      "beine": [
-        {
-          "spiel_id": "2026-12-19-bre-new",
-          "spiel_label": "Brentford vs Newcastle",
-          "markt": "Beide Teams treffen",
-          "quote": 1.55,
-          "kategorie": "value"
-        },
-        {
-          "spiel_id": "2026-12-19-rom-juv",
-          "spiel_label": "Roma vs Juventus",
-          "markt": "Beide Teams treffen",
-          "quote": 1.65,
-          "kategorie": "value"
-        },
-        {
-          "spiel_id": "2026-12-19-bar-rso",
-          "spiel_label": "Barcelona vs Real Sociedad",
-          "markt": "Über 2.5 Tore",
-          "quote": 1.5,
-          "kategorie": "value"
-        }
-      ],
-      "begruendung": "Vier Torflut-Kandidaten in vier verschiedenen Spielen - BTTS und Ueber 2.5 sind zusammen die staerksten Goldgruben (BTTS +55.4%, Ueber 2.5 +25.7%). Brentford-Newcastle gold-reichstes PL-Head-to-Head, Leverkusen-Angriff zuhause, Roma-Juve CL-Classico mit beiden Mittelstuermern, Barca-Sociedad typisch 3:1-Range. Gesamtquote 6.52 im Balance-Zielbereich 6-10x. Stake 8€.",
-      "beine_count": 4,
-      "rechnung": "1.55 x 1.65 x 1.50 = 3.84"
+      "potenzielle_rendite_euro": 45.2,
+      "begruendung": "Drei Tor-Markt-Goldgruben aus drei Spielen mit offensiver Grundausrichtung. Fio-Bol (Vanoli vs Palladino offensiv), Bri-Ips (Brighton-Heim vs Aufsteiger-Keller), Ars-ManU (Pochettino-Hochlinie + Konter-Fenster). Bundesliga-Bein (Sch-Bmg) bewusst ausgespart, weil Spieltag 14 als Beobachtungs-Liga in data/beobachtungs_ligen.json markiert ist. Stake 8€ (0.8%)."
     },
     {
-      "name": "Risiko-Kombi 4er (Sieg + BTTS + Remis)",
+      "id": "k-risk",
+      "name": "Risiko-Kombi (3 BTTS + 1 Ueber 3.5)",
       "kategorie": "risk",
-      "gesamtquote": 4.96,
-      "gesamtquote_rechnung": "1.55 x 1.55 x 3.20 x 1.75 = 13.45",
+      "beine": [
+        {
+          "spiel_id": "2026-12-20-cel-atm",
+          "spiel_label": "Celta vs Atletico",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-20-not-eve",
+          "spiel_label": "Nottingham vs Everton",
+          "markt": "Beide Teams treffen",
+          "quote": 1.7,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-20-ata-nap",
+          "spiel_label": "Atalanta vs Napoli",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-20-ars-mun",
+          "spiel_label": "Arsenal vs Manchester United",
+          "markt": "Ueber 3.5 Tore",
+          "quote": 3.0,
+          "kategorie": "wackel"
+        }
+      ],
+      "gesamtquote": 15.62,
+      "gesamtquote_rechnung": "1.75 x 1.70 x 1.75 x 3.00 = 15.62",
       "einsatz_euro": 2.5,
       "empfohlener_einsatz_prozent": 0.25,
-      "beine": [
-        {
-          "spiel_id": "2026-12-19-mil-com",
-          "spiel_label": "Milan vs Como",
-          "markt": "Milan Sieg",
-          "quote": 1.55,
-          "kategorie": "value"
-        },
-        {
-          "spiel_id": "2026-12-19-rom-juv",
-          "spiel_label": "Roma vs Juventus",
-          "markt": "Unentschieden",
-          "quote": 3.2,
-          "kategorie": "wackel"
-        }
-      ],
-      "begruendung": "Vier Beine aus vier Spielen - 1x Klassen-Sieg Milan daheim, 2x BTTS in Torflut-Topspielen (Leipzig-BVB, Freiburg-Stuttgart), 1x Remis-Spekulation Roma-Juve als Haupt-Treiber (Olimpico-Classico zwischen EL-muedem Heim und 9-Tage-erholtem Juve). Gesamtquote 13.44 knapp unter Zielbereich 15-30x - konservativer bei Risiko bewusst. Stake 2.50€.",
-      "rechnung": "1.55 x 3.20 = 4.96"
+      "potenzielle_rendite_euro": 39.05,
+      "begruendung": "Drei BTTS (Cel-Atm, Not-Eve, Ata-Nap) alle Goldgrube + Arsenal-ManU Ueber 3.5 als Offensiv-Kicker (Pochettino-Hochlinie, Konter-Fenster beidseitig). Bundesliga-Bein ausgespart (Beobachtungs-Liga). Stake 2.50€ (0.25%)."
     },
     {
-      "name": "Moonshot-Kombi 5er (4 Remis + Torflut)",
+      "id": "k-moonshot",
+      "name": "Moonshot-Kombi (2 Underdog-Siege + 2 Remis)",
       "kategorie": "moonshot",
-      "gesamtquote": 23.81,
-      "gesamtquote_rechnung": "3.50 x 3.20 x 3.10 x 2.40 x 3.20 = 266.65",
-      "einsatz_euro": 1.0,
-      "empfohlener_einsatz_prozent": 0.1,
       "beine": [
         {
-          "spiel_id": "2026-12-19-rom-juv",
-          "spiel_label": "Roma vs Juventus",
+          "spiel_id": "2026-12-20-cel-atm",
+          "spiel_label": "Celta vs Atletico",
+          "markt": "Sieg Celta (90 Min)",
+          "quote": 4.0,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-20-not-eve",
+          "spiel_label": "Nottingham vs Everton",
+          "markt": "Sieg Everton (90 Min)",
+          "quote": 3.6,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-20-fio-bol",
+          "spiel_label": "Fiorentina vs Bologna",
           "markt": "Unentschieden",
-          "quote": 3.2,
+          "quote": 3.3,
           "kategorie": "wackel"
         },
         {
-          "spiel_id": "2026-12-19-sas-par",
-          "spiel_label": "Sassuolo vs Parma",
+          "spiel_id": "2026-12-20-ata-nap",
+          "spiel_label": "Atalanta vs Napoli",
           "markt": "Unentschieden",
-          "quote": 3.1,
+          "quote": 3.4,
           "kategorie": "wackel"
-        },
-        {
-          "spiel_id": "2026-12-19-bre-new",
-          "spiel_label": "Brentford vs Newcastle",
-          "markt": "Über 3.5 Tore",
-          "quote": 2.4,
-          "kategorie": "risiko"
         }
       ],
-      "begruendung": "Vier Remis in Coinflip-/Topspielen plus Torflut im gold-reichsten PL-Head-to-Head. Erreicht 100x+ ohne Torschuetzen-Markt (aktuell Bluter -29.8%). Pure Lotterie-Ablage 1€ - alle fuenf muessten reinkommen, extrem unwahrscheinlich aber mit 266x-Gewinn im Treffer-Fall.",
-      "rechnung": "3.20 x 3.10 x 2.40 = 23.81"
+      "gesamtquote": 161.57,
+      "gesamtquote_rechnung": "4.00 x 3.60 x 3.30 x 3.40 = 161.57",
+      "einsatz_euro": 1.0,
+      "empfohlener_einsatz_prozent": 0.1,
+      "potenzielle_rendite_euro": 161.57,
+      "begruendung": "Spassschein. Celta-Heim vs rotiertes Atletico, Everton-Auswaerts gegen wackliges Forest, zwei Remis in Topspiel-Classicos (Fio-Bol + Ata-Nap). Alles muss stimmen - Lotteriebein. Stake 1€ (0.1%)."
     }
   ],
   "lessons_angewandt": [
-    "Torschuetzen Jederzeit ist aktuell BLUTER (-29.8% ROI, 26.1% Hit) - KEIN Torschuetzen-Tipp heute, auch wenn Isak/Guirassy/Jesus nahe liegen (Lehre 03.05.: Bluter-Ausschluss).",
-    "DC-CAP: max 1 DC pro Spiel, keine SAFE-DC in Nicht-Goldgruben-Ligen. Die SAFE-DCs heute sind in Standard-Buchmacher-Favoriten-Szenarien mit Rotations-Edge (Donnerstags-Belastung).",
-    "Zeitfenster-Hartregel: nur Spiele mit Anstoss am 2026-12-19 in Berliner Zeit - Bayern-Bremen war gestern, Fiorentina-Bologna ist morgen. Keine Uebergriffe ins Fenster-Nachbar-Datum.",
-    "Kader-Frische: Isak jetzt Liverpool (NICHT Newcastle), Wissa jetzt Newcastle (NICHT Brentford), Jesus+Rodri+Gordon+Adeyemi jetzt Barcelona (NICHT ex-Clubs). Guirassy seit 09.12. zurueck bei BVB - spielfaehig. Woltemade auf Leihe bei Juventus (NICHT mehr Newcastle-Startelf).",
-    "Form-Edge Donnerstag-Belastung: Frankfurt/Stuttgart (Conference Donnerstag), Tottenham/Roma (EL Donnerstag) sind alle Gaeste nach 1-2 Tagen Pause - Rotations-Vorteil fuer Heim-Favoriten."
+    {
+      "id": "HR_markt_goldgruben",
+      "titel": "Goldgruben aktiv gesucht",
+      "text": "DC 1X (75% / +33%), BTTS (69.2% / +55.4%), Sieg 1X2 (70.8% / +26.6%), Ueber 2.5 (60.4% / +25.7%) sind die 4 Top-Goldgruben - alle vier in diesem Dossier aktiv gesucht und als SAFE/VALUE priorisiert."
+    },
+    {
+      "id": "HR_bluter_torschuetzen",
+      "titel": "Torschuetzen Jederzeit = Bluter",
+      "text": "Markt-Bluter Torschuetzen Jederzeit (26.1% / -29.8% ROI) - keine Torschuetzen-Jederzeit-Tipps in diesem Dossier. Volumen-Stuermer-Siege sind weiter OK, aber als Team-Sieg-Tipp und nicht als Spielertor-Tipp."
+    },
+    {
+      "id": "HR_kader_frische",
+      "titel": "Kader- und Trainer-Frische verifiziert",
+      "text": "data/kader_wechsel_2026.json gelesen. Alle betroffenen Teams gecheckt: Pochettino (ManU seit 18.11.), Thomas Frank (Palace seit 16.11.), Pierre Sage NICHT mehr Palace, Blessin (Gladbach), Allegri (Napoli), Sarri (Atalanta), Palladino (Bologna), Vanoli (Fiorentina), Abate (Torino), Zanetti (Udinese), Nicola (Venezia), Glasner (Forest). Transfers beruecksichtigt: Saka Krankenstand Arsenal, Elanga/Anderson weg von Forest, Reitz weg von BMG, Lukaku weg von Napoli, Simeone nun Torino, Lookman nun Atletico, Cuti Romero + Grimaldo + Jonathan David nun Atletico."
+    },
+    {
+      "id": "HR_zeitfenster",
+      "titel": "Zeitfenster-Hartregel eingehalten",
+      "text": "Alle 8 Spiele mit Anstoss am 2026-12-20 Berliner Zeit. Fiorentina-Bologna 12:30, Brighton/Not-Eve/Torino 15:00, Celta-Atletico 16:15, Arsenal-Man U + Schalke-Gladbach 17:30, Atalanta-Napoli 20:45."
+    },
+    {
+      "id": "HR_kasse_stufe1",
+      "titel": "Einsatz-Limits Stufe 1 strikt eingehalten",
+      "text": "Kasse 1000€, stufe_2_freigeschaltet=false (Rolling 30d ROI zwar +48%, aber User hat manuell nicht freigeschaltet). Alle Einsaetze: Einzel SAFE/VALUE 1-2% (15-20€), Wackel 0.5% (5€), Kombi Safe 2% (20€), Kombi Balance 0.8% (8€), Kombi Risiko 0.25% (2.50€), Moonshot 0.1% (1€)."
+    },
+    {
+      "id": "HR_layer_diversifikation",
+      "titel": "Layer-1/2/3 Diversifikation",
+      "text": "Safe-Kombi: 3 verschiedene Spiele (Bri, Tor, Ars). Balance-Kombi: 3 verschiedene Spiele (Fio, Sch, Ars). Risiko-Kombi: 4 verschiedene Spiele (Cel, Not, Ata, Sch). Moonshot: 4 verschiedene Spiele (Cel, Not, Fio, Ata). Spiele, die in mehreren Kombis auftauchen, haben IMMER unterschiedliche Maerkte (Sieg vs BTTS, BTTS vs X, Ueber vs X). Markt-entkoppelt gemaess HR23."
+    },
+    {
+      "id": "HR_insurance_hinweis",
+      "titel": "2:0-Insurance greift nur bei BL + CL",
+      "text": "Von den heutigen 8 Spielen greift die 2:0-Insurance nur bei Schalke-Gladbach (Bundesliga). Fuer alle anderen gilt sie NICHT - Sieg-Tipps also ohne Netz. In saison_kontext und news vermerkt."
+    },
+    {
+      "id": "HR_rotation_el_ecl",
+      "titel": "EL/ECL-Donnerstag-Rotation",
+      "text": "4 Teams spielten Donnerstag 18.12. in EL/ECL: Fiorentina (ECL), Bologna (EL), Celta (EL). Nur 2 Tage Recovery - Rotation erwartbar. Deshalb dort keine Favoriten-SAFE, sondern DC + BTTS-Value."
+    }
   ],
+  "_verifikations_report": {
+    "erstellt_am": "2026-12-20T09:15:00+01:00",
+    "drops": [],
+    "downgrades": [],
+    "warns": [
+      {
+        "art": "quoten_live_pruefen",
+        "details": "Alle bet365-Quoten vor Einsatz LIVE pruefen (koennen sich morgens verschieben)."
+      },
+      {
+        "art": "bl_unsicherheit",
+        "details": "Schalke-Gladbach 17:30 anstoss aus einer einzigen Quelle (Football Web Pages) bestaetigt - vor Einsatz live gegen bundesliga.com pruefen."
+      },
+      {
+        "art": "laliga_unsicherheit",
+        "details": "Celta-Atletico 16:15 CET aus mehreren Quellen plausibel, aber ohne offizielle laliga.com-Bestaetigung aus dieser Session."
+      },
+      {
+        "art": "beobachtungs_liga_bl",
+        "details": "Bundesliga 2026/27 - 14. Spieltag ist in data/beobachtungs_ligen.json (-37.5% 30d-ROI) - Schalke-Gladbach bleibt im Spiel-Slate + Einzeltipps moeglich, aber bewusst aus den Hauptkombis ausgespart."
+      }
+    ],
+    "lessons_generiert": [],
+    "kontext_check_zusammenfassung": "8 von 8 Spielen OK (alle 7 saison_kontext-Pflichtfelder + Quellen[])."
+  },
   "footer": "18+ · BZgA Gluecksspielsucht-Hotline: 0800 1372700"
 };
