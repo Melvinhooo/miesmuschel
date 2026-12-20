@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-12-20T06:16:36+00:00",
+  "letzte_berechnung": "2026-12-20T07:04:35+00:00",
   "gesamt": {
     "tipps": 283,
     "gewonnen": 179,

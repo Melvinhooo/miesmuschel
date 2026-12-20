@@ -592,7 +592,30 @@
           "clv_prozent": null,
           "clv_quelle": null
         }
-      ]
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": null,
+        "endstand": null,
+        "tore": [],
+        "drehung": {
+          "war_drehung": null,
+          "details": "Spiel verlegt auf So 20.12.2026 15:30 CET (Sofascore). Am 19.12. nicht angepfiffen."
+        },
+        "markt_resultate": {
+          "btts": null,
+          "ueber_1_5": null,
+          "ueber_2_5": null,
+          "ueber_3_5": null,
+          "halbzeit_endstand": null,
+          "kein_team_zu_null": null
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Spiel verschoben auf So 20.12.2026 15:30 CET (Sofascore). Tipps fre-stu-1/2/3 bleiben offen und werden morgen von der Auswertungs-Routine fuer 20.12. gezogen."
+        ],
+        "verschoben": true
+      }
     },
     {
       "id": "2026-12-19-uni-hof",
@@ -668,7 +691,30 @@
           "clv_prozent": null,
           "clv_quelle": null
         }
-      ]
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": null,
+        "endstand": null,
+        "tore": [],
+        "drehung": {
+          "war_drehung": null,
+          "details": "Spiel am 19.12.2026 nicht angepfiffen - Bundesliga-Spielplan fuehrt es an Spieltag 14 (18.-20.12.) ohne gesetzte Kickoff-Zeit vom Sa 15:30."
+        },
+        "markt_resultate": {
+          "btts": null,
+          "ueber_1_5": null,
+          "ueber_2_5": null,
+          "ueber_3_5": null,
+          "halbzeit_endstand": null,
+          "kein_team_zu_null": null
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Spiel verschoben; laut DFB/kicker neuer Termin So 20.12.2026 17:30 CET. Tipps uni-hof-1/2 bleiben offen und werden morgen von der Auswertungs-Routine fuer 20.12. gezogen."
+        ],
+        "verschoben": true
+      }
     },
     {
       "id": "2026-12-19-mil-com",
