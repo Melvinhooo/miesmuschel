@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-12-19T06:14:53+00:00",
+  "letzte_berechnung": "2026-12-20T06:16:36+00:00",
   "gesamt": {
     "tipps": 283,
     "gewonnen": 179,
@@ -3093,6 +3093,229 @@ window.__MIESMUSCHEL_STAT = {
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-19",
+      "gesamt": {
+        "tipps": 8,
+        "gewonnen": 7,
+        "verloren": 1,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 8.0,
+        "netto": 2.08,
+        "trefferquote": 87.5,
+        "roi_prozent": 26.0
+      },
+      "spiele": [
+        {
+          "id": "2026-12-19-bre-new",
+          "liga": "Premier League 2026/27 - Matchweek 16",
+          "heim": "Brentford FC",
+          "gast": "Newcastle United",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.55,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.55,
+              "kommentar": "BTTS: beide Teams trafen (Ouattara 4', Barnes 2x, Joelinton, Fernandez-Pardo)"
+            },
+            {
+              "markt": "Über 2.5 Tore",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.75,
+              "kommentar": "Ueber 2.5 Tore: 5 Tore"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-mil-com",
+          "liga": "Serie A 2026/27 - 16. Giornata",
+          "heim": "AC Milan",
+          "gast": "Como 1907",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Milan oder Unentschieden (Doppelte Chance 1X)",
+              "quote": 1.12,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.12,
+              "kommentar": "DC 1X (Milan/Draw): Milan Remis"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-liv-tot",
+          "liga": "Premier League 2026/27 - Matchweek 16",
+          "heim": "Liverpool FC",
+          "gast": "Tottenham Hotspur",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Liverpool oder Unentschieden (Doppelte Chance 1X)",
+              "quote": 1.13,
+              "kategorie": "safe",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.13,
+              "kommentar": "DC 1X (Liverpool/Draw): Liverpool gewinnt 2:1"
+            },
+            {
+              "markt": "Liverpool Sieg",
+              "quote": 1.73,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.73,
+              "kommentar": "Liverpool-Sieg: 2:1"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-rom-juv",
+          "liga": "Serie A 2026/27 - 16. Giornata",
+          "heim": "AS Roma",
+          "gast": "Juventus Turin",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.65,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "BTTS: Roma ohne Tor, Endstand 0:3"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-bar-rso",
+          "liga": "LaLiga 2026/27 - Jornada 17",
+          "heim": "FC Barcelona",
+          "gast": "Real Sociedad",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Barcelona Sieg",
+              "quote": 1.3,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.3,
+              "kommentar": "Barca-Sieg: 3:0"
+            },
+            {
+              "markt": "Über 2.5 Tore",
+              "quote": 1.5,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.5,
+              "kommentar": "Ueber 2.5 Tore: 3 Tore"
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe-Kombi 3er (Klassen-Favoriten Sieg)",
+          "kategorie": "safe",
+          "gesamtquote": 2.25,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Liverpool Sieg",
+              "quote": 1.73,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Barcelona Sieg",
+              "quote": 1.3,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi 4er (BTTS + Ueber-Mix)",
+          "kategorie": "balance",
+          "gesamtquote": 3.84,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Über 2.5 Tore",
+              "quote": 1.5,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko-Kombi 4er (Sieg + BTTS + Remis)",
+          "kategorie": "risk",
+          "gesamtquote": 4.96,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Milan Sieg",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Unentschieden",
+              "quote": 3.2,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Moonshot-Kombi 5er (4 Remis + Torflut)",
+          "kategorie": "moonshot",
+          "gesamtquote": 23.81,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Unentschieden",
+              "quote": 3.2,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Unentschieden",
+              "quote": 3.1,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Über 3.5 Tore",
+              "quote": 2.4,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-18",
       "gesamt": {

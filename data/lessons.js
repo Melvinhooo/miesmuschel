@@ -4915,7 +4915,35 @@ window.__MIESMUSCHEL_LESSONS = {
       "lesson": "AUSWERTUNG 18.12.2026: 2 von 3 Spielen klar Ueber 2.5 (Fro-Laz 2:6 = 8 Tore, Lec-Int 1:5 = 6 Tore). Beide Serie-A-Spiele. Bay-Wer blieb bei 2 Toren (siehe Lesson 1). Markt-Pattern: Ueber 2.5 in Serie A 16. Giornata 100% (2/2), BTTS JA 100% (2/2, Fro 2+Laz 6 / Lec 1+Int 5). Beide Serie-A-Spiele liefen als Favoriten-Walze - Inter/Lazio-Klassen-Edge gegen Krisen-Teams loeste nach HZ komplett auf. Lehre: in Serie A Dezember-Hochphase (16.-17. Giornata, pre-sosta) sind Klassen-Favoriten gegen Krisen-/Aufsteiger-Teams nicht mehr nur Sieg-Kandidaten, sondern Hochscoring-Kandidaten - Ueber 3.5 oder sogar Ueber 4.5 lohnt den Blick. Konsequenz: bei naechsten Serie-A-Dossiers vor der Winterpause 1-2 Ueber 3.5-Tipps auf Favoriten-vs-Krise-Konstellationen explizit testen, nicht nur Ueber 2.5. Stand Goldgruben weiter: Ueber 2.5 (HR 60.4%/+25.7%), bestaetigt.",
       "bezug_spiel_id": null,
       "angewendet_bei": []
+    },
+    {
+      "datum": "2026-12-20",
+      "kategorie": "HR12-20-1 Donnerstag-EL-Belastung-Edge 3/3 bestaetigt (8h)",
+      "lesson": "AUSWERTUNG 19.12.2026: alle drei Teams mit EL-Donnerstag-Belastung (MD6 am 17.12.) sind am Samstag ausgewaerts bzw. gegen frischen Gegner untergegangen - Frankfurt 1:4 bei Leverkusen (Burkardt-Auswechslung 84'), Tottenham 1:2 bei Liverpool, Roma 0:3 daheim gegen Juventus (9 Tage erholt). Die konsistente 3/3-Quote macht den Donnerstag-EL-Edge zum staerksten Rotations-Hebel des Dezember. Lehre: wenn ein Dossier EL-MD6-Belastung bei einem Gast feststellt und der Heim-Gegner 9+ Tage erholt ist, ist DC-1X-Tipp fast Pflichtfeld. Konsequenz: Routine darf diesen Edge in `saison_kontext.motivations_asymmetrie` noch staerker gewichten - besonders bei Topspielen wie Roma-Juve wo der Markt die Belastung nicht voll einpreist.",
+      "bezug_spiel_id": null,
+      "angewendet_bei": []
+    },
+    {
+      "datum": "2026-12-20",
+      "kategorie": "HR12-20-2 Topspiel-Rote-Karten-Cluster-Risiko bei BTTS/Ueber 2.5 (8f)",
+      "lesson": "AUSWERTUNG 19.12.2026: Leipzig-BVB 2:0 brach BTTS-Tipp (Stake 20€) und Ueber-2.5-Tipp (Stake 15€), weil BVB 2 Rote Karten kassierte (Anton 36', Ryerson 79' zweite Gelbe) und mit 9 Mann endete. Das Topspiel-Setup war offensiv-stark auf beiden Seiten, aber die Rote-Karte-Historie von BVB in Topspielen ist ein Dampener der Markt-These. Lehre: BTTS- und Ueber-2.5-Tipps auf BL-/PL-/Serie-A-Topspiele mit `kontext_check` = 'beide Teams offensiv' muessen zusaetzlich geprueft werden gegen die Foulanfaelligkeit der beiden Mannschaften. Rote-Karten in den letzten 5 Spielen bei einem Topspiel-Heimteam reduzieren BTTS-ROI deutlich. Konsequenz: in `saison_kontext` zusaetzliche Zeile `fouldisziplin_risiko` (Anzahl Rote Karten letzte 5 Spiele) ergaenzen, bei >=2 BTTS/Ueber-2.5 auf Wackel degradieren.",
+      "bezug_spiel_id": "2026-12-19-lei-dor",
+      "angewendet_bei": []
+    },
+    {
+      "datum": "2026-12-20",
+      "kategorie": "HR12-20-3 Volumen-Stuermer-Doppelpack-Cluster trotz Torschuetzen-Bluter (8g/8i)",
+      "lesson": "AUSWERTUNG 19.12.2026: fuenf Doppelpacke in 8 gespielten Partien - Raphinha (Barca), Afonso Moreira (Leverkusen), Nkunku (Leipzig), Harvey Barnes (Newcastle), Cody Gakpo (Liverpool). Zusaetzlich Hattrick-Nah bei Esposito/Thorstvedt/Dominguez (Sassuolo 3 Treffer). Das ist eine ausserordentliche Doppelpack-Dichte an einem Tag, auf dem Torschuetzen-Jederzeit aktueller Bluter (-29.8%) ist und das Dossier daher KEINEN Torschuetzen-Tipp hatte. Reality-Check: der Bluter-Status des Marktes kommt vermutlich aus Volumen-Stuermer-Tippen auf schwache/falsche Teams; in dieser Konstellation (Heim-Favorit mit stabilem Volumen-9er gegen EL-muedes/Untermittelfeld-Team) traeumt der Markt klar ueber 50% Hitrate. Lehre: das aktuelle 'Torschuetzen BLACKLIST' ist zu hart - der Markt waere in dieser Konstellation (Raphinha daheim gegen Sociedad etc.) klar VALUE-Kandidat gewesen. Konsequenz: Markt-Goldgruben-Analyse muss Markt-Typ-Pattern feiner aufteilen - 'Torschuetzen Heim-Favorit vs muedes Auswaerts-Team' lohnt eigene Teilstatistik.",
+      "bezug_spiel_id": null,
+      "angewendet_bei": []
+    },
+    {
+      "datum": "2026-12-20",
+      "kategorie": "HR12-20-4 Datum-Scope-Fehler durch falsche Anstoss-Zeit in der Routine (Prozess)",
+      "lesson": "AUSWERTUNG 19.12.2026: Freiburg-Stuttgart und Union-Hoffenheim standen mit Anstoss 'Sa 19.12. 15:30' im Tages-Dossier (5 Tipps insgesamt). Tatsaechlich spielen beide Partien laut DFB Datencenter und kicker am Sonntag 20.12. (Fre-Stu 15:30, Uni-Hof 17:30). Die Tages-Routine hat also 2 Spiele falsch zugeordnet - `validate_datum_scope` im Schema-Mapper greift nicht, weil die Routine den Anstoss-Zeitstempel bereits auf das falsche Datum setzt (JSON-Datum 19.12. + Anstoss 19.12. stimmen formal ueberein, die Realitaet weicht ab). Lehre: die Tages-Routine muss die echten Anstoss-Zeiten gegen eine authoritative Quelle (DFB Datencenter / kicker-Spielplan) pruefen - nicht nur gegen football-data (wenn da Spielplan abweicht) oder gegen Memory. Konsequenz: fuer die naechsten Dossiers in `master_tipps_routine.md` einen expliziten 'Anstoss-Realitaets-Check' Schritt einfuegen (kicker.de/<liga>/spieltag/<nr>). Betroffene Tipps bleiben `offen` und werden am 20.12. ueber die regulaere Auswertung mitentschieden.",
+      "bezug_spiel_id": null,
+      "angewendet_bei": []
     }
   ],
-  "stand": "2026-12-19T06:13:05+00:00"
+  "stand": "2026-12-20T06:16:33+00:00"
 };

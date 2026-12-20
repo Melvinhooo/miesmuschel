@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-19",
+  "stand": "2026-12-20",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -1249,6 +1249,28 @@
       "datum": "2026-08-14",
       "hinweis": "Aufgefallen bei Auswertung 18.12.2026: Frattesi trifft fuer Lazio beim 2:6 in Frosinone (Serie A 16. Giornata, 2. Halbzeit). Mittelfeldspieler mit Scoring-Volumen, in Rom unter Gattuso im System. Fuer Lazio-Torschuetzen-Tipps Option, wenn Torschuetzen-Markt aus dem Markt-Bluter rotiert.",
       "quelle": "https://www.inter.it/en/news/transfer-loan-frattesi-lazio-2026"
+    },
+    {
+      "spieler": "Dango Ouattara",
+      "nach": "Brentford FC",
+      "von": "AFC Bournemouth",
+      "datum": "2026-08",
+      "ablöse_mio": 42,
+      "rolle": "Rechter Fluegel / Volumen-Scorer",
+      "hinweis": "Aufgefallen bei Auswertung 19.12.2026: Ouattara erzielte die 1:0-Fuehrung in der 4. Minute gegen Newcastle (Endstand 1:4). Brentford-Club-Rekordtransfer von Bournemouth, 5-Jahres-Vertrag. Burkina-Faso-Nationalspieler. Fuer Brentford-Torschuetzen-Tipps aktive Option (neben Igor Thiago und Callum Wilson). Markt-Rolle: Flanken-Alternative + direkter Volumen-Torschuetze.",
+      "quelle": "https://www.skysports.com/football/news/11095/13413243/dango-ouattara-transfer-brentford-sign-bournemouth-forward-in-club-record-42m-deal",
+      "stand": "2026-12-20"
+    },
+    {
+      "spieler": "Matias Fernandez-Pardo",
+      "nach": "Newcastle United",
+      "von": "LOSC Lille",
+      "datum": "2026-09-01",
+      "ablöse_mio": 55,
+      "rolle": "Fluegel / Volumen-Backup-Stuermer",
+      "hinweis": "Aufgefallen bei Auswertung 19.12.2026: Fernandez-Pardo traf zum 1:4 (Minute 57) bei Brentford-Newcastle - viertes Newcastle-Tor nach Barnes-Doppelpack. Belgischer Rechtsfuss, 21 Jahre, Deadline-Day-Transfer von Lille fuer ~£51M (65 Mio Euro mit Boni laut Orange/Lille-Quelle). Achte Newcastle-Sommerverpflichtung 2026. Fuer Newcastle-Torschuetzen-Tipps aktive Option neben Wissa/Elanga - Volumen-Backup-Stuermer ist jetzt sehr tief (Isak/Gordon weg, Woltemade auf Juve-Leihe).",
+      "quelle": "https://www.newcastleunited.com/en/news/newcastle-united-sign-matias-fernandez-pardo",
+      "stand": "2026-12-20"
     }
   ],
   "trainer_2026_27": [
