@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-20",
+  "stand": "2026-12-21",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -595,6 +595,14 @@
       "datum": "2026-08-14",
       "hinweis": "Aufgefallen bei Auswertung 18.12.2026: Frattesi trifft fuer Lazio beim 2:6 in Frosinone (Serie A 16. Giornata). Leihe mit Kaufoption, offiziell seit 14.08.2026. NICHT mehr als Inter-Spieler tippen. Mittelfeldspieler mit Tor-Volumen - fuer Lazio-Torschuetzen-Tipps aktive Option, sobald Torschuetzen-Markt aus dem Bluter kommt.",
       "quelle": "https://www.inter.it/en/news/transfer-loan-frattesi-lazio-2026"
+    },
+    {
+      "spieler": "Leandro Trossard",
+      "von": "Arsenal FC",
+      "nach": "Besiktas",
+      "datum": "2026-07",
+      "hinweis": "Aufgefallen bei Auswertung 20.12.2026 (im Kontext Tzolis-Signing-Verifikation): Trossard im Sommer 2026 nach Besiktas abgegeben, Tzolis als Ersatz geholt. Nicht mehr als Arsenal-Torschuetze tippen.",
+      "quelle": "https://skysports.com/football/news/12040/13564283/arsenal-transfer-news-christos-tzolis-signs-in-34m-deal-from-club-brugge-as-replacement-for-leandro-trossard"
     }
   ],
   "zugaenge_neue_optionen": [
@@ -1271,6 +1279,15 @@
       "hinweis": "Aufgefallen bei Auswertung 19.12.2026: Fernandez-Pardo traf zum 1:4 (Minute 57) bei Brentford-Newcastle - viertes Newcastle-Tor nach Barnes-Doppelpack. Belgischer Rechtsfuss, 21 Jahre, Deadline-Day-Transfer von Lille fuer ~£51M (65 Mio Euro mit Boni laut Orange/Lille-Quelle). Achte Newcastle-Sommerverpflichtung 2026. Fuer Newcastle-Torschuetzen-Tipps aktive Option neben Wissa/Elanga - Volumen-Backup-Stuermer ist jetzt sehr tief (Isak/Gordon weg, Woltemade auf Juve-Leihe).",
       "quelle": "https://www.newcastleunited.com/en/news/newcastle-united-sign-matias-fernandez-pardo",
       "stand": "2026-12-20"
+    },
+    {
+      "spieler": "Christos Tzolis",
+      "nach": "Arsenal FC",
+      "von": "Club Brugge KV",
+      "datum": "2026-07-23",
+      "ablöse_mio": 40,
+      "hinweis": "Aufgefallen bei Auswertung 20.12.2026: Tzolis traf 7' beim 3:2 Arsenal-ManU - 1. Arsenal-Tor. Griechischer Linksfluegel, laengerfristiger Vertrag (bis 2030-31). Ersetzt Trossard. Fuer Torschuetzen-Tipps Arsenal aktive Option Fluegel/zweite-Linie.",
+      "quelle": "https://skysports.com/football/news/12040/13564283/arsenal-transfer-news-christos-tzolis-signs-in-34m-deal-from-club-brugge-as-replacement-for-leandro-trossard"
     }
   ],
   "trainer_2026_27": [
