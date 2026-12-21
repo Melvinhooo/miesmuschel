@@ -41,15 +41,16 @@
       "tipps": [
         {
           "id": "che-avl-1",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Chelsea oder Remis (Doppelte Chance)",
-          "quote": 1.30,
+          "quote": 1.3,
           "edge_prozent": 5.0,
           "faire_quote": 1.24,
           "empfohlener_einsatz_prozent": 2.0,
           "einsatz_euro": 20.0,
-          "begruendung": "Goldgrube DC 1X (73.1% Hitrate / +42.1% ROI aus Bilanz). Chelsea daheim mit erhoehter Pre-Weihnachts-Motivation (Sky-Hauptspiel, Alonso unter Druck), Villa reist mit Mittelfeld-Lazarett (Kamara/McGinn/Tielemans/Luiz/Onana out) an. Edge: Chelsea verloren 2026/27 bisher nur selten zweimal in Folge nach einer Hausniederlage. DC deckt auch ein 1:1 ab, falls Alonsos Defense wie zuletzt 'reeks'. Stake 20EUR (2% der 1000EUR-Kasse Stufe 1).",
-          "rang": 1
+          "begruendung": "Goldgrube DC 1X (73.1% Hitrate / +42.1% ROI aus Bilanz). Chelsea daheim mit erhoehter Pre-Weihnachts-Motivation (Sky-Hauptspiel, Alonso unter Druck), Villa reist mit Mittelfeld-Lazarett (Kamara/McGinn/Tielemans/Luiz/Onana out) an. Edge: Chelsea verloren 2026/27 bisher nur selten zweimal in Folge nach einer Hausniederlage. DC deckt auch ein 1:1 ab, falls Alonsos Defense wie zuletzt 'reeks'. Stake 20EUR (2% der 1000EUR-Kasse Stufe 1). [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> safe->value]",
+          "rang": 1,
+          "_saison_kontext_sanity_downgrade": true
         },
         {
           "id": "che-avl-2",
@@ -57,7 +58,7 @@
           "markt": "Beide Teams treffen",
           "quote": 1.75,
           "edge_prozent": 8.0,
-          "faire_quote": 1.60,
+          "faire_quote": 1.6,
           "empfohlener_einsatz_prozent": 1.5,
           "einsatz_euro": 15.0,
           "begruendung": "Goldgrube BTTS (71.4% Hitrate / +57.5% ROI aus Bilanz). Chelsea-Defense hat laut livescore-Analyse einen 'Reek'-Status - seit Kalenderwechsel keine PL-Mannschaft mehr Gegentore kassiert (43). Villa trifft trotz Form-Krise im Schnitt (4:4 vs ManU, 2:2 vs Brentford, 1:1 vs PSG). Ex-Chelseaner Jackson und Goretzka als zentrale 9er/Volume-Option plus Guessand haben Treff-Potenzial gegen schwankende Chelsea-Innenverteidigung. Stake 15EUR (1.5%).",
@@ -79,7 +80,7 @@
           "id": "che-avl-4",
           "kategorie": "wackel",
           "markt": "Chelsea Sieg (90 Min)",
-          "quote": 2.00,
+          "quote": 2.0,
           "edge_prozent": 3.0,
           "faire_quote": 1.94,
           "empfohlener_einsatz_prozent": 0.5,
@@ -98,7 +99,7 @@
       "spiel_label": "Chelsea vs Aston Villa",
       "kategorie": "safe",
       "markt": "Chelsea oder Remis (Doppelte Chance)",
-      "quote": 1.30,
+      "quote": 1.3,
       "einsatz_euro": 20.0,
       "empfohlener_einsatz_prozent": 2.0,
       "begruendung": "Goldgrube DC 1X (73.1% / +42.1%). Chelsea daheim, Villa mit Mittelfeld-Lazarett. Stake 20EUR (2%).",
@@ -134,7 +135,7 @@
       "spiel_label": "Chelsea vs Aston Villa",
       "kategorie": "wackel",
       "markt": "Chelsea Sieg (90 Min)",
-      "quote": 2.00,
+      "quote": 2.0,
       "einsatz_euro": 5.0,
       "empfohlener_einsatz_prozent": 0.5,
       "begruendung": "Coinflip-Favorit Chelsea daheim, Villa-Mittelfeld-Lazarett. 2:0-Insurance greift NICHT (PL). Wackel-Stake 5EUR (0.5%).",
@@ -166,8 +167,14 @@
     "drops": [],
     "downgrades": [],
     "warns": [
-      {"art": "quoten_hinweis", "details": "Alle Quoten sind Schaetzungen aus WebSearch-Aggregator-Abgleich (Bettingodds.com: Chelsea 1/1 evens). Vor Einsatz bei bet365 live pruefen."},
-      {"art": "quelle_blockiert", "details": "football-data.org API ueber Agent-Proxy nicht erreichbar - alle Fixture-Daten per WebSearch verifiziert"}
+      {
+        "art": "quoten_hinweis",
+        "details": "Alle Quoten sind Schaetzungen aus WebSearch-Aggregator-Abgleich (Bettingodds.com: Chelsea 1/1 evens). Vor Einsatz bei bet365 live pruefen."
+      },
+      {
+        "art": "quelle_blockiert",
+        "details": "football-data.org API ueber Agent-Proxy nicht erreichbar - alle Fixture-Daten per WebSearch verifiziert"
+      }
     ],
     "checks_ok": [
       "1. Halluzinations-Check: Keine Spielertor-Tipps (Markt Bluter) - keine veralteten Zuordnungen moeglich",
