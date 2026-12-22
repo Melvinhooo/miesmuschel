@@ -4967,7 +4967,25 @@ window.__MIESMUSCHEL_LESSONS = {
       "kategorie": "Late-Goal-Cluster Volle-Analyse 8g-8f",
       "lesson": "HR12-21-4: 20.12. Late-Goal-Cluster-Fortsetzung - Odgaard 87' (Fiorentina-Bologna 1:3), Ayhan 90+4' (Schalke-Gladbach 2:1 Last-Minute-Sieg, 1. Senioren-Tor), zwei Fernandes-Treffer 45+4'/52' um HZ (Arsenal-ManU). 4 von 8 Spielen hatten mindestens ein Tor nach Minute 80. Verstaerkt HR11-25-4 (CL-MD5 9/16 Tore nach Min 55), HR10-19-3 (9/10 Spiele Min 75+), HR08-22-3 (3/4 Tore Min 68+). Konsequenz: BTTS-Goldgrube auch bei HZ-0:0 nicht upwards abschreiben, und Volume-Backup-Stuermer (Ayhan, Minteh als Sub-Hit heute) weiter aktiv scouten.",
       "bezug_spiel_id": "2026-12-20-sch-bmg"
+    },
+    {
+      "datum": "2026-12-22",
+      "kategorie": "Alonso-Chelsea-Krise Reality-Check 8d-8e",
+      "lesson": "HR12-22-1: Chelsea 0:2 vs Villa (21.12. Heim) brach alle vier Chelsea-Tipps (DC 1X @1.30, BTTS, Ueber 2.5, Chelsea-Sieg @2.00) - Total 55EUR Stake auf 0 Hit. Kontext: Xabi Alonso jetzt 7 Niederlagen in 17 PL-Spielen (2. Chelsea-Trainer dieses Jahrhunderts mit diesem Negativ-Stand), Chelsea-Defense 'reeks' erneut bestaetigt (Villa 2:0 vor der Pause durch Alysson 9'/37'). Chelsea-eigener saison_kontext nannte 'Coinflip-Favorit' - der war in Realitaet Underdog. Regel: Chelsea-Heim als DC-1X-Goldgrube waehrend Alonso-Negativserie (>5 PL-Niederlagen in rolling 10) NICHT mehr setzen - Goldgrube-Status nicht blind uebernehmen ohne Trainer-Form-Check.",
+      "bezug_spiel_id": "2026-12-21-che-avl"
+    },
+    {
+      "datum": "2026-12-22",
+      "kategorie": "Volume-Underdog 10-Mann-Pattern 8g",
+      "lesson": "HR12-22-2: Villa gewann 2:0 bei Chelsea trotz Joao-Gomes-Rot in der 2. HZ - Villa jetzt 12 Liga-Spiele ungeschlagen (laengste Serie seit 2009), Mittelfeld-Lazarett (Kamara/McGinn/Tielemans/Luiz/Onana) wurde durch Manzambi+Goretzka-Mittelfeld-Achse kompensiert. Lazarett-Argument als Fade-Kandidat war falsch kalibriert. Konsequenz: Lange Unbeaten-Runs (10+ Spiele) schlagen Lazarett-Argumente in der Motivations-Asymmetrie-Berechnung - zukuenftig in saison_kontext explizit vermerken, wenn Gegner im 10+ Unbeaten-Run ist, egal wie viele Verletzte.",
+      "bezug_spiel_id": "2026-12-21-che-avl"
+    },
+    {
+      "datum": "2026-12-22",
+      "kategorie": "Villa-Torschuetze Kader-Frische 8i",
+      "lesson": "HR12-22-3: Alysson (Villa-Winger, Jan-2026-Zugang von Gremio) + Johan Manzambi (Villa-Mittelfeld, £59.5m-Rekord-Sommer-Zugang von Freiburg) waren beim 0:2 bei Chelsea das Villa-Torschuetzen-/Vorlagen-Duo (Alysson 2 Tore, Manzambi 2 Assists) - beide fehlten in kader_wechsel_2026.json und wurden deshalb nie als Villa-Volume-Optionen gescoutet. Beide heute ergaenzt. Pattern: nach Watkins-Abgang (Al Hilal) und Jackson-noch-im-Anlauf uebernehmen Alysson + Rogers (letzterer bei Chelsea) + Goretzka das Torschuetzen-Volumen bei Villa. Zukuenftig bei Villa-Torschuetzen-Markt Alysson + Goretzka aktiv scouten sobald der Markt nicht mehr Bluter-Status hat.",
+      "bezug_spiel_id": "2026-12-21-che-avl"
     }
   ],
-  "stand": "2026-12-20T06:16:33+00:00"
+  "stand": "2026-12-22"
 };

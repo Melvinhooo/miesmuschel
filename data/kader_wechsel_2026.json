@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-21",
+  "stand": "2026-12-22",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -1288,6 +1288,25 @@
       "ablöse_mio": 40,
       "hinweis": "Aufgefallen bei Auswertung 20.12.2026: Tzolis traf 7' beim 3:2 Arsenal-ManU - 1. Arsenal-Tor. Griechischer Linksfluegel, laengerfristiger Vertrag (bis 2030-31). Ersetzt Trossard. Fuer Torschuetzen-Tipps Arsenal aktive Option Fluegel/zweite-Linie.",
       "quelle": "https://skysports.com/football/news/12040/13564283/arsenal-transfer-news-christos-tzolis-signs-in-34m-deal-from-club-brugge-as-replacement-for-leandro-trossard"
+    },
+    {
+      "spieler": "Alysson",
+      "von": "Gremio",
+      "nach": "Aston Villa",
+      "datum": "2026-01-01",
+      "hinweis": "Brasilianischer Teenager-Winger (Alysson Edward Franco da Rocha dos Santos), ~£10.4m. Debuet 11.02.2026. Aufgefallen bei Auswertung 22.12.2026: Doppelpack 9'/37' beim 0:2-Auswaerts-Sieg bei Chelsea (beide Vorlagen Manzambi) - Villa-Volume-Torschuetzen-Option auf den Fluegeln, als Torschuetzen-Jederzeit weiter aktiv scoutbar sobald Markt nicht mehr Bluter-Status hat.",
+      "quelle": "https://www.livescore.com/en/news/football/premier-league/alysson-following-morgan-rogers-footsteps-as-aston-villas-gamble-10m-pays-off-claret-villans/",
+      "stand": "2026-12-22"
+    },
+    {
+      "spieler": "Johan Manzambi",
+      "von": "SC Freiburg",
+      "nach": "Aston Villa",
+      "datum": "2026-07-17",
+      "ablöse_mio": 59.5,
+      "hinweis": "Klub-Rekord-Transfer, 20-jaehriger Schweizer Mittelfeldspieler. Villa schlug Newcastle (dort £49m-Angebot). Als Tielemans-Ersatz und Onana-Backup in Startelf. Aufgefallen bei Auswertung 22.12.2026: 2 Assists beim 0:2 bei Chelsea (beide Alysson-Tore 9'/37'). Villa-Set-Piece-/Chancen-Kreator, Volume-Vorlagen-Option.",
+      "quelle": "https://skysports.com/football/news/11095/13564492/johan-manzambi-aston-villa-sign-newcastle-target-from-freiburg-in-club-record-59-5m-deal",
+      "stand": "2026-12-22"
     }
   ],
   "trainer_2026_27": [

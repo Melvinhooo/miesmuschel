@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-21T06:15:06+00:00",
+  "stand": "2026-12-22T06:11:50+00:00",
   "kriterium": "ROI > 15.0% ODER (Trefferquote >= 65.0% UND ROI > 0%) bei min. 5 Tipps",
   "wirkung": "Schema-Mapper bestaetigt SAFE-Tipps in diesen Ligen. Andere SAFE-Tipps werden auf VALUE downgegradet wenn der Markt-Typ nicht in markt_goldgruben.json ist (Hebel C ROI-Sanierung 04.05.).",
   "ligen": [
@@ -44,13 +44,6 @@
       "trefferquote": 100.0,
       "roi_prozent": 42.5,
       "netto": 1.7
-    },
-    {
-      "liga": "Premier League 2026/27 - Matchweek 16",
-      "tipps": 5,
-      "trefferquote": 100.0,
-      "roi_prozent": 35.0,
-      "netto": 1.75
     },
     {
       "liga": "UEFA Conference League 2026/27 - Ligaphase Spieltag 6",

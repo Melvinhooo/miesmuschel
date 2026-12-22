@@ -1,38 +1,38 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-12-21T06:15:05+00:00",
+  "letzte_berechnung": "2026-12-22T06:11:50+00:00",
   "gesamt": {
-    "tipps": 261,
+    "tipps": 265,
     "gewonnen": 168,
-    "verloren": 81,
+    "verloren": 85,
     "push": 0,
     "offen": 12,
-    "einsatz": 249.0,
-    "netto": 64.98,
-    "trefferquote": 67.5,
-    "roi_prozent": 26.1
+    "einsatz": 253.0,
+    "netto": 60.98,
+    "trefferquote": 66.4,
+    "roi_prozent": 24.1
   },
   "letzte_30_tage": {
-    "tipps": 93,
+    "tipps": 97,
     "gewonnen": 70,
-    "verloren": 23,
+    "verloren": 27,
     "push": 0,
     "offen": 0,
-    "einsatz": 93.0,
-    "netto": 46.31,
-    "trefferquote": 75.3,
-    "roi_prozent": 49.8
+    "einsatz": 97.0,
+    "netto": 42.31,
+    "trefferquote": 72.2,
+    "roi_prozent": 43.6
   },
   "letzte_90_tage": {
-    "tipps": 261,
+    "tipps": 265,
     "gewonnen": 168,
-    "verloren": 81,
+    "verloren": 85,
     "push": 0,
     "offen": 12,
-    "einsatz": 249.0,
-    "netto": 64.98,
-    "trefferquote": 67.5,
-    "roi_prozent": 26.1
+    "einsatz": 253.0,
+    "netto": 60.98,
+    "trefferquote": 66.4,
+    "roi_prozent": 24.1
   },
   "nach_liga": {
     "Bundesliga 2026/27 - 6. Spieltag": {
@@ -531,15 +531,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 59.6
     },
     "Premier League 2026/27 - Matchweek 16": {
-      "tipps": 5,
+      "tipps": 9,
       "gewonnen": 5,
-      "verloren": 0,
+      "verloren": 4,
       "push": 0,
       "offen": 0,
-      "einsatz": 5.0,
-      "netto": 1.75,
-      "trefferquote": 100.0,
-      "roi_prozent": 35.0
+      "einsatz": 9.0,
+      "netto": -2.25,
+      "trefferquote": 55.6,
+      "roi_prozent": -25.0
     },
     "LaLiga 2026/27 - Jornada 17": {
       "tipps": 1,
@@ -643,15 +643,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 75.0
     },
     "Über 2.5 Tore": {
-      "tipps": 16,
+      "tipps": 17,
       "gewonnen": 8,
-      "verloren": 6,
+      "verloren": 7,
       "push": 0,
       "offen": 2,
-      "einsatz": 14.0,
-      "netto": 4.36,
-      "trefferquote": 57.1,
-      "roi_prozent": 31.1
+      "einsatz": 15.0,
+      "netto": 3.36,
+      "trefferquote": 53.3,
+      "roi_prozent": 22.4
     },
     "Unter 3.5 Tore": {
       "tipps": 4,
@@ -753,15 +753,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -100.0
     },
     "Beide Teams treffen": {
-      "tipps": 14,
+      "tipps": 15,
       "gewonnen": 10,
-      "verloren": 4,
+      "verloren": 5,
       "push": 0,
       "offen": 0,
-      "einsatz": 14.0,
-      "netto": 8.05,
-      "trefferquote": 71.4,
-      "roi_prozent": 57.5
+      "einsatz": 15.0,
+      "netto": 7.05,
+      "trefferquote": 66.7,
+      "roi_prozent": 47.0
     },
     "Doppelte Chance ManUnited oder Remis": {
       "tipps": 1,
@@ -2467,30 +2467,52 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 0.25,
       "trefferquote": 100.0,
       "roi_prozent": 25.0
+    },
+    "Chelsea oder Remis (Doppelte Chance)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
+    },
+    "Chelsea Sieg (90 Min)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
     }
   },
   "nach_markt_typ": {
     "Doppelte Chance": {
-      "tipps": 43,
+      "tipps": 44,
       "gewonnen": 35,
-      "verloren": 5,
+      "verloren": 6,
       "push": 0,
       "offen": 3,
-      "einsatz": 40.0,
-      "netto": 13.0,
-      "trefferquote": 87.5,
-      "roi_prozent": 32.5
+      "einsatz": 41.0,
+      "netto": 12.0,
+      "trefferquote": 85.4,
+      "roi_prozent": 29.3
     },
     "Ueber 2.5 Tore": {
-      "tipps": 45,
+      "tipps": 46,
       "gewonnen": 25,
-      "verloren": 16,
+      "verloren": 17,
       "push": 0,
       "offen": 4,
-      "einsatz": 41.0,
-      "netto": 8.91,
-      "trefferquote": 61.0,
-      "roi_prozent": 21.7
+      "einsatz": 42.0,
+      "netto": 7.91,
+      "trefferquote": 59.5,
+      "roi_prozent": 18.8
     },
     "Unter 3.5 Tore": {
       "tipps": 4,
@@ -2504,15 +2526,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 30.0
     },
     "Sieg (1X2 / ML)": {
-      "tipps": 47,
+      "tipps": 48,
       "gewonnen": 32,
-      "verloren": 13,
+      "verloren": 14,
       "push": 0,
       "offen": 2,
-      "einsatz": 45.0,
-      "netto": 12.95,
-      "trefferquote": 71.1,
-      "roi_prozent": 28.8
+      "einsatz": 46.0,
+      "netto": 11.95,
+      "trefferquote": 69.6,
+      "roi_prozent": 26.0
     },
     "Torschuetzen Jederzeit": {
       "tipps": 24,
@@ -2526,15 +2548,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -29.8
     },
     "Beide Teams treffen": {
-      "tipps": 14,
+      "tipps": 15,
       "gewonnen": 10,
-      "verloren": 4,
+      "verloren": 5,
       "push": 0,
       "offen": 0,
-      "einsatz": 14.0,
-      "netto": 8.05,
-      "trefferquote": 71.4,
-      "roi_prozent": 57.5
+      "einsatz": 15.0,
+      "netto": 7.05,
+      "trefferquote": 66.7,
+      "roi_prozent": 47.0
     },
     "Beide Teams treffen JA": {
       "tipps": 8,
@@ -2693,37 +2715,37 @@ window.__MIESMUSCHEL_STAT = {
   },
   "nach_quoten_range": {
     "1.00-1.50": {
-      "tipps": 125,
+      "tipps": 126,
       "gewonnen": 99,
-      "verloren": 20,
+      "verloren": 21,
       "push": 0,
       "offen": 6,
-      "einsatz": 119.0,
-      "netto": 35.68,
-      "trefferquote": 83.2,
-      "roi_prozent": 30.0
+      "einsatz": 120.0,
+      "netto": 34.68,
+      "trefferquote": 82.5,
+      "roi_prozent": 28.9
     },
     "1.50-2.00": {
-      "tipps": 107,
+      "tipps": 109,
       "gewonnen": 62,
-      "verloren": 40,
+      "verloren": 42,
       "push": 0,
       "offen": 5,
-      "einsatz": 102.0,
-      "netto": 30.45,
-      "trefferquote": 60.8,
-      "roi_prozent": 29.9
+      "einsatz": 104.0,
+      "netto": 28.45,
+      "trefferquote": 59.6,
+      "roi_prozent": 27.4
     },
     "2.00-3.00": {
-      "tipps": 21,
+      "tipps": 22,
       "gewonnen": 5,
-      "verloren": 15,
+      "verloren": 16,
       "push": 0,
       "offen": 1,
-      "einsatz": 20.0,
-      "netto": -3.85,
-      "trefferquote": 25.0,
-      "roi_prozent": -19.2
+      "einsatz": 21.0,
+      "netto": -4.85,
+      "trefferquote": 23.8,
+      "roi_prozent": -23.1
     },
     "3.00+": {
       "tipps": 8,
@@ -2739,15 +2761,15 @@ window.__MIESMUSCHEL_STAT = {
   },
   "nach_kategorie": {
     "value": {
-      "tipps": 140,
+      "tipps": 143,
       "gewonnen": 87,
-      "verloren": 46,
+      "verloren": 49,
       "push": 0,
       "offen": 7,
-      "einsatz": 133.0,
-      "netto": 34.27,
-      "trefferquote": 65.4,
-      "roi_prozent": 25.8
+      "einsatz": 136.0,
+      "netto": 31.27,
+      "trefferquote": 64.0,
+      "roi_prozent": 23.0
     },
     "safe": {
       "tipps": 67,
@@ -2761,15 +2783,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 29.7
     },
     "wackel": {
-      "tipps": 52,
+      "tipps": 53,
       "gewonnen": 25,
-      "verloren": 24,
+      "verloren": 25,
       "push": 0,
       "offen": 3,
-      "einsatz": 49.0,
-      "netto": 10.14,
-      "trefferquote": 51.0,
-      "roi_prozent": 20.7
+      "einsatz": 50.0,
+      "netto": 9.14,
+      "trefferquote": 50.0,
+      "roi_prozent": 18.3
     },
     "risk": {
       "tipps": 2,
@@ -2802,15 +2824,15 @@ window.__MIESMUSCHEL_STAT = {
   "saisons": {
     "aktuelle_saison": "2026/27",
     "gesamt": {
-      "tipps": 261,
+      "tipps": 265,
       "gewonnen": 168,
-      "verloren": 81,
+      "verloren": 85,
       "push": 0,
       "offen": 12,
-      "einsatz": 249.0,
-      "netto": 64.98,
-      "trefferquote": 67.5,
-      "roi_prozent": 26.1
+      "einsatz": 253.0,
+      "netto": 60.98,
+      "trefferquote": 66.4,
+      "roi_prozent": 24.1
     },
     "kasse": {
       "name": "2026/27",
@@ -2847,21 +2869,79 @@ window.__MIESMUSCHEL_STAT = {
         "start": "2026-08-22",
         "ende": "2027-06-30",
         "bilanz": {
-          "tipps": 261,
+          "tipps": 265,
           "gewonnen": 168,
-          "verloren": 81,
+          "verloren": 85,
           "push": 0,
           "offen": 12,
-          "einsatz": 249.0,
-          "netto": 64.98,
-          "trefferquote": 67.5,
-          "roi_prozent": 26.1
+          "einsatz": 253.0,
+          "netto": 60.98,
+          "trefferquote": 66.4,
+          "roi_prozent": 24.1
         },
         "ist_aktuell": true
       }
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-21",
+      "gesamt": {
+        "tipps": 4,
+        "gewonnen": 0,
+        "verloren": 4,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 4.0,
+        "netto": -4.0,
+        "trefferquote": 0.0,
+        "roi_prozent": -100.0
+      },
+      "spiele": [
+        {
+          "id": "2026-12-21-che-avl",
+          "liga": "Premier League 2026/27 - Matchweek 16",
+          "heim": "Chelsea FC",
+          "gast": "Aston Villa",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Chelsea oder Remis (Doppelte Chance)",
+              "quote": 1.3,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "DC 1X verloren: Villa gewann 2-0 bei Chelsea (Alysson 9', 37')."
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "BTTS NEIN: Chelsea erzielte kein Tor (Endstand 0:2)."
+            },
+            {
+              "markt": "Über 2.5 Tore",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Nur 2 Tore (0:2) - Ueber 2.5 verloren."
+            },
+            {
+              "markt": "Chelsea Sieg (90 Min)",
+              "quote": 2.0,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Chelsea-Sieg verloren (0:2). 2:0-Insurance greift NICHT in PL und Chelsea lag ohnehin nie vorne."
+            }
+          ]
+        }
+      ],
+      "kombis": []
+    },
     {
       "datum": "2026-12-20",
       "gesamt": {
