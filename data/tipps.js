@@ -1,93 +1,77 @@
 // Auto-generiert
 window.__MIESMUSCHEL_TIPPS = {
-  "datum": "2026-12-21",
-  "erstellt_am": "2026-12-21T12:40:00+01:00",
+  "datum": "2026-12-22",
+  "erstellt_am": "2026-12-22T13:36:00+01:00",
   "modus": "tag",
-  "hinweis": "Watchdog-Recovery (Mo-Fr 14:30): Hauptroutine 13:30 hat nicht geliefert. Nur EIN Spiel im Fenster heute - Chelsea vs Aston Villa 21:00 Berlin als Matchweek-16-Abschluss der Premier League. Alle grossen Liga-Betriebe (Serie A/LaLiga/Ligue 1/Bundesliga/2. BL) sind in oder vor der Winterpause - Serie A endete Sa 20.12., LaLiga Athletic-Betis war So 20.12. (nicht heute). Supercoppa Italiana Inter-Lazio ist Di 22.12., nicht heute. Deshalb KEINE Kombis moeglich (Layer-1 hart: max 1 Bein pro Spiel pro Kombi -> bei 1 Spiel keine Kombi machbar). Lieber ein ehrliches Mini-Dossier mit 4 Einzeltipps auf dieses eine Match als erfundene Zusatzspiele. Kasse 1000EUR, Stufe 1 aktiv (Stufe-2-Freischaltung nicht erreicht).",
+  "hinweis": "Watchdog-Recovery nach Ausfall der 13:30-Hauptroutine (Mo-Fr). Heute (Di 22.12.) ist in Europa Winterpause-Luecke zwischen Jahresende-Spieltag und Boxing Day: Bundesliga/LaLiga/Serie A/Ligue 1 pausieren (letzte Spiele 19.-21.12.), Premier League spielte gestern Mo Chelsea-Villa (16. Spieltag), naechster PL-Termin Boxing Day 26.12. DFB-Pokal-Achtelfinale war 1./2.12., Carabao-Cup-Viertelfinale 15.-17.12. - alles rum. Einziges Spiel mit Top-Europa-Team im Fenster: Sporting CP (CL-Teilnehmer 2026/27, Primeira-Liga-Topscorer Luis Suarez) vs. Estoril Praia in der Primeira Liga Portugal - nachgeholte Jornada-Partie am Dienstag. Portugal Primeira Liga ist NICHT Teil der aktiven Ligen-Whitelist (CLAUDE.md), deshalb max VALUE und keine Hauptkombis - Mapper darf gerne weiter degradieren. Kasse Stufe 1 (1000EUR, stufe_2_freigeschaltet=false), Einsaetze 10-20EUR fuer VALUE. Quoten bei bet365 live pruefen.",
   "spiele": [
     {
-      "id": "2026-12-21-che-avl",
-      "liga": "Premier League 2026/27 - Matchweek 16",
-      "heim": "Chelsea FC",
-      "gast": "Aston Villa",
-      "anstoss": "2026-12-21T21:00:00+01:00",
-      "stadion": "Stamford Bridge, London",
+      "id": "2026-12-22-spo-est",
+      "liga": "Primeira Liga Portugal 2026/27 (ausserhalb aktiver Whitelist - Beobachtung)",
+      "heim": "Sporting CP",
+      "gast": "Estoril Praia",
+      "anstoss": "2026-12-22T21:45:00+01:00",
+      "stadion": "Estadio Jose Alvalade, Lissabon",
       "saison_kontext": {
-        "parallel_heim": "keine - Chelsea ist in der CL-Ligaphase (naechster Spieltag 20.-22.01.2027), diese Woche nur Montagsspiel",
-        "parallel_gast": "keine aktuell - Aston Villa spielte CL MD6 am 08.12.2026 (1:1 vs PSG, Goretzka 36'), naechster CL-Spieltag 20.-22.01.2027. Winterpause im Europapokal.",
-        "saisonziel_heim": "Top-6 / CL-Quali-Kampf. Chelsea unter Xabi Alonso (seit 01.07.2026, 4-Jahres-Vertrag) in schwankender Form - zwischen Platz 5 und 8 je nach Spieltag. Chelsea sind laut Analysten der groesste xG-Ueberperformer der Liga (+6.26), gleichzeitig toerlichste Mannschaft (F20 A20 nach ~15 Spielen).",
-        "saisonziel_gast": "Obere Tabellenhaelfte / EL-Quali. Aston Villa unter Unai Emery in Form-Krise - 4-spieliger Sieglos-Lauf Ende November mit 4:4 vs Manchester United und offengelegten Defensivproblemen. Platz ca. 9-12.",
-        "motivations_asymmetrie": "Beide Teams haben Druck - Chelsea daheim gegen letzten Matchweek-Abschluss, Alonsos Kredit bei Dauerkrise unter Druck. Villa Auswaerts bei defensivem Topscorer-Gegner, Mittelfeld-Lazarett (Kamara, McGinn, Tielemans, Luiz, Onana Knie-OP). Leichter Heim-Edge fuer Chelsea aber kein klarer Favorit - Markt Chelsea-Sieg bei ~2.00 ist Coinflip-naher Favorit.",
-        "recovery_heim": "Chelsea 9 Tage seit letztem PL-Spiel (12.12. vs Man City), dazwischen CL-Ligaphase MD6 (unklar, letzter Rhythmus-Pflichttermin), sehr erholt",
-        "recovery_gast": "Villa 13 Tage seit CL-MD6 1:1 vs PSG (08.12.2026), 1 PL-Spiel dazwischen. Erholt aber Mittelfeld-Lazarett haelt an.",
+        "parallel_heim": "Champions League Ligaphase 2026/27 bereits weitgehend abgewickelt (letzte Ligaphase-Spieltage Anfang/Mitte Dezember), naechste EU-Runde erst Februar - keine akute Doppelbelastung am 22.12.",
+        "parallel_gast": "keine - Estoril nur Primeira Liga (keine EU-Teilnahme, Taca de Portugal ggf. vor/nach Winter)",
+        "saisonziel_heim": "Titel-Verteidigung bzw. Top 2 (Vize) + CL-Quali 2027/28. Sporting 25/26 Vize mit 82 Pkt",
+        "saisonziel_gast": "Klassenerhalt. Estoril nach fruehen Primeira-Liga-Snapshots 2026/27 im Tabellenkeller (ca. Platz 17-18 laut Football Web Pages / PredictZ)",
+        "motivations_asymmetrie": "Klarer Klassen-Mismatch: CL-Teilnehmer vs. Abstiegskandidat, zudem Sporting daheim im Alvalade. Quote 1.18 fuer Sporting-Sieg reflektiert das bereits - direkter Sieg-Tipp hat kaum Edge, Value eher ueber Tor-Volumen (Sporting-Angriff vs. Estoril-Defense) oder Handicap. Vorsicht: Rui-Borges-Abgangs-Geruechte aus Herbst 2026 unbestaetigt - falls Trainerwechsel, taktische Unsicherheit statt Routine-Sieg.",
+        "recovery_heim": "ca. 5-7 Tage seit letztem Primeira-Liga-Spiel (Jornada 14 mitte Dezember), ausreichend frisch, keine EU-Reise unmittelbar davor",
+        "recovery_gast": "ca. 5-7 Tage seit letztem Liga-Spiel (Estoril schlug Santa Clara 2-0 am 12.12. laut PredictZ), keine Doppelbelastung",
         "quellen": [
-          "https://www.chelseafc.com/en/news/article/four-chelsea-december-fixtures-moved-for-tv",
-          "https://theanalyst.com/articles/chelsea-problems-xabi-alonso-stats",
-          "https://www.premierleague.com/en/news/4573910/can-aston-villa-maintain-title-challenge-despite-injury-crisis",
-          "https://www.footballwebpages.co.uk/premier-league/20261221"
+          "https://www.beinsports.com/en-us/soccer/primeira-liga/articles/can-sporting-cp-win-liga-portugal-2026-08-07",
+          "https://www.footballwebpages.co.uk/estoril-praia/league-table",
+          "https://www.predictz.com/results/portugal/primeira-liga/20262027/estoril/home/",
+          "https://www.uefa.com/uefachampionsleague/clubs/50149/squad",
+          "https://www.record.pt/casas-de-apostas/prognosticos/prognosticos-sporting-cp-vs-estoril-praia-22-12-2026/"
         ]
       },
       "news": [
-        "21:00 Berlin / 20:00 UK, Stamford Bridge, Monday Night Football (Sky Sports UK)",
-        "Chelsea unter Xabi Alonso (seit 01.07.2026) - Form schwankend, zuletzt 2:1 vs Crystal Palace (02.12., Spaet-Treffer Colwill+Estevao), 4:1-Debakel daheim vs Leeds (21.11.)",
-        "Villa unter Emery - 1:1 vs PSG in CL (08.12., Goretzka 36'), Form-Krise mit 4-spieligem Sieglos-Lauf im November, 4:4 vs ManU zeigte Defensivprobleme",
-        "Jackson-Rueckkehr: Nicolas Jackson spielt gegen Ex-Verein (£65m-Transfer Chelsea->Villa im August), Debut vs Arsenal 31.08. war farblos (0 Schuesse aufs Tor)",
-        "Morgan Rogers-Rueckkehr: £117m-Rekordtransfer Villa->Chelsea im Juli, Rogers trifft auf Ex-Verein, 5 PL-Tore bislang fuer Chelsea",
-        "Chelsea-Lazarett: Delap out (Verletzung), Palmer Status unsicher (Groin-Historie, zuletzt fit)",
-        "Villa-Mittelfeld-Ausfaelle: Kamara, McGinn, Tielemans, Onana (Knie-OP ganze Saison out), Luiz. Goretzka (ablosefrei aus Bayern) als zentraler 6er/8er, 36' gegen PSG getroffen",
-        "Topscorer Chelsea: Joao Pedro 5 PL-Tore, Morgan Rogers 5, Pedro Neto 3, Estevao im Aufwind",
-        "bet365-Quote fuer Chelsea-Sieg ~2.00 (Betfred 1/1 = evens, Stand 18.12.)",
-        "2:0-Insurance greift NICHT bei Premier League - nur 1. Bundesliga + Champions League decken Sieg-Tipps bei zwischenzeitlichem 2:0-Fuehrung ab"
+        "Sporting CP: CL-Teilnehmer Ligaphase 2026/27, Trainer Rui Borges (Status unbestaetigt - Herbst-Geruechte ueber Ablaufdatum), Top-Stuermer Luis Suarez - 25/26 Primeira-Liga-Topscorer mit 28 Treffern in 32 Liga-Spielen",
+        "Estoril: Primeira-Liga-Aufsteiger-Profil, Tabellenkeller-Nachbar - 17./18. in Snapshots 2026/27 (PredictZ-Formzahl ueber Saison niedrig)",
+        "Quoten Aggregator (Betano/Record, 1X2): Sporting 1.18-1.21, Remis 6.50-7.25, Estoril 12.25-13.00 - bet365-Preis live pruefen, keine direkte bet365-Quelle gefunden",
+        "Portugal Primeira Liga NICHT in aktiver Ligen-Whitelist (CLAUDE.md: Fokus BL/PL/LaLiga/Serie A/Ligue 1/DFB-Pokal/EU-Pokale) - deshalb konservativ max VALUE, keine Haupt-Kombis",
+        "bet365-Sonderregel 2:0-Insurance greift NICHT in Primeira Liga (nur 1. BL + CL)"
       ],
       "tipps": [
         {
-          "id": "che-avl-1",
+          "id": "spo-est-1",
           "kategorie": "value",
-          "markt": "Chelsea oder Remis (Doppelte Chance)",
-          "quote": 1.3,
-          "edge_prozent": 5.0,
-          "faire_quote": 1.24,
-          "empfohlener_einsatz_prozent": 2.0,
-          "einsatz_euro": 20.0,
-          "begruendung": "Goldgrube DC 1X (73.1% Hitrate / +42.1% ROI aus Bilanz). Chelsea daheim mit erhoehter Pre-Weihnachts-Motivation (Sky-Hauptspiel, Alonso unter Druck), Villa reist mit Mittelfeld-Lazarett (Kamara/McGinn/Tielemans/Luiz/Onana out) an. Edge: Chelsea verloren 2026/27 bisher nur selten zweimal in Folge nach einer Hausniederlage. DC deckt auch ein 1:1 ab, falls Alonsos Defense wie zuletzt 'reeks'. Stake 20EUR (2% der 1000EUR-Kasse Stufe 1). [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> safe->value]",
-          "rang": 1,
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.45,
+          "edge_prozent": 5.5,
+          "faire_quote": 1.38,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (59.5% Hitrate / +18.8% ROI aus Bilanz, n=46). Sporting zu Hause schiesst viel (Suarez-Angriff + Catamo/Pedro Goncalves Fluegel), Estoril im Tabellenkeller mit entsprechender Defensiv-Qualitaet. Sporting 25/26 im Schnitt deutlich ueber 2 Heimtore - Estoril in Snapshots -6 Tordiff. nach 3 Spielen zu Beginn 2026/27. Edge: ein Sporting-Elfer oder spaetes Suarez-Backup-Tor reicht - Elfmeter-/Einwechslungs-Boost spielt fuer Ueber-Linie. Bet365 live pruefen. Stake 15EUR (1.5% der 1000EUR-Kasse Stufe 1 Aufbau). Portugal Primeira Liga nicht in Liga-Goldgruben -> bewusst nur VALUE statt SAFE.",
+          "rang": 1
+        },
+        {
+          "id": "spo-est-2",
+          "kategorie": "wackel",
+          "markt": "Sporting CP -1.5 Handicap (Asian/European)",
+          "quote": 1.5,
+          "edge_prozent": 4.0,
+          "faire_quote": 1.44,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0,
+          "begruendung": "Sporting-Sieg allein @1.18 ist ausserhalb der SAFE-Range (1.30-1.65) und bietet keine 'faire' Preisfindung mehr - Handicap -1.5 holt die Quote in VALUE-Range. Klassen-Asymmetrie klar: CL-Teilnehmer zu Hause gegen Abstiegskeller, Suarez als Volumen-9er mit eingebauter Einwechslungs-Boost-Option (Backup-Stuermer Ioannidis). Edge: Sporting gewinnt daheim gegen untere Haelfte historisch oft mit 2+ Toren Diff. Risiko: 2:1-Falle wenn Estoril spaet trifft (Karte/Elfer) und/oder Sporting rotiert wegen Weihnachts-Rhythmus. Deshalb nur VALUE mit kleinem Stake. Stake 10EUR (1% Kasse). Mapper-Hinweis: Primeira Liga nicht in liga_goldgruben.json -> ggf. Hebel-C-Downgrade, Tipp bleibt sinnvoll. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> value->wackel]",
+          "rang": 2,
           "_saison_kontext_sanity_downgrade": true
         },
         {
-          "id": "che-avl-2",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.75,
-          "edge_prozent": 8.0,
-          "faire_quote": 1.6,
-          "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0,
-          "begruendung": "Goldgrube BTTS (71.4% Hitrate / +57.5% ROI aus Bilanz). Chelsea-Defense hat laut livescore-Analyse einen 'Reek'-Status - seit Kalenderwechsel keine PL-Mannschaft mehr Gegentore kassiert (43). Villa trifft trotz Form-Krise im Schnitt (4:4 vs ManU, 2:2 vs Brentford, 1:1 vs PSG). Ex-Chelseaner Jackson und Goretzka als zentrale 9er/Volume-Option plus Guessand haben Treff-Potenzial gegen schwankende Chelsea-Innenverteidigung. Stake 15EUR (1.5%).",
-          "rang": 2
-        },
-        {
-          "id": "che-avl-3",
-          "kategorie": "value",
-          "markt": "Über 2.5 Tore",
-          "quote": 1.75,
-          "edge_prozent": 7.0,
-          "faire_quote": 1.65,
-          "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0,
-          "begruendung": "Goldgrube Ueber 2.5 (61.0% Hitrate / +21.7% ROI aus Bilanz). Chelsea F20 A20 in 15 Spielen = ~2.7 Tore/Spiel-Durchschnitt - und sind damit torreichste PL-Mannschaft. Villa seit Saisonbeginn offensiv solide (viele BTTS-Spiele). Mit BTTS-Logik (Tipp 2) harmoniert dieser Tipp statistisch - 61% Ueber 2.5 + 71% BTTS legen Ergebnisse ab 2:1 bzw. hoeher nahe. Stake 15EUR (1.5%).",
-          "rang": 3
-        },
-        {
-          "id": "che-avl-4",
+          "id": "spo-est-3",
           "kategorie": "wackel",
-          "markt": "Chelsea Sieg (90 Min)",
-          "quote": 2.0,
+          "markt": "Luis Suarez Torschuetze jederzeit",
+          "quote": 1.85,
           "edge_prozent": 3.0,
-          "faire_quote": 1.94,
+          "faire_quote": 1.8,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0,
-          "begruendung": "Chelsea-Sieg @ 2.00 (Betfred 1/1 evens) ist Coinflip-naher Favorit - Heimvorteil + Villa-Mittelfeld-Lazarett + Alonsos Druck-Situation vor Weihnachten sprechen fuer Sieg, aber Form beider Teams schwankend. KEIN SAFE/VALUE wegen Selbstwiderspruchs-Risiko (eigener saison_kontext: 'kein klarer Favorit, Coinflip-nah'). Wackel-Einzel-Stake 5EUR (0.5% Kasse Stufe 1). Hinweis: 2:0-Insurance greift NICHT bei PL - der Tipp verliert, wenn Villa in den Schlussminuten noch dreht.",
-          "rang": 4
+          "begruendung": "HR24 erfuellt: Suarez war 25/26 Primeira-Liga-Topscorer (28/32), ca. 46 Sporting-Pflichtspieltreffer insgesamt seit Sommer 2025 - Form-Edge + zentraler 9er + Sporting-Volumen. ABER Markt-Bluter-Liste fuer Torschuetzen Jederzeit (26.1% Hitrate / -29.8% ROI, n=24) zieht in Bilanz runter -> bewusst nur wackel mit Mini-Stake 5EUR (0.5%). Portugal-Primeira-Liga-Quellenlage fuer heutige Startelf duenn, kurzfristig bei kicker.de / Sporting.pt Aufstellung pruefen - sollte Suarez geschont werden (Winterpause-Rhythmus nach letzter Hinrunden-Partie), Tipp sofort streichen. Bet365-Quote live pruefen, hier ist der Spread der Boerse groesser.",
+          "rang": 3
         }
       ],
       "kontext_check_status": "OK"
@@ -96,99 +80,66 @@ window.__MIESMUSCHEL_TIPPS = {
   "einzeltipps": [
     {
       "id": "e-01",
-      "spiel_id": "2026-12-21-che-avl",
-      "spiel_label": "Chelsea vs Aston Villa",
-      "kategorie": "safe",
-      "markt": "Chelsea oder Remis (Doppelte Chance)",
-      "quote": 1.3,
-      "einsatz_euro": 20.0,
-      "empfohlener_einsatz_prozent": 2.0,
-      "begruendung": "Goldgrube DC 1X (73.1% / +42.1%). Chelsea daheim, Villa mit Mittelfeld-Lazarett. Stake 20EUR (2%).",
-      "rang": 1
+      "spiel_id": "2026-12-22-spo-est",
+      "spiel_label": "Sporting CP vs Estoril Praia",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.45,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Markt-Goldgrube Ueber 2.5 (59.5% / +18.8%). Sporting-Angriff zu Hause gegen Estoril-Abstiegsdefense - Suarez + Catamo + Pedro Goncalves auf 2+ Tore eingestellt. Stake 15EUR (1.5%).",
+      "rang": 1,
+      "tipp_id": "spo-est-1"
     },
     {
       "id": "e-02",
-      "spiel_id": "2026-12-21-che-avl",
-      "spiel_label": "Chelsea vs Aston Villa",
-      "kategorie": "value",
-      "markt": "Beide Teams treffen",
-      "quote": 1.75,
-      "einsatz_euro": 15.0,
-      "empfohlener_einsatz_prozent": 1.5,
-      "begruendung": "Goldgrube BTTS (71.4% / +57.5%). Chelsea-Defense 'reeks' + Villa trifft im Schnitt. Stake 15EUR (1.5%).",
-      "rang": 2
+      "spiel_id": "2026-12-22-spo-est",
+      "spiel_label": "Sporting CP vs Estoril Praia",
+      "kategorie": "wackel",
+      "markt": "Sporting CP -1.5 Handicap",
+      "quote": 1.5,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Handicap holt den 1.18-Sieg-Favoriten in VALUE-Range. Klassen-Mismatch Alvalade-Daheim vs. Abstiegskeller. Risiko 2:1-Spaetgegentor, deshalb klein. Stake 10EUR (1%).",
+      "rang": 2,
+      "tipp_id": "spo-est-2"
     },
     {
       "id": "e-03",
-      "spiel_id": "2026-12-21-che-avl",
-      "spiel_label": "Chelsea vs Aston Villa",
-      "kategorie": "value",
-      "markt": "Über 2.5 Tore",
-      "quote": 1.75,
-      "einsatz_euro": 15.0,
-      "empfohlener_einsatz_prozent": 1.5,
-      "begruendung": "Goldgrube Ueber 2.5 (61.0% / +21.7%). Chelsea F20 A20 = ~2.7 Tore/Spiel. Stake 15EUR (1.5%).",
-      "rang": 3
-    },
-    {
-      "id": "e-04",
-      "spiel_id": "2026-12-21-che-avl",
-      "spiel_label": "Chelsea vs Aston Villa",
+      "spiel_id": "2026-12-22-spo-est",
+      "spiel_label": "Sporting CP vs Estoril Praia",
       "kategorie": "wackel",
-      "markt": "Chelsea Sieg (90 Min)",
-      "quote": 2.0,
+      "markt": "Luis Suarez Torschuetze jederzeit",
+      "quote": 1.85,
       "einsatz_euro": 5.0,
       "empfohlener_einsatz_prozent": 0.5,
-      "begruendung": "Coinflip-Favorit Chelsea daheim, Villa-Mittelfeld-Lazarett. 2:0-Insurance greift NICHT (PL). Wackel-Stake 5EUR (0.5%).",
-      "rang": 4
+      "begruendung": "Suarez 25/26 Primeira-Liga-Topscorer (28/32). Markt-Bluter Torschuetzen zwingt wackel + Mini-Stake. Bei Schonung streichen. Stake 5EUR (0.5%).",
+      "rang": 3,
+      "tipp_id": "spo-est-3"
     }
   ],
   "kombis": [],
+  "kombis_hinweis": "Heute kein Haupt-Kombi-Material - nur 1 Spiel im Fenster, und das aus einer Liga ausserhalb der aktiven Whitelist. Keine Safe/Balance/Risk/Moonshot-Kombi gebaut (Layer-1 verlangt max 1 Bein/Spiel, 1 Spiel = 1 Bein = keine Kombi moeglich). Lieber ehrliche Einzel-Tipps als eine aus der Luft gezauberte Kombi.",
   "lessons_angewandt": [
-    "HR1 Quoten-Range eingehalten: SAFE 1.30 (im Range 1.30-1.65), VALUE 1.75 (im Range 1.65-2.30), Wackel 2.00",
-    "Goldgruben-Prio aktiv: DC 1X + BTTS + Ueber 2.5 sind alle drei in markt_goldgruben.json als Top-Markets gelistet",
-    "Markt-Bluter beachtet: KEIN Torschuetzen-Jederzeit-Tipp - der Markt steht aktuell auf Bluter-Liste (26.1% Hit / -29.8% ROI)",
-    "HR4 Story-Konflikt-Check: Chelsea-Sieg nicht als SAFE eingestuft weil eigener saison_kontext selbst 'Coinflip-naher Favorit' sagt - Wackel ist konsistent",
-    "Kader-Frische: Watkins NICHT als Villa-Torschuetze getippt (zu Al Hilal seit 08.2026), Morgan Rogers NICHT als Villa-Spieler (zu Chelsea), Jackson NICHT als Chelsea-Spieler (zu Villa), Enzo Fernandez NICHT als Chelsea-Spieler (zu Man City) - alle aus kader_wechsel_2026.json verifiziert",
-    "Trainer-Frische: Chelsea-Taktikaussagen auf Xabi Alonso basiert (nicht Maresca), Villa weiterhin Emery",
-    "Zeitfenster-Hartregel: nur Spiele mit Anstoss am 21.12.2026 Berlin - Serie A/LaLiga/Bundesliga alle vor/in Winterpause, Supercoppa Inter-Lazio ist 22.12 nicht heute",
-    "Notfall-Fallback (master_tipps_routine.md): bei nur 1 Spiel kleines ehrliches Dossier ohne erfundene Zusatzspiele, kombis[] bewusst leer weil Layer-1 (max 1 Bein pro Spiel pro Kombi) bei einem Spiel keine Kombi erlaubt"
+    "Zeitfenster-Hartregel 22.08.2026: nur Spiele mit Anstoss am 22.12.2026 Berliner Zeit aufgenommen. Bundesliga-/LaLiga-/Serie-A-/Ligue-1-/PL-Spiele vom 19.-21.12. gehoeren nicht in dieses Dossier.",
+    "Markt-Mix-Lehre 03.05.2026: statt drei DC-Varianten auf dasselbe Team hier bewusst Ueber-2.5 (Goldgrube) + Handicap + Torschuetze = drei verschiedene Markttypen.",
+    "Hebel C ROI-Sanierung 04.05.: kein SAFE in Liga ausserhalb liga_goldgruben.json - Portugal Primeira Liga nicht gelistet, deshalb max VALUE.",
+    "Adeyemi-Lehre 22.08.2026: keine Spielernamen aus dem Gedaechtnis. Luis Suarez per uefa.com Sporting-Kader 2026/27 + beinsports Primeira-Liga-Preview verifiziert, Gyoekeres (seit 2025 bei Arsenal) explizit NICHT als Sporting-Spieler aufgenommen.",
+    "Supercup-Lehre 22.08.2026: auch 'exotische' Pflicht-Termine aktiv pruefen. Hier: keine Supercups am 22.12. im Fenster, aber Sporting-Estoril als untypischer Dienstagstermin bewusst recherchiert statt wegignoriert.",
+    "HR22 Star-OUT: Rui-Borges-Status unbestaetigt - im saison_kontext als Risiko erwaehnt statt unterschlagen.",
+    "Markt-Bluter Torschuetzen Jederzeit (26.1% / -29.8%): Suarez-Tipp bewusst auf wackel + 0.5% Stake, nicht als VALUE/SAFE.",
+    "Watchdog-Transparenz: Hinweis-Block erklaert ehrlich, warum Dossier klein ist - Winterpause-Luecke, nicht Faulheit."
   ],
   "_watchdog": {
-    "aktiv": true,
-    "grund": "Hauptroutine 13:30 lieferte kein Dossier",
-    "recherche_file_vorhanden": false,
-    "selbst_recherchiert_via": "WebSearch (football-data.org API ueber Proxy geblockt)",
-    "anzahl_spiele_fenster": 1,
-    "winterpause_hinweis": "Serie A in Pause bis 02.01.2027, LaLiga-Jornada-17 war am 19./20.12., Bundesliga-Winterpause-Start, Ligue 1 keine Mo-Spiele, Championship ebenfalls nicht - echter Single-Game-Montag"
-  },
-  "_verifikations_report": {
-    "erstellt_am": "2026-12-21T12:45:00+01:00",
-    "modus": "inline (Watchdog, kein Task-Tool)",
-    "drops": [],
-    "downgrades": [],
-    "warns": [
-      {
-        "art": "quoten_hinweis",
-        "details": "Alle Quoten sind Schaetzungen aus WebSearch-Aggregator-Abgleich (Bettingodds.com: Chelsea 1/1 evens). Vor Einsatz bei bet365 live pruefen."
-      },
-      {
-        "art": "quelle_blockiert",
-        "details": "football-data.org API ueber Agent-Proxy nicht erreichbar - alle Fixture-Daten per WebSearch verifiziert"
-      }
-    ],
-    "checks_ok": [
-      "1. Halluzinations-Check: Keine Spielertor-Tipps (Markt Bluter) - keine veralteten Zuordnungen moeglich",
-      "2. Quellen-Check: 4 Verband-/Fach-URLs in saison_kontext.quellen",
-      "3. Layer-2: kombis=[] bei nur 1 Spiel, trivial OK",
-      "4. Quoten im Kategorie-Range (HR1): SAFE 1.30 | VALUE 1.75/1.75 | Wackel 2.00",
-      "5. Selbstwiderspruch: Chelsea-Sieg nicht als SAFE weil saison_kontext 'Coinflip-nah' sagt - konsistent",
-      "6. DC-CAP: 1 DC-Tipp im Spiel (max 1 OK)",
-      "7. Zeitfenster-Hartregel: einziges Spiel stoesst um 21:00 am 21.12.2026 Berlin an - im Fenster",
-      "8. Markt-Bluter beachtet: Torschuetzen-Jederzeit als Bluter ausgespart",
-      "9. Kader-Frische: Watkins/Rogers/Jackson/Fernandez-Zuordnungen laut kader_wechsel_2026.json aktuell verifiziert",
-      "10. Trainer-Frische: Chelsea unter Xabi Alonso (nicht Maresca), Villa weiterhin Emery"
+    "ausgeloest": true,
+    "slot": "Mo-Fr 14:30 Berlin",
+    "grund": "Dossier fehlte um 12:35 UTC (Hauptroutine 13:30 Berlin hatte offenbar keine Spiele im aktiven Ligen-Fenster, Watchdog hat das Fenster dann selbst recherchiert und bewusst klein gehalten).",
+    "quellen_live": [
+      "WebSearch Primeira Liga Spielplan 22.12.2026",
+      "WebSearch Carabao-Cup QF (bestaetigt 15.-17.12. - heute nicht relevant)",
+      "WebSearch DFB-Pokal Achtelfinale (bestaetigt 1./2.12. - vorbei)",
+      "WebSearch LaLiga/Serie A/PL Fixtures Dezember 2026 (bestaetigt Winterpause bzw. letzte Runde 19.-21.12.)"
     ]
   },
-  "footer": "18+ · bet365 DE · Hobby-Wetten · Sucht-Hilfe BZgA: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst."
+  "footer": "18+ · bet365 DE · Hobby-Wetten · BZgA Gluecksspielsucht-Hotline: 0800 1372700 · Hobby-Tool, keine Einkommensquelle, nur setzen was du verlieren kannst."
 };
