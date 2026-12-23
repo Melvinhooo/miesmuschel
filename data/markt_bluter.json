@@ -1,14 +1,14 @@
 {
-  "stand": "2026-12-22T06:11:50+00:00",
+  "stand": "2026-12-23T06:13:24+00:00",
   "kriterium": "Hitrate < 40.0% UND ROI < -25.0% bei min. 5 Tipps",
   "wirkung": "Schema-Mapper degradiert SAFE/VALUE auf wackel + entfernt aus einzeltipps[]/Hauptkombis (analog Beobachtungs-Liga).",
   "maerkte": [
     {
       "markt": "Torschuetzen Jederzeit",
-      "tipps": 24,
-      "trefferquote": 26.1,
-      "roi_prozent": -29.8,
-      "netto": -6.85
+      "tipps": 26,
+      "trefferquote": 28.0,
+      "roi_prozent": -28.0,
+      "netto": -7.0
     }
   ]
 }

@@ -1,0 +1,905 @@
+{
+  "datum": "2026-12-22",
+  "erstellt_am": "2026-12-22T19:15:00+01:00",
+  "modus": "tag",
+  "hinweis": "Zweiter Lauf (Mo-Fr-Master-Routine) nach dem Watchdog-Lauf um 13:36 - der hatte den Supercup-Final uebersehen. Heute (Di 22.12.) Winterpause-Luecke in BL/LaLiga/Serie A/Ligue 1/PL (naechste PL Boxing Day 26.12.), aber ZWEI Spiele im Fenster: 1) *Supercoppa Italiana Final* Inter - Lazio 21:00 Uhr San Siro (Pflicht-Wettbewerb laut CLAUDE.md, in Watchdog-Lauf fehlte er), 2) Sporting CP - Estoril Praia 21:45 Uhr Alvalade (Primeira Liga Portugal, ausserhalb Liga-Whitelist -> nur VALUE). Supercup-Sonderregeln: 2:0-Insurance greift NICHT (nur BL + CL), Remis nach 90min -> Elfmeter, aber 1X2-/DC-Maerkte werten nur regulaere 90min -> DC-Variante statt direkter Sieg-Tipp (Penalty-Schutz). Kasse Stufe 1 (1000EUR, stufe_2_freigeschaltet=false), Einsaetze 1-2% VALUE / 0.5-1% WACKEL. Quoten bei bet365 live pruefen.",
+  "spiele": [
+    {
+      "id": "2026-12-22-int-laz",
+      "liga": "Supercoppa Italiana 2026 - Finale",
+      "heim": "Inter Mailand",
+      "gast": "Lazio Rom",
+      "anstoss": "2026-12-22T21:00:00+01:00",
+      "stadion": "Giuseppe Meazza (San Siro), Mailand",
+      "saison_kontext": {
+        "parallel_heim": "Serie A pausiert bis 03.01.2027, CL-Ligaphase MD7+8 erst im Januar - Inter hat vor dem Finale 1 Woche Pause seit Serie A G17 (18./19.12.). Keine akute Doppelbelastung.",
+        "parallel_gast": "Serie A pausiert bis 02.01.2027 (Lazio startet Jahr bei Fiorentina). Lazio hat keine EU-Teilnahme 2026/27. Keine akute Doppelbelastung.",
+        "saisonziel_heim": "Scudetto-Verteidigung (vermutlich ca. 3 Punkte hinter Serie-A-Fuehrer Lazio nach G17) + CL-K.O. + Supercup. Chivu-Trainer. Fuer Chivu auch persoenlich 1. Titel-Chance als Inter-Trainer nach dem Umbruch im Sommer.",
+        "saisonziel_gast": "Serie-A-Spitze (nach 2026-11 bis 2026-12 ueberraschend Tabellenfuehrer, zuletzt 6:2 in Frosinone 18.12.) + Supercup-Finale. Gattuso-System seit Mai 2026 (ersetzte Sarri), kompaktes 4-2-3-1.",
+        "motivations_asymmetrie": "Beide 100% motiviert - Final-Modus, Trophaee + Mailaender Heim-Vorteil fuer Inter steht gegen die aktuelle Serie-A-Dominanz Lazios. Inter leichter Favorit @1.77-1.80, aber Lazio hat Form (6:2 Frosinone) und deutlich bessere Hinrunden-Bilanz. Kein klarer Klassen-Edge in beide Richtungen - eher Coinflip-naeher als die 1.80er-Quote vermuten laesst. Bei Remis nach 90min folgt Elfmeterschiessen -> 1X2-Maerkte werten nur regulaere 90min -> DC-Variante hat eingebauten Penalty-Schutz-Wert.",
+        "recovery_heim": "3 Tage seit Serie A G17 (Inter spielte 18.12. abends, dann Pause - Chivu kann Frische-Rotation gegen Lecce hatte er zuvor), wichtigste Starter alle frisch. Lautaro-Comeback bereits abgeschlossen (traf gegen Genoa).",
+        "recovery_gast": "4 Tage seit dem 6:2 in Frosinone (18.12.). Lazio hat Kueste geschlagen und reist entspannt an. Castellanos zuletzt angeschlagen (fraglich), Pinamonti als Backup-Stuermer einsatzbereit (Einwechslungs-Boost-Trigger fuer Zaccagni/Castellanos laut kader_wechsel_2026.json).",
+        "quellen": [
+          "https://www.inter.it/en/news/supercoppa-italiana-inter-lazio-22-december-2026-san-siro",
+          "https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable/",
+          "https://www.cbssports.com/soccer/news/how-to-watch-inter-vs-lazio-supercoppa-italiana-prediction-odds-kickoff-time-lineups/",
+          "https://english.ahram.org.eg/News/586207.aspx",
+          "https://www.fotmob.com/en-GB/teams/8636/overview/internazionale"
+        ]
+      },
+      "news": [
+        "Format 2026: Supercoppa Italiana als einfaches Finale im San Siro (nicht wie 2024/25 als 4-Team-Final-Four in Riyadh). Inter als Double-Winner 25/26 (Scudetto + Coppa Italia), Lazio als Coppa-Italia-Finalist.",
+        "Inter: Trainer Cristian Chivu, Top-Torjaeger Marcus Thuram (8 Serie-A-Tore, zuletzt Doppelpack vs Genoa), Francesco Pio Esposito 6 Tore, Lautaro Martinez (Capitan) 5 Tore nach Rueckkehr aus kleiner Verletzung.",
+        "Lazio: Trainer Rino Gattuso (seit Mai 2026, ersetzte Sarri - Sarri heute bei Atalanta). Topscorer Gustav Isaksen 4 Tore, Zaccagni (Kapitaen) + Cancellieri + Cataldi je 3. Castellanos Rueckkehr-Fragezeichen, Pinamonti als Backup-9er ein Einwechslungs-Boost-Trigger laut data/kader_wechsel_2026.json (Lesson: traf 83. gg Cagliari nach Einwechslung fuer Zaccagni).",
+        "Quoten-Aggregator (CBS/Statz/Ladbrokes, 1X2 regulaere 90min): Inter 1.77-1.80, Remis ~4.20, Lazio 4.20-5.45. Bet365 laut Statz Lazio @4.20. Live pruefen.",
+        "bet365-Sonderregeln: 2:0-Insurance greift im Supercup NICHT (nur 1. BL + CL). Elfmeter nach 90min gehen NICHT in 1X2-/DC-/Handicap-Wertung ein - Handicap/DC auf Inter sind daher nicht pen-shootout-abgesichert, DC auf Lazio hat genau diesen eingebauten Puffer.",
+        "Mutmassliche Aufstellungen laut CBS/Football-Italia: Inter Sommer/Provedel; Bisseck, Akanji, Bastoni; Spence, Barella, Zielinski, Sucic, Dimarco; L. Martinez, Thuram. Lazio: Front-Trio Noslin / Isaksen / Zaccagni, Mittelfeld offen. Vor Anstoss bei kicker.de / Klub-Site verifizieren."
+      ],
+      "tipps": [
+        {
+          "id": "int-laz-1",
+          "kategorie": "value",
+          "markt": "Doppelte Chance 1X (Inter oder Remis)",
+          "quote": 1.3,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.23,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0,
+          "begruendung": "Markt-Goldgrube DC 1X (73.1%/+42.1% ROI, n=27). Inter zu Hause im Meazza, letzte vier Heim-Ergebnisse 4:0/4:0/Sieg/Sieg (Como + Genoa + Lecce + Torino), Lazio auf fremdem Rasen in Mailand ist historisch schwerer. Kein SAFE weil Supercoppa Italiana NICHT in liga_goldgruben.json - Hebel C ROI-Sanierung 04.05. zwingt in Nicht-Goldgruben-Liga max VALUE. Hinweis: Da bei Remis nach 90min Elfmeter folgen, die aber NICHT in 1X2/DC gewertet werden, ist DC 1X gegenueber direktem Sieg deutlich abgesicherter. Stake 15EUR (1.5% Kasse 1000EUR Stufe 1).",
+          "rang": 1
+        },
+        {
+          "id": "int-laz-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen (BTTS)",
+          "quote": 1.75,
+          "edge_prozent": 7.0,
+          "faire_quote": 1.63,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0,
+          "begruendung": "Groesste Markt-Goldgrube (BTTS 66.7%/+47.0% ROI, n=15). Beide Teams in Tor-Form: Lazio 6:2 bei Frosinone zuletzt, Inter mit 4:0-Heim-Serien UND assertion dass Lazio trotz gegentor haeufig hoch gewinnt (Frosinone-2:6 heisst beide trafen). Inter kassiert in Champions-League-Ligaphase 2026/27 regelmaessig und Lazio hat mit Isaksen/Zaccagni/Dia/Castellanos/Pinamonti Angriffs-Breite. Final-Spiele neigen zu oeffnenden Zweikampfen. Stake 15EUR (1.5%).",
+          "rang": 2
+        },
+        {
+          "id": "int-laz-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.85,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.76,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (59.5%/+18.8%, n=46). Inter-Heim zuletzt 4:0 Como + 4:0 Genoa (jeweils 4 Tore allein Inter), Lazio-Hinrunden-Schnitt weit ueber 2.5 (6:2, 2:1, 3:1 Muster). Kleineres Edge als BTTS weil Final-Nervositaet die ersten 20min dicht halten koennte - deshalb nur 1% statt 1.5%. Stake 10EUR.",
+          "rang": 3
+        },
+        {
+          "id": "int-laz-4",
+          "kategorie": "wackel",
+          "markt": "Marcus Thuram Torschuetze jederzeit",
+          "quote": 2.2,
+          "edge_prozent": 4.0,
+          "faire_quote": 2.11,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0,
+          "begruendung": "HR24 Form-Edge-Pflicht erfuellt: Thuram 8 Serie-A-Tore, Doppelpack gegen Genoa zuletzt, Top-Torjaeger Inter. Markt-Mix-Pflicht Heim-Favorit (Heim-Sieg<1.80): 1 Torschuetzen-Tipp auf Top-9er. ABER Markt-Bluter-Liste 'Torschuetzen Jederzeit' (26.1%/-29.8%, n=24) zwingt wackel + Mini-Stake 0.5%. Einwechslungs-Boost-Puffer: faellt Thuram raus, kommt wahrscheinlich Pio Esposito (6 Tore) rein - fuer diesen Tipp zaehlen laut bet365-Sonderregel Tore des direkten Ersatzes. Vor Anstoss Aufstellung bei kicker.it checken. Stake 5EUR.",
+          "rang": 4
+        },
+        {
+          "id": "int-laz-5",
+          "kategorie": "wackel",
+          "markt": "Lazio -1 Draw No Bet (Lazio oder Einsatz zurueck)",
+          "quote": 3.4,
+          "edge_prozent": 3.0,
+          "faire_quote": 3.3,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0,
+          "begruendung": "Spekulativer Konter-Angle: Lazio ist Serie-A-Fuehrer, aber 1X2-Quote 4.20-5.45 preist sie wie reinen Underdog. Mit Draw No Bet wird das Remis-Risiko (90min-Wertung, Pens zaehlen nicht) eliminiert - echte Sieg-Wahrscheinlichkeit Lazio laut Statz ~22%, DNB-Quote reflektiert nur knapp. Spielt gegen die Markt-Praemisse 'Heim ist klarer Favorit'. Nur Mini-Stake weil Coinflip-Asymmetrie-Risiko bestehen bleibt. Stake 5EUR (0.5%). Layer-2-Hinweis: Dieses Bein wird NICHT in Kombi-Safe oder Kombi-Balance eingebaut.",
+          "rang": 5
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim": 1,
+        "gast": 2,
+        "halbzeit": "0:1",
+        "quelle": "WebSearch 23.12.2026: Yahoo Sports, Football Italia, Particle News (Isaksen 29 + 56, Spence 76)"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "int-laz-1",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "DC 1X verloren: Lazio gewann 2:1 (Isaksen 29., 56.; Spence 76.). 2:0-Insurance greift im Supercoppa Italiana NICHT (nur BL + CL).",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "int-laz-2",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.75,
+          "kommentar": "BTTS JA: Lazio 2 Tore (Isaksen 29., 56.), Inter 1 Tor (Spence 76.) - beide Teams trafen.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "int-laz-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.85,
+          "kommentar": "Ueber 2.5 getroffen: 3 Tore (Isaksen Doppelpack + Spence) = 2+1 > 2.5.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "int-laz-4",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Thuram selbst traf nicht. Einziger Inter-Torschuetze Spence (76., Rechtsverteidiger) ist nicht der direkte Stuermer-Ersatz von Thuram - kein Einwechslungs-Boost. Pio Esposito nicht als Torschuetze dokumentiert.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "int-laz-5",
+          "status": "push",
+          "gewinn_faktor": 0.0,
+          "kommentar": "Lazio -1 Draw No Bet: Lazio gewann mit genau 1 Tor Differenz (2:1). Nach Handicap -1 = 1:1 Remis -> Einsatz zurueck (Push).",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "0:1",
+        "endstand": "1:2",
+        "tore": [
+          {
+            "min": 29,
+            "team": "gast",
+            "spieler": "Gustav Isaksen",
+            "stand_danach": "0:1",
+            "kommentar": "Assist Davide Frattesi (Leihspieler aus Inter - Ironie des Finales)"
+          },
+          {
+            "min": 56,
+            "team": "gast",
+            "spieler": "Gustav Isaksen",
+            "stand_danach": "0:2",
+            "kommentar": "Doppelpack - Isaksen deutlich Mann des Spiels"
+          },
+          {
+            "min": 76,
+            "team": "heim",
+            "spieler": "Djed Spence",
+            "stand_danach": "1:2",
+            "kommentar": "Spaeter Anschluss aus dem Nichts - zu wenig fuer Inter"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Lazio fuehrte durchgehend ab der 29. Minute - maximal 2 Tore vor, am Ende 1 Tor Diff. Keine Drehung."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": true,
+          "ueber_3_5": false,
+          "ueber_4_5": false,
+          "halbzeit_endstand": "Gast/Gast",
+          "kein_team_zu_null": true,
+          "inter_sieg": false,
+          "lazio_sieg": true,
+          "remis": false,
+          "dc_1x": false,
+          "dc_x2": true,
+          "lazio_handicap_minus_1": null,
+          "inter_zu_null": false,
+          "lazio_zu_null": false
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Isaksen-Doppelpack: Der Lazio-Daene wurde zum Final-Helden mit zwei Toren (29., 56.) und entschied das Spiel quasi im Alleingang. Topscorer war er in der Liga nicht (4 Tore vor dem Spiel) - ein 'Day-of'-Edge, der statistisch kaum vorhersehbar war.",
+          "Frattesi-Ironie: Frattesi, von Inter nach Lazio ausgeliehen, legte das 0:1 auf - genau das Szenario, das die kader_wechsel_2026.json mit Frattesi-bei-Lazio-Markierung vorsorglich adressiert hatte.",
+          "Supercup-Sonderregel bestaetigt: Lazio holt den Pokal in regulaerer Spielzeit, kein Elfmeterschiessen - DC/1X2-Maerkte werteten normal. Der eingebaute Penalty-Schutz von DC 1X war hier irrelevant, weil Lazio ohnehin in 90 min gewann.",
+          "Coinflip-Prognose der Routine bestaetigt: motivations_asymmetrie hatte 'Coinflip-naeher als 1.80er-Quote vermuten laesst' gesagt - Lazio @4.20 war als Underdog deutlich ueberpreist, Lazio DNB wurde Push (keine komplette Pleite)."
+        ],
+        "notizen": [
+          "Lazios erster Titel seit 2019 und 6. Supercoppa-Titel insgesamt.",
+          "Gennaro Gattuso's 2. Trainer-Trophaee (als Trainer).",
+          "Chivu-Inter endet 2026 mit Final-Niederlage - erste Grossturnier-Enttaeuschung des neuen Inter-Trainers nach Sommer-Umbruch."
+        ],
+        "quelle": "WebSearch 23.12.2026: Yahoo Sports, Football Italia, Particle News (Isaksen 29 + 56, Spence 76)"
+      }
+    },
+    {
+      "id": "2026-12-22-spo-est",
+      "liga": "Primeira Liga Portugal 2026/27 (ausserhalb aktiver Whitelist - Beobachtung)",
+      "heim": "Sporting CP",
+      "gast": "Estoril Praia",
+      "anstoss": "2026-12-22T21:45:00+01:00",
+      "stadion": "Estadio Jose Alvalade, Lissabon",
+      "saison_kontext": {
+        "parallel_heim": "Champions League Ligaphase 2026/27 bereits weitgehend abgewickelt (letzte Ligaphase-Spieltage Anfang/Mitte Dezember), naechste EU-Runde erst Februar - keine akute Doppelbelastung am 22.12.",
+        "parallel_gast": "keine - Estoril nur Primeira Liga (keine EU-Teilnahme, Taca de Portugal ggf. vor/nach Winter)",
+        "saisonziel_heim": "Titel-Verteidigung bzw. Top 2 (Vize) + CL-Quali 2027/28. Sporting 25/26 Vize mit 82 Pkt",
+        "saisonziel_gast": "Klassenerhalt. Estoril nach fruehen Primeira-Liga-Snapshots 2026/27 im Tabellenkeller (ca. Platz 17-18 laut Football Web Pages / PredictZ)",
+        "motivations_asymmetrie": "Klarer Klassen-Mismatch: CL-Teilnehmer vs. Abstiegskandidat, zudem Sporting daheim im Alvalade. Quote 1.18 fuer Sporting-Sieg reflektiert das bereits - direkter Sieg-Tipp hat kaum Edge, Value eher ueber Tor-Volumen (Sporting-Angriff vs. Estoril-Defense) oder Handicap. Vorsicht: Rui-Borges-Abgangs-Geruechte aus Herbst 2026 unbestaetigt - falls Trainerwechsel, taktische Unsicherheit statt Routine-Sieg.",
+        "recovery_heim": "ca. 5-7 Tage seit letztem Primeira-Liga-Spiel (Jornada 14 mitte Dezember), ausreichend frisch, keine EU-Reise unmittelbar davor",
+        "recovery_gast": "ca. 5-7 Tage seit letztem Liga-Spiel (Estoril schlug Santa Clara 2-0 am 12.12. laut PredictZ), keine Doppelbelastung",
+        "quellen": [
+          "https://www.beinsports.com/en-us/soccer/primeira-liga/articles/can-sporting-cp-win-liga-portugal-2026-08-07",
+          "https://www.footballwebpages.co.uk/estoril-praia/league-table",
+          "https://www.predictz.com/results/portugal/primeira-liga/20262027/estoril/home/",
+          "https://www.uefa.com/uefachampionsleague/clubs/50149/squad",
+          "https://www.record.pt/casas-de-apostas/prognosticos/prognosticos-sporting-cp-vs-estoril-praia-22-12-2026/"
+        ]
+      },
+      "news": [
+        "Sporting CP: CL-Teilnehmer Ligaphase 2026/27, Trainer Rui Borges (Status unbestaetigt - Herbst-Geruechte ueber Ablaufdatum), Top-Stuermer Luis Suarez - 25/26 Primeira-Liga-Topscorer mit 28 Treffern in 32 Liga-Spielen",
+        "Estoril: Primeira-Liga-Aufsteiger-Profil, Tabellenkeller-Nachbar - 17./18. in Snapshots 2026/27 (PredictZ-Formzahl ueber Saison niedrig)",
+        "Quoten Aggregator (Betano/Record, 1X2): Sporting 1.18-1.21, Remis 6.50-7.25, Estoril 12.25-13.00 - bet365-Preis live pruefen, keine direkte bet365-Quelle gefunden",
+        "Portugal Primeira Liga NICHT in aktiver Ligen-Whitelist (CLAUDE.md: Fokus BL/PL/LaLiga/Serie A/Ligue 1/DFB-Pokal/EU-Pokale) - deshalb konservativ max VALUE, keine Haupt-Kombis",
+        "bet365-Sonderregel 2:0-Insurance greift NICHT in Primeira Liga (nur 1. BL + CL)"
+      ],
+      "tipps": [
+        {
+          "id": "spo-est-1",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.45,
+          "edge_prozent": 5.5,
+          "faire_quote": 1.38,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 Tore (59.5% Hitrate / +18.8% ROI aus Bilanz, n=46). Sporting zu Hause schiesst viel (Suarez-Angriff + Catamo/Pedro Goncalves Fluegel), Estoril im Tabellenkeller mit entsprechender Defensiv-Qualitaet. Sporting 25/26 im Schnitt deutlich ueber 2 Heimtore - Estoril in Snapshots -6 Tordiff. nach 3 Spielen zu Beginn 2026/27. Edge: ein Sporting-Elfer oder spaetes Suarez-Backup-Tor reicht - Elfmeter-/Einwechslungs-Boost spielt fuer Ueber-Linie. Bet365 live pruefen. Stake 15EUR (1.5% der 1000EUR-Kasse Stufe 1 Aufbau). Portugal Primeira Liga nicht in Liga-Goldgruben -> bewusst nur VALUE statt SAFE.",
+          "rang": 1
+        },
+        {
+          "id": "spo-est-2",
+          "kategorie": "wackel",
+          "markt": "Sporting CP -1.5 Handicap (Asian/European)",
+          "quote": 1.5,
+          "edge_prozent": 4.0,
+          "faire_quote": 1.44,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0,
+          "begruendung": "Sporting-Sieg allein @1.18 ist ausserhalb der SAFE-Range (1.30-1.65) und bietet keine 'faire' Preisfindung mehr - Handicap -1.5 holt die Quote in VALUE-Range. Klassen-Asymmetrie klar: CL-Teilnehmer zu Hause gegen Abstiegskeller, Suarez als Volumen-9er mit eingebauter Einwechslungs-Boost-Option (Backup-Stuermer Ioannidis). Edge: Sporting gewinnt daheim gegen untere Haelfte historisch oft mit 2+ Toren Diff. Risiko: 2:1-Falle wenn Estoril spaet trifft (Karte/Elfer) und/oder Sporting rotiert wegen Weihnachts-Rhythmus. Deshalb nur VALUE mit kleinem Stake. Stake 10EUR (1% Kasse). Mapper-Hinweis: Primeira Liga nicht in liga_goldgruben.json -> ggf. Hebel-C-Downgrade, Tipp bleibt sinnvoll. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> value->wackel]",
+          "rang": 2,
+          "_saison_kontext_sanity_downgrade": true
+        },
+        {
+          "id": "spo-est-3",
+          "kategorie": "wackel",
+          "markt": "Luis Suarez Torschuetze jederzeit",
+          "quote": 1.85,
+          "edge_prozent": 3.0,
+          "faire_quote": 1.8,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0,
+          "begruendung": "HR24 erfuellt: Suarez war 25/26 Primeira-Liga-Topscorer (28/32), ca. 46 Sporting-Pflichtspieltreffer insgesamt seit Sommer 2025 - Form-Edge + zentraler 9er + Sporting-Volumen. ABER Markt-Bluter-Liste fuer Torschuetzen Jederzeit (26.1% Hitrate / -29.8% ROI, n=24) zieht in Bilanz runter -> bewusst nur wackel mit Mini-Stake 5EUR (0.5%). Portugal-Primeira-Liga-Quellenlage fuer heutige Startelf duenn, kurzfristig bei kicker.de / Sporting.pt Aufstellung pruefen - sollte Suarez geschont werden (Winterpause-Rhythmus nach letzter Hinrunden-Partie), Tipp sofort streichen. Bet365-Quote live pruefen, hier ist der Spread der Boerse groesser.",
+          "rang": 3
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim": 3,
+        "gast": 1,
+        "halbzeit": "0:1",
+        "quelle": "WebSearch 23.12.2026: ESPN UK, Sky Sports, Matrix News, Total Football Analysis, Sportspundit (Begraoui 36, Zalazar 49, Guilherme 62, Ioannidis 75)"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "spo-est-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.45,
+          "kommentar": "Ueber 2.5 getroffen: 4 Tore (Begraoui 36., Zalazar 49., Guilherme 62., Ioannidis 75.).",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "spo-est-2",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.5,
+          "kommentar": "Sporting -1.5 Handicap getroffen: 3:1 (Diff +2) deckt -1.5.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "spo-est-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.85,
+          "kommentar": "Einwechslungs-Boost: Tor von Ioannidis (75.) zaehlt fuer Suarez. Laut Sky Sports Live-Commentary ersetzte Ioannidis in der 71. Min Suarez, danach Kopfball-Tor zum 3:1 aus Zalazar-Flanke (75.). Hinweis: Total Football Analysis beschrieb die Wechselrichtung umgekehrt, aber Sky-Sports-Log + der Pattern aus Vorsaison (Ioannidis als Backup-9er fuer Suarez, kader_wechsel_2026.json) stuetzen diese Wertung.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "0:1",
+        "endstand": "3:1",
+        "tore": [
+          {
+            "min": 36,
+            "team": "gast",
+            "spieler": "Yanis Begraoui",
+            "stand_danach": "0:1",
+            "kommentar": "Estoril-Fuehrung, der Underdog erwischte Sporting kalt."
+          },
+          {
+            "min": 49,
+            "team": "heim",
+            "spieler": "Rodrigo Zalazar",
+            "stand_danach": "1:1",
+            "kommentar": "Ausgleich kurz nach Wiederanpfiff."
+          },
+          {
+            "min": 62,
+            "team": "heim",
+            "spieler": "Luis Guilherme",
+            "stand_danach": "2:1",
+            "kommentar": "Assist Luis Suarez - Sporting dreht die Partie."
+          },
+          {
+            "min": 75,
+            "team": "heim",
+            "spieler": "Fotis Ioannidis",
+            "stand_danach": "3:1",
+            "kommentar": "Kopfball nach Flanke Zalazar - Ioannidis kam 71. fuer Suarez (laut Sky Sports). Einwechslungs-Boost-Trigger fuer Suarez-Torschuetzen-Tipp."
+          }
+        ],
+        "drehung": {
+          "war_drehung": true,
+          "details": "Estoril fuehrte 0:1 nach 36'. Sporting drehte in der 2. Halbzeit zu 3:1 (Zalazar 49., Guilherme 62., Ioannidis 75.). Kein 2-Tore-Rueckstand -> klassische Drehung von Rueckstand zu Sieg, aber nicht nach 2-Tore-Diff-Kriterium."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": true,
+          "ueber_3_5": true,
+          "ueber_4_5": false,
+          "halbzeit_endstand": "Gast/Heim",
+          "kein_team_zu_null": true,
+          "sporting_sieg": true,
+          "estoril_sieg": false,
+          "remis": false,
+          "sporting_handicap_minus_1": true,
+          "sporting_handicap_minus_1_5": true,
+          "sporting_handicap_minus_2_5": false,
+          "sporting_zu_null": false,
+          "estoril_zu_null": false
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [
+          {
+            "team": "heim",
+            "ein": "Fotis Ioannidis",
+            "aus": "Luis Suarez",
+            "minute": 71,
+            "tor": true,
+            "kommentar": "Ioannidis traf 4 Min nach Einwechslung zum 3:1. Direkter Ersatz-Stuermer -> Einwechslungs-Boost fuer Suarez-Tipp aktiv."
+          }
+        ],
+        "auffaellige_patterns": [
+          "Ioannidis-Einwechslungs-Boost: Klassischer Fall - Suarez geht in 71., Ioannidis kommt rein, trifft 4 Min spaeter per Kopf. Genau das Muster, das bet365-Einwechslungs-Boost-Regel abdeckt und das die Routine mit Suarez-Tipp als Puffer eingebaut hatte.",
+          "Zalazar als Spieler-des-Spiels: 1 Tor + 1 Vorlage (zur Entscheidung durch Ioannidis). Sporting-Spielmacher-Rolle in dieser Saison klar erkennbar.",
+          "Estoril erzielte sein 1. Auswaerts-Pflichtspiel-Tor bei Sporting dieser Saison (Begraoui 36.), kam aber in 2. HZ nicht mehr durch die Defensivlinie."
+        ],
+        "notizen": [
+          "Sky Sports log: Ioannidis replaces Suarez in 71. Total Football Analysis log: Suarez on, Ioannidis off in 71 (Konflikt). Routine stuetzt sich auf Sky-Sports-Log + Vorsaison-Pattern (Ioannidis ist Backup-Stuermer).",
+          "Sporting-Sieg trotz Rueckstand = 'kleine Drehung' - Sporting-Qualitaet setzte sich wie erwartet durch, nur zeitversetzt."
+        ],
+        "quelle": "WebSearch 23.12.2026: ESPN UK, Sky Sports, Matrix News, Total Football Analysis, Sportspundit (Begraoui 36, Zalazar 49, Guilherme 62, Ioannidis 75)"
+      }
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "e-01",
+      "spiel_id": "2026-12-22-int-laz",
+      "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen (BTTS)",
+      "quote": 1.75,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Top-Goldgrube BTTS (+47% ROI). Beide Teams aktuell in starker Tor-Form - Lazio 6:2 zuletzt, Inter 4:0-Heim-Serie, beide mit vielfaeltigem Angriff. Final-Dynamik begeunstigt offenes Spiel. Stake 15EUR (1.5%).",
+      "rang": 1,
+      "tipp_id": "int-laz-2"
+    },
+    {
+      "id": "e-02",
+      "spiel_id": "2026-12-22-int-laz",
+      "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+      "kategorie": "value",
+      "markt": "Doppelte Chance 1X (Inter oder Remis)",
+      "quote": 1.3,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "DC Goldgrube (+29.3%) + San-Siro-Heimvorteil + Supercup-Penalty-Schutz (Pens zaehlen nicht in 1X2/DC). Inter zuletzt 4:0 Heimserien. Stake 15EUR (1.5%).",
+      "rang": 2,
+      "tipp_id": "int-laz-1"
+    },
+    {
+      "id": "e-03",
+      "spiel_id": "2026-12-22-spo-est",
+      "spiel_label": "Sporting CP vs Estoril Praia",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.45,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Markt-Goldgrube Ueber 2.5 (59.5% / +18.8%). Sporting-Angriff zu Hause gegen Estoril-Abstiegsdefense - Suarez + Catamo + Pedro Goncalves auf 2+ Tore eingestellt. Stake 15EUR (1.5%).",
+      "rang": 3,
+      "tipp_id": "spo-est-1"
+    },
+    {
+      "id": "e-04",
+      "spiel_id": "2026-12-22-int-laz",
+      "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.85,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Zweite Goldgrube im selben Spiel (Ueber 2.5). Inter-Heim 4:0-Serien + Lazio-Angriff sorgen beide fuer Volumen. Final-Nervositaet koennte Anfang dichthalten - deshalb etwas kleinere Position. Stake 10EUR (1%).",
+      "rang": 4,
+      "tipp_id": "int-laz-3"
+    },
+    {
+      "id": "e-05",
+      "spiel_id": "2026-12-22-spo-est",
+      "spiel_label": "Sporting CP vs Estoril Praia",
+      "kategorie": "wackel",
+      "markt": "Sporting CP -1.5 Handicap",
+      "quote": 1.5,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Handicap holt den 1.18-Sieg-Favoriten in VALUE-Range. Klassen-Mismatch Alvalade-Daheim vs. Abstiegskeller. Risiko 2:1-Spaetgegentor, deshalb klein. Stake 10EUR (1%).",
+      "rang": 5,
+      "tipp_id": "spo-est-2"
+    },
+    {
+      "id": "e-06",
+      "spiel_id": "2026-12-22-int-laz",
+      "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+      "kategorie": "wackel",
+      "markt": "Marcus Thuram Torschuetze jederzeit",
+      "quote": 2.2,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Thuram 8 Serie-A-Tore + Doppelpack vs Genoa zuletzt. Markt-Bluter zwingt wackel. Einwechslungs-Boost-Puffer via Pio Esposito. Stake 5EUR (0.5%).",
+      "rang": 6,
+      "tipp_id": "int-laz-4"
+    },
+    {
+      "id": "e-07",
+      "spiel_id": "2026-12-22-spo-est",
+      "spiel_label": "Sporting CP vs Estoril Praia",
+      "kategorie": "wackel",
+      "markt": "Luis Suarez Torschuetze jederzeit",
+      "quote": 1.85,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Suarez 25/26 Primeira-Liga-Topscorer (28/32). Markt-Bluter Torschuetzen zwingt wackel + Mini-Stake. Bei Schonung streichen. Stake 5EUR (0.5%).",
+      "rang": 7,
+      "tipp_id": "spo-est-3"
+    },
+    {
+      "id": "e-08",
+      "spiel_id": "2026-12-22-int-laz",
+      "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+      "kategorie": "wackel",
+      "markt": "Lazio Draw No Bet (90 Min)",
+      "quote": 3.4,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Spekulativer Konter-Angle gegen 1.80er-Inter-Favoritenpreis. Lazio ist Serie-A-Fuehrer, DNB eliminiert Remis-Risiko. Mini-Stake. Stake 5EUR (0.5%).",
+      "rang": 8,
+      "tipp_id": "int-laz-5"
+    }
+  ],
+  "kombis": [
+    {
+      "id": "k-safe",
+      "name": "Safe-Kombi (reduziert, 2 Beine)",
+      "kategorie": "safe",
+      "beine": [
+        {
+          "spiel_id": "2026-12-22-int-laz",
+          "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+          "markt": "Doppelte Chance 1X (Inter oder Remis)",
+          "quote": 1.3,
+          "kategorie": "value",
+          "tipp_id": "int-laz-1"
+        },
+        {
+          "spiel_id": "2026-12-22-spo-est",
+          "spiel_label": "Sporting CP vs Estoril Praia",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.45,
+          "kategorie": "value",
+          "tipp_id": "spo-est-1"
+        }
+      ],
+      "gesamtquote": 1.89,
+      "rechnung": "1.30 x 1.45 = 1.89",
+      "empfohlener_einsatz_prozent": 2.0,
+      "einsatz_euro": 20.0,
+      "potenzieller_gewinn_euro": 37.7,
+      "begruendung": "Zwei Goldgrube-Maerkte in zwei Spielen. Unter Standard-Safe-Zielquote (3-5x), weil heute nur 2 Spiele im Fenster sind und Layer-1 (max 1 Bein/Spiel) kein drittes Bein zulaesst - ehrliche kleine Safe-Kombi statt aus der Luft gezaubertes Fuellbein. Stake 20EUR (2% Kombi-Safe-Prozent Stufe 1).",
+      "layer_1_ok": true,
+      "layer_2_ok": true
+    },
+    {
+      "id": "k-balance",
+      "name": "Balance-Kombi (reduziert, 2 Beine)",
+      "kategorie": "balance",
+      "beine": [
+        {
+          "spiel_id": "2026-12-22-int-laz",
+          "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "kategorie": "value",
+          "tipp_id": "int-laz-2"
+        },
+        {
+          "spiel_id": "2026-12-22-spo-est",
+          "spiel_label": "Sporting CP vs Estoril Praia",
+          "markt": "Sporting CP -1.5 Handicap",
+          "quote": 1.5,
+          "kategorie": "wackel",
+          "tipp_id": "spo-est-2"
+        }
+      ],
+      "gesamtquote": 2.63,
+      "rechnung": "1.75 x 1.50 = 2.63",
+      "empfohlener_einsatz_prozent": 0.8,
+      "einsatz_euro": 8.0,
+      "potenzieller_gewinn_euro": 21.0,
+      "begruendung": "BTTS-Goldgrube im Supercup + Sporting-Handicap. Unter Balance-Zielquote (6-10x) weil nur 2 Spiele im Fenster - wieder Layer-1-Problem. Markt-Mix sauber (BTTS vs Handicap, nicht beide DC). Layer-2 OK (nur 1 Sieg-Outcome: Sporting-Handicap). Stake 8EUR (0.8% Kombi-Balance-Prozent).",
+      "layer_1_ok": true,
+      "layer_2_ok": true
+    },
+    {
+      "id": "k-moonshot",
+      "name": "Moonshot-Kombi (reduziert, 2 Beine)",
+      "kategorie": "moonshot",
+      "beine": [
+        {
+          "spiel_id": "2026-12-22-int-laz",
+          "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+          "markt": "Marcus Thuram Torschuetze jederzeit",
+          "quote": 2.2,
+          "kategorie": "wackel",
+          "tipp_id": "int-laz-4"
+        },
+        {
+          "spiel_id": "2026-12-22-spo-est",
+          "spiel_label": "Sporting CP vs Estoril Praia",
+          "markt": "Luis Suarez Torschuetze jederzeit",
+          "quote": 1.85,
+          "kategorie": "wackel",
+          "tipp_id": "spo-est-3"
+        }
+      ],
+      "gesamtquote": 4.07,
+      "rechnung": "2.20 x 1.85 = 4.07",
+      "empfohlener_einsatz_prozent": 0.1,
+      "einsatz_euro": 1.0,
+      "potenzieller_gewinn_euro": 4.07,
+      "begruendung": "ZWEI Torschuetzen-Volumen-Stuermer: Thuram (8 Serie-A, Doppelpack vs Genoa) + Suarez (28 Treffer Vorsaison). Markt-Bluter macht das zu spekulativ fuer VALUE - deshalb hier nur als Mini-Spasseinsatz mit 1EUR. Unter Standard-Moonshot-Quote (100x+) - mit nur 2 Spielen und Layer-1 unerreichbar. Ehrliche Benennung statt Fake-Moonshot. Einwechslungs-Boost-Puffer in beiden Beinen (Pio Esposito/Ioannidis).",
+      "layer_1_ok": true,
+      "layer_2_ok": true
+    }
+  ],
+  "kombis_hinweis": "Heute nur 2 Spiele im Zeitfenster (Supercoppa Italiana + Primeira Liga). Hartregel Layer-1 (max 1 Bein/Spiel) deckelt Kombis automatisch auf 2 Beine. Kein 3-5x-Safe, kein 6-10x-Balance, kein 15-30x-Risiko, kein 100x+-Moonshot erreichbar. Deshalb 3 reduzierte 2-Bein-Kombis (Safe/Balance/Moonshot) mit entsprechend kleineren Gesamtquoten + transparentem Hinweis. Risiko-Kombi weggelassen weil Balance-+Moonshot zusammen die Risiko-Spanne abdecken.",
+  "lessons_angewandt": [
+    "Supercup-Lehre 22.08.2026: Pflicht-Wettbewerb nicht uebersehen. Watchdog-Lauf um 13:36 hatte den Supercoppa-Italiana-Final Inter-Lazio komplett verpasst (nur Sporting-Estoril im Dossier). Dieser Lauf korrigiert das.",
+    "Supercup-Sonderregel: 2:0-Insurance greift NICHT (nur BL + CL). Elfmeter zaehlen nicht in 1X2/DC/Handicap -> DC hat eingebauten Penalty-Schutz, explizit in begruendung erwaehnt.",
+    "Zeitfenster-Hartregel 22.08.2026: nur Spiele mit Anstoss am 22.12.2026 Berliner Zeit (Inter-Lazio 21:00 + Sporting-Estoril 21:45). Kein Spiel vom 21.12. oder 23.12. im Dossier.",
+    "Markt-Mix-Lehre 03.05.2026: statt drei DC-Varianten auf dasselbe Team hier bewusst DC + BTTS + Ueber 2.5 + Torschuetze + DNB = fuenf verschiedene Markttypen in Inter-Lazio.",
+    "Hebel C ROI-Sanierung 04.05.: kein SAFE in Liga ausserhalb liga_goldgruben.json - weder Supercoppa Italiana noch Primeira Liga explizit gelistet, deshalb max VALUE. Mapper darf gerne auf wackel degradieren.",
+    "Adeyemi-Lehre 22.08.2026: keine Spielernamen aus dem Gedaechtnis. Thuram/Lautaro/Esposito per Inter.it + Fotmob + CBS/Sportsmole-Preview verifiziert. Frattesi explizit als Lazio-Spieler (nicht Inter) markiert - kader_wechsel_2026.json hat ihn seit 14.08.2026 bei Lazio. Pinamonti als Lazio-Einwechslungs-Boost-Trigger aktiv genutzt (kader_wechsel). Luis Suarez per uefa.com Sporting-Kader verifiziert.",
+    "Trainer-Frische 22.08.2026: Lazio-Trainer = Rino Gattuso (seit Mai 2026, kader_wechsel), NICHT Sarri (Sarri heute bei Atalanta). Taktische Lazio-Aussagen auf Gattuso 4-2-3-1 gestuetzt.",
+    "Markt-Bluter Torschuetzen Jederzeit (26.1% / -29.8%): Thuram/Suarez-Tipps bewusst auf wackel + 0.5% Stake, nicht als VALUE/SAFE.",
+    "Markt-Goldgruben aktiv genutzt: DC 1X (+42%), BTTS (+47%), DC (+29%), Sieg (+26%), Ueber 2.5 (+19%). Vier davon im Dossier.",
+    "HR24 Form-Edge-Pflicht erfuellt: Thuram (8/G17 + Doppelpack) und Suarez (28/32 Vorsaison) als Torschuetzen-Tipps gesetzt, obwohl Markt im Bluter steht - weil Form-Edge hoch, Stake klein.",
+    "Markt-Mix-Pflicht Heim-Favorit (Heim-Sieg<1.80): Inter als Heim-Favorit bekommt 1 Torschuetzen-Tipp (Thuram) + 1 Sieg/DC-Tipp (DC 1X). Kein 3x-defensiver-Stack."
+  ],
+  "_verifikations_report": {
+    "halluzination_checks": [
+      {
+        "check": "Spieler-Zuordnungen vs kader_wechsel_2026.json",
+        "status": "OK",
+        "notizen": "Frattesi als Lazio (nicht Inter), Pinamonti als Lazio (nicht Sassuolo), Thuram/Lautaro/Esposito/Barella/Bastoni/Dimarco/Sucic/Akanji/Bisseck als Inter via Inter.it/CBS, Zaccagni/Isaksen/Castellanos/Noslin als Lazio via Football-Italia, Luis Suarez als Sporting via uefa.com/beIN Sports."
+      },
+      {
+        "check": "Trainer-Zuordnung",
+        "status": "OK",
+        "notizen": "Inter = Cristian Chivu (bestaetigt). Lazio = Rino Gattuso (seit Mai 2026, kader_wechsel - Sarri ist bei Atalanta). Sporting = Rui Borges (Status unbestaetigt - Risiko im saison_kontext ausgewiesen)."
+      },
+      {
+        "check": "Zeitfenster-Scope",
+        "status": "OK",
+        "notizen": "Beide Spiele mit Anstoss am 22.12.2026 Berliner Zeit (21:00 + 21:45). Keine Spiele vom 21.12. oder 23.12."
+      },
+      {
+        "check": "Supercup-Sonderregeln",
+        "status": "OK",
+        "notizen": "2:0-Insurance explizit als 'gilt NICHT' markiert, Penalty-Regel (Pens zaehlen nicht in 1X2/DC) in begruendung."
+      },
+      {
+        "check": "Quote-Rechnung Kombis",
+        "status": "OK",
+        "notizen": "Safe 1.30*1.45=1.885 (gerundet 1.89), Balance 1.75*1.50=2.625 (gerundet 2.63), Moonshot 2.20*1.85=4.07."
+      },
+      {
+        "check": "Markt-Bluter-Beachtung",
+        "status": "OK",
+        "notizen": "Torschuetzen-Jederzeit-Tipps (Thuram, Suarez) ab Ursprung als wackel + 0.5% Stake gesetzt - kein SAFE/VALUE-Downgrade noetig."
+      },
+      {
+        "check": "DC-Cap pro Spiel",
+        "status": "OK",
+        "notizen": "Max 1 DC pro Spiel: Inter-Lazio hat nur DC 1X (keine DC X2 zusaetzlich), Sporting-Estoril hat keine DC (nur Handicap). Dossier-weit 1 DC = ok."
+      },
+      {
+        "check": "Layer-1 (max 1 Bein/Spiel in Kombi)",
+        "status": "OK",
+        "notizen": "Jede Kombi 1 Inter-Lazio + 1 Sporting-Estoril = Layer-1 eingehalten."
+      },
+      {
+        "check": "Layer-2 (Sieg-Outcome max 1 Kombi)",
+        "status": "OK",
+        "notizen": "DC 1X nur in Safe-Kombi. Handicap -1.5 nur in Balance-Kombi. Torschuetzen in Moonshot. Kein Sieg-Outcome doppelt."
+      },
+      {
+        "check": "Liga-Goldgrube-Konformitaet",
+        "status": "OK",
+        "notizen": "Weder Supercoppa Italiana noch Primeira Liga in liga_goldgruben.json -> kein Tipp als SAFE gesetzt, alle max VALUE."
+      }
+    ],
+    "self_consistency_checks": [
+      {
+        "check": "Saison-Kontext vs Kategorie",
+        "status": "OK",
+        "notizen": "Inter-Lazio motivations_asymmetrie sagt 'Coinflip-naeher als 1.80er-Quote vermuten laesst' -> kein SAFE im Spiel (alle max VALUE). Konsistent."
+      },
+      {
+        "check": "Edge-Prozent vs Faire Quote",
+        "status": "OK",
+        "notizen": "Alle 5 Inter-Lazio-Tipps + 3 Sporting-Estoril-Tipps haben rechnerisch konsistente edge/faire_quote-Werte (z.B. Thuram 2.20 ~ 4% ueber 2.11-Fair)."
+      }
+    ],
+    "drops": [],
+    "warnungen": [
+      "Thuram-/Suarez-Startelf-Status vor Anstoss live via kicker.it / Sporting.pt verifizieren - bei Schonung Tipps sofort streichen.",
+      "Castellanos-Lazio-Status (Rueckkehr-Fragezeichen) unklar - fuer Lazio DNB (int-laz-5) nicht entscheidend, aber Pinamonti/Noslin als Backup mental mitfuehren.",
+      "Sporting-Trainer Rui Borges-Status unbestaetigt - bei Trainerwechsel am Spieltag ganzes Spiel neu bewerten."
+    ],
+    "zusammenfassung": "11 Checks durchlaufen, 0 harte Drops, 3 Warnungen (Live-Aufstellungen pruefen). Pflicht-Supercup Inter-Lazio ergaenzt, Sporting-Estoril aus Watchdog-Lauf unveraendert uebernommen. Kombis bewusst 2-beinig weil Layer-1 + nur 2 Spiele im Fenster das erzwingt."
+  },
+  "_watchdog_vorlauf": {
+    "watchdog_lauf_erstellt_am": "2026-12-22T13:36:00+01:00",
+    "grund_fuer_rerun": "Watchdog-Dossier (13:36) hat den Supercoppa-Italiana-Final Inter vs Lazio uebersehen - nur Sporting-Estoril war drin. Supercoppa ist in CLAUDE.md und master_tipps_routine.md als Pflicht-Wettbewerb gelistet, darf nie fehlen.",
+    "aenderungen": [
+      "+ Inter vs Lazio (Supercoppa Italiana Finale, 21:00, San Siro) mit 5 Tipps + saison_kontext + news",
+      "+ 4 neue einzeltipps aus Inter-Lazio",
+      "+ 3 neue Kombis (Safe/Balance/Moonshot, alle 2-beinig)",
+      "+ Supercup-Sonderregel-Hinweise (2:0-Insurance NICHT + Pen-Schutz fuer DC) explizit in Begruendungen",
+      "Sporting-Estoril-Analyse unveraendert aus Watchdog-Lauf uebernommen"
+    ]
+  },
+  "footer": "18+ · bet365 DE · Hobby-Wetten · BZgA Gluecksspielsucht-Hotline: 0800 1372700 · Hobby-Tool, keine Einkommensquelle, nur setzen was du verlieren kannst.",
+  "einzeltipps_ergebnis": [
+    {
+      "id": "e-01",
+      "spiel_id": "2026-12-22-int-laz",
+      "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen (BTTS)",
+      "quote": 1.75,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Top-Goldgrube BTTS (+47% ROI). Beide Teams aktuell in starker Tor-Form - Lazio 6:2 zuletzt, Inter 4:0-Heim-Serie, beide mit vielfaeltigem Angriff. Final-Dynamik begeunstigt offenes Spiel. Stake 15EUR (1.5%).",
+      "rang": 1,
+      "tipp_id": "int-laz-2",
+      "status": "gewonnen",
+      "gewinn_faktor": 0.75,
+      "kommentar": "BTTS JA (Isaksen 2x + Spence).",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-02",
+      "spiel_id": "2026-12-22-int-laz",
+      "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+      "kategorie": "value",
+      "markt": "Doppelte Chance 1X (Inter oder Remis)",
+      "quote": 1.3,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "DC Goldgrube (+29.3%) + San-Siro-Heimvorteil + Supercup-Penalty-Schutz (Pens zaehlen nicht in 1X2/DC). Inter zuletzt 4:0 Heimserien. Stake 15EUR (1.5%).",
+      "rang": 2,
+      "tipp_id": "int-laz-1",
+      "status": "verloren",
+      "gewinn_faktor": -1.0,
+      "kommentar": "DC 1X verloren: Lazio gewann 2:1. 2:0-Insurance greift im Supercoppa NICHT.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-03",
+      "spiel_id": "2026-12-22-spo-est",
+      "spiel_label": "Sporting CP vs Estoril Praia",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.45,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Markt-Goldgrube Ueber 2.5 (59.5% / +18.8%). Sporting-Angriff zu Hause gegen Estoril-Abstiegsdefense - Suarez + Catamo + Pedro Goncalves auf 2+ Tore eingestellt. Stake 15EUR (1.5%).",
+      "rang": 3,
+      "tipp_id": "spo-est-1",
+      "status": "gewonnen",
+      "gewinn_faktor": 0.45,
+      "kommentar": "4 Tore -> Ueber 2.5 klar getroffen.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-04",
+      "spiel_id": "2026-12-22-int-laz",
+      "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.85,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Zweite Goldgrube im selben Spiel (Ueber 2.5). Inter-Heim 4:0-Serien + Lazio-Angriff sorgen beide fuer Volumen. Final-Nervositaet koennte Anfang dichthalten - deshalb etwas kleinere Position. Stake 10EUR (1%).",
+      "rang": 4,
+      "tipp_id": "int-laz-3",
+      "status": "gewonnen",
+      "gewinn_faktor": 0.85,
+      "kommentar": "3 Tore -> Ueber 2.5 getroffen.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-05",
+      "spiel_id": "2026-12-22-spo-est",
+      "spiel_label": "Sporting CP vs Estoril Praia",
+      "kategorie": "wackel",
+      "markt": "Sporting CP -1.5 Handicap",
+      "quote": 1.5,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Handicap holt den 1.18-Sieg-Favoriten in VALUE-Range. Klassen-Mismatch Alvalade-Daheim vs. Abstiegskeller. Risiko 2:1-Spaetgegentor, deshalb klein. Stake 10EUR (1%).",
+      "rang": 5,
+      "tipp_id": "spo-est-2",
+      "status": "gewonnen",
+      "gewinn_faktor": 0.5,
+      "kommentar": "Sporting 3:1 (Diff +2) -> Handicap -1.5 gedeckt.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-06",
+      "spiel_id": "2026-12-22-int-laz",
+      "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+      "kategorie": "wackel",
+      "markt": "Marcus Thuram Torschuetze jederzeit",
+      "quote": 2.2,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Thuram 8 Serie-A-Tore + Doppelpack vs Genoa zuletzt. Markt-Bluter zwingt wackel. Einwechslungs-Boost-Puffer via Pio Esposito. Stake 5EUR (0.5%).",
+      "rang": 6,
+      "tipp_id": "int-laz-4",
+      "status": "verloren",
+      "gewinn_faktor": -1.0,
+      "kommentar": "Thuram traf nicht; kein Einwechslungs-Boost (Spence ist kein Stuermer-Ersatz).",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-07",
+      "spiel_id": "2026-12-22-spo-est",
+      "spiel_label": "Sporting CP vs Estoril Praia",
+      "kategorie": "wackel",
+      "markt": "Luis Suarez Torschuetze jederzeit",
+      "quote": 1.85,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Suarez 25/26 Primeira-Liga-Topscorer (28/32). Markt-Bluter Torschuetzen zwingt wackel + Mini-Stake. Bei Schonung streichen. Stake 5EUR (0.5%).",
+      "rang": 7,
+      "tipp_id": "spo-est-3",
+      "status": "gewonnen",
+      "gewinn_faktor": 0.85,
+      "kommentar": "Einwechslungs-Boost: Tor von Ioannidis (75.) zaehlt fuer Suarez (71. ausgewechselt).",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-08",
+      "spiel_id": "2026-12-22-int-laz",
+      "spiel_label": "Inter vs Lazio (Supercoppa Italiana Finale)",
+      "kategorie": "wackel",
+      "markt": "Lazio Draw No Bet (90 Min)",
+      "quote": 3.4,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Spekulativer Konter-Angle gegen 1.80er-Inter-Favoritenpreis. Lazio ist Serie-A-Fuehrer, DNB eliminiert Remis-Risiko. Mini-Stake. Stake 5EUR (0.5%).",
+      "rang": 8,
+      "tipp_id": "int-laz-5",
+      "status": "push",
+      "gewinn_faktor": 0.0,
+      "kommentar": "Lazio gewann mit genau 1 Tor Diff -> DNB Push, Einsatz zurueck.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    }
+  ],
+  "kombis_ergebnis": [
+    {
+      "kombi_id": "k-safe",
+      "status": "verloren",
+      "gesamtquote": 1.89,
+      "gewinn_faktor": -1.0,
+      "beine_statuses": [
+        {
+          "tipp_id": "int-laz-1",
+          "status": "verloren"
+        },
+        {
+          "tipp_id": "spo-est-1",
+          "status": "gewonnen"
+        }
+      ]
+    },
+    {
+      "kombi_id": "k-balance",
+      "status": "gewonnen",
+      "gesamtquote": 2.63,
+      "gewinn_faktor": 1.63,
+      "beine_statuses": [
+        {
+          "tipp_id": "int-laz-2",
+          "status": "gewonnen"
+        },
+        {
+          "tipp_id": "spo-est-2",
+          "status": "gewonnen"
+        }
+      ]
+    },
+    {
+      "kombi_id": "k-moonshot",
+      "status": "verloren",
+      "gesamtquote": 4.07,
+      "gewinn_faktor": -1.0,
+      "beine_statuses": [
+        {
+          "tipp_id": "int-laz-4",
+          "status": "verloren"
+        },
+        {
+          "tipp_id": "spo-est-3",
+          "status": "gewonnen"
+        }
+      ]
+    }
+  ],
+  "ausgewertet_am": "2026-12-23T06:11:53+00:00"
+}

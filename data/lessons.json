@@ -4984,7 +4984,31 @@
       "kategorie": "Villa-Torschuetze Kader-Frische 8i",
       "lesson": "HR12-22-3: Alysson (Villa-Winger, Jan-2026-Zugang von Gremio) + Johan Manzambi (Villa-Mittelfeld, £59.5m-Rekord-Sommer-Zugang von Freiburg) waren beim 0:2 bei Chelsea das Villa-Torschuetzen-/Vorlagen-Duo (Alysson 2 Tore, Manzambi 2 Assists) - beide fehlten in kader_wechsel_2026.json und wurden deshalb nie als Villa-Volume-Optionen gescoutet. Beide heute ergaenzt. Pattern: nach Watkins-Abgang (Al Hilal) und Jackson-noch-im-Anlauf uebernehmen Alysson + Rogers (letzterer bei Chelsea) + Goretzka das Torschuetzen-Volumen bei Villa. Zukuenftig bei Villa-Torschuetzen-Markt Alysson + Goretzka aktiv scouten sobald der Markt nicht mehr Bluter-Status hat.",
       "bezug_spiel_id": "2026-12-21-che-avl"
+    },
+    {
+      "datum": "2026-12-22",
+      "kategorie": "Einwechslungs-Boost Trigger-Praezision 8i",
+      "lesson": "HR12-22-SE1: Sporting 3:1 Estoril - Ioannidis (71.) ersetzte Suarez, Ioannidis-Kopfball-Tor zum 3:1 (75.) laut Sky-Sports-Live-Log. Einwechslungs-Boost griff -> Suarez-Torschuetzen-Tipp (0.5% / 5EUR @1.85) gewonnen. GEGENPROBE Inter 1:2 Lazio: Thuram-Torschuetzen-Tipp (@2.20) verloren, obwohl Spence (76.) Inter's einziges Tor machte - ABER Spence ist Rechtsverteidiger/Wingback, kein direkter Stuermer-Ersatz fuer Thuram. Pio Esposito (einziger echter Backup-9er) traf nicht. Konsequenz: Boost-Puffer in Torschuetzen-Tipps nur bei direktem 9er-Backup-Pattern (Ioannidis fuer Suarez, Pio Esposito fuer Thuram) einrechnen, nicht bei Wingbacks/Spielmachern.",
+      "bezug_spiel_id": "2026-12-22-spo-est"
+    },
+    {
+      "datum": "2026-12-22",
+      "kategorie": "Supercup Final Underdog-Edge 8g",
+      "lesson": "HR12-22-IL1: Supercoppa Italiana Final Inter 1:2 Lazio - Lazio (Serie-A-Fuehrer, @4.20-5.45 bei bet365 wie reiner Underdog preist) gewann regulaer in 90min. Routine hatte motivations_asymmetrie explizit als 'Coinflip-naeher als 1.80er-Quote vermuten laesst' notiert und DNB Lazio als Mini-Konter-Angle (0.5% / 5EUR @3.40) gespielt - aber DC X2 (Lazio oder Remis) bei vermutlich ~2.70-3.00 waere die konsistente Kehrseite zur DC 1X Goldgrube-Logik gewesen und haette 3EUR+ pro 5EUR gebracht. Lesson: Bei Supercup/Pokal-Finals mit Liga-Fuehrer als Underdog auf fremdem Rasen immer BEIDE DC-Seiten pruefen statt nur DC 1X auf den vermeintlichen Favoriten setzen. Ausserdem Reality-Check fuer Markt-Goldgrube DC 1X: das Pattern gilt in Liga-Alltag, nicht in Final-Coinflips.",
+      "bezug_spiel_id": "2026-12-22-int-laz"
+    },
+    {
+      "datum": "2026-12-22",
+      "kategorie": "Draw-No-Bet Handicap-1 Push-Schutz 8c",
+      "lesson": "HR12-22-IL2: Lazio -1 Draw No Bet @3.40 wurde Push (Einsatz zurueck) bei 2:1 Lazio-Sieg - exakt die -1-Diff-Konstellation, fuer die DNB den Push vorsieht. Echte Kapital-Schutz-Konstellation: statt -5EUR (einfacher Sieg-Tipp) oder -1EUR (Handicap-1 EUR-Variante) nur 0EUR Verlust. In K.O./Final-Spielen mit knapper Sieg-Diff-Erwartung (Underdog gewinnt mit Minimal-Diff) ist Lazio/Underdog -1 DNB in der Konter-Ecke besser als direkter Sieg-Tipp oder Standard-Handicap. Zu Mini-Stakes in Routine-Standards aufnehmen, wenn Fairer-Quote-Analyse Coinflip + Underdog-Seite preist.",
+      "bezug_spiel_id": "2026-12-22-int-laz"
+    },
+    {
+      "datum": "2026-12-22",
+      "kategorie": "Day-of-Edge unvorhersehbar Isaksen 8g",
+      "lesson": "HR12-22-IL3: Gustav Isaksen (Lazio) machte Doppelpack (29., 56.) im Supercup-Final, nachdem er in Serie A 2026/27 vor dem Spiel nur 4 Tore hatte. Form-Stats (HR24-Form-Edge-Pflicht) favorisierten Thuram (8 Serie-A-Tore + Doppelpack vs Genoa) klar - Isaksen war statistisch kein Torschuetzen-Tipp-Kandidat. Day-of-Edges wie dieser sind durch Routinen praktisch unmoeglich vorherzusagen. Konsequenz: Form-Edge-Priorisierung bleibt die richtige Grundlogik, aber im Final/K.O. zusaetzlich Mini-Lotterie-Bein auf 'Winger-Doppelpack des zweiten Topscorers' als MOONSHOT-Komponente einbauen (Quote 8-15x), nicht als VALUE. Hier haette ein 1EUR-Mini-Stake auf Isaksen-Doppelpack @20x+ den Supercup-Wertverlust fast komplett wieder reingeholt.",
+      "bezug_spiel_id": "2026-12-22-int-laz"
     }
   ],
-  "stand": "2026-12-22"
+  "stand": "2026-12-23"
 }

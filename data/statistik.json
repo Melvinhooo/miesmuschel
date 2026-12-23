@@ -1,37 +1,37 @@
 {
-  "letzte_berechnung": "2026-12-22T06:11:50+00:00",
+  "letzte_berechnung": "2026-12-23T06:13:24+00:00",
   "gesamt": {
-    "tipps": 265,
-    "gewonnen": 168,
-    "verloren": 85,
-    "push": 0,
+    "tipps": 273,
+    "gewonnen": 173,
+    "verloren": 87,
+    "push": 1,
     "offen": 12,
-    "einsatz": 253.0,
-    "netto": 60.98,
-    "trefferquote": 66.4,
-    "roi_prozent": 24.1
+    "einsatz": 261.0,
+    "netto": 62.38,
+    "trefferquote": 66.5,
+    "roi_prozent": 23.9
   },
   "letzte_30_tage": {
-    "tipps": 97,
-    "gewonnen": 70,
-    "verloren": 27,
-    "push": 0,
+    "tipps": 105,
+    "gewonnen": 75,
+    "verloren": 29,
+    "push": 1,
     "offen": 0,
-    "einsatz": 97.0,
-    "netto": 42.31,
-    "trefferquote": 72.2,
-    "roi_prozent": 43.6
+    "einsatz": 105.0,
+    "netto": 43.71,
+    "trefferquote": 72.1,
+    "roi_prozent": 41.6
   },
   "letzte_90_tage": {
-    "tipps": 265,
-    "gewonnen": 168,
-    "verloren": 85,
-    "push": 0,
+    "tipps": 273,
+    "gewonnen": 173,
+    "verloren": 87,
+    "push": 1,
     "offen": 12,
-    "einsatz": 253.0,
-    "netto": 60.98,
-    "trefferquote": 66.4,
-    "roi_prozent": 24.1
+    "einsatz": 261.0,
+    "netto": 62.38,
+    "trefferquote": 66.5,
+    "roi_prozent": 23.9
   },
   "nach_liga": {
     "Bundesliga 2026/27 - 6. Spieltag": {
@@ -550,6 +550,28 @@
       "netto": 0.25,
       "trefferquote": 100.0,
       "roi_prozent": 25.0
+    },
+    "Supercoppa Italiana 2026 - Finale": {
+      "tipps": 5,
+      "gewonnen": 2,
+      "verloren": 2,
+      "push": 1,
+      "offen": 0,
+      "einsatz": 5.0,
+      "netto": -0.4,
+      "trefferquote": 50.0,
+      "roi_prozent": -8.0
+    },
+    "Primeira Liga Portugal 2026/27 (ausserhalb aktiver Whitelist - Beobachtung)": {
+      "tipps": 3,
+      "gewonnen": 3,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 3.0,
+      "netto": 1.8,
+      "trefferquote": 100.0,
+      "roi_prozent": 60.0
     }
   },
   "nach_markt": {
@@ -774,15 +796,15 @@
       "roi_prozent": -100.0
     },
     "Ueber 2.5 Tore": {
-      "tipps": 29,
-      "gewonnen": 17,
+      "tipps": 31,
+      "gewonnen": 19,
       "verloren": 10,
       "push": 0,
       "offen": 2,
-      "einsatz": 27.0,
-      "netto": 4.55,
-      "trefferquote": 63.0,
-      "roi_prozent": 16.9
+      "einsatz": 29.0,
+      "netto": 5.85,
+      "trefferquote": 65.5,
+      "roi_prozent": 20.2
     },
     "Doppelte Chance Juventus oder Remis": {
       "tipps": 2,
@@ -2488,6 +2510,72 @@
       "netto": -1.0,
       "trefferquote": 0.0,
       "roi_prozent": -100.0
+    },
+    "Beide Teams treffen (BTTS)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.75,
+      "trefferquote": 100.0,
+      "roi_prozent": 75.0
+    },
+    "Doppelte Chance 1X (Inter oder Remis)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
+    },
+    "Sporting CP -1.5 Handicap (Asian/European)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.5,
+      "trefferquote": 100.0,
+      "roi_prozent": 50.0
+    },
+    "Marcus Thuram Torschuetze jederzeit": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
+    },
+    "Luis Suarez Torschuetze jederzeit": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.85,
+      "trefferquote": 100.0,
+      "roi_prozent": 85.0
+    },
+    "Lazio -1 Draw No Bet (Lazio oder Einsatz zurueck)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 0,
+      "push": 1,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.0,
+      "trefferquote": 0.0,
+      "roi_prozent": 0.0
     }
   },
   "nach_markt_typ": {
@@ -2503,15 +2591,15 @@
       "roi_prozent": 29.3
     },
     "Ueber 2.5 Tore": {
-      "tipps": 46,
-      "gewonnen": 25,
+      "tipps": 48,
+      "gewonnen": 27,
       "verloren": 17,
       "push": 0,
       "offen": 4,
-      "einsatz": 42.0,
-      "netto": 7.91,
-      "trefferquote": 59.5,
-      "roi_prozent": 18.8
+      "einsatz": 44.0,
+      "netto": 9.21,
+      "trefferquote": 61.4,
+      "roi_prozent": 20.9
     },
     "Unter 3.5 Tore": {
       "tipps": 4,
@@ -2536,26 +2624,26 @@
       "roi_prozent": 26.0
     },
     "Torschuetzen Jederzeit": {
-      "tipps": 24,
-      "gewonnen": 6,
-      "verloren": 17,
+      "tipps": 26,
+      "gewonnen": 7,
+      "verloren": 18,
       "push": 0,
       "offen": 1,
-      "einsatz": 23.0,
-      "netto": -6.85,
-      "trefferquote": 26.1,
-      "roi_prozent": -29.8
+      "einsatz": 25.0,
+      "netto": -7.0,
+      "trefferquote": 28.0,
+      "roi_prozent": -28.0
     },
     "Beide Teams treffen": {
-      "tipps": 15,
-      "gewonnen": 10,
+      "tipps": 16,
+      "gewonnen": 11,
       "verloren": 5,
       "push": 0,
       "offen": 0,
-      "einsatz": 15.0,
-      "netto": 7.05,
-      "trefferquote": 66.7,
-      "roi_prozent": 47.0
+      "einsatz": 16.0,
+      "netto": 7.8,
+      "trefferquote": 68.8,
+      "roi_prozent": 48.8
     },
     "Beide Teams treffen JA": {
       "tipps": 8,
@@ -2569,15 +2657,15 @@
       "roi_prozent": -1.6
     },
     "Doppelte Chance 1X": {
-      "tipps": 27,
+      "tipps": 28,
       "gewonnen": 19,
-      "verloren": 7,
+      "verloren": 8,
       "push": 0,
       "offen": 1,
-      "einsatz": 26.0,
-      "netto": 10.94,
-      "trefferquote": 73.1,
-      "roi_prozent": 42.1
+      "einsatz": 27.0,
+      "netto": 9.94,
+      "trefferquote": 70.4,
+      "roi_prozent": 36.8
     },
     "Doppelte Chance X2": {
       "tipps": 25,
@@ -2657,15 +2745,15 @@
       "roi_prozent": 150.0
     },
     "Spread/Handicap": {
-      "tipps": 3,
-      "gewonnen": 3,
+      "tipps": 4,
+      "gewonnen": 4,
       "verloren": 0,
       "push": 0,
       "offen": 0,
-      "einsatz": 3.0,
-      "netto": 2.25,
+      "einsatz": 4.0,
+      "netto": 2.75,
       "trefferquote": 100.0,
-      "roi_prozent": 75.0
+      "roi_prozent": 68.8
     },
     "Beide Teams treffen NEIN": {
       "tipps": 3,
@@ -2710,65 +2798,76 @@
       "netto": 0.0,
       "trefferquote": 0.0,
       "roi_prozent": 0.0
+    },
+    "Lazio -1 Draw No Bet (Lazio oder Einsatz zurueck)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 0,
+      "push": 1,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.0,
+      "trefferquote": 0.0,
+      "roi_prozent": 0.0
     }
   },
   "nach_quoten_range": {
     "1.00-1.50": {
-      "tipps": 126,
-      "gewonnen": 99,
-      "verloren": 21,
+      "tipps": 128,
+      "gewonnen": 100,
+      "verloren": 22,
       "push": 0,
       "offen": 6,
-      "einsatz": 120.0,
-      "netto": 34.68,
-      "trefferquote": 82.5,
-      "roi_prozent": 28.9
+      "einsatz": 122.0,
+      "netto": 34.13,
+      "trefferquote": 82.0,
+      "roi_prozent": 28.0
     },
     "1.50-2.00": {
-      "tipps": 109,
-      "gewonnen": 62,
+      "tipps": 113,
+      "gewonnen": 66,
       "verloren": 42,
       "push": 0,
       "offen": 5,
-      "einsatz": 104.0,
-      "netto": 28.45,
-      "trefferquote": 59.6,
-      "roi_prozent": 27.4
+      "einsatz": 108.0,
+      "netto": 31.4,
+      "trefferquote": 61.1,
+      "roi_prozent": 29.1
     },
     "2.00-3.00": {
-      "tipps": 22,
+      "tipps": 23,
       "gewonnen": 5,
-      "verloren": 16,
+      "verloren": 17,
       "push": 0,
       "offen": 1,
-      "einsatz": 21.0,
-      "netto": -4.85,
-      "trefferquote": 23.8,
-      "roi_prozent": -23.1
+      "einsatz": 22.0,
+      "netto": -5.85,
+      "trefferquote": 22.7,
+      "roi_prozent": -26.6
     },
     "3.00+": {
-      "tipps": 8,
+      "tipps": 9,
       "gewonnen": 2,
       "verloren": 6,
-      "push": 0,
+      "push": 1,
       "offen": 0,
-      "einsatz": 8.0,
+      "einsatz": 9.0,
       "netto": 2.7,
       "trefferquote": 25.0,
-      "roi_prozent": 33.8
+      "roi_prozent": 30.0
     }
   },
   "nach_kategorie": {
     "value": {
-      "tipps": 143,
-      "gewonnen": 87,
-      "verloren": 49,
+      "tipps": 147,
+      "gewonnen": 90,
+      "verloren": 50,
       "push": 0,
       "offen": 7,
-      "einsatz": 136.0,
-      "netto": 31.27,
-      "trefferquote": 64.0,
-      "roi_prozent": 23.0
+      "einsatz": 140.0,
+      "netto": 32.32,
+      "trefferquote": 64.3,
+      "roi_prozent": 23.1
     },
     "safe": {
       "tipps": 67,
@@ -2782,15 +2881,15 @@
       "roi_prozent": 29.7
     },
     "wackel": {
-      "tipps": 53,
-      "gewonnen": 25,
-      "verloren": 25,
-      "push": 0,
+      "tipps": 57,
+      "gewonnen": 27,
+      "verloren": 26,
+      "push": 1,
       "offen": 3,
-      "einsatz": 50.0,
-      "netto": 9.14,
-      "trefferquote": 50.0,
-      "roi_prozent": 18.3
+      "einsatz": 54.0,
+      "netto": 9.49,
+      "trefferquote": 50.9,
+      "roi_prozent": 17.6
     },
     "risk": {
       "tipps": 2,
@@ -2823,15 +2922,15 @@
   "saisons": {
     "aktuelle_saison": "2026/27",
     "gesamt": {
-      "tipps": 265,
-      "gewonnen": 168,
-      "verloren": 85,
-      "push": 0,
+      "tipps": 273,
+      "gewonnen": 173,
+      "verloren": 87,
+      "push": 1,
       "offen": 12,
-      "einsatz": 253.0,
-      "netto": 60.98,
-      "trefferquote": 66.4,
-      "roi_prozent": 24.1
+      "einsatz": 261.0,
+      "netto": 62.38,
+      "trefferquote": 66.5,
+      "roi_prozent": 23.9
     },
     "kasse": {
       "name": "2026/27",
@@ -2868,21 +2967,184 @@
         "start": "2026-08-22",
         "ende": "2027-06-30",
         "bilanz": {
-          "tipps": 265,
-          "gewonnen": 168,
-          "verloren": 85,
-          "push": 0,
+          "tipps": 273,
+          "gewonnen": 173,
+          "verloren": 87,
+          "push": 1,
           "offen": 12,
-          "einsatz": 253.0,
-          "netto": 60.98,
-          "trefferquote": 66.4,
-          "roi_prozent": 24.1
+          "einsatz": 261.0,
+          "netto": 62.38,
+          "trefferquote": 66.5,
+          "roi_prozent": 23.9
         },
         "ist_aktuell": true
       }
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-22",
+      "gesamt": {
+        "tipps": 8,
+        "gewonnen": 5,
+        "verloren": 2,
+        "push": 1,
+        "offen": 0,
+        "einsatz": 8.0,
+        "netto": 1.4,
+        "trefferquote": 71.4,
+        "roi_prozent": 17.5
+      },
+      "spiele": [
+        {
+          "id": "2026-12-22-int-laz",
+          "liga": "Supercoppa Italiana 2026 - Finale",
+          "heim": "Inter Mailand",
+          "gast": "Lazio Rom",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Doppelte Chance 1X (Inter oder Remis)",
+              "quote": 1.3,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "DC 1X verloren: Lazio gewann 2:1 (Isaksen 29., 56.; Spence 76.). 2:0-Insurance greift im Supercoppa Italiana NICHT (nur BL + CL)."
+            },
+            {
+              "markt": "Beide Teams treffen (BTTS)",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.75,
+              "kommentar": "BTTS JA: Lazio 2 Tore (Isaksen 29., 56.), Inter 1 Tor (Spence 76.) - beide Teams trafen."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.85,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.85,
+              "kommentar": "Ueber 2.5 getroffen: 3 Tore (Isaksen Doppelpack + Spence) = 2+1 > 2.5."
+            },
+            {
+              "markt": "Marcus Thuram Torschuetze jederzeit",
+              "quote": 2.2,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Thuram selbst traf nicht. Einziger Inter-Torschuetze Spence (76., Rechtsverteidiger) ist nicht der direkte Stuermer-Ersatz von Thuram - kein Einwechslungs-Boost. Pio Esposito nicht als Torschuetze dokumentiert."
+            },
+            {
+              "markt": "Lazio -1 Draw No Bet (Lazio oder Einsatz zurueck)",
+              "quote": 3.4,
+              "kategorie": "wackel",
+              "status": "push",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Lazio -1 Draw No Bet: Lazio gewann mit genau 1 Tor Differenz (2:1). Nach Handicap -1 = 1:1 Remis -> Einsatz zurueck (Push)."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-spo-est",
+          "liga": "Primeira Liga Portugal 2026/27 (ausserhalb aktiver Whitelist - Beobachtung)",
+          "heim": "Sporting CP",
+          "gast": "Estoril Praia",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.45,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.45,
+              "kommentar": "Ueber 2.5 getroffen: 4 Tore (Begraoui 36., Zalazar 49., Guilherme 62., Ioannidis 75.)."
+            },
+            {
+              "markt": "Sporting CP -1.5 Handicap (Asian/European)",
+              "quote": 1.5,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.5,
+              "kommentar": "Sporting -1.5 Handicap getroffen: 3:1 (Diff +2) deckt -1.5."
+            },
+            {
+              "markt": "Luis Suarez Torschuetze jederzeit",
+              "quote": 1.85,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.85,
+              "kommentar": "Einwechslungs-Boost: Tor von Ioannidis (75.) zaehlt fuer Suarez. Laut Sky Sports Live-Commentary ersetzte Ioannidis in der 71. Min Suarez, danach Kopfball-Tor zum 3:1 aus Zalazar-Flanke (75.). Hinweis: Total Football Analysis beschrieb die Wechselrichtung umgekehrt, aber Sky-Sports-Log + der Pattern aus Vorsaison (Ioannidis als Backup-9er fuer Suarez, kader_wechsel_2026.json) stuetzen diese Wertung."
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe-Kombi (reduziert, 2 Beine)",
+          "kategorie": "safe",
+          "gesamtquote": 1.89,
+          "einsatz_prozent": 2.0,
+          "status": "verloren",
+          "beine": [
+            {
+              "markt": "Doppelte Chance 1X (Inter oder Remis)",
+              "quote": 1.3,
+              "status": "verloren",
+              "kommentar": "DC 1X verloren: Lazio gewann 2:1 (Isaksen 29., 56.; Spence 76.). 2:0-Insurance greift im Supercoppa Italiana NICHT (nur BL + CL)."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.45,
+              "status": "gewonnen",
+              "kommentar": "Ueber 2.5 getroffen: 4 Tore (Begraoui 36., Zalazar 49., Guilherme 62., Ioannidis 75.)."
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi (reduziert, 2 Beine)",
+          "kategorie": "balance",
+          "gesamtquote": 2.63,
+          "einsatz_prozent": 0.8,
+          "status": "gewonnen",
+          "beine": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.75,
+              "status": "gewonnen",
+              "kommentar": "BTTS JA: Lazio 2 Tore (Isaksen 29., 56.), Inter 1 Tor (Spence 76.) - beide Teams trafen."
+            },
+            {
+              "markt": "Sporting CP -1.5 Handicap",
+              "quote": 1.5,
+              "status": "gewonnen",
+              "kommentar": "Sporting -1.5 Handicap getroffen: 3:1 (Diff +2) deckt -1.5."
+            }
+          ]
+        },
+        {
+          "name": "Moonshot-Kombi (reduziert, 2 Beine)",
+          "kategorie": "moonshot",
+          "gesamtquote": 4.07,
+          "einsatz_prozent": 0.1,
+          "status": "verloren",
+          "beine": [
+            {
+              "markt": "Marcus Thuram Torschuetze jederzeit",
+              "quote": 2.2,
+              "status": "verloren",
+              "kommentar": "Thuram selbst traf nicht. Einziger Inter-Torschuetze Spence (76., Rechtsverteidiger) ist nicht der direkte Stuermer-Ersatz von Thuram - kein Einwechslungs-Boost. Pio Esposito nicht als Torschuetze dokumentiert."
+            },
+            {
+              "markt": "Luis Suarez Torschuetze jederzeit",
+              "quote": 1.85,
+              "status": "gewonnen",
+              "kommentar": "Einwechslungs-Boost: Tor von Ioannidis (75.) zaehlt fuer Suarez. Laut Sky Sports Live-Commentary ersetzte Ioannidis in der 71. Min Suarez, danach Kopfball-Tor zum 3:1 aus Zalazar-Flanke (75.). Hinweis: Total Football Analysis beschrieb die Wechselrichtung umgekehrt, aber Sky-Sports-Log + der Pattern aus Vorsaison (Ioannidis als Backup-9er fuer Suarez, kader_wechsel_2026.json) stuetzen diese Wertung."
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-21",
       "gesamt": {

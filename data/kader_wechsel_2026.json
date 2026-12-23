@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-22",
+  "stand": "2026-12-23",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -1307,6 +1307,22 @@
       "hinweis": "Klub-Rekord-Transfer, 20-jaehriger Schweizer Mittelfeldspieler. Villa schlug Newcastle (dort £49m-Angebot). Als Tielemans-Ersatz und Onana-Backup in Startelf. Aufgefallen bei Auswertung 22.12.2026: 2 Assists beim 0:2 bei Chelsea (beide Alysson-Tore 9'/37'). Villa-Set-Piece-/Chancen-Kreator, Volume-Vorlagen-Option.",
       "quelle": "https://skysports.com/football/news/11095/13564492/johan-manzambi-aston-villa-sign-newcastle-target-from-freiburg-in-club-record-59-5m-deal",
       "stand": "2026-12-22"
+    },
+    {
+      "spieler": "Gustav Isaksen",
+      "von": "Lazio Rom (seit Juli 2023)",
+      "nach": "Lazio Rom",
+      "datum": "2023-07",
+      "hinweis": "Daenischer Rechtsfluegel, bei Lazio seit 2023. Aufgefallen bei Auswertung 22.12.2026: Doppelpack (29.+56.) beim 2:1 Lazio-Sieg im Supercoppa-Italiana-Final vs Inter (San Siro) - Matchwinner, erstes Lazio-Trophaeen-Gewinn seit 2019. Vor dem Spiel 'nur' 4 Serie-A-Tore 2026/27 - der Doppelpack war Day-of-Edge. Fuer Lazio-Torschuetzen-Tipps aktive Volume-Option neben Zaccagni/Dia/Castellanos, besonders in Grossspielen/Finals wenn Gegner-Favoriten defensive Formationen fahren.",
+      "quelle": "https://sports.yahoo.com/soccer/articles/supercoppa-inter-1-2-lazio-215600753.html"
+    },
+    {
+      "spieler": "Djed Spence",
+      "von": "Tottenham Hotspur (Dauertransfer 2026)",
+      "nach": "Inter Mailand",
+      "datum": "2026",
+      "hinweis": "Englischer Rechtsverteidiger/Wingback, bei Inter seit Sommer 2026. Aufgefallen bei Auswertung 22.12.2026: Traf 76. zum 1:2-Anschluss im Supercoppa-Italiana-Final - einziger Inter-Torschuetze an diesem Abend. Fuer Inter-Torschuetzen-Markt kein Standard-Kandidat (Wingback), aber in Spielen wo Inter zurueckliegt und auf aggressivere Flankenausrichtung umstellt eine Mini-Moonshot-Option (Quote >8x). NICHT als direkter-Thuram-Ersatz werten fuer Einwechslungs-Boost - andere Position.",
+      "quelle": "https://sports.yahoo.com/soccer/articles/inter-defeated-san-siro-lazio-220000147.html"
     }
   ],
   "trainer_2026_27": [
