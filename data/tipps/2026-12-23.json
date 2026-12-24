@@ -78,7 +78,7 @@
           "markt": "Cristiano Ronaldo Torschuetze jederzeit",
           "quote": 1.85,
           "edge_prozent": 3.0,
-          "faire_quote": 1.80,
+          "faire_quote": 1.8,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0,
           "begruendung": "Form-Edge-Pflicht (HR24): Ronaldo ist Al-Nassrs volume-Nr-9, Konsens 2:1-Prognose impliziert 1-2 Tore fuer die Al-Nassr-Front. ABER Markt-Bluter-Liste 'Torschuetzen Jederzeit' (28.0% Trefferquote / -28.0% ROI, n=26) zwingt WACKEL + Mini-Stake. Einwechslungs-Boost-Puffer ist bei Nationalteams/Supercups oft dennoch da - faellt CR raus, kommt wahrscheinlich Felix aufs Center. Vor Anstoss Aufstellung bei ESPN / Foot-Africa gegenpruefen. Stake 5 EUR (0.5%).",
@@ -120,7 +120,7 @@
       "tipps": [
         {
           "id": "oly-aek-1",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Doppelte Chance 1X (Olympiakos oder Remis)",
           "quote": 1.25,
           "edge_prozent": 8.0,
@@ -132,7 +132,7 @@
         },
         {
           "id": "oly-aek-2",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Sieg Olympiakos (1X2)",
           "quote": 1.9,
           "edge_prozent": 6.0,
@@ -167,7 +167,7 @@
           "rang": 4
         }
       ],
-      "kontext_check_status": "OK"
+      "kontext_check_status": "WARN_QUELLE"
     }
   ],
   "einzeltipps": [
@@ -272,7 +272,7 @@
         {
           "spiel_id": "2026-12-23-aah-ann",
           "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
-          "markt": "Al-Nassr oder Remis (Doppelte Chance X2)",
+          "markt": "Al-Ahli - Al-Nassr: Doppelte Chance X2 (Al-Nassr oder Remis)",
           "quote": 1.35,
           "kategorie": "value",
           "tipp_id": "aah-ann-1",
@@ -281,7 +281,7 @@
         {
           "spiel_id": "2026-12-23-oly-aek",
           "spiel_label": "Olympiakos vs AEK Athen (Super League Greece 13)",
-          "markt": "Olympiakos oder Remis (Doppelte Chance 1X)",
+          "markt": "Olympiakos - AEK Athen: Doppelte Chance 1X (Olympiakos oder Remis)",
           "quote": 1.25,
           "kategorie": "value",
           "tipp_id": "oly-aek-1",
@@ -305,7 +305,7 @@
         {
           "spiel_id": "2026-12-23-aah-ann",
           "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
-          "markt": "Beide Teams treffen (BTTS)",
+          "markt": "Al-Ahli - Al-Nassr: Beide Teams treffen (BTTS)",
           "quote": 1.75,
           "kategorie": "value",
           "tipp_id": "aah-ann-2",
@@ -314,7 +314,7 @@
         {
           "spiel_id": "2026-12-23-oly-aek",
           "spiel_label": "Olympiakos vs AEK Athen (Super League Greece 13)",
-          "markt": "Unter 2.5 Tore",
+          "markt": "Olympiakos - AEK Athen: Unter 2.5 Tore",
           "quote": 1.85,
           "kategorie": "wackel",
           "tipp_id": "oly-aek-3",
