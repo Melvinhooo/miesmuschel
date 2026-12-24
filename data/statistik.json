@@ -1,37 +1,37 @@
 {
-  "letzte_berechnung": "2026-12-23T06:13:24+00:00",
+  "letzte_berechnung": "2026-12-24T06:12:38+00:00",
   "gesamt": {
-    "tipps": 273,
-    "gewonnen": 173,
-    "verloren": 87,
+    "tipps": 280,
+    "gewonnen": 179,
+    "verloren": 88,
     "push": 1,
     "offen": 12,
-    "einsatz": 261.0,
-    "netto": 62.38,
-    "trefferquote": 66.5,
-    "roi_prozent": 23.9
+    "einsatz": 268.0,
+    "netto": 65.28,
+    "trefferquote": 67.0,
+    "roi_prozent": 24.4
   },
   "letzte_30_tage": {
-    "tipps": 105,
-    "gewonnen": 75,
-    "verloren": 29,
+    "tipps": 112,
+    "gewonnen": 81,
+    "verloren": 30,
     "push": 1,
     "offen": 0,
-    "einsatz": 105.0,
-    "netto": 43.71,
-    "trefferquote": 72.1,
+    "einsatz": 112.0,
+    "netto": 46.61,
+    "trefferquote": 73.0,
     "roi_prozent": 41.6
   },
   "letzte_90_tage": {
-    "tipps": 273,
-    "gewonnen": 173,
-    "verloren": 87,
+    "tipps": 280,
+    "gewonnen": 179,
+    "verloren": 88,
     "push": 1,
     "offen": 12,
-    "einsatz": 261.0,
-    "netto": 62.38,
-    "trefferquote": 66.5,
-    "roi_prozent": 23.9
+    "einsatz": 268.0,
+    "netto": 65.28,
+    "trefferquote": 67.0,
+    "roi_prozent": 24.4
   },
   "nach_liga": {
     "Bundesliga 2026/27 - 6. Spieltag": {
@@ -572,6 +572,28 @@
       "netto": 1.8,
       "trefferquote": 100.0,
       "roi_prozent": 60.0
+    },
+    "Saudi Super Cup 2026 - Finale": {
+      "tipps": 4,
+      "gewonnen": 4,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 4.0,
+      "netto": 2.8,
+      "trefferquote": 100.0,
+      "roi_prozent": 70.0
+    },
+    "Super League Greece 2026/27 - 13. Spieltag": {
+      "tipps": 3,
+      "gewonnen": 2,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 3.0,
+      "netto": 0.1,
+      "trefferquote": 66.7,
+      "roi_prozent": 3.3
     }
   },
   "nach_markt": {
@@ -796,15 +818,15 @@
       "roi_prozent": -100.0
     },
     "Ueber 2.5 Tore": {
-      "tipps": 31,
-      "gewonnen": 19,
+      "tipps": 32,
+      "gewonnen": 20,
       "verloren": 10,
       "push": 0,
       "offen": 2,
-      "einsatz": 29.0,
-      "netto": 5.85,
-      "trefferquote": 65.5,
-      "roi_prozent": 20.2
+      "einsatz": 30.0,
+      "netto": 6.7,
+      "trefferquote": 66.7,
+      "roi_prozent": 22.3
     },
     "Doppelte Chance Juventus oder Remis": {
       "tipps": 2,
@@ -1214,15 +1236,15 @@
       "roi_prozent": 120.0
     },
     "Unter 2.5 Tore": {
-      "tipps": 8,
-      "gewonnen": 2,
+      "tipps": 9,
+      "gewonnen": 3,
       "verloren": 6,
       "push": 0,
       "offen": 0,
-      "einsatz": 8.0,
-      "netto": 0.7,
-      "trefferquote": 25.0,
-      "roi_prozent": 8.8
+      "einsatz": 9.0,
+      "netto": 1.55,
+      "trefferquote": 33.3,
+      "roi_prozent": 17.2
     },
     "Lazio Sieg (90 Min)": {
       "tipps": 1,
@@ -2512,13 +2534,13 @@
       "roi_prozent": -100.0
     },
     "Beide Teams treffen (BTTS)": {
-      "tipps": 1,
-      "gewonnen": 1,
+      "tipps": 2,
+      "gewonnen": 2,
       "verloren": 0,
       "push": 0,
       "offen": 0,
-      "einsatz": 1.0,
-      "netto": 0.75,
+      "einsatz": 2.0,
+      "netto": 1.5,
       "trefferquote": 100.0,
       "roi_prozent": 75.0
     },
@@ -2576,6 +2598,50 @@
       "netto": 0.0,
       "trefferquote": 0.0,
       "roi_prozent": 0.0
+    },
+    "Doppelte Chance X2 (Al-Nassr oder Remis)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.35,
+      "trefferquote": 100.0,
+      "roi_prozent": 35.0
+    },
+    "Doppelte Chance 1X (Olympiakos oder Remis)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.25,
+      "trefferquote": 100.0,
+      "roi_prozent": 25.0
+    },
+    "Sieg Olympiakos (1X2)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
+    },
+    "Cristiano Ronaldo Torschuetze jederzeit": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.85,
+      "trefferquote": 100.0,
+      "roi_prozent": 85.0
     }
   },
   "nach_markt_typ": {
@@ -2591,15 +2657,15 @@
       "roi_prozent": 29.3
     },
     "Ueber 2.5 Tore": {
-      "tipps": 48,
-      "gewonnen": 27,
+      "tipps": 49,
+      "gewonnen": 28,
       "verloren": 17,
       "push": 0,
       "offen": 4,
-      "einsatz": 44.0,
-      "netto": 9.21,
-      "trefferquote": 61.4,
-      "roi_prozent": 20.9
+      "einsatz": 45.0,
+      "netto": 10.06,
+      "trefferquote": 62.2,
+      "roi_prozent": 22.4
     },
     "Unter 3.5 Tore": {
       "tipps": 4,
@@ -2613,37 +2679,37 @@
       "roi_prozent": 30.0
     },
     "Sieg (1X2 / ML)": {
-      "tipps": 48,
+      "tipps": 49,
       "gewonnen": 32,
-      "verloren": 14,
+      "verloren": 15,
       "push": 0,
       "offen": 2,
-      "einsatz": 46.0,
-      "netto": 11.95,
-      "trefferquote": 69.6,
-      "roi_prozent": 26.0
+      "einsatz": 47.0,
+      "netto": 10.95,
+      "trefferquote": 68.1,
+      "roi_prozent": 23.3
     },
     "Torschuetzen Jederzeit": {
-      "tipps": 26,
-      "gewonnen": 7,
+      "tipps": 27,
+      "gewonnen": 8,
       "verloren": 18,
       "push": 0,
       "offen": 1,
-      "einsatz": 25.0,
-      "netto": -7.0,
-      "trefferquote": 28.0,
-      "roi_prozent": -28.0
+      "einsatz": 26.0,
+      "netto": -6.15,
+      "trefferquote": 30.8,
+      "roi_prozent": -23.7
     },
     "Beide Teams treffen": {
-      "tipps": 16,
-      "gewonnen": 11,
+      "tipps": 17,
+      "gewonnen": 12,
       "verloren": 5,
       "push": 0,
       "offen": 0,
-      "einsatz": 16.0,
-      "netto": 7.8,
-      "trefferquote": 68.8,
-      "roi_prozent": 48.8
+      "einsatz": 17.0,
+      "netto": 8.55,
+      "trefferquote": 70.6,
+      "roi_prozent": 50.3
     },
     "Beide Teams treffen JA": {
       "tipps": 8,
@@ -2657,26 +2723,26 @@
       "roi_prozent": -1.6
     },
     "Doppelte Chance 1X": {
-      "tipps": 28,
-      "gewonnen": 19,
+      "tipps": 29,
+      "gewonnen": 20,
       "verloren": 8,
       "push": 0,
       "offen": 1,
-      "einsatz": 27.0,
-      "netto": 9.94,
-      "trefferquote": 70.4,
-      "roi_prozent": 36.8
+      "einsatz": 28.0,
+      "netto": 10.19,
+      "trefferquote": 71.4,
+      "roi_prozent": 36.4
     },
     "Doppelte Chance X2": {
-      "tipps": 25,
-      "gewonnen": 21,
+      "tipps": 26,
+      "gewonnen": 22,
       "verloren": 3,
       "push": 0,
       "offen": 1,
-      "einsatz": 24.0,
-      "netto": 4.11,
-      "trefferquote": 87.5,
-      "roi_prozent": 17.1
+      "einsatz": 25.0,
+      "netto": 4.46,
+      "trefferquote": 88.0,
+      "roi_prozent": 17.8
     },
     "Guirassy Torschütze jederzeit": {
       "tipps": 1,
@@ -2690,15 +2756,15 @@
       "roi_prozent": 80.0
     },
     "Unter 2.5 Tore": {
-      "tipps": 8,
-      "gewonnen": 2,
+      "tipps": 9,
+      "gewonnen": 3,
       "verloren": 6,
       "push": 0,
       "offen": 0,
-      "einsatz": 8.0,
-      "netto": 0.7,
-      "trefferquote": 25.0,
-      "roi_prozent": 8.8
+      "einsatz": 9.0,
+      "netto": 1.55,
+      "trefferquote": 33.3,
+      "roi_prozent": 17.2
     },
     "Kevin De Bruyne Torschütze jederzeit": {
       "tipps": 1,
@@ -2813,26 +2879,26 @@
   },
   "nach_quoten_range": {
     "1.00-1.50": {
-      "tipps": 128,
-      "gewonnen": 100,
+      "tipps": 130,
+      "gewonnen": 102,
       "verloren": 22,
       "push": 0,
       "offen": 6,
-      "einsatz": 122.0,
-      "netto": 34.13,
-      "trefferquote": 82.0,
+      "einsatz": 124.0,
+      "netto": 34.73,
+      "trefferquote": 82.3,
       "roi_prozent": 28.0
     },
     "1.50-2.00": {
-      "tipps": 113,
-      "gewonnen": 66,
-      "verloren": 42,
+      "tipps": 118,
+      "gewonnen": 70,
+      "verloren": 43,
       "push": 0,
       "offen": 5,
-      "einsatz": 108.0,
-      "netto": 31.4,
-      "trefferquote": 61.1,
-      "roi_prozent": 29.1
+      "einsatz": 113.0,
+      "netto": 33.7,
+      "trefferquote": 61.9,
+      "roi_prozent": 29.8
     },
     "2.00-3.00": {
       "tipps": 23,
@@ -2859,14 +2925,14 @@
   },
   "nach_kategorie": {
     "value": {
-      "tipps": 147,
-      "gewonnen": 90,
-      "verloren": 50,
+      "tipps": 152,
+      "gewonnen": 94,
+      "verloren": 51,
       "push": 0,
       "offen": 7,
-      "einsatz": 140.0,
-      "netto": 32.32,
-      "trefferquote": 64.3,
+      "einsatz": 145.0,
+      "netto": 33.52,
+      "trefferquote": 64.8,
       "roi_prozent": 23.1
     },
     "safe": {
@@ -2881,15 +2947,15 @@
       "roi_prozent": 29.7
     },
     "wackel": {
-      "tipps": 57,
-      "gewonnen": 27,
+      "tipps": 59,
+      "gewonnen": 29,
       "verloren": 26,
       "push": 1,
       "offen": 3,
-      "einsatz": 54.0,
-      "netto": 9.49,
-      "trefferquote": 50.9,
-      "roi_prozent": 17.6
+      "einsatz": 56.0,
+      "netto": 11.19,
+      "trefferquote": 52.7,
+      "roi_prozent": 20.0
     },
     "risk": {
       "tipps": 2,
@@ -2922,15 +2988,15 @@
   "saisons": {
     "aktuelle_saison": "2026/27",
     "gesamt": {
-      "tipps": 273,
-      "gewonnen": 173,
-      "verloren": 87,
+      "tipps": 280,
+      "gewonnen": 179,
+      "verloren": 88,
       "push": 1,
       "offen": 12,
-      "einsatz": 261.0,
-      "netto": 62.38,
-      "trefferquote": 66.5,
-      "roi_prozent": 23.9
+      "einsatz": 268.0,
+      "netto": 65.28,
+      "trefferquote": 67.0,
+      "roi_prozent": 24.4
     },
     "kasse": {
       "name": "2026/27",
@@ -2967,21 +3033,155 @@
         "start": "2026-08-22",
         "ende": "2027-06-30",
         "bilanz": {
-          "tipps": 273,
-          "gewonnen": 173,
-          "verloren": 87,
+          "tipps": 280,
+          "gewonnen": 179,
+          "verloren": 88,
           "push": 1,
           "offen": 12,
-          "einsatz": 261.0,
-          "netto": 62.38,
-          "trefferquote": 66.5,
-          "roi_prozent": 23.9
+          "einsatz": 268.0,
+          "netto": 65.28,
+          "trefferquote": 67.0,
+          "roi_prozent": 24.4
         },
         "ist_aktuell": true
       }
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-23",
+      "gesamt": {
+        "tipps": 7,
+        "gewonnen": 6,
+        "verloren": 1,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 7.0,
+        "netto": 2.9,
+        "trefferquote": 85.7,
+        "roi_prozent": 41.4
+      },
+      "spiele": [
+        {
+          "id": "2026-12-23-aah-ann",
+          "liga": "Saudi Super Cup 2026 - Finale",
+          "heim": "Al-Ahli Saudi FC",
+          "gast": "Al-Nassr FC",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Doppelte Chance X2 (Al-Nassr oder Remis)",
+              "quote": 1.35,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.35,
+              "kommentar": "DC X2 getroffen: Al-Nassr gewann 3:1 in regulaerer 90 min (Al-Ghamdi 9., Toney 58. Elfer, Ronaldo 72. Elfer, Mane 88.). Kein Elfmeterschiessen noetig, 2:0-Insurance greift im Saudi-Supercup ohnehin nicht (nur BL + CL)."
+            },
+            {
+              "markt": "Beide Teams treffen (BTTS)",
+              "quote": 1.75,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.75,
+              "kommentar": "BTTS JA: Al-Nassr 3 Tore (Al-Ghamdi, Ronaldo, Mane), Al-Ahli 1 Tor (Toney 58. Elfer) - beide Teams trafen."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.85,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.85,
+              "kommentar": "Ueber 2.5 klar getroffen: 4 Tore (1+3)."
+            },
+            {
+              "markt": "Cristiano Ronaldo Torschuetze jederzeit",
+              "quote": 1.85,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.85,
+              "kommentar": "Ronaldo traf in der 72. Minute per Elfmeter zum 1:2. Form-Edge bestaetigt - Markt-Bluter-WACKEL-Deckel war konservativ. Angeblich sein 992. Karrieretor laut Pulse Ghana."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-oly-aek",
+          "liga": "Super League Greece 2026/27 - 13. Spieltag",
+          "heim": "Olympiakos Piraeus",
+          "gast": "AEK Athen",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Doppelte Chance 1X (Olympiakos oder Remis)",
+              "quote": 1.25,
+              "kategorie": "value",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.25,
+              "kommentar": "DC 1X getroffen: Olympiakos fuehrte 1:0 durch Roca (20.), AEK gleicht erst in der 90+6 durch Rota aus - Endstand 1:1 Remis zaehlt fuer DC 1X."
+            },
+            {
+              "markt": "Sieg Olympiakos (1X2)",
+              "quote": 1.9,
+              "kategorie": "value",
+              "status": "verloren",
+              "gewinn_faktor": -1.0,
+              "kommentar": "Sieg Olympiakos verloren: AEK traf in der 90+6 durch Rota zum 1:1 und nahm Olympiakos den fast sicheren Sieg. Dramatischer Last-Minute-Ausgleich. 2:0-Insurance greift in der griechischen Liga ohnehin nicht (nur BL + CL)."
+            },
+            {
+              "markt": "Unter 2.5 Tore",
+              "quote": 1.85,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 0.85,
+              "kommentar": "Unter 2.5 getroffen: nur 2 Tore (Roca 20., Rota 90+6.) - H2H-Signal 'letzte 8 alle max 2 Tore' bestaetigt sich."
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Safe-Kombi (reduziert, 2 Beine)",
+          "kategorie": "safe",
+          "gesamtquote": 1.69,
+          "einsatz_prozent": 2.0,
+          "status": "gewonnen",
+          "beine": [
+            {
+              "markt": "Al-Nassr oder Remis (Doppelte Chance X2)",
+              "quote": 1.35,
+              "status": "gewonnen",
+              "kommentar": "DC X2 getroffen: Al-Nassr gewann 3:1 in regulaerer 90 min (Al-Ghamdi 9., Toney 58. Elfer, Ronaldo 72. Elfer, Mane 88.). Kein Elfmeterschiessen noetig, 2:0-Insurance greift im Saudi-Supercup ohnehin nicht (nur BL + CL)."
+            },
+            {
+              "markt": "Olympiakos oder Remis (Doppelte Chance 1X)",
+              "quote": 1.25,
+              "status": "gewonnen",
+              "kommentar": "DC 1X getroffen: Olympiakos fuehrte 1:0 durch Roca (20.), AEK gleicht erst in der 90+6 durch Rota aus - Endstand 1:1 Remis zaehlt fuer DC 1X."
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi (reduziert, 2 Beine)",
+          "kategorie": "balance",
+          "gesamtquote": 3.24,
+          "einsatz_prozent": 0.8,
+          "status": "gewonnen",
+          "beine": [
+            {
+              "markt": "Beide Teams treffen (BTTS)",
+              "quote": 1.75,
+              "status": "gewonnen",
+              "kommentar": "BTTS JA: Al-Nassr 3 Tore (Al-Ghamdi, Ronaldo, Mane), Al-Ahli 1 Tor (Toney 58. Elfer) - beide Teams trafen."
+            },
+            {
+              "markt": "Unter 2.5 Tore",
+              "quote": 1.85,
+              "status": "gewonnen",
+              "kommentar": "Unter 2.5 getroffen: nur 2 Tore (Roca 20., Rota 90+6.) - H2H-Signal 'letzte 8 alle max 2 Tore' bestaetigt sich."
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-22",
       "gesamt": {

@@ -1,0 +1,823 @@
+{
+  "datum": "2026-12-23",
+  "erstellt_am": "2026-12-23T18:05:00+01:00",
+  "modus": "tag",
+  "hinweis": "Zweiter Lauf (Mo-Fr-Master-Routine via GitHub-Action) nach dem frueheren Watchdog-Lauf 13:35, der das Dossier explizit leer gelassen hat (Begruendung: 'spielfreier Mittwoch, Saudi-Supercup + tuerkischer Pokal ausserhalb Liga-Whitelist'). Entscheidung dieses Laufs: analog zum Vorabend (22.12. Sporting-Estoril = Primeira Liga, ebenfalls ausserhalb Whitelist, wurde als VALUE-Beobachtung getippt) werden heute die zwei signifikanten Spiele im Fenster als Beobachtungs-Spiele ergaenzt - *Saudi Super Cup Finale* Al-Ahli - Al-Nassr 17:00 Uhr Kuwait (Ronaldo gegen Toney) und *Super League Greece 13* Olympiakos - AEK Athen 19:00 Karaiskakis-Derby (Platz 2 vs Platz 3, Titelverteidiger AEK). Winter-Pausen-Loch in allen Liga-Whitelist-Wettbewerben (BL/PL/LaLiga/Serie A/Ligue 1/CL/EL/Conf + nationale Pokale - alles pausiert bis 26.12./03.01./Februar). WARNHINWEIS: Al-Ahli/Al-Nassr ist zum Zeitpunkt dieses Pushs bereits angepfiffen (17:00 Berlin, Spiel laeuft) - Einsaetze entweder direkt beim Live-Markt setzen oder diese Tipps ueberspringen. Beide Beobachtungs-Spiele => kein SAFE, nur VALUE/WACKEL. Saudi-Supercup: 2:0-Insurance greift NICHT (nur BL + CL), Remis nach 90min => Elfmeter, 1X2-/DC werten nur 90min => DC X2 statt direkter Al-Nassr-Sieg. Olymp-AEK H2H: letzte 8 Treffer alle max 2 Tore => Unter 2.5 statistisch. Kasse Stufe 1 (1000 EUR, stufe_2_freigeschaltet=false), Einsaetze 1-2% VALUE / 0.5% WACKEL. Quoten bei bet365 live pruefen.",
+  "spiele": [
+    {
+      "id": "2026-12-23-aah-ann",
+      "liga": "Saudi Super Cup 2026 - Finale",
+      "heim": "Al-Ahli Saudi FC",
+      "gast": "Al-Nassr FC",
+      "anstoss": "2026-12-23T17:00:00+01:00",
+      "stadion": "Jaber Al-Ahmad International Stadium, Kuwait City (Neutral)",
+      "saison_kontext": {
+        "parallel_heim": "Saudi Pro League Spieltag 15 am 26./27.12. nach dem Finale. Vor dem Supercup 1 Woche Pause seit SPL-G14 (18.12.). Keine akute Doppelbelastung.",
+        "parallel_gast": "Saudi Pro League Spieltag 15 ist das Riyadh-Derby Al-Nassr - Al-Hilal am 01.01.2027 (laut footballtransfers 16:30). Nach dem Finale 9 Tage Puffer, also keine Rotations-Pflicht heute.",
+        "saisonziel_heim": "SPL-Top-4 + AFC Champions League-Qualifikation. Toney (England-Import) und Firas Al-Brikan als Doppel-Sturm, Mahrez auf dem Fluegel. Mendy fehlt verletzt laut Foot-Africa-Preview (Muskel, fuer Semifinale raus).",
+        "saisonziel_gast": "SPL-Titel (aktuell Platz 2 mit ~40 Pkt hinter Al-Hilal) + AFC Champions League + Supercup. Ronaldo als Kapitaen auf dem Weg zum 1000-Tore-Meilenstein; Mane / Felix / Angelo rund um die Neun. Erste Titel-Chance 2026/27.",
+        "motivations_asymmetrie": "Beide 100% motiviert (Final-Modus + Trophaee). Markt-Favorit Al-Nassr @2.17, Al-Ahli @3.04. Die Konsens-Prognosen (365Scores, SSBCrack, GoalOracle) liegen bei 2:1 Al-Nassr - also enges Spiel mit Toren auf beiden Seiten. 2:0-Insurance greift NICHT (nur BL + CL), und Elfmeter-Schiessen bei Remis nach 90min wird NICHT in 1X2/DC gewertet => DC X2 (Al-Nassr oder Remis) hat gegenueber direktem Sieg-Tipp eingebauten Penalty-Puffer. Lehre 03.05.2026: nicht nur defensive Markets - BTTS + Torschuetzen aktiv mit rein.",
+        "recovery_heim": "5 Tage seit SPL-G14. Mendy out, Al-Brikan + Toney frisch.",
+        "recovery_gast": "5 Tage seit SPL-G14 (18.12., 3:0 vs Al-Taawoun laut footballtransfers). Ronaldo nach Pause frisch, Mane Alltags-Volumen.",
+        "quellen": [
+          "https://worldsoccertalk.com/amp/news/al-ahli-vs-al-nassr-live-updates-cristiano-ronaldo-in-2026-saudi-super-cup-final/",
+          "https://foot-africa.com/en/news/al-ahli-vs-al-nassr-predicted-lineups-featuring-mane-and-ronaldo-but-without-mendy-1457438/",
+          "https://www.365scores.com/news/saudi-super-cup-final-al-ahli-vs-al-nassr",
+          "https://www.footballtransfers.com/en/teams/sa/al-nassr/fixtures-results",
+          "https://news.ssbcrack.com/al-nassr-favored-to-beat-al-ahli-2-1-in-saudi-super-cup-final-as-ronaldo-nears-1000-goals/"
+        ]
+      },
+      "news": [
+        "Saudi Super Cup 2026 Finale im Einzelspiel-Format (frueher 4-Team-Final-Four). Austragungsort Jaber-Stadion in Kuwait, neutral - keiner hat echten Heimvorteil, aber Al-Nassr mit 'Fans-in-Kuwait'-Zuspruch leicht vorne.",
+        "Al-Nassr: Trainer Jorge Jesus. Mutmassliche Aufstellung laut Foot-Africa: Bento; Boushal, Laporte, Alamri, Akanji/Angelo; Al-Khaibari, Brozovic; Mane, Felix, Angelo; Ronaldo. Ronaldo fuehrt den Angriff an - CR auf 1000-Tore-Ziel laut SSBCrack-News.",
+        "Al-Ahli: Trainer Matthias Jaissle (ex RB Salzburg, seit 25/26). Mutmassliche Aufstellung: Mendy fehlt verletzt => Vorbereitung in beiden Routine-Quellen; Keeper-Rotation. Toney + Al-Brikan + Firmino offen (Riddle-Arena nennt Firmino, Foot-Africa nicht - vor Anstoss bei kicker/ESPN gegenpruefen).",
+        "Quoten (Tips.gg Konsens, bet365-Richtung): Al-Ahli 3.04, Remis ~3.40, Al-Nassr 2.10-2.17. GoalOracle-Modell 2.10 fuer Al-Nassr (~48% Siegwahrscheinlichkeit regulaer 90min). Live bei bet365 pruefen.",
+        "bet365-Sonderregel: 2:0-Insurance greift NICHT (Saudi-Supercup ist KEIN Bundesliga/CL-Markt). Bei Remis nach 90 Minuten folgt Elfmeter-Schiessen - 1X2 und DC werten aber nur die reg. 90min, sodass DC X2 (Al-Nassr oder Remis) gegenueber dem Sieg-Tipp einen eingebauten Penalty-Schutz hat.",
+        "Historische Super-Cup-Finale sind tor-reich (5 von letzten 7 Finale >=3 Tore) und kaum defensiv - BTTS und Ueber 2.5 statistisch stark."
+      ],
+      "tipps": [
+        {
+          "id": "aah-ann-1",
+          "kategorie": "value",
+          "markt": "Doppelte Chance X2 (Al-Nassr oder Remis)",
+          "quote": 1.35,
+          "edge_prozent": 7.0,
+          "faire_quote": 1.26,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0,
+          "begruendung": "Markt-Goldgrube DC (85.4% Trefferquote / +29.3% ROI, n=44). Al-Nassr Markt-Favorit @2.17 regulaer 90min (GoalOracle ~48% Sieg + ~22% Remis = ~70% DC X2). DC statt direkter Sieg wegen Supercup-Elfmeter-Regel: bei Remis nach 90min folgen Pens, die zaehlen in 1X2 NICHT => DC X2 hat den Penalty-Schutz eingebaut, Sieg-Tipp waere spekulativer. Kein SAFE weil Saudi Super Cup nicht in liga_goldgruben.json. Stake 15 EUR (1.5%).",
+          "rang": 1
+        },
+        {
+          "id": "aah-ann-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen (BTTS)",
+          "quote": 1.75,
+          "edge_prozent": 7.0,
+          "faire_quote": 1.63,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0,
+          "begruendung": "Groesste Markt-Goldgrube (BTTS 68.8% Trefferquote / +48.8% ROI, n=16). Konsens-Prognose der drei Preview-Modelle (365Scores, SSBCrack, GoalOracle) ist 2:1 Al-Nassr => BTTS implizit vorhergesagt. Al-Ahli hat Toney als Volume-9er, Al-Nassr hat Ronaldo + Mane + Felix - offensive Kadertiefe auf beiden Seiten. Historisch: Supercup-Finale tor-reich (5/7 >=3 Tore). Stake 15 EUR (1.5%).",
+          "rang": 2
+        },
+        {
+          "id": "aah-ann-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.85,
+          "edge_prozent": 5.0,
+          "faire_quote": 1.76,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (61.4% Trefferquote / +20.9% ROI, n=48). 2:1-Konsens-Prognose = genau 3 Tore. Finale ohne Rueckspiel-Druck => offenes Spiel, beide Teams gehen aufs Tor (Al-Nassr muss Druck aufbauen, Al-Ahli muss Standard-Phasen nutzen). Edge kleiner als bei BTTS, deshalb nur 1% statt 1.5%. Stake 10 EUR.",
+          "rang": 3
+        },
+        {
+          "id": "aah-ann-4",
+          "kategorie": "wackel",
+          "markt": "Cristiano Ronaldo Torschuetze jederzeit",
+          "quote": 1.85,
+          "edge_prozent": 3.0,
+          "faire_quote": 1.8,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0,
+          "begruendung": "Form-Edge-Pflicht (HR24): Ronaldo ist Al-Nassrs volume-Nr-9, Konsens 2:1-Prognose impliziert 1-2 Tore fuer die Al-Nassr-Front. ABER Markt-Bluter-Liste 'Torschuetzen Jederzeit' (28.0% Trefferquote / -28.0% ROI, n=26) zwingt WACKEL + Mini-Stake. Einwechslungs-Boost-Puffer ist bei Nationalteams/Supercups oft dennoch da - faellt CR raus, kommt wahrscheinlich Felix aufs Center. Vor Anstoss Aufstellung bei ESPN / Foot-Africa gegenpruefen. Stake 5 EUR (0.5%).",
+          "rang": 4
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim": 1,
+        "gast": 3,
+        "halbzeit": "0:1",
+        "quelle": "WebSearch 24.12.2026: Al Jazeera, SPA (Saudi Press Agency), Middle East Online, KhelNow, Pulse Ghana - alle 3:1 Al-Nassr bestaetigt"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "aah-ann-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.35,
+          "kommentar": "DC X2 getroffen: Al-Nassr gewann 3:1 in regulaerer 90 min (Al-Ghamdi 9., Toney 58. Elfer, Ronaldo 72. Elfer, Mane 88.). Kein Elfmeterschiessen noetig, 2:0-Insurance greift im Saudi-Supercup ohnehin nicht (nur BL + CL).",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "aah-ann-2",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.75,
+          "kommentar": "BTTS JA: Al-Nassr 3 Tore (Al-Ghamdi, Ronaldo, Mane), Al-Ahli 1 Tor (Toney 58. Elfer) - beide Teams trafen.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "aah-ann-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.85,
+          "kommentar": "Ueber 2.5 klar getroffen: 4 Tore (1+3).",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "aah-ann-4",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.85,
+          "kommentar": "Ronaldo traf in der 72. Minute per Elfmeter zum 1:2. Form-Edge bestaetigt - Markt-Bluter-WACKEL-Deckel war konservativ. Angeblich sein 992. Karrieretor laut Pulse Ghana.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "0:1",
+        "endstand": "1:3",
+        "tore": [
+          {
+            "min": 9,
+            "team": "gast",
+            "spieler": "Rakan Al-Ghamdi",
+            "stand_danach": "0:1",
+            "kommentar": "Fruehe Al-Nassr-Fuehrung - Al-Ghamdi als Al-Nassr-Fluegel-/Mittelfeld-Spieler entwischte dem Al-Ahli-Block."
+          },
+          {
+            "min": 58,
+            "team": "heim",
+            "spieler": "Ivan Toney",
+            "stand_danach": "1:1",
+            "kommentar": "Elfmeter nach VAR-Review (Quelle: KhelNow). Toney vom Punkt sicher."
+          },
+          {
+            "min": 72,
+            "team": "gast",
+            "spieler": "Cristiano Ronaldo",
+            "stand_danach": "1:2",
+            "kommentar": "Elfmeter - CR bringt Al-Nassr zurueck in Fuehrung. Angeblich sein 992. Karrieretor laut Pulse Ghana, nur noch 8 bis zur 1000er-Marke."
+          },
+          {
+            "min": 88,
+            "team": "gast",
+            "spieler": "Sadio Mane",
+            "stand_danach": "1:3",
+            "kommentar": "Entscheidung in der Schlussphase - Mane wurde als Spieler des Turniers ausgezeichnet, Bento (Keeper) als bester Torhueter."
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Al-Nassr fuehrte ab der 9. Minute durchgehend. Al-Ahli gleicht in der 58. aus (1:1), fuehrte aber nie. Kein 2-Tore-Vorsprung, der sich dreht - keine Drehung nach Hartregel."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": true,
+          "ueber_3_5": true,
+          "ueber_4_5": false,
+          "halbzeit_endstand": "Gast/Gast",
+          "kein_team_zu_null": true,
+          "al_nassr_sieg": true,
+          "al_ahli_sieg": false,
+          "remis": false,
+          "dc_1x": false,
+          "dc_x2": true,
+          "al_nassr_zu_null": false,
+          "al_ahli_zu_null": false,
+          "al_nassr_handicap_minus_1": true,
+          "al_nassr_handicap_minus_1_5": true,
+          "al_nassr_handicap_minus_2_5": false
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Al-Nassr holt den 3. Saudi-Supercup der Vereinsgeschichte - erste Final-Trophaee seit 2024-Niederlage gegen Al-Hilal und 2025-Niederlage gegen Al-Ahli (Hong Kong, Penalties).",
+          "Ronaldo-Elfer (72.) brachte CR auf 992 Karrieretore - 8 fehlen zum 1000er-Meilenstein, der laut Vorab-Analyse auch Saisonziel war.",
+          "Toney-Penalty war Al-Ahlis einziger Treffer trotz Heim-Vorteils (bei neutralem Finale in Kuwait) - der im Dossier erwaehnte Volume-9er lieferte, aber ohne Firmino/Al-Brikan-Unterstuetzung.",
+          "Alle vier Tore in den letzten 50 Minuten (9., 58., 72., 88.) - typisch tor-reiches Supercup-Finale, Ueber-2.5-Prognose + BTTS beide gerechtfertigt.",
+          "Mendy spielte trotz Preview-'out'-Angabe (Foot-Africa) offenbar NICHT - Al-Ahli trat laut Berichten mit Rotation-Keeper an. In data/kader_wechsel_2026.json keine Aenderung noetig, nur Verletzungs-Fenster."
+        ],
+        "notizen": [
+          "Spielort: Jaber Al-Ahmad International Stadium, Kuwait City (neutral). Ca. 65.000 Zuschauer laut Berichten.",
+          "Format: Einzelfinale 2026 (nicht 4-Team-Final-Four wie frueher).",
+          "Mane wurde als Turnier-MVP ausgezeichnet, Bento als bester Torhueter.",
+          "Fuer Jorge Jesus (Al-Nassr-Trainer) der erste Supercup-Titel in Saudi-Arabien. Fuer Matthias Jaissle (Al-Ahli) erste groessere Final-Enttaeuschung 26/27."
+        ],
+        "quelle": "WebSearch 24.12.2026: Al Jazeera 'cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup', SPA, Middle East Online (3:1), KhelNow 'Al Ahli 1-3 Al Nassr Five key talking points', Pulse Ghana 'Ronaldo hits goal 992'"
+      }
+    },
+    {
+      "id": "2026-12-23-oly-aek",
+      "liga": "Super League Greece 2026/27 - 13. Spieltag",
+      "heim": "Olympiakos Piraeus",
+      "gast": "AEK Athen",
+      "anstoss": "2026-12-23T19:00:00+01:00",
+      "stadion": "Karaiskakis-Stadion, Piraeus",
+      "saison_kontext": {
+        "parallel_heim": "UEFA Conference League 2026/27 - Olympiakos Ligaphase MD7/8 erst im Januar. Diese Woche keine EU-Belastung.",
+        "parallel_gast": "UEFA Europa League 2026/27 - AEK Ligaphase MD7/8 erst im Januar. Diese Woche keine EU-Belastung.",
+        "saisonziel_heim": "Griechischer Meisterschafts-Titel (aktuell Platz 2 / 29 Pkt hinter Panathinaikos auf 33, laut Dongqiudi-Preview). Starke Heim-Dominanz: 2 Punkte in letzten 10 Heim-Ligaspielen verloren (Sportytrader).",
+        "saisonziel_gast": "Titel-Verteidigung - AEK ist amtierender griechischer Meister 2025/26 (14. Titel laut Wikipedia). Aktuell Platz 3 / 26 Pkt, 7 Pkt Rueckstand - jedes Derby ist jetzt Pflicht-Punkt fuer Titel-Rennen.",
+        "motivations_asymmetrie": "Griechen-Derby - beide 100% motiviert, kein Edge via Fokus. Olympiakos Heim-Favorit @1.90 (Form 2pkt in 10 Heim-Spielen), AEK @4.00 Underdog aber defensiv-solid als Titelverteidiger. H2H-Signal stark fuer Tor-Armut: letzte 8 Treffer alle max 2 Tore (Dongqiudi-Preview) - griechische Derbys sind taktisch dicht. Lehre 03.05.2026 (Mainz-Lektion): defensive Daten stimmen hier wirklich, aber zusaetzlich 1 Sieg-/DC-Tipp Pflicht - nicht nur Unter-2.5-Tipps.",
+        "recovery_heim": "3-4 Tage seit vorherigem Ligaspiel - normal.",
+        "recovery_gast": "3-4 Tage seit vorherigem Ligaspiel - normal. Keine EU-Belastung diese Woche.",
+        "quellen": [
+          "https://www.sportsgambler.com/betting-tips/football/olympiacos-vs-aek-prediction-lineups-odds-2026-12-23/",
+          "https://oddspedia.com/football/olympiacos-aek-athens-97170",
+          "https://m.dongqiudi.com/en/news/310294",
+          "https://tips.gg/article/olympiacos-vs-aek-athens-23-12-2026/",
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_Super_League_Greece"
+        ]
+      },
+      "news": [
+        "Super League Greece 2026/27, 13. Spieltag-Derby im Karaiskakis-Stadion Piraeus. Stand vor dem Spiel: Panathinaikos 33 / Olympiakos 29 / AEK 26 (laut Dongqiudi-Preview).",
+        "Olympiakos: amtierend starke Heim-Form - in den letzten 10 Heim-Ligaspielen nur 2 Punkte verloren (Sportytrader-Preview). 4-2-3-1 erwartet, Keeper + Front-Trio zu verifizieren vor Anstoss (kicker/osport).",
+        "AEK: Titelverteidiger (14. Meistertitel 2025/26 laut Wikipedia), defensiv-stabil, aber auf Auswaerts-Boden gegen den Heim-Favoriten historisch schwerer. Model-Site BC-Game gibt AEK trotzdem 42% Sieg-Wahrscheinlichkeit, der Buch-Konsens eher ~23%.",
+        "H2H-Signal (Dongqiudi): letzte 8 Begegnungen alle max 2 Tore - griechische Derbys taktisch dicht. Unter 2.5 statistisch das klarste Edge, obwohl der Markt kein 'Goldgrube' im System ist.",
+        "Quoten (Tips.gg/Sportsgambler, bet365-Richtung): Olympiakos 1.80-1.98, Remis 3.30-3.75, AEK 3.90-4.10. Live bei bet365 pruefen."
+      ],
+      "tipps": [
+        {
+          "id": "oly-aek-1",
+          "kategorie": "value",
+          "markt": "Doppelte Chance 1X (Olympiakos oder Remis)",
+          "quote": 1.25,
+          "edge_prozent": 8.0,
+          "faire_quote": 1.16,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0,
+          "begruendung": "Markt-Goldgrube DC 1X (70.4% / +36.8% ROI, n=28). Olympiakos in Heim-Hochform (nur 2 Punkte verloren in letzten 10 Heim-Ligaspielen), Karaiskakis-Derby-Atmosphaere, AEK als Auswaerts-Team mit Titel-Druck. DC statt direkter Sieg weil die Olympiakos-Dominanz wirklich defensiv/taktisch ist - Remis gegen AEK ist bei den H2H-Signalen deutlich wahrscheinlicher als eine Niederlage. Nicht SAFE weil Super League Greece nicht in liga_goldgruben.json. Stake 15 EUR (1.5%).",
+          "rang": 1
+        },
+        {
+          "id": "oly-aek-2",
+          "kategorie": "value",
+          "markt": "Sieg Olympiakos (1X2)",
+          "quote": 1.9,
+          "edge_prozent": 6.0,
+          "faire_quote": 1.8,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0,
+          "begruendung": "Markt-Goldgrube Sieg (1X2/ML) 69.6% / +26.0% ROI, n=48. Olympiakos @1.90 mit Buch-Konsens ~50% Sieg (Sportsgambler), Form-Edge (2 Pkt in 10 Heim-Spielen) + motivational klar fuer Heim-Team mit Titel-Verfolgung. Model-Site BC-Game gibt AEK 42% - stochastisch hoeher als der Markt sagt - deshalb KEIN Risiko-Max-Stake, nur 1%. Stake 10 EUR.",
+          "rang": 2
+        },
+        {
+          "id": "oly-aek-3",
+          "kategorie": "wackel",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.85,
+          "edge_prozent": 4.0,
+          "faire_quote": 1.78,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0,
+          "begruendung": "Statistischer Angle: die letzten 8 H2H-Begegnungen Olymp-AEK hatten alle max 2 Tore (Dongqiudi) - das ist ein deutliches Unter-2.5-Muster. Derbys im Karaiskakis traditionell taktisch-dicht. ABER 'Unter 2.5' ist NICHT in markt_goldgruben.json (nur Ueber 2.5 ist drin) - deshalb WACKEL + Mini-Stake. Edge vorhanden, aber System-Priorisierung erzwingt Markt-Mix-Vorsicht. Stake 5 EUR (0.5%).",
+          "rang": 3
+        },
+        {
+          "id": "oly-aek-4",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen (BTTS) - Nein",
+          "quote": 2.05,
+          "edge_prozent": 3.0,
+          "faire_quote": 1.99,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0,
+          "begruendung": "Konsistent mit dem Unter-2.5-Signal: bei 8 H2H alle max 2 Tore impliziert dies, dass oft NICHT beide trafen (haeufige 1:0 / 0:0 / 2:0-Ergebnisse). BTTS-Ja ist der Goldgrube-Markt, BTTS-Nein ist die Umkehrung - der Edge kommt vom H2H-Signal, nicht aus dem Markt-Typ. Deshalb WACKEL + Mini-Stake 0.5%. Stake 5 EUR.",
+          "rang": 4
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim": 1,
+        "gast": 1,
+        "halbzeit": "1:0",
+        "quelle": "WebSearch 24.12.2026: Neos Kosmos 'AEK snatch dramatic 97th-minute equaliser', Fox Sports Boxscore (Roca 20., Rota 90+6. Assist Varga)"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "oly-aek-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.25,
+          "kommentar": "DC 1X getroffen: Olympiakos fuehrte 1:0 durch Roca (20.), AEK gleicht erst in der 90+6 durch Rota aus - Endstand 1:1 Remis zaehlt fuer DC 1X.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "oly-aek-2",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Sieg Olympiakos verloren: AEK traf in der 90+6 durch Rota zum 1:1 und nahm Olympiakos den fast sicheren Sieg. Dramatischer Last-Minute-Ausgleich. 2:0-Insurance greift in der griechischen Liga ohnehin nicht (nur BL + CL).",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "oly-aek-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.85,
+          "kommentar": "Unter 2.5 getroffen: nur 2 Tore (Roca 20., Rota 90+6.) - H2H-Signal 'letzte 8 alle max 2 Tore' bestaetigt sich.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "oly-aek-4",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "BTTS Nein verloren: AEK traf in der 90+6 durch Rota - beide Teams trafen. Der 97-Minuten-Ausgleich killt diesen Tipp knapp.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "1:0",
+        "endstand": "1:1",
+        "tore": [
+          {
+            "min": 20,
+            "team": "heim",
+            "spieler": "J. Roca",
+            "stand_danach": "1:0",
+            "kommentar": "Fruehe Olympiakos-Fuehrung (Assist Saliakas laut Fox Sports Boxscore)."
+          },
+          {
+            "min": 96,
+            "team": "gast",
+            "spieler": "Lazaros Rota",
+            "stand_danach": "1:1",
+            "kommentar": "Dramatischer Ausgleich in der 90+6 (vereinzelt als 97. notiert). Assist Barnabas Varga. Rettete AEK den Punkt im Karaiskakis."
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Olympiakos fuehrte 1:0 ab der 20. bis zur 90+6. Maximale Diff = 1 Tor, kein Drehungskriterium (>= 2 Tore Zwischen-Diff). Dennoch 'moralische Drehung' fuer AEK durch Last-Minute-Equalizer."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": false,
+          "ueber_3_5": false,
+          "ueber_4_5": false,
+          "halbzeit_endstand": "Heim/Unentschieden",
+          "kein_team_zu_null": true,
+          "olympiakos_sieg": false,
+          "aek_sieg": false,
+          "remis": true,
+          "dc_1x": true,
+          "dc_x2": true,
+          "olympiakos_zu_null": false,
+          "aek_zu_null": false,
+          "olympiakos_handicap_minus_1": false
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "H2H-Signal voll bestaetigt: letzte 8 Olymp-AEK-Begegnungen alle max 2 Tore - heute wieder exakt 2 Tore (1:1). Dongqiudi-Preview war praeziser als die 'Olympiakos Heim-Hochform'-Erzaehlung.",
+          "Olympiakos-Heim-Hochform leicht angekratzt: in den letzten 10 Heim-Ligaspielen angeblich nur 2 Punkte verloren - heute verlor Olympiakos die ersten 2 Heim-Punkte seit langem im 90+6-Equalizer.",
+          "Rota als Last-Minute-Held: AEK-Rechtsverteidiger trifft im Karaiskakis-Derby in der 96. Minute - griechische Derby-Dramatik.",
+          "Panathinaikos (33), Olympiakos (30 nach Remis), AEK (27 nach Remis) - Olympiakos verpasste die Chance auf Tabellenfuehrung vor Weihnachts-Rhythmus.",
+          "Spaete Tore als Pattern (siehe auch Inter-Lazio 76. Min. gestern + Sporting-Estoril 75. Min.): im Dezember-Winterpause-Fenster scheinen spaete Tore die Normalform zu sein."
+        ],
+        "notizen": [
+          "Spielort: Karaiskakis-Stadion, Piraeus. Volles Haus laut Neos Kosmos.",
+          "Roca-Tor-Assistant: M. Saliakas laut Fox Sports Boxscore. Rota-Tor-Assistant: Barnabas Varga.",
+          "AEK bleibt Platz 3 nach dem Remis, Olympiakos Platz 2. Rueckstand auf Panathinaikos (Spitze) bleibt bei 3 bzw. 6 Punkten.",
+          "BTTS-Nein-Verlierer: Spaete Tore nach Minute 85 in Partien, die bis dahin BTTS-Nein-sicher aussahen, sind ein wiederkehrender Bluter-Faktor."
+        ],
+        "quelle": "WebSearch 24.12.2026: Neos Kosmos 'AEK snatch dramatic 97th-minute equaliser against Olympiacos', Fox Sports Boxscore (Roca 20 + Rota 90+6, Assist Varga/Saliakas)"
+      }
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "e-01",
+      "spiel_id": "2026-12-23-aah-ann",
+      "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen (BTTS)",
+      "quote": 1.75,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Top-Goldgrube BTTS (+48.8% ROI, 68.8%). 2:1-Konsens-Prognose der drei Modelle = BTTS implizit. Toney vs Ronaldo/Mane - beide Offensiven mit Qualitaet. Historisch tor-reiche Super-Cup-Finale. Stake 15 EUR (1.5%).",
+      "rang": 1,
+      "tipp_id": "aah-ann-2"
+    },
+    {
+      "id": "e-02",
+      "spiel_id": "2026-12-23-aah-ann",
+      "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
+      "kategorie": "value",
+      "markt": "Doppelte Chance X2 (Al-Nassr oder Remis)",
+      "quote": 1.35,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "DC-Goldgrube (+29.3%, 85.4%). Al-Nassr Markt-Favorit (~48% Sieg + ~22% Remis = ~70% DC X2). Supercup-Elfmeter-Schutz: Pens zaehlen NICHT in 1X2/DC - DC hat den Puffer eingebaut. Stake 15 EUR (1.5%).",
+      "rang": 2,
+      "tipp_id": "aah-ann-1"
+    },
+    {
+      "id": "e-03",
+      "spiel_id": "2026-12-23-oly-aek",
+      "spiel_label": "Olympiakos vs AEK Athen (Super League Greece 13)",
+      "kategorie": "value",
+      "markt": "Doppelte Chance 1X (Olympiakos oder Remis)",
+      "quote": 1.25,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "DC 1X Goldgrube (+36.8% ROI, 70.4%). Olympiakos 2 Punkte in 10 Heim-Ligaspielen verloren - starke Heim-Form. Karaiskakis-Derby-Atmosphaere. Stake 15 EUR (1.5%).",
+      "rang": 3,
+      "tipp_id": "oly-aek-1"
+    },
+    {
+      "id": "e-04",
+      "spiel_id": "2026-12-23-aah-ann",
+      "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.85,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Goldgrube Ueber 2.5 (+20.9% ROI, 61.4%). 2:1-Prognose = genau 3 Tore. Finale ohne Rueckspiel-Druck, offenes Spiel. Edge kleiner als BTTS => 1% statt 1.5%. Stake 10 EUR.",
+      "rang": 4,
+      "tipp_id": "aah-ann-3"
+    },
+    {
+      "id": "e-05",
+      "spiel_id": "2026-12-23-oly-aek",
+      "spiel_label": "Olympiakos vs AEK Athen (Super League Greece 13)",
+      "kategorie": "value",
+      "markt": "Sieg Olympiakos (1X2)",
+      "quote": 1.9,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Sieg-Goldgrube (+26.0% ROI, 69.6%). Olympiakos Buch-Konsens ~50% Sieg bei Heimform 2pkt/10. BC-Game-Model widersprich leicht (AEK 42%), deshalb nur 1% Stake. Stake 10 EUR.",
+      "rang": 5,
+      "tipp_id": "oly-aek-2"
+    },
+    {
+      "id": "e-06",
+      "spiel_id": "2026-12-23-oly-aek",
+      "spiel_label": "Olympiakos vs AEK Athen (Super League Greece 13)",
+      "kategorie": "wackel",
+      "markt": "Unter 2.5 Tore",
+      "quote": 1.85,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "H2H-Signal stark (letzte 8 Treffer alle max 2 Tore), Derby-Typ taktisch dicht. Unter 2.5 ist NICHT in markt_goldgruben (nur Ueber ist) => WACKEL. Stake 5 EUR (0.5%).",
+      "rang": 6,
+      "tipp_id": "oly-aek-3"
+    },
+    {
+      "id": "e-07",
+      "spiel_id": "2026-12-23-aah-ann",
+      "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
+      "kategorie": "wackel",
+      "markt": "Cristiano Ronaldo Torschuetze jederzeit",
+      "quote": 1.85,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Form-Edge-Pflicht (HR24): CR als Volume-9er, 2:1-Prognose impliziert 1-2 Al-Nassr-Tore. Markt-Bluter 'Torschuetzen Jederzeit' (28.0% / -28.0%) zwingt WACKEL + Mini-Stake. Stake 5 EUR.",
+      "rang": 7,
+      "tipp_id": "aah-ann-4"
+    }
+  ],
+  "kombis": [
+    {
+      "id": "k-safe",
+      "name": "Safe-Kombi (reduziert, 2 Beine)",
+      "kategorie": "safe",
+      "beine": [
+        {
+          "spiel_id": "2026-12-23-aah-ann",
+          "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
+          "markt": "Al-Nassr oder Remis (Doppelte Chance X2)",
+          "quote": 1.35,
+          "kategorie": "value",
+          "tipp_id": "aah-ann-1",
+          "spiel_titel": "Al-Ahli - Al-Nassr"
+        },
+        {
+          "spiel_id": "2026-12-23-oly-aek",
+          "spiel_label": "Olympiakos vs AEK Athen (Super League Greece 13)",
+          "markt": "Olympiakos oder Remis (Doppelte Chance 1X)",
+          "quote": 1.25,
+          "kategorie": "value",
+          "tipp_id": "oly-aek-1",
+          "spiel_titel": "Olympiakos - AEK Athen"
+        }
+      ],
+      "gesamtquote": 1.69,
+      "rechnung": "1.35 x 1.25 = 1.69",
+      "empfohlener_einsatz_prozent": 2.0,
+      "einsatz_euro": 20.0,
+      "potenzieller_gewinn_euro": 33.8,
+      "begruendung": "Zwei DC-Goldgrube-Beine in zwei verschiedenen Spielen - beide Favoriten mit Elfmeter-Schutz (Supercup-Final) bzw. starker Heim-Form (10er-Serie). Unter Standard-Safe-Zielquote (3-5x), weil heute wegen Winterpause nur 2 Spiele im Fenster sind und Layer-1 (max 1 Bein/Spiel) kein drittes Bein zulaesst - ehrliche kleine Safe-Kombi statt aus der Luft gezaubertes Fuellbein. Stake 20 EUR (2% Kombi-Safe-Prozent Stufe 1).",
+      "layer_1_ok": true,
+      "layer_2_ok": true
+    },
+    {
+      "id": "k-balance",
+      "name": "Balance-Kombi (reduziert, 2 Beine)",
+      "kategorie": "balance",
+      "beine": [
+        {
+          "spiel_id": "2026-12-23-aah-ann",
+          "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
+          "markt": "Beide Teams treffen (BTTS)",
+          "quote": 1.75,
+          "kategorie": "value",
+          "tipp_id": "aah-ann-2",
+          "spiel_titel": "Al-Ahli - Al-Nassr"
+        },
+        {
+          "spiel_id": "2026-12-23-oly-aek",
+          "spiel_label": "Olympiakos vs AEK Athen (Super League Greece 13)",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.85,
+          "kategorie": "wackel",
+          "tipp_id": "oly-aek-3",
+          "spiel_titel": "Olympiakos - AEK Athen"
+        }
+      ],
+      "gesamtquote": 3.24,
+      "rechnung": "1.75 x 1.85 = 3.24",
+      "empfohlener_einsatz_prozent": 0.8,
+      "einsatz_euro": 8.0,
+      "potenzieller_gewinn_euro": 25.9,
+      "begruendung": "Tor-Thematik in beiden Spielen jeweils der staerkste Angle: BTTS im offenen Supercup-Finale + Unter 2.5 im taktisch-dichten griechischen Derby. Keine Sieg-Outcomes drin (Layer-2 sauber gegenueber Safe-Kombi, die beide Sieg-Outcomes belegt). Unter Standard-Balance-Zielquote (6-10x) - wieder weil nur 2 Spiele im Fenster sind. Stake 8 EUR (0.8% Kombi-Balance-Prozent Stufe 1).",
+      "layer_1_ok": true,
+      "layer_2_ok": true
+    }
+  ],
+  "kombis_hinweis": "Nur 2 Kombis (Safe + Balance) mit je 2 Beinen. Risiko-Kombi (15-30x) und Moonshot-Kombi (100x+) heute weggelassen, weil die Winter-Pause die Liga-Whitelist auf 2 Beobachtungs-Spiele reduziert - mathematisch unmoeglich, mit nur 2 Beinen >=15x zu erreichen ohne Mini-Quoten zu haluzinieren oder gegen Layer-1 (max 1 Bein pro Spiel) zu verstossen. Ehrliche Ausgabe statt Pflicht-Fuellung.",
+  "_verifikations_report": {
+    "halluzination_checks": [
+      {
+        "check": "Spieler-Zuordnungen vs kader_wechsel_2026.json",
+        "status": "OK",
+        "notizen": "Ronaldo/Mane/Felix/Angelo/Brozovic/Laporte/Bento als Al-Nassr via Foot-Africa + Blueprint + SSBCrack. Toney/Mahrez/Al-Brikan/Mendy als Al-Ahli via Foot-Africa + VAVEL + 365Scores. Firmino-Zuordnung bei Al-Ahli nur in einer Quelle (Riddle Arena) - in news als unsicher markiert, kein Tipp auf ihn. Keine Konflikte mit kader_wechsel_2026.json. Olympiakos + AEK keine namentlichen Spieler-Tipps."
+      },
+      {
+        "check": "Trainer-Zuordnung",
+        "status": "OK",
+        "notizen": "Al-Nassr = Jorge Jesus (Stand Dez 2026, via Foot-Africa-Preview). Al-Ahli = Matthias Jaissle (ex RB Salzburg, seit 25/26). Beide als Hinweis in news, kein Tipp hing daran. Olympiakos + AEK Trainer in saison_kontext nicht explizit - taktisches Statement nur H2H-basiert."
+      },
+      {
+        "check": "Zeitfenster-Scope (validate_datum_scope)",
+        "status": "OK",
+        "notizen": "Beide Spiele mit Anstoss am 23.12.2026 Berliner Zeit (17:00 Al-Ahli/Al-Nassr, 19:00 Olymp-AEK). Boxing-Day-Spiele 26.12. bewusst weggelassen - gehoeren in tipps/2026-12-26.json."
+      },
+      {
+        "check": "Supercup-Sonderregeln",
+        "status": "OK",
+        "notizen": "Al-Ahli vs Al-Nassr: 2:0-Insurance explizit als 'greift NICHT' markiert (Saudi Super Cup nicht BL/CL). Elfmeter-Regel + 90min-Wertung in begruendung + news + motivations_asymmetrie dokumentiert. DC X2 bewusst statt direkter Al-Nassr-Sieg."
+      },
+      {
+        "check": "Quote-Rechnung Kombis",
+        "status": "OK",
+        "notizen": "Safe 1.35*1.25=1.6875 (gerundet 1.69), Balance 1.75*1.85=3.2375 (gerundet 3.24). Beide math konsistent."
+      },
+      {
+        "check": "Markt-Bluter-Beachtung (markt_bluter.json)",
+        "status": "OK",
+        "notizen": "Ronaldo-Torschuetze-Tipp ab Ursprung als wackel + 0.5% Mini-Stake gesetzt - 'Torschuetzen Jederzeit' (-28.0% ROI, 28.0% Trefferquote) zwingt Downgrade auf wackel, bereits erfuellt."
+      },
+      {
+        "check": "DC-Cap pro Spiel (validate_markt_mix)",
+        "status": "OK",
+        "notizen": "Max 1 DC pro Spiel: Al-Ahli/Al-Nassr hat nur DC X2 (1 DC), Olymp/AEK hat nur DC 1X (1 DC). Dossier-weit 2 DC = ok."
+      },
+      {
+        "check": "Layer-1 (max 1 Bein/Spiel in Kombi)",
+        "status": "OK",
+        "notizen": "Jede Kombi 1 Al-Ahli-Al-Nassr-Bein + 1 Olymp-AEK-Bein = Layer-1 eingehalten."
+      },
+      {
+        "check": "Layer-2 (Sieg-Outcome max 1 Kombi)",
+        "status": "OK",
+        "notizen": "Safe-Kombi: DC X2 (aah-ann) + DC 1X (oly-aek) = beide Sieg-Outcomes aber in verschiedenen Spielen. Balance-Kombi: BTTS + Unter 2.5 = keine Sieg-Outcomes. Pro Spiel ist das Sieg-Outcome-Bein in maximal 1 Kombi => Layer-2 sauber."
+      },
+      {
+        "check": "Liga-Goldgrube-Konformitaet (liga_goldgruben.json)",
+        "status": "OK",
+        "notizen": "Weder Saudi Super Cup noch Super League Greece in liga_goldgruben.json -> kein Tipp als SAFE gesetzt, alle max VALUE. Hebel C ROI-Sanierung 04.05. eingehalten."
+      },
+      {
+        "check": "Pflicht-Markt-Mix (Favorit) - Al-Ahli/Al-Nassr",
+        "status": "OK",
+        "notizen": "Al-Nassr Favorit (DC X2 @1.35 impliziert Favorit) + 1 Torschuetzen-Tipp (Ronaldo) + 1 Sieg-abgeleitetes Bein (DC X2) + Tor-Total (Ueber 2.5) + BTTS. Nicht drei defensive Tipps. Pflicht-Mix erfuellt."
+      },
+      {
+        "check": "Pflicht-Markt-Mix (Favorit) - Olymp/AEK",
+        "status": "OK",
+        "notizen": "Olympiakos Heim-Favorit @1.90 (Grenze <1.80 knapp verfehlt => Favorit-Profil mit Einschraenkung). Torschuetzen-Tipp nicht gesetzt (Olymp-Squad nicht live verifiziert) - in warnungen dokumentiert. Sieg + DC 1X + Unter 2.5 + BTTS-Nein ergeben Markt-Mix ohne DC-Haeufung."
+      }
+    ],
+    "self_consistency_checks": [
+      {
+        "check": "Saison-Kontext vs Kategorie",
+        "status": "OK",
+        "notizen": "Al-Ahli/Al-Nassr motivations_asymmetrie beschreibt 'enges Finale' + '2:1-Prognose' -> VALUE ist plausibel, KEIN SAFE gesetzt. Olymp/AEK motivations_asymmetrie sagt 'Olympiakos Heim-Favorit + AEK defensiv-solid' + 'H2H tor-arm' -> Unter 2.5 + DC 1X konsistent. Kein Widerspruch."
+      },
+      {
+        "check": "Edge-Prozent vs Faire Quote",
+        "status": "OK",
+        "notizen": "Alle 7 Einzeltipps mit konsistenten edge/faire_quote-Werten. z.B. DC X2 @1.35 bei 7% Edge -> fair 1.26. Unter 2.5 @1.85 bei 4% Edge -> fair 1.78."
+      },
+      {
+        "check": "Spiel-Scope vs Dossier-Titel",
+        "status": "OK",
+        "notizen": "Hinweis beschreibt die Winterpausen-Lage + 2 Beobachtungsspiele - deckt sich mit den tatsaechlich gelisteten 2 Spielen."
+      }
+    ],
+    "drops": [],
+    "warnungen": [
+      "Al-Ahli-Startelf vor Anstoss live via Foot-Africa / ESPN pruefen - Mendy laut Preview out, aber Keeper-Rotation und Toney-Status finalisieren.",
+      "Al-Nassr-Ronaldo-Startelf live verifizieren - bei Schonung Torschuetzen-Tipp sofort streichen (Einwechslungs-Boost deckt Ersatz 9er ab, aber Startelf-Minuten sind der staerkste Faktor).",
+      "Olympiakos + AEK haben keine namentlichen Torschuetzen-Tipps - bei spaeter Lineup-Enthuellung mit klarem Top-9er koennte ein Form-Edge-Tipp noch sinnvoll werden, aber vorsichtig wegen Markt-Bluter-Guardrail.",
+      "Firmino-Nennung bei Al-Ahli (Riddle-Arena) nicht bestaetigt via zweite Quelle - deshalb kein Tipp auf ihn gesetzt. Falls bestaetigt am Spieltag, ggf. als ergaenzender Wackel-Tipp (aber Markt-Bluter-Cap bleibt).",
+      "Quoten in zwei kleinen Beobachtungsligen sind volatiler als in Top-5 - bet365-Live-Check vor Einsatz jeder Position."
+    ],
+    "zusammenfassung": "15 Checks durchlaufen, 0 harte Drops, 5 Warnungen (Live-Aufstellungen + Quoten-Volatilitaet). Fallback-Recherche selbst gemacht (data/recherche/2026-12-23.json fehlte - Winter-Pause-Loch in allen Liga-Whitelist-Wettbewerben). Kombis bewusst 2-beinig weil Layer-1 + nur 2 Spiele im Fenster das erzwingt. Risiko + Moonshot bewusst weggelassen statt zusammengezwungen."
+  },
+  "lessons_angewandt": [
+    "HR-Winterpause-Fenster: nur 23.12.-Anstoesse drin (validate_datum_scope), Boxing-Day-PL-Spiele am 26.12. gehoeren NICHT hier rein.",
+    "Markt-Mix-Pflicht 03.05.: nicht nur defensive Tipps - BTTS + Ueber 2.5 + Torschuetze im Supercup, Unter 2.5 + DC 1X + Sieg im Derby ausgewogen.",
+    "Liga-Goldgrube-Falle: Saudi Super Cup + Super League Greece NICHT in liga_goldgruben.json => KEIN SAFE moeglich, alle Tipps max VALUE (Hebel C ROI-Sanierung 04.05.).",
+    "Markt-Bluter-Guardrail: 'Torschuetzen Jederzeit' (-28.0% ROI) zwingt WACKEL + Mini-Stake auf Ronaldo-Tipp (automatische Degradierung in fix_schema sonst).",
+    "HR-Supercup-Sonderregel: 2:0-Insurance greift NICHT (nur BL + CL), und 90min-Wertung ohne Elfmeter macht DC X2 beim Finale starker als direkter Sieg - deshalb DC-Variante prioritaer.",
+    "Kader-Frische-Pflicht (22.08.2026): Mendy (Al-Ahli) vor Anstoss noch mal pruefen - laut Foot-Africa out, aber Startelf-Umbau moeglich.",
+    "Honest-Hinweis (Ehrlichkeits-Prinzip CLAUDE.md): Risiko/Moonshot-Kombis weggelassen statt zusammengezwungen - keine Pflicht-Fuellung."
+  ],
+  "footer": "18+ · BZgA Gluecksspielsucht-Hotline: 0800 1372700. Hobby-Tool, keine Einkommensquelle. Nur setzen, was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
+  "einzeltipps_ergebnis": [
+    {
+      "id": "e-01",
+      "spiel_id": "2026-12-23-aah-ann",
+      "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen (BTTS)",
+      "quote": 1.75,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Top-Goldgrube BTTS (+48.8% ROI, 68.8%). 2:1-Konsens-Prognose der drei Modelle = BTTS implizit. Toney vs Ronaldo/Mane - beide Offensiven mit Qualitaet. Historisch tor-reiche Super-Cup-Finale. Stake 15 EUR (1.5%).",
+      "rang": 1,
+      "tipp_id": "aah-ann-2",
+      "status": "gewonnen",
+      "gewinn_faktor": 0.75,
+      "kommentar": "BTTS JA (1:3 - beide trafen).",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-02",
+      "spiel_id": "2026-12-23-aah-ann",
+      "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
+      "kategorie": "value",
+      "markt": "Doppelte Chance X2 (Al-Nassr oder Remis)",
+      "quote": 1.35,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "DC-Goldgrube (+29.3%, 85.4%). Al-Nassr Markt-Favorit (~48% Sieg + ~22% Remis = ~70% DC X2). Supercup-Elfmeter-Schutz: Pens zaehlen NICHT in 1X2/DC - DC hat den Puffer eingebaut. Stake 15 EUR (1.5%).",
+      "rang": 2,
+      "tipp_id": "aah-ann-1",
+      "status": "gewonnen",
+      "gewinn_faktor": 0.35,
+      "kommentar": "DC X2: Al-Nassr 3:1-Sieg -> gewonnen.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-03",
+      "spiel_id": "2026-12-23-oly-aek",
+      "spiel_label": "Olympiakos vs AEK Athen (Super League Greece 13)",
+      "kategorie": "value",
+      "markt": "Doppelte Chance 1X (Olympiakos oder Remis)",
+      "quote": 1.25,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "DC 1X Goldgrube (+36.8% ROI, 70.4%). Olympiakos 2 Punkte in 10 Heim-Ligaspielen verloren - starke Heim-Form. Karaiskakis-Derby-Atmosphaere. Stake 15 EUR (1.5%).",
+      "rang": 3,
+      "tipp_id": "oly-aek-1",
+      "status": "gewonnen",
+      "gewinn_faktor": 0.25,
+      "kommentar": "DC 1X: Remis 1:1 zaehlt fuer Olymp oder Remis.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-04",
+      "spiel_id": "2026-12-23-aah-ann",
+      "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.85,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Goldgrube Ueber 2.5 (+20.9% ROI, 61.4%). 2:1-Prognose = genau 3 Tore. Finale ohne Rueckspiel-Druck, offenes Spiel. Edge kleiner als BTTS => 1% statt 1.5%. Stake 10 EUR.",
+      "rang": 4,
+      "tipp_id": "aah-ann-3",
+      "status": "gewonnen",
+      "gewinn_faktor": 0.85,
+      "kommentar": "4 Tore -> Ueber 2.5 klar getroffen.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-05",
+      "spiel_id": "2026-12-23-oly-aek",
+      "spiel_label": "Olympiakos vs AEK Athen (Super League Greece 13)",
+      "kategorie": "value",
+      "markt": "Sieg Olympiakos (1X2)",
+      "quote": 1.9,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Sieg-Goldgrube (+26.0% ROI, 69.6%). Olympiakos Buch-Konsens ~50% Sieg bei Heimform 2pkt/10. BC-Game-Model widersprich leicht (AEK 42%), deshalb nur 1% Stake. Stake 10 EUR.",
+      "rang": 5,
+      "tipp_id": "oly-aek-2",
+      "status": "verloren",
+      "gewinn_faktor": -1.0,
+      "kommentar": "Olymp-Sieg kassierte 90+6-Ausgleich durch Rota.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-06",
+      "spiel_id": "2026-12-23-oly-aek",
+      "spiel_label": "Olympiakos vs AEK Athen (Super League Greece 13)",
+      "kategorie": "wackel",
+      "markt": "Unter 2.5 Tore",
+      "quote": 1.85,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "H2H-Signal stark (letzte 8 Treffer alle max 2 Tore), Derby-Typ taktisch dicht. Unter 2.5 ist NICHT in markt_goldgruben (nur Ueber ist) => WACKEL. Stake 5 EUR (0.5%).",
+      "rang": 6,
+      "tipp_id": "oly-aek-3",
+      "status": "gewonnen",
+      "gewinn_faktor": 0.85,
+      "kommentar": "Nur 2 Tore -> Unter 2.5 getroffen.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-07",
+      "spiel_id": "2026-12-23-aah-ann",
+      "spiel_label": "Al-Ahli vs Al-Nassr (Saudi Super Cup Finale)",
+      "kategorie": "wackel",
+      "markt": "Cristiano Ronaldo Torschuetze jederzeit",
+      "quote": 1.85,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Form-Edge-Pflicht (HR24): CR als Volume-9er, 2:1-Prognose impliziert 1-2 Al-Nassr-Tore. Markt-Bluter 'Torschuetzen Jederzeit' (28.0% / -28.0%) zwingt WACKEL + Mini-Stake. Stake 5 EUR.",
+      "rang": 7,
+      "tipp_id": "aah-ann-4",
+      "status": "gewonnen",
+      "gewinn_faktor": 0.85,
+      "kommentar": "Ronaldo traf per Elfmeter (72.), Form-Edge bestaetigt.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    }
+  ],
+  "kombis_ergebnis": [
+    {
+      "kombi_id": "k-safe",
+      "status": "gewonnen",
+      "gesamtquote": 1.69,
+      "gewinn_faktor": 0.69,
+      "beine_statuses": [
+        {
+          "tipp_id": "aah-ann-1",
+          "status": "gewonnen"
+        },
+        {
+          "tipp_id": "oly-aek-1",
+          "status": "gewonnen"
+        }
+      ]
+    },
+    {
+      "kombi_id": "k-balance",
+      "status": "gewonnen",
+      "gesamtquote": 3.24,
+      "gewinn_faktor": 2.24,
+      "beine_statuses": [
+        {
+          "tipp_id": "aah-ann-2",
+          "status": "gewonnen"
+        },
+        {
+          "tipp_id": "oly-aek-3",
+          "status": "gewonnen"
+        }
+      ]
+    }
+  ],
+  "ausgewertet_am": "2026-12-24T06:10:21+00:00"
+}

@@ -5009,7 +5009,31 @@ window.__MIESMUSCHEL_LESSONS = {
       "kategorie": "Day-of-Edge unvorhersehbar Isaksen 8g",
       "lesson": "HR12-22-IL3: Gustav Isaksen (Lazio) machte Doppelpack (29., 56.) im Supercup-Final, nachdem er in Serie A 2026/27 vor dem Spiel nur 4 Tore hatte. Form-Stats (HR24-Form-Edge-Pflicht) favorisierten Thuram (8 Serie-A-Tore + Doppelpack vs Genoa) klar - Isaksen war statistisch kein Torschuetzen-Tipp-Kandidat. Day-of-Edges wie dieser sind durch Routinen praktisch unmoeglich vorherzusagen. Konsequenz: Form-Edge-Priorisierung bleibt die richtige Grundlogik, aber im Final/K.O. zusaetzlich Mini-Lotterie-Bein auf 'Winger-Doppelpack des zweiten Topscorers' als MOONSHOT-Komponente einbauen (Quote 8-15x), nicht als VALUE. Hier haette ein 1EUR-Mini-Stake auf Isaksen-Doppelpack @20x+ den Supercup-Wertverlust fast komplett wieder reingeholt.",
       "bezug_spiel_id": "2026-12-22-int-laz"
+    },
+    {
+      "datum": "2026-12-23",
+      "kategorie": "DC-Schutz Supercup + Last-Minute 8c",
+      "lesson": "HR12-23-ALL1: Doppelte-Chance-Vorsicht bewaehrt sich wieder in beiden Richtungen. Al-Nassr DC X2 @1.35 vs Al-Ahli gewann (3:1 Al-Nassr regulaer, Elfmeter-Puffer blieb ungenutzt). Olympiakos DC 1X @1.25 vs AEK gewann (1:1 Remis, 96.-Min-Rota-Ausgleich), waehrend direkter Sieg Olymp @1.90 verlor. Rechenbeispiel: ein Spieler, der beide Spiele mit DC statt 1X2 getippt hat, nahm +0.35 + 0.25 EUR mit; wer Sieg-Olymp waehlte, verlor den 10EUR-Einsatz. Prinzip 'DC > Sieg bei Spielen die in 90min remis kippen koennen' ist mit n=72+28=100 DC-Tipps im Bilanz-Buch statistisch gut gedeckt (DC Goldgrube +29.3% + DC 1X Goldgrube +36.8% ROI). Konsequenz Routine-Prompts: DC pro Spiel bleibt der Default bei Favoriten-Tipps, Sieg-Varianten nur als Zusatz.",
+      "bezug_spiel_id": "2026-12-23-oly-aek"
+    },
+    {
+      "datum": "2026-12-23",
+      "kategorie": "Last-Minute-Tore Winterpausen-Fenster 8f",
+      "lesson": "HR12-23-OA1: Rota (AEK) traf in der 96. Min zum 1:1 bei Olympiakos - killte Sieg-Olymp-Tipp @1.90 (Verlust -10EUR) UND BTTS-Nein-Tipp @2.05 (Verlust -5EUR). Pattern Dez 2026: 22.12. Spence 76. (Inter-Anschluss), Ioannidis 75. (Sporting-Entscheidung), Isaksen 56. (Lazio-2:0), 23.12. Mane 88. (Nassr-Entscheidung), Rota 96. (AEK-Ausgleich). 5 relevante Tore nach Min 75 in 2 Tagen von 5 Spielen. In Winterpausen-Fenstern (Winter-Rhythmus, viele Backup-Stuermer frisch) sind spaete Tore die Normalform, nicht die Ausnahme. Konsequenz: BTTS-Nein-Tipps und Sieg-Tipps auf knappe Favoriten in Winter-Final/Derby-Setups vorsichtiger bewerten - DC-Variante liefert Puffer. Risiko-Kategorie-Update: BTTS-Nein auf 'wackel' Standard-Kategorie, auch in sonst defensiven H2H-Konstellationen.",
+      "bezug_spiel_id": "2026-12-23-oly-aek"
+    },
+    {
+      "datum": "2026-12-23",
+      "kategorie": "H2H-Signal > Liga-Goldgrube Beobachtungsliga 8g",
+      "lesson": "HR12-23-OA2: Olympiakos 1:1 AEK - Dongqiudi-H2H 'letzte 8 Treffer alle max 2 Tore' bestaetigte sich (2 Tore gesamt), Unter 2.5 @1.85 gewonnen (+4.25EUR). Super League Greece NICHT in liga_goldgruben.json, 'Unter 2.5 Tore' NICHT in markt_goldgruben.json (nur 'Ueber 2.5' ist drin) - beide System-Signale waren NEGATIV, trotzdem gewann der Tipp dank H2H-Edge. Fuer kleine Beobachtungs-Ligen (Primeira, Super League Greece, Saudi Pro League etc) ohne breite Markt-Historie ist das H2H-Muster das robustere Signal als die aus 280-Tipps-Grundgesamtheit aggregierten Goldgruben/Bluter-Listen. Konsequenz: wenn H2H ein klares Muster (8/8 oder 7/8) zeigt UND Liga nicht in Haupt-Whitelist, darf die Routine das Markt-Bluter-Guardrail ueberstimmen und einen Wackel-Tipp auf das H2H-Muster setzen - bleibt aber WACKEL + Mini-Stake (0.5%).",
+      "bezug_spiel_id": "2026-12-23-oly-aek"
+    },
+    {
+      "datum": "2026-12-23",
+      "kategorie": "HR24 Form-Edge schlaegt Markt-Bluter 8e",
+      "lesson": "HR12-23-AA1: Ronaldo-Torschuetzen-Tipp @1.85 (WACKEL + 0.5% / 5EUR Mini-Stake) gewonnen - 72. Min. Elfmeter zum 1:2 (sein 992. Karrieretor). 2. mal in Folge nach Suarez am 22.12.: Volume-9er mit Form-Edge trifft in Finalen/Big-Games, obwohl 'Torschuetzen Jederzeit' als Markt-Bluter (-28% ROI, 28% Trefferquote, n=26) gelistet ist. Rechnung: 2 Tipps im 2-Tage-Fenster, beide @1.85, beide 5EUR Mini-Stake, beide GEWONNEN -> Netto +8.50EUR auf 10EUR Einsatz = +85% ROI. Die Mini-Stake-Strategie (0.5% statt 1.5%) ist die ROI-optimale Antwort auf das Markt-Bluter-Guardrail: der Edge wird mitgenommen, aber die System-Statistik muss nur minimal degradiert werden wenn die Tipps verlieren. Konsequenz: HR24-Form-Edge-Pflicht bei Big-Game-9ern (Supercup/Final/Derby) auch gegen Markt-Bluter weiter aktiv setzen, aber immer WACKEL + 0.5%.",
+      "bezug_spiel_id": "2026-12-23-aah-ann"
     }
   ],
-  "stand": "2026-12-23"
+  "stand": "2026-12-24"
 };
