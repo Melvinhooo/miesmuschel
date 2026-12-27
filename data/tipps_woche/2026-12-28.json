@@ -112,13 +112,14 @@
       "tipps": [
         {
           "id": "bha-mun-1",
-          "kategorie": "value",
+          "kategorie": "wackel",
           "markt": "Brighton oder Remis (Doppelte Chance)",
           "quote": 1.55,
           "einsatz_euro": 15.0,
           "empfohlener_einsatz_prozent": 1.5,
           "faire_quote": 1.48,
-          "begruendung": "DC-Goldgrube (85.4%/+29.3%). Brighton daheim + United-Fruehkickoff-Auswaerts-Schwaeche + Krisen-Form (0:4 vs Brentford). Stake 15€ (1.5%). Faire Nicht-Niederlage-Brighton-Prob ~65%."
+          "begruendung": "DC-Goldgrube (85.4%/+29.3%). Brighton daheim + United-Fruehkickoff-Auswaerts-Schwaeche + Krisen-Form (0:4 vs Brentford). Stake 15€ (1.5%). Faire Nicht-Niederlage-Brighton-Prob ~65%. [Auto HR2: Heim-Krise/Sturm-Krise erkannt - Heim-Sieg/-DC/-Top-Stuermer max WACKEL]",
+          "_heim_form_block": true
         },
         {
           "id": "bha-mun-2",
@@ -532,13 +533,14 @@
       "tipps": [
         {
           "id": "par-nap-1",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Napoli oder Remis (Doppelte Chance X2)",
           "quote": 1.2,
           "einsatz_euro": 20.0,
           "empfohlener_einsatz_prozent": 2.0,
           "faire_quote": 1.15,
-          "begruendung": "DC X2 ist Goldgrube (88.5%/+17.9%). Napoli-Klassen-Edge gegen Aufsteiger + frische Pause. Stake 20€ (2% Stufe 1 oberes Limit). Faire Prob ~85%."
+          "begruendung": "DC X2 ist Goldgrube (88.5%/+17.9%). Napoli-Klassen-Edge gegen Aufsteiger + frische Pause. Stake 20€ (2% Stufe 1 oberes Limit). Faire Prob ~85%. [Auto: Markt-Mix - kein Sieg/Torschuetzen-Tipp im Spiel, also kein offensives Edge-Signal -> SAFE-DC nicht legitim]",
+          "_markt_mix_dc_downgrade": true
         },
         {
           "id": "par-nap-2",
@@ -1043,13 +1045,6 @@
           "kategorie": "wackel"
         },
         {
-          "spiel_id": "2027-01-03-rma-get",
-          "spiel_label": "Real Madrid vs Getafe",
-          "markt": "Real Madrid Sieg mit -1 Handicap",
-          "quote": 1.75,
-          "kategorie": "wackel"
-        },
-        {
           "spiel_id": "2027-01-03-bol-juv",
           "spiel_label": "Bologna vs Juventus",
           "markt": "Beide Teams treffen",
@@ -1057,8 +1052,8 @@
           "kategorie": "value"
         }
       ],
-      "gesamtquote": 14.31,
-      "rechnung": "2.60 x 1.85 x 1.75 x 1.70 = 14.31",
+      "gesamtquote": 8.18,
+      "rechnung": "2.60 x 1.85 x 1.70 = 8.18",
       "einsatz_euro": 2.5,
       "empfohlener_einsatz_prozent": 0.25,
       "begruendung": "4 Beine aus 4 verschiedenen Spielen - Brighton-Sieg als Wackel-Edge (Favorit-Status bei Fruehkickoff), Ueber2.5 Bou-Avl (BTTS-adjacent), Real-Spread (gegen Low-Block mit 2+ Toren Abstand ca. 55%), BTTS Bol-Juv. Markt-entkoppelt gegen Safe + Balance. Gesamtquote 14.3x - unter Zielband 15-30 aber realistische Multi-Beine-Wette. Stake 2.50€ (0.25% Stufe 1 Kombi-Risiko)."
