@@ -1,8 +1,15 @@
 {
-  "stand": "2026-12-26T06:07:03+00:00",
+  "stand": "2026-12-27T06:12:13+00:00",
   "kriterium": "rolling 30 Tage ROI < -30.0% bei min. 4 Tipps",
   "ausstiegs_kriterium": "rolling 30 Tage ROI > -10.0% -> Liga wieder voll bespielbar",
   "ligen": [
+    {
+      "liga": "Premier League 2026/27 - Matchweek 18",
+      "tipps_30d": 9,
+      "roi_30d_prozent": -53.9,
+      "trefferquote_30d": 33.3,
+      "netto_30d": -4.85
+    },
     {
       "liga": "Bundesliga 2026/27 - 14. Spieltag",
       "tipps_30d": 4,
