@@ -154,14 +154,15 @@
       "tipps": [
         {
           "id": "stu-lil-1",
-          "kategorie": "safe",
+          "kategorie": "value",
           "markt": "Sieg VfB Stuttgart (90 Min)",
           "quote": 1.8,
           "edge_prozent": 6.0,
-          "begruendung": "Markt-Goldgrube Sieg (72% Hitrate, +35.7% ROI) + Liga-Goldgrube CL. Kalshi 53%, Bet-Experts 56%, Statz 52% - Konsens Heim-Favorit bei 52-56%. Faire Quote ~1.85, Markt 1.75-1.80 leicht unter fair aber 2:0-Insurance addiert Edge. Stake Stufe 1 (1.5% Kasse): 15 EUR.",
+          "begruendung": "Markt-Goldgrube Sieg (72% Hitrate, +35.7% ROI) + Liga-Goldgrube CL. Kalshi 53%, Bet-Experts 56%, Statz 52% - Konsens Heim-Favorit bei 52-56%. Faire Quote ~1.85, Markt 1.75-1.80 leicht unter fair aber 2:0-Insurance addiert Edge. Stake Stufe 1 (1.5% Kasse): 15 EUR. [Auto: SAFE-Confirm fehlt - Quote 1.8 > 1.65 ohne Goldgrube-Kompensation]",
           "faire_quote": 1.85,
           "empfohlener_einsatz_prozent": 1.5,
-          "stake_euro": 15.0
+          "stake_euro": 15.0,
+          "_safe_confirm_downgrade": true
         },
         {
           "id": "stu-lil-2",
