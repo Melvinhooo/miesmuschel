@@ -1,0 +1,582 @@
+{
+  "datum": "2026-12-29",
+  "erstellt_am": "2026-12-28T23:25:00Z",
+  "hinweis": "Zwischentage-Slate: BL + LaLiga + Serie A alle in Winterpause, aktiv ist nur Premier League Matchweek 18 mit 3 Dienstag-Anstoessen. Kleines, ehrliches Backstop-Dossier (Haupt-Routine + Watchdog hatten heute keinen Lauf). Kasse 1000 EUR, Stufe 1 - konservative Stakes, keine SAFEs (Premier League steht nicht in liga_goldgruben.json, Mapper wuerde SAFE sonst auf VALUE drehen). Quoten sind Aggregator-Schnappschuesse, bei bet365 live pruefen.",
+  "spiele": [
+    {
+      "id": "2026-12-29-hul-lee",
+      "liga": "Premier League 2026/27 - Matchweek 18",
+      "heim": "Hull City",
+      "gast": "Leeds United",
+      "anstoss": "2026-12-29T20:30:00+01:00",
+      "stadion": "MKM Stadium, Hull",
+      "saison_kontext": {
+        "parallel_heim": "keine - Premier League exklusiv, FA Cup 3rd Round erst Anfang Januar",
+        "parallel_gast": "keine - Premier League exklusiv, FA Cup 3rd Round erst Anfang Januar",
+        "saisonziel_heim": "Platz 9, 25 Pkt aus 17 Spielen (6-7-4, +6 Tordiff) - Mittelfeld/Table-Safety als Aufsteiger, keine Abstiegssorgen",
+        "saisonziel_gast": "Platz 6, 27 Pkt aus 17 Spielen (7-6-4, +8 Tordiff) - Kampf um EU-Plaetze, max 2 Pkt hinter Platz 5",
+        "motivations_asymmetrie": "Leeds hat EU-Perspektive und braucht Auswaerts-Dreier, Hull ist Heim-Festung (Jakirovic hat zu Hause stabile Punkt-Ausbeute). Edge fuer Leeds auf dem Papier, aber Heim-Faktor + verletzungsbedingte 3-5-2-Umstellung bei Hull macht es enger als Quote suggeriert - Coinflip-Tendenz.",
+        "recovery_heim": "3 Tage seit Boxing-Day-Spiel - knapp, Full-Back-Krise (Coyle/Targett/Stroud OUT, Giles fraglich) zwingt zu Formation-Wechsel 3-5-2",
+        "recovery_gast": "3 Tage seit Boxing-Day - knapp aber Kader tiefer, Ampadu zurueck von Sperre, Gudmundsson/Stach Fitness-Zweifel",
+        "quellen": [
+          "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+          "https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+          "https://www.squawka.com/en/news/previews/hull-vs-leeds-predictions-betting-tips-29-12-26/",
+          "https://www.skysports.com/football/news/13565655/live-premier-league-table-2026-27-season-standings"
+        ]
+      },
+      "news": [
+        "Hull: Coyle, Targett, Stroud (alle FB) + McBurnie (Oberschenkel) OUT - Jakirovic wechselt wohl auf 3-5-2 mit Belloumi/Thomas als Wing-Backs",
+        "Leeds: Ampadu zurueck aus Sperre, Trafford im Tor, Calvert-Lewin im Sturm; Gudmundsson + Stach mit Fitness-Fragezeichen",
+        "Head-to-Head Hull Heim stabil in MW18, Boxing-Day-Belastung bei beiden identisch",
+        "Aggregator-Range Leeds-Sieg 1.80-1.83, Draw ~3.50, Hull-Sieg 4.50 - Coinflip fuer Draw-plus-Leeds-Haelfte"
+      ],
+      "tipps": [
+        {
+          "id": "hul-lee-1",
+          "kategorie": "value",
+          "markt": "Leeds oder Remis (Doppelte Chance)",
+          "quote": 1.30,
+          "edge_prozent": 4.0,
+          "begruendung": "DC X2 ist aktuelle Markt-Goldgrube (85.2% / +13.6%). Leeds-Edge auf dem Papier (Platz 6 vs 9), Hull-Heim-Faktor fangen wir ueber Draw-Absicherung ab. Stufe-1 Einzel 1.5% = 15 EUR.",
+          "faire_quote": 1.25,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "hul-lee-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.10,
+          "edge_prozent": 6.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (60.4% / +18.1%). Hull +6 Tordiff offensiv solide, Leeds +8 Tordiff, Calvert-Lewin in Form, Hull in 3-5-2 (umgebauter Back-3) oft anfaellig in Uebergaengen. Aggregator sieht Gesamtquote 2.10 bei Statz. Stufe-1 Einzel 1.0% = 10 EUR.",
+          "faire_quote": 1.95,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "hul-lee-3",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.95,
+          "edge_prozent": 5.0,
+          "begruendung": "BTTS ist Markt-Goldgrube (65.2% / +33.5%, zweitstaerkster Markt im System). Hull zuhause mit Belloumi/Cho/Ansah vorn + Leeds mit Calvert-Lewin + Full-Back-Krise bei Hull erhoeht Abschluss-Chancen gegen Leeds-Flankenspiel. Quote 20/21 (1.95) bei Squawka/bet365. Stufe-1 Einzel 1.5% = 15 EUR.",
+          "faire_quote": 1.85,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "hul-lee-4",
+          "kategorie": "wackel",
+          "markt": "Leeds Sieg (90 Min)",
+          "quote": 1.83,
+          "edge_prozent": 0.0,
+          "begruendung": "Leeds-Sieg einzeln ist Coinflip-naeher als Quote 1.83 suggeriert: Hull Heim-Festung, Belloumi gesund, Boxing-Day-Belastung-Symmetrie. WACKEL weil Hull's 3-5-2-Notformation echtes Risiko fuer Leeds ist (kompakter in Zentrum). Stufe-1 Wackel 0.5% = 5 EUR.",
+          "faire_quote": 2.00,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "hul-lee-5",
+          "kategorie": "wackel",
+          "markt": "Calvert-Lewin Torschuetze jederzeit",
+          "quote": 2.80,
+          "edge_prozent": 0.0,
+          "begruendung": "Markt Torschuetzen Jederzeit ist aktuell Markt-Bluter (30.8% Hitrate / -23.7% ROI) - Mapper degradiert SAFE/VALUE ohnehin auf wackel. Calvert-Lewin ist Leeds-Zielspieler im 3-4-2-1, bei Hull-3-5-2 oft 1-vs-1 mit nominellem IV. Spasseinsatz. Stufe-1 Wackel 0.5% = 5 EUR.",
+          "faire_quote": 2.60,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-29-tot-bri",
+      "liga": "Premier League 2026/27 - Matchweek 18",
+      "heim": "Tottenham Hotspur",
+      "gast": "Brighton & Hove Albion",
+      "anstoss": "2026-12-29T20:30:00+01:00",
+      "stadion": "Tottenham Hotspur Stadium, London",
+      "saison_kontext": {
+        "parallel_heim": "keine - kein EU-Spiel in dieser PL-Englischen-Woche, Carabao-Cup bereits ausgeschieden",
+        "parallel_gast": "keine - kein EU-Spiel diese Woche, Carabao-Cup bereits ausgeschieden",
+        "saisonziel_heim": "Mittelfeld PL, De Zerbi-Umbauphase - Marmoush-Integration schleppend, Simons/Odobert langzeit-verletzt; Ziel: Platz 7-10",
+        "saisonziel_gast": "Platz 3, 33 Pkt - Top-4-Kampf konkret, 1 Pkt hinter City, 5 hinter Arsenal. Hoechster Punkt-Gewinn seit Jahren.",
+        "motivations_asymmetrie": "Brighton klarer Form-Edge (Platz 3), aber viele Ausfaelle beidseits + Spurs Heim-Faktor + Rotations-Druck durch 3-Tage-Turnaround nach Boxing-Day machen es zum klassischen Coinflip. Kein SAFE legitim - HR Coinflip-Regel greift.",
+        "recovery_heim": "3 Tage seit Boxing-Day, Marmoush zurueck im Kader (Fitness-Reha-Reintegration), Mudryk/Simons/Odobert/Savio/Adarabioyo + Dubravka weiter OUT",
+        "recovery_gast": "3 Tage seit Boxing-Day, Dunk + Ferguson OUT, Mitoma nach langer Oberschenkel-Verletzung wieder im Training aber nicht gesetzt",
+        "quellen": [
+          "https://theanalyst.com/articles/tottenham-vs-brighton-prediction-premier-league-preview-12-2026",
+          "https://sports.yahoo.com/articles/tottenham-xi-vs-brighton-confirmed-141736835.html",
+          "https://www.sportsgambler.com/betting-tips/football/tottenham-vs-brighton-prediction-lineups-odds-2026-12-29/",
+          "https://www.skysports.com/football/news/13565655/live-premier-league-table-2026-27-season-standings"
+        ]
+      },
+      "news": [
+        "Tottenham: De Zerbi bestaetigt Marmoush zurueck im Kader (evtl. Linksaussen-Start), Maddison fraglich nach kurzem Turnaround",
+        "Tottenham-OUT-Liste: Xavi Simons, Odobert, Savio, Adarabioyo, Mudryk, Dubravka - 6 Stammspieler fehlen",
+        "Brighton: Dunk (IV-Chef) + Ferguson OUT, Mitoma kurz vor Rueckkehr aber nicht Starter, Kostoulas im Sturm",
+        "Brighton aktueller Form: Platz 3 auf 33 Pkt, nur 1 Pkt hinter City, groesste Ueberraschung der Saison",
+        "Quoten: Brighton leicht favorisiert 2.45-2.50, Spurs 2.75-2.85, Draw 3.35-3.50 - echter Coinflip"
+      ],
+      "tipps": [
+        {
+          "id": "tot-bri-1",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.63,
+          "edge_prozent": 7.0,
+          "begruendung": "BTTS Markt-Goldgrube (65.2% / +33.5%). Brighton Platz-3-Offensive trifft regelmaessig, Tottenham mit Marmoush + Kudus + Tonali-Assists auch im Spiel - trotz Dunk-Ausfall ist Kostoulas vorn gefaehrlich. Stufe-1 Einzel 1.5% = 15 EUR.",
+          "faire_quote": 1.55,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "tot-bri-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.00,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Ueber 2.5 (60.4% / +18.1%). Beide Teams in Umbauphase ohne Abwehr-Stabilitaet (Spurs ohne Adarabioyo, Brighton ohne Dunk), offener Spielstil durch De Zerbi + Hurzeler-Prinzipien. Stufe-1 Einzel 1.0% = 10 EUR.",
+          "faire_quote": 1.90,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "tot-bri-3",
+          "kategorie": "value",
+          "markt": "Tottenham oder Remis (Doppelte Chance)",
+          "quote": 1.52,
+          "edge_prozent": 3.0,
+          "begruendung": "DC 1X ist stabilste Goldgrube (71.0% / +36.7% ROI). Spurs Heim gegen Brighton ist historisch oft Remis oder knapper Heim-Sieg, Brighton auswaerts schwaecher als zuhause. Trotz Tabelle sauber begruendbar. Stufe-1 Einzel 1.0% = 10 EUR.",
+          "faire_quote": 1.47,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "tot-bri-4",
+          "kategorie": "wackel",
+          "markt": "Brighton Sieg (90 Min)",
+          "quote": 2.45,
+          "edge_prozent": 0.0,
+          "begruendung": "Brighton-Sieg auswaerts bei verletzten Spurs verlockend, aber Coinflip-Regel: alle 1X2 zwischen 2.40 und 3.50 = kein SAFE. Tonali + Marmoush in der Theorie Spurs-Wende. WACKEL als Risiko-Kombi-Bein-Kandidat. Stufe-1 Wackel 0.5% = 5 EUR.",
+          "faire_quote": 2.50,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-29-eve-mci",
+      "liga": "Premier League 2026/27 - Matchweek 18",
+      "heim": "Everton",
+      "gast": "Manchester City",
+      "anstoss": "2026-12-29T21:15:00+01:00",
+      "stadion": "Hill Dickinson Stadium, Liverpool",
+      "saison_kontext": {
+        "parallel_heim": "keine - Everton nicht in EU, FA Cup erst Anfang Januar",
+        "parallel_gast": "keine Klubs-Spiele diese Woche, Carabao-Cup Viertelfinale erst Anfang Januar",
+        "saisonziel_heim": "Platz 14, 18 Pkt (4-6-7, -7 Tordiff) - Klassenerhalt mit 5 Pkt Polster auf Abstiegsplatz, keine akute Not",
+        "saisonziel_gast": "Platz 2, 34 Pkt (4 hinter Arsenal) - Meisterschaftsrennen hoechste Prio, Maresca-erste-Saison mit neuem Stil",
+        "motivations_asymmetrie": "Klarer Edge fuer City auf dem Papier (Klassen + Platz + Form), aber Haaland-Fitness fraglich + Everton zuhause historisch bissig gegen Top-Teams. Kein SAFE weil Auswaerts-Favorit + Star-Zweifel kombiniert.",
+        "recovery_heim": "3 Tage seit Boxing-Day, Norgaard (Wade/Schienbein) OUT + Garner gesperrt, Barry/Dewsbury-Hall sollen Offensive tragen",
+        "recovery_gast": "3 Tage seit Boxing-Day, Haaland nicht im letzten Trainings-Footage (Fitness unklar, aber kein offizielles OUT); Rotations-Druck durch 3-Tage-Turnaround, Maresca mit tiefem Kader",
+        "quellen": [
+          "https://sports.yahoo.com/articles/everton-vs-manchester-city-match-105000845.html",
+          "https://africasoccer.com/manchester-citys-erling-haaland-uncertainty-adds-to-enzo-marescas-everton-selection-dilemma/",
+          "https://www.racingpost.com/sport/football-tips/premier-league/everton-vs-man-city-predictions-team-news-odds-betting-tips-bet-builder-apxxk5y6Z3dp/",
+          "https://www.skysports.com/football/news/13565655/live-premier-league-table-2026-27-season-standings"
+        ]
+      },
+      "news": [
+        "Everton: Norgaard (Wade) OUT + Garner gesperrt - zwei zentrale Spieler fehlen, Barry + Dewsbury-Hall fuehren Offensive",
+        "Manchester City unter Enzo Maresca (seit 06/2026, NICHT mehr Guardiola) - ballbesitzlastigeres 4-3-3 mit hoher Verteidigungslinie",
+        "Haaland-Fitness: nicht im letzten Trainings-Footage, aber keine offizielle Verletzung, 60.4% Dimers-Siegwahrscheinlichkeit fuer City",
+        "City-Neuzugaenge (bestaetigt): Enzo Fernandez (von Chelsea), Marc Guehi (von Palace), Elliot Anderson (von Forest), Iliman Ndiaye (ex-Everton!)",
+        "City-Abgaenge: Rodri (zu Barcelona), Bernardo Silva (zu Real Madrid), Marmoush (zu Spurs) - neue Zentrale um Enzo Fernandez",
+        "Quoten: City-Sieg 1.57-1.62, Draw ~4.33, Everton-Sieg 5.25-6.00 - Auswaerts-Favorit"
+      ],
+      "tipps": [
+        {
+          "id": "eve-mci-1",
+          "kategorie": "value",
+          "markt": "Remis oder Manchester City (Doppelte Chance)",
+          "quote": 1.25,
+          "edge_prozent": 5.0,
+          "begruendung": "DC X2 Markt-Goldgrube (85.2% / +13.6%). Auswaerts-Favoriten-Profil: City im Meisterschafts-Rennen, Everton 14. Platz-18-Pkt, Klassen-Edge klar. Haaland-Fitness-Zweifel federt DC perfekt ab (City holt auch Remis mit Dewsbury-Hall-Zellen). Stufe-1 Einzel 2.0% = 20 EUR.",
+          "faire_quote": 1.20,
+          "empfohlener_einsatz_prozent": 2.0,
+          "einsatz_euro": 20.0
+        },
+        {
+          "id": "eve-mci-2",
+          "kategorie": "value",
+          "markt": "Manchester City Sieg (90 Min)",
+          "quote": 1.57,
+          "edge_prozent": 3.0,
+          "begruendung": "Auswaerts-Favorit-Regel verlangt Sieg-Markt wenn Quote < 2.20: City 1.57, Dimers 60.4% Sieg-Prob. Haaland-Fragezeichen druckt den SAFE-Status weg (bleibt VALUE). Begruendet durch Form + Platz + Enzo-Fernandez-Zentrum + Everton-Doppel-Ausfall. Stufe-1 Einzel 1.5% = 15 EUR.",
+          "faire_quote": 1.52,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "eve-mci-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.62,
+          "edge_prozent": 5.0,
+          "begruendung": "Ueber 2.5 Markt-Goldgrube (60.4% / +18.1%). City-Schnitt > 2 Tore/Spiel unter Maresca, Everton zuhause mit Barry-Dewsbury-Hall offensiv. Spurs/City/Everton-Typische 2-1/3-1-Scorelines. Stufe-1 Einzel 1.5% = 15 EUR.",
+          "faire_quote": 1.55,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "eve-mci-4",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.62,
+          "edge_prozent": 5.0,
+          "begruendung": "BTTS Markt-Goldgrube (65.2% / +33.5%). Haaland-Quote 1.62 Gainblers/Statz, City-Offensive trifft fast immer, Everton zuhause zieht auch gegen Top-Teams einen Treffer (Barry oder Dewsbury-Hall). Stufe-1 Einzel 1.5% = 15 EUR.",
+          "faire_quote": 1.55,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "eve-mci-5",
+          "kategorie": "wackel",
+          "markt": "Haaland Torschuetze jederzeit",
+          "quote": 1.75,
+          "edge_prozent": 0.0,
+          "begruendung": "Torschuetzen Jederzeit ist Markt-Bluter (30.8% / -23.7% ROI) - Mapper degradiert automatisch. ZUSAETZLICH Haaland-Fitness-Fragezeichen (nicht im letzten Trainings-Footage). Spasseinsatz, Stufe-1 Wackel 0.5% = 5 EUR.",
+          "faire_quote": 2.00,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "e-01",
+      "spiel_id": "2026-12-29-eve-mci",
+      "spiel_label": "Everton vs Manchester City",
+      "kategorie": "value",
+      "markt": "Remis oder Manchester City (Doppelte Chance)",
+      "quote": 1.25,
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Staerkster VALUE des Tages: DC X2 ist Markt-Goldgrube (85.2% Hitrate / +13.6% ROI), City Meisterschaftsrennen vs Everton Platz 14. Haaland-Zweifel federt die Draw-Haelfte perfekt ab - City holt auch mit Dewsbury-Hall-Rotation den Punkt mit.",
+      "rang": 1,
+      "tipp_id": "eve-mci-1"
+    },
+    {
+      "id": "e-02",
+      "spiel_id": "2026-12-29-hul-lee",
+      "spiel_label": "Hull City vs Leeds United",
+      "kategorie": "value",
+      "markt": "Leeds oder Remis (Doppelte Chance)",
+      "quote": 1.30,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "DC X2 Markt-Goldgrube (85.2% / +13.6%). Leeds Platz 6 vs Hull Platz 9, Hull-Formation-Notumstellung 3-5-2 wegen Full-Back-Krise. Hull-Sieg bleibt moeglich (Heim-Festung), aber Niederlage-Risiko klein.",
+      "rang": 2,
+      "tipp_id": "hul-lee-1"
+    },
+    {
+      "id": "e-03",
+      "spiel_id": "2026-12-29-tot-bri",
+      "spiel_label": "Tottenham vs Brighton",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.63,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "BTTS Markt-Goldgrube (65.2% / +33.5%). Brighton Platz-3-Offensive + Spurs im De-Zerbi-Umbau mit Marmoush/Kudus - beide Abwehr-Reihen loechrig (Spurs ohne Adarabioyo, Brighton ohne Dunk).",
+      "rang": 3,
+      "tipp_id": "tot-bri-1"
+    },
+    {
+      "id": "e-04",
+      "spiel_id": "2026-12-29-eve-mci",
+      "spiel_label": "Everton vs Manchester City",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.62,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Markt-Goldgrube Ueber 2.5 (60.4% / +18.1%). City-Schnitt > 2 Tore/Spiel, Everton zuhause mit Barry+Dewsbury-Hall offensiv genug fuer 1 Treffer.",
+      "rang": 4,
+      "tipp_id": "eve-mci-3"
+    },
+    {
+      "id": "e-05",
+      "spiel_id": "2026-12-29-eve-mci",
+      "spiel_label": "Everton vs Manchester City",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.62,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "BTTS Markt-Goldgrube, Haaland + Doku vs Barry+Dewsbury-Hall.",
+      "rang": 5,
+      "tipp_id": "eve-mci-4"
+    },
+    {
+      "id": "e-06",
+      "spiel_id": "2026-12-29-tot-bri",
+      "spiel_label": "Tottenham vs Brighton",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 2.00,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Markt-Goldgrube. Beide Abwehrreihen geschwaecht, De-Zerbi-Prinzip + Hurzeler-Offensive = offene Partie.",
+      "rang": 6,
+      "tipp_id": "tot-bri-2"
+    },
+    {
+      "id": "e-07",
+      "spiel_id": "2026-12-29-tot-bri",
+      "spiel_label": "Tottenham vs Brighton",
+      "kategorie": "value",
+      "markt": "Tottenham oder Remis (Doppelte Chance)",
+      "quote": 1.52,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "DC 1X ist stabilste Goldgrube (71.0% / +36.7%). Spurs Heim, Brighton auswaerts weniger dominant als zuhause.",
+      "rang": 7,
+      "tipp_id": "tot-bri-3"
+    },
+    {
+      "id": "e-08",
+      "spiel_id": "2026-12-29-hul-lee",
+      "spiel_label": "Hull City vs Leeds United",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 2.10,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Markt-Goldgrube. Hull mit umgebautem Back-3 + Calvert-Lewin in Form, Belloumi-Rolle neu, beide + ~ 0.5 Tore/Spiel offensiv.",
+      "rang": 8,
+      "tipp_id": "hul-lee-2"
+    },
+    {
+      "id": "e-09",
+      "spiel_id": "2026-12-29-hul-lee",
+      "spiel_label": "Hull City vs Leeds United",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.95,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "BTTS Markt-Goldgrube. Hull-Umbau zu 3-5-2 schafft Fluegel-Luecken fuer Leeds, Hull trifft Heim zuverlaessig.",
+      "rang": 9,
+      "tipp_id": "hul-lee-3"
+    },
+    {
+      "id": "e-10",
+      "spiel_id": "2026-12-29-eve-mci",
+      "spiel_label": "Everton vs Manchester City",
+      "kategorie": "value",
+      "markt": "Manchester City Sieg (90 Min)",
+      "quote": 1.57,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Auswaerts-Favorit-Regel: City-Sieg 1.57, Dimers 60.4% Siegprob. Everton-Doppel-Ausfall (Norgaard+Garner) macht Mittelfeld-Kontrolle zum Pflichtsieg-Thema, auch mit Haaland-Zweifel.",
+      "rang": 10,
+      "tipp_id": "eve-mci-2"
+    }
+  ],
+  "kombis": [
+    {
+      "id": "k-safe",
+      "name": "Safe-Kombi (3 Goldgruben-Beine)",
+      "kategorie": "safe",
+      "beine": [
+        {
+          "spiel_id": "2026-12-29-eve-mci",
+          "spiel_label": "Everton vs Manchester City",
+          "markt": "Remis oder Manchester City (Doppelte Chance)",
+          "quote": 1.25,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-29-tot-bri",
+          "spiel_label": "Tottenham vs Brighton",
+          "markt": "Beide Teams treffen",
+          "quote": 1.63,
+          "kategorie": "safe"
+        },
+        {
+          "spiel_id": "2026-12-29-hul-lee",
+          "spiel_label": "Hull City vs Leeds United",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.10,
+          "kategorie": "safe"
+        }
+      ],
+      "gesamtquote": 4.28,
+      "gesamtquote_rechnung": "1.25 x 1.63 x 2.10 = 4.28",
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "potenzielle_rendite_euro": 85.6,
+      "begruendung": "Drei Goldgruben-Markte (DC X2, BTTS, Ueber 2.5) aus 3 verschiedenen Spielen. City-Draw-X2 als Anker, BTTS in Spurs-Brighton-Offensiv-Spiel, Ueber 2.5 im Hull-Leeds-Kraeftemessen. Layer-1 OK (1/Spiel), Layer-2 OK (0 Sieg-Outcomes). Stufe-1 Safe-Kombi 2.0% = 20 EUR."
+    },
+    {
+      "id": "k-balance",
+      "name": "Balance-Kombi (Mix Sieg + Tor-Total + BTTS)",
+      "kategorie": "balance",
+      "beine": [
+        {
+          "spiel_id": "2026-12-29-eve-mci",
+          "spiel_label": "Everton vs Manchester City",
+          "markt": "Manchester City Sieg (90 Min)",
+          "quote": 1.57,
+          "kategorie": "balance"
+        },
+        {
+          "spiel_id": "2026-12-29-hul-lee",
+          "spiel_label": "Hull City vs Leeds United",
+          "markt": "Beide Teams treffen",
+          "quote": 1.95,
+          "kategorie": "balance"
+        },
+        {
+          "spiel_id": "2026-12-29-tot-bri",
+          "spiel_label": "Tottenham vs Brighton",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.00,
+          "kategorie": "balance"
+        }
+      ],
+      "gesamtquote": 6.12,
+      "gesamtquote_rechnung": "1.57 x 1.95 x 2.00 = 6.12",
+      "einsatz_euro": 8.0,
+      "empfohlener_einsatz_prozent": 0.8,
+      "potenzielle_rendite_euro": 49.0,
+      "begruendung": "City-Sieg + 2 offensive Markt-Goldgruben. Layer-2: genau 1 Sieg-Outcome (City). Layer-1: 1 Bein/Spiel. Stufe-1 Balance 0.8% = 8 EUR.",
+      "rechnung": "1.57 x 1.95 x 2.00 = 6.12"
+    },
+    {
+      "id": "k-risk",
+      "name": "Risiko-Kombi (Brighton-Upset + Haaland + BTTS)",
+      "kategorie": "risk",
+      "beine": [
+        {
+          "spiel_id": "2026-12-29-tot-bri",
+          "spiel_label": "Tottenham vs Brighton",
+          "markt": "Brighton Sieg (90 Min)",
+          "quote": 2.45,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-29-eve-mci",
+          "spiel_label": "Everton vs Manchester City",
+          "markt": "Haaland Torschuetze jederzeit",
+          "quote": 1.75,
+          "kategorie": "risk"
+        },
+        {
+          "spiel_id": "2026-12-29-hul-lee",
+          "spiel_label": "Hull City vs Leeds United",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.10,
+          "kategorie": "risk"
+        }
+      ],
+      "gesamtquote": 9.00,
+      "gesamtquote_rechnung": "2.45 x 1.75 x 2.10 = 9.00",
+      "einsatz_euro": 2.5,
+      "empfohlener_einsatz_prozent": 0.25,
+      "potenzielle_rendite_euro": 22.5,
+      "begruendung": "Brighton-Upset bei Spurs (Form 3. Platz + Spurs 6 Ausfaelle) + Haaland-Tor (fraglich aber hoeher fuer Risiko gesetzt) + Ueber 2.5 Hull-Leeds. Quote 9x liegt unter typischer Risiko-Range 15-30x, weil bei nur 3 PL-Spielen die hoeheren Multiplikatoren nur ueber Mehrfach-Sieg-Kombi gehen (Layer-2 verboten) oder viele Torschuetzen-Blut-Markt-Beine. Ehrlich kommuniziert statt kuenstlich gestreckt. Stufe-1 Risiko 0.25% = 2.50 EUR.",
+      "rechnung": "2.45 x 1.75 x 2.10 = 9.00"
+    },
+    {
+      "id": "k-moonshot",
+      "name": "Moonshot-Kombi (Hull-Upset + 2 Torschuetzen)",
+      "kategorie": "moonshot",
+      "beine": [
+        {
+          "spiel_id": "2026-12-29-hul-lee",
+          "spiel_label": "Hull City vs Leeds United",
+          "markt": "Hull City Sieg (90 Min)",
+          "quote": 4.50,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-29-tot-bri",
+          "spiel_label": "Tottenham vs Brighton",
+          "markt": "Marmoush Torschuetze jederzeit",
+          "quote": 3.50,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-29-eve-mci",
+          "spiel_label": "Everton vs Manchester City",
+          "markt": "Dewsbury-Hall Torschuetze jederzeit",
+          "quote": 7.00,
+          "kategorie": "moonshot"
+        }
+      ],
+      "gesamtquote": 110.25,
+      "gesamtquote_rechnung": "4.50 x 3.50 x 7.00 = 110.25",
+      "einsatz_euro": 1.0,
+      "empfohlener_einsatz_prozent": 0.1,
+      "potenzielle_rendite_euro": 110.25,
+      "begruendung": "Lotterie: Hull-Heim-Upset (Leeds Boxing-Day-Belastung + Hull-Notformation koennte paradox funktionieren), Marmoush-Rueckkehr-Tor (De Zerbi deutet Startelf an), Dewsbury-Hall als Haaland-Everton-Underdog-Schuetze. Alle 3 Torschuetzen-Markte sind aktuell Markt-Bluter - ehrlich als Spasseinsatz markiert. Layer-2: 1 Sieg-Outcome (Hull). Stufe-1 Moonshot 0.1% = 1 EUR.",
+      "rechnung": "4.50 x 3.50 x 7.00 = 110.25"
+    }
+  ],
+  "lessons_angewandt": [
+    "HR Coinflip (Spurs-Brighton 2.45-2.85): kein SAFE, max 3-4 Tipps, BTTS/Tor-Total-Fokus statt Sieg-Tipp als Hauptanker",
+    "HR Auswaerts-Favorit (City @ 1.57): Sieg-Tipp + Tor-Total + BTTS statt rein defensive DC-Tipps (Anti-DC-Sucht-Regel)",
+    "Markt-Bluter-Beachtung: Torschuetzen Jederzeit (-23.7% ROI) nicht als SAFE/VALUE - nur wackel + Moonshot-Beine",
+    "Markt-Goldgruben-Fokus: 7 von 10 Einzeltipps auf DC/BTTS/Ueber 2.5 - positive EV-Verdichtung",
+    "Kader-Frische (Anti-Halluzination): Maresca = City-Trainer (NICHT Guardiola), De Zerbi = Spurs-Trainer, Rodri+Bernardo+Marmoush NICHT mehr bei City, Ndiaye bei City (nicht Everton), Tonali bei Spurs (nicht Newcastle), Welbeck bei Chelsea (nicht Brighton)",
+    "Zeitfenster-Hartregel: nur Anstoss 2026-12-29 Berlin-Zeit (3 PL-MW18-Spiele), keine MW18-Mittwochs-Spiele vom 30.12. im Dossier"
+  ],
+  "footer": "18+ · bet365 DE · Hobby-Wetten · Sucht-Hilfe BZgA: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
+  "_backstop_recovery": true,
+  "_verifikations_report": {
+    "erstellt_am": "2026-12-28T23:25:00Z",
+    "drops": [],
+    "downgrades": [
+      {
+        "tipp_id": "hul-lee-5",
+        "alt": "value",
+        "neu": "wackel",
+        "grund": "Markt 'Torschuetzen Jederzeit' ist aktuell Markt-Bluter (30.8% / -23.7%) - preventiv auf wackel gesetzt statt vom Mapper degradiert"
+      },
+      {
+        "tipp_id": "eve-mci-5",
+        "alt": "value",
+        "neu": "wackel",
+        "grund": "Markt-Bluter + Haaland-Fitness-Zweifel, Backstop preventiv auf wackel"
+      }
+    ],
+    "warns": [
+      {
+        "art": "quoten_abweichung",
+        "tipp_id": "eve-mci-2",
+        "abweichung": "Aggregator-Range City-Sieg 1.57-1.62, bet365 live pruefen"
+      },
+      {
+        "art": "quoten_abweichung",
+        "tipp_id": "hul-lee-1",
+        "abweichung": "Hull-DC-X2 ~1.30 geschaetzt (Aggregator-Interpolation), bet365 live pruefen"
+      },
+      {
+        "art": "backstop_lauf",
+        "spiel_id": "ALL",
+        "details": "Haupt-Routine + Watchdog hatten heute keinen Lauf. Backstop-Modus mit minimal-ehrlichem Dossier: 3 Spiele, 14 Tipps gesamt, 10 Einzeltipps, 4 Kombis. Kein Recherche-File vorhanden, Daten via WebSearch-Aggregatoren."
+      }
+    ],
+    "lessons_generiert": [],
+    "layer_2_check": "OK - Safe-Kombi 0 Sieg-Outcomes, Balance 1x (City), Risk 1x (Brighton), Moonshot 1x (Hull). Keine Doppelung.",
+    "layer_1_check": "OK - jede Kombi genau 1 Bein/Spiel",
+    "kader_frische_check": "OK - Transfers aus data/kader_wechsel_2026.json beruecksichtigt (Maresca-Trainer City, De-Zerbi-Trainer Spurs, Rodri/Bernardo/Marmoush/Ndiaye-Wechsel, Welbeck-Abgang Brighton). Keine getippten Spieler bei falschem Verein."
+  }
+}
