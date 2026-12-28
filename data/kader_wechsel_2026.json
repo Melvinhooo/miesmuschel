@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-27",
+  "stand": "2026-12-28",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -1323,6 +1323,26 @@
       "datum": "2026",
       "hinweis": "Englischer Rechtsverteidiger/Wingback, bei Inter seit Sommer 2026. Aufgefallen bei Auswertung 22.12.2026: Traf 76. zum 1:2-Anschluss im Supercoppa-Italiana-Final - einziger Inter-Torschuetze an diesem Abend. Fuer Inter-Torschuetzen-Markt kein Standard-Kandidat (Wingback), aber in Spielen wo Inter zurueckliegt und auf aggressivere Flankenausrichtung umstellt eine Mini-Moonshot-Option (Quote >8x). NICHT als direkter-Thuram-Ersatz werten fuer Einwechslungs-Boost - andere Position.",
       "quelle": "https://sports.yahoo.com/soccer/articles/inter-defeated-san-siro-lazio-220000147.html"
+    },
+    {
+      "spieler": "Youri Tielemans",
+      "verein": "Manchester United",
+      "von": "Aston Villa",
+      "datum": "2026-07",
+      "ablöse_mio": 35,
+      "hinweis": "Aufgefallen bei Auswertung 2026-12-27: Tielemans traf das 1:0 gegen Nottingham Forest (47.) beim 2:0 Pochettino-Sieg. Release-Clause £35m, Vertrag bis 2031. Tielemans-Tipps nicht mehr als Villa-Spieler. Als Man-United-Mittelfeldzentrale Torschuetzen-Volumen-Kandidat in Pflichtsiegen.",
+      "quelle": "https://www.skysports.com/football/news/11667/13563132/youri-tielemans-transfer-news-manchester-united-complete-signing-of-midfielder-from-aston-villa",
+      "stand": "2026-12-28"
+    },
+    {
+      "spieler": "Axel Disasi",
+      "verein": "Crystal Palace",
+      "von": "Chelsea FC",
+      "datum": "2026-08-26",
+      "ablöse_mio": null,
+      "hinweis": "Aufgefallen bei Auswertung 2026-12-27: Disasi 80. Kopftor (Kamada-Ecke) zum 1:1 gegen Arsenal in Selhurst - Thomas-Frank-Set-Piece-Dichte (ex-Brentford) zieht an. Season-Leihe von Chelsea OHNE Kaufoption, Palace zahlt Gehalt, Chelsea Leih-Gebuehr. Vorher bei West Ham (Leihe 2025/26). Disasi als Palace-Innenverteidiger + Standard-Kopfball-Kandidat.",
+      "quelle": "https://cpfc.co.uk/news/announcement/axel-disasi-joins-crystal-palace-on-loan",
+      "stand": "2026-12-28"
     }
   ],
   "trainer_2026_27": [

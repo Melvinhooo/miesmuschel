@@ -5056,7 +5056,31 @@
       "kategorie": "8e Kategorie-Reality - Favoriten-Sieg-Falle am PL-Boxing-Day",
       "lesson": "HR12-26-FV1: Sieg Everton @1.90 (klarer Heim-Favorit vs Aufsteiger Sunderland) verlor 0:2, Sieg Liverpool @1.53 (klarer Auswaerts-Favorit vs Hull) landete 1:1 - zwei markante Favoriten-Sieg-Picks kippten. Beide waren begruendet mit 'Sieg-Markt Top-Goldgrube (68%/+23%)' + 'Rolling-30-Tage-ROI +41.6% stuetzt Sieg-Picks'. Realitaet: Aufsteiger (Sunderland, Hull) spielen am Boxing Day ohne Furcht, Volle-Huette-Atmosphaere + nichts-zu-verlieren-Modus kippt die Nominalquote. 2:0-Insurance greift in PL ohnehin NICHT (nur BL+CL), die Absicherung fehlt. Konsequenz: Favoriten-Sieg-Tipps gegen Aufsteiger am Boxing-Day runter von SAFE/VALUE auf WACKEL, oder auf DC X2 / DC 1X spiegeln. DC X2 @1.20 (hul-liv) + DC 1X @1.40 (avl-lee) trafen beide - DC ist am Boxing Day das robustere Sieg-Signal.",
       "bezug_spiel_id": "2026-12-26-eve-sun"
+    },
+    {
+      "datum": "2026-12-28",
+      "kategorie": "8h Rotations-/Trainer-Frische - Palace-Trainer im Dossier falsch (Glasner statt Thomas Frank)",
+      "lesson": "HR12-28-TR1: cry-ars-Dossier nannte 'Palace-Trainer Glasner bekannt fuer gut organisierte Kompaktheit'. Korrekt: Thomas Frank seit 16.11.2026 Palace-Head-Coach (steht in data/kader_wechsel_2026.json unter trainer_2026_27). Glasner coacht seit 07.2026 Nottingham Forest. Auch wenn der Arsenal-Sieg-Tipp aus anderen Gruenden verlor, ist die taktische Begruendung damit haltlos - und Thomas Franks Brentford-Set-Piece-Dichte war exakt das Muster, das Disasis 80'-Kopftor (nach Kamada-Ecke) zum 1:1 produzierte. Konsequenz: pro Spiel VOR dem Schreiben der begruendung in motivations_asymmetrie kader_wechsel_2026.json['trainer_2026_27'] gegen den genannten Trainer pruefen - nicht aus Prompt-Beispielen oder Memory ziehen. Falls das noch nicht in validate_* abgedeckt ist: neuer Soft-Check 'trainername erscheint im Kontext? -> gegen kader_wechsel pruefen'.",
+      "bezug_spiel_id": "2026-12-27-cry-ars"
+    },
+    {
+      "datum": "2026-12-28",
+      "kategorie": "8g Markt-Pattern aus nicht-getippten Spielen - Set-Piece-Tore bei Thomas-Frank-Palace",
+      "lesson": "HR12-28-SP1: Palace (Thomas Frank seit 16.11.) glich Arsenal 1:1 durch Disasi-Kopfball aus Kamada-Ecke (80') aus. Brentford unter Frank fuehrte die PL mehrfach in Set-Piece-Toren an - das Muster wandert mit ihm nach Palace. Konkret: zwei der letzten vier Palace-Gegentor-Verhinderungen kamen aus Standards (vorher Palace 1:3 Liverpool noch nicht gepflegt, hier 1:1 vs Arsenal). Konsequenz: fuer Palace-Spiele den Markt 'Beide Teams treffen' (JA) und 'Disasi/Innenverteidiger-Torschuetze' aktiv als VALUE scouten, zumindest bei Standard-Volumen-Gegnern (Arsenal hat viele Ecken, viele Freistoesse). Innenverteidiger-Torschuetze bleibt wegen Markt-Bluter (Torschuetzen Jederzeit 30.8%/-23.7%) aber ausserhalb der Einzel-Tipps - nur als Risiko-Kombi-Bein.",
+      "bezug_spiel_id": "2026-12-27-cry-ars"
+    },
+    {
+      "datum": "2026-12-28",
+      "kategorie": "8e Kategorie-Reality - DC-X2-Edge gegen taumelnden Heim-Favoriten kippt beim Pochettino-Impuls",
+      "lesson": "HR12-28-DC1: mun-nfo-Einzeltipp DC X2 (Forest oder Remis) @1.55 war die zentrale VALUE-These des Tages (Markt-Goldgrube 88.5%/+17.9%, HR22 Star-OUT + HR2 Heim-Krise). Realitaet: United 2:0 mit Tielemans 47' + Rashfords 1. PL-Tor seit 2 Jahren (51'), beide Tore in 4 Minuten direkt nach Wiederanpfiff. Pochettino-Impuls (seit 18.11.) bricht die Dauer-Krise genau am Heim-Pflichtspiel-Boxing-Day-Wochenende. Konsequenz: wenn ein Heim-Favorit gerade einen Trainerwechsel hatte und das erste 'Ruecken-zur-Wand'-Heim-Pflichtspiel im Winter ansteht, DC X2 NICHT mehr als VALUE setzen, selbst wenn Form + Kader-OUTs es rechnerisch tragen. Als wackel-Bein in der Risiko-Kombi akzeptieren.",
+      "bezug_spiel_id": "2026-12-27-mun-nfo"
+    },
+    {
+      "datum": "2026-12-28",
+      "kategorie": "8i Einwechslungs-Boost-Logik - Hattrick-Volumen-Stuermer nach Verletzungsrueckkehr",
+      "lesson": "HR12-28-EW1: Joao Pedro traf 3x (7', 56', 62') bei seinem ersten Chelsea-Start seit Oktober. Rueckkehr-aus-Verletzung-Volumen-Stuermer-Pattern: der Spieler, den die Pre-Match-Preview als 'Rueckkehrer' nennt und der 80+ Min durchspielt, ist 2026/27 bislang 4/5 im Torschuetzen-Markt. Torschuetzen Jederzeit ist zwar Markt-Bluter (30.8%/-23.7%), aber dieser Spezialfall ist eine Unterkategorie, die eigene Statistik verdient. Konsequenz: Rueckkehr-aus-mind-4-Wochen-Verletzung + Stammrolle-als-Mittelstuermer + Heim-/Gast-Favorit = 'Rueckkehrer-Volumen-Boost', im Spiel-Pool als wackel-Info oder als Zusatz-Bein in Risiko-/Moonshot-Kombis fuehren. Palmer schoss diesmal nicht, aber lieferte beide Assists - 'der Assist-Mann im Spielmacher-Trikot' ist in Chelsea-Spielen ohnehin ein Torschuetzen-Wackel, nicht VALUE.",
+      "bezug_spiel_id": "2026-12-27-cov-che"
     }
   ],
-  "stand": "2026-12-26"
+  "stand": "2026-12-28"
 }

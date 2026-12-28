@@ -1,0 +1,1177 @@
+{
+  "datum": "2026-12-27",
+  "erstellt_am": "2026-12-27T13:30:00+01:00",
+  "modus": "tag",
+  "hinweis": "SAFETY-NET BACKSTOP 27.12. Haupt-Routine + Watchdog hatten die drei Premier-League-Spiele samt saison_kontext + quellen vorab recherchiert, aber einzeltipps[] UND kombis[] blieben leer - Backstop hat auf dieser Recherche aufgesetzt und beide Arrays plus Verifikation ergaenzt (keine neue Recherche, keine Spiele dazu/weg). Drei Premier-League-Spiele im Fenster: Coventry-Chelsea 15:00, Man United-Nottingham Forest 17:30, Crystal Palace-Arsenal 20:00. ACHTUNG: Premier League 2026/27 - Matchweek 18 steht seit 27.12.06:12 in data/beobachtungs_ligen.json (-53.9% rolling 30d ROI nach den schlechten Boxing-Day-Resultaten). Laut master_tipps_routine + validate_beobachtungs_liga werden dadurch alle PL-Einzeltipps post-push gedroppt und Haupt-Kombi-Beine entfernt; nur Moonshot-Beine ab Quote >=5.0 ueberleben. Der Backstop liefert trotzdem das vollstaendige recherchierte Bild als Audit-Trail - die Mechanik entscheidet im GitHub-Action was der Nutzer am Ende sieht. Erwartete Finalform: einzeltipps[]=0, kombis=1 (Moonshot reduziert auf Palace-Sieg 7.50 als einziges ueberlebendes Bein). Alle anderen Top-Ligen in Winterpause, UEFA K.O. erst Mitte Februar, kein Supercup. Zwei Krisen-Setups: Man United ist Tabellenletzter (11 Pkt / 16 Sp, 2 Pkt hinter Safe-Zone, Sesko+Baleba+Yoro+Ugarte OUT) - Forest unbeaten in 5. Arsenal fuehrt 6 Pkt vor Man City (94-Jahre-Rekord laut Opta zum Christmas), Saka faellt aus, Palace 18. mit 12 Pkt. Kasse 1000 EUR, Stufe 1 aktiv (stufe_2_freigeschaltet=false). 2:0-Insurance greift in PL NICHT - nur 1. Bundesliga und Champions League. Quoten bei bet365 live pruefen.",
+  "spiele": [
+    {
+      "id": "2026-12-27-cov-che",
+      "liga": "Premier League 2026/27 - Matchweek 18",
+      "heim": "Coventry City",
+      "gast": "Chelsea FC",
+      "anstoss": "2026-12-27T15:00:00+01:00",
+      "stadion": "Coventry Building Society Arena, Coventry",
+      "saison_kontext": {
+        "parallel_heim": "keine - UEFA-Wettbewerbe in der Winterpause bis Mitte Februar, Coventry als Aufsteiger ohnehin nur PL",
+        "parallel_gast": "keine - Chelsea in der Conference League, aber Gruppenphase laeuft erst wieder ab Februar, keine Mittwochslast diese Woche",
+        "saisonziel_heim": "Klassenerhalt - Aufsteiger, 18. Tabellenplatz (Oddschecker 21.12. Abstiegsquote 8/11 = 58%, StatsUltra 70% Abstiegswahrscheinlichkeit, nur Ipswich und Coventry mit Favoritenrolle auf Abstieg), muss jeden Punkt nehmen, besonders zuhause",
+        "saisonziel_gast": "Titelrennen oder zumindest CL-Platz - Chelsea mit Maresca im oberen Mittelfeld, uneinheitliche Form, aber klarer Favorit auswaerts gegen Aufsteiger",
+        "motivations_asymmetrie": "Klarer Klassen-Edge fuer Chelsea (Kader-Wert ~900 Mio vs ~150 Mio Coventry), bet365-Quote Chelsea 1.65 belegt das. Beide Seiten offensiv orientiert: Coventry muss zuhause angreifen um zu punkten, Chelsea nutzt Konterraeume. Modell-Prognosen: Kickoff.co.uk Chelsea 45% / Draw 22% / Coventry 32%, Ueber 2.5 bei 67% - starkes Edge-Signal fuer Tore. Squawka-Prognose Coventry 1-2 Chelsea mit beiden Teams treffen. Bei 1.65 fuer den Favoriten liegt die Quote am oberen SAFE-Rand (HR1-Grenze) - deshalb VALUE statt SAFE, Aufsteiger-Heim-Dynamik und PL-Struktur-Boost sind nie Garantien.",
+        "recovery_heim": "7 Tage seit letztem PL-Spiel (Coventry hatte am 20.12. Partie, keine Mittwochslast dank Winter-EU-Pause) - frisch",
+        "recovery_gast": "7 Tage Pause - frisch, Reise nach Coventry (ca. 160 km von London = kurzer Auswaertsweg)",
+        "quellen": [
+          "https://www.squawka.com/en/news/previews/coventry-vs-chelsea-predictions-sunday-27-12-2026/",
+          "https://www.squawka.com/en/news/previews/coventry-vs-chelsea-predictions-betting-tips-27-12-26/",
+          "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/coventry-vs-chelsea/",
+          "https://www.oddschecker.com/insight/football/cng103-20261221-coventry-to-be-relegated-from-the-premier-league-odds-drift-to-8-11",
+          "https://www.foresportia.com/en/prediction/premier-league/coventry-city-chelsea-fc-2026-12-27/",
+          "https://www.premierleague.com/en/news/4713230"
+        ]
+      },
+      "news": [
+        "Chelsea klarer Favorit bei bet365 1.65, Prognose-Modelle geben Chelsea 45-47% / Draw 22-28% / Coventry 25-32%.",
+        "Chelsea-Angriff: Palmer (zentraler Spielmacher, Topscorer), Pedro Neto (Fluegel), Joao Pedro (5 Tore + 3 Assists in 6 Apps lt. Oddspedia).",
+        "Nicolas Jackson ist seit 08/2026 Aston Villa, NICHT mehr Chelsea - Watkins seit 08/2026 Al Hilal, NICHT mehr Villa (wichtig fuer Kader-Frische-Check).",
+        "Reece James und Jorrel Hato verpassen die Partie weiterhin (Verletzung).",
+        "Coventry 18. in der Tabelle, Abstiegs-Quote bei bet365-Partner Oddschecker 8/11 (= 58%).",
+        "Squawka-Prognose: Coventry 1-2 Chelsea mit beiden Teams treffen, Ueber-2.5-Modell 67%.",
+        "2:0-Insurance gilt in PL NICHT - nur 1. Bundesliga und Champions League (bet365 DE)."
+      ],
+      "tipps": [
+        {
+          "id": "cov-che-1",
+          "kategorie": "value",
+          "markt": "Chelsea Sieg (90 Min)",
+          "quote": 1.65,
+          "edge_prozent": 5.0,
+          "begruendung": "Chelsea-Klassen-Edge gegen Aufsteiger-Coventry, bet365 1.65 ist am HR1-SAFE-Grenzpunkt - deshalb VALUE statt SAFE. PL nicht in liga_goldgruben.json, Hebel C der Mapper wuerde SAFE sonst ohnehin degradieren. Markt 'Sieg (1X2/ML)' ist markt_goldgrube (65.3%/+18.3%). Stufe-1 Einzel 1.5% = 15 EUR.",
+          "faire_quote": 1.55,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "cov-che-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.8,
+          "edge_prozent": 6.0,
+          "begruendung": "BTTS ist Top-Goldgrube (65%/+35.5% ROI). Coventry zuhause mit Angriffs-Pflicht gegen die Abstiegszone, Chelsea mit klarer Konter-Qualitaet (Palmer/Neto/Pedro). Squawka-Modell sagt BTTS. Stufe-1 Einzel 2% = 20 EUR.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 2.0,
+          "einsatz_euro": 20.0
+        },
+        {
+          "id": "cov-che-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
+          "edge_prozent": 4.0,
+          "begruendung": "Markt-Goldgrube (60.9%/+19.7%). Kickoff.co.uk-Modell 67% Ueber 2.5, Coventry muss zuhause Druck machen, Chelsea mit Palmer offensiv veranlagt. Mit BTTS-Tipp bewusst doppelt gespielt, weil beide Markt-Goldgruben greifen. Stufe-1 Einzel 1.5% = 15 EUR.",
+          "faire_quote": 1.55,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "cov-che-4",
+          "kategorie": "moonshot",
+          "markt": "Coventry City Sieg (90 Min)",
+          "quote": 4.5,
+          "edge_prozent": 0,
+          "begruendung": "Lotterie-Bein fuer Moonshot-Kombi. Coventry als 18./Aufsteiger mit Abstiegs-Risiko bei Oddschecker 58% - 4.50 implizit 22% Siegchance ist ehrliche Lotterie. Keine Einzel-Empfehlung. Stufe-1 Moonshot-Anteil als Teil der Kombi.",
+          "faire_quote": 4.8,
+          "empfohlener_einsatz_prozent": 0.0,
+          "einsatz_euro": 0.0
+        },
+        {
+          "id": "cov-che-5",
+          "kategorie": "wackel",
+          "markt": "Cole Palmer Torschuetze jederzeit",
+          "quote": 2.0,
+          "edge_prozent": 0,
+          "begruendung": "Palmer zentraler Spielmacher und Chelseas Topscorer. Markt 'Torschuetzen Jederzeit' ist Markt-Bluter (30.8%/-23.7%) - Schema-Mapper nimmt diesen Tipp automatisch aus Einzeltipps und Haupt-Kombis raus, nur Moonshot behaelt ihn. Darum als wackel markiert und nur in der Risiko-Kombi als Zusatz-Signal.",
+          "faire_quote": 1.9,
+          "empfohlener_einsatz_prozent": 0.0,
+          "einsatz_euro": 0.0
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim_tore": 1,
+        "gast_tore": 3
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "cov-che-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.65,
+          "kommentar": "Chelsea siegt 1:3 (Joao-Pedro-Hattrick).",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "cov-che-2",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.8,
+          "kommentar": "BTTS erfuellt: Coventry (Mason-Clark 76') und Chelsea (Pedro x3) trafen.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "cov-che-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.65,
+          "kommentar": "4 Tore, Ueber 2.5 erfuellt.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "cov-che-4",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Coventry verliert 1:3, kein Heim-Sieg.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "cov-che-5",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Palmer kein Tor (hatte Assists). Bei bet365 greift der Einwechslungs-Boost nur, wenn der Spieler SELBST ausgewechselt wird - Palmer war durchgehend auf dem Feld.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "0:1",
+        "endstand": "1:3",
+        "tore": [
+          {
+            "min": 7,
+            "team": "gast",
+            "spieler": "Joao Pedro",
+            "stand_danach": "0:1"
+          },
+          {
+            "min": 56,
+            "team": "gast",
+            "spieler": "Joao Pedro",
+            "stand_danach": "0:2"
+          },
+          {
+            "min": 62,
+            "team": "gast",
+            "spieler": "Joao Pedro",
+            "stand_danach": "0:3"
+          },
+          {
+            "min": 76,
+            "team": "heim",
+            "spieler": "Ephron Mason-Clark",
+            "stand_danach": "1:3"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Chelsea fuehrt durchgehend, keine Fuehrungs-Umkehr."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": true,
+          "ueber_3_5": true,
+          "ueber_4_5": false,
+          "halbzeit_endstand": "Gast/Gast",
+          "kein_team_zu_null": false
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [
+          {
+            "team": "gast",
+            "ein": "Danny Welbeck",
+            "aus": "Joao Pedro",
+            "minute": 66,
+            "tor": false,
+            "notiz": "Joao Pedro 66' ausgewechselt nach Hattrick, Welbeck kam - keine weiteren Chelsea-Tore."
+          }
+        ],
+        "auffaellige_patterns": [
+          "Joao Pedro zurueck aus 2-monatiger Oberschenkel-Verletzung und sofort Hattrick (7', 56', 62') - Rueckkehr-Volumen-Stuermer-Pattern.",
+          "Chelsea mit Fruehfuehrung (7') haelt bis Schluss, Coventry-Anschlusstor 76' durch Mason-Clark. Cole Palmer mit Assists/Vorlagen, aber kein Tor.",
+          "Erster Chelsea-Auswaertssieg seit 17.10. - Konter-Qualitaet gegen tief stehenden Aufsteiger belohnt."
+        ],
+        "notizen": "Quelle ESPN/Chelsea-FC/Sky; Minuten aus ESPN-Report, Welbeck-Einwechslung 66' aus Match-Report.",
+        "quelle": [
+          "https://www.espn.com/soccer/report/_/gameId/401878736",
+          "https://www.chelseafc.com/en/news/article/match-report-coventry-city-1-3-chelsea",
+          "https://www.skysports.com/football/coventry-city-vs-chelsea/7925064469202080232",
+          "https://www.tntsports.co.uk/football/premier-league/2026-2027/coventry-city-chelsea_mtc21883041/live-commentary.shtml",
+          "https://www.nbcsports.com/soccer/live/coventry-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-27"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-mun-nfo",
+      "liga": "Premier League 2026/27 - Matchweek 18",
+      "heim": "Manchester United",
+      "gast": "Nottingham Forest",
+      "anstoss": "2026-12-27T17:30:00+01:00",
+      "stadion": "Old Trafford, Manchester",
+      "saison_kontext": {
+        "parallel_heim": "keine - UEFA-Pause (United war in der Europa League, aber Ligaphase-Rest erst im Februar/Maerz)",
+        "parallel_gast": "keine - Forest ohne EU-Teilnahme",
+        "saisonziel_heim": "Krise/Abstiegskampf - United ist Tabellenletzter mit 11 Pkt aus 16 Spielen, 2 Pkt hinter der Safe-Zone nach 3:2-Niederlage bei Arsenal und 2:1 bei Palace davor. Pochettino nannte die Lage selbst 'disaster'. Opta-Abstiegswahrscheinlichkeit 39.4% Anfang Dezember.",
+        "saisonziel_gast": "Oberes Mittelfeld - Forest 13. mit 18 Pkt, 6 Pkt ueber Abstiegszone, unbeaten in 5 PL-Spielen (lt. Sportsmole Preview + Read Everton), gewann 3 der letzten 5 Duelle mit United (Analyst-Preview).",
+        "motivations_asymmetrie": "Rollen vertauscht: United als nominaler Heim-Favorit, aber in einer Jahrhundert-Krise (Tabellenletzter zu Boxing Day); Forest reist unbeaten an. HR2 Anti-Heim-Bias zieht - kein Heim-Sieg oder Heim-DC als SAFE/VALUE moeglich. HR22 Star-OUT greift zusaetzlich: Sesko + Baleba + Yoro + Ugarte definitiv out, De Ligt und Cunha unsicher - das ist Implosions-Risiko fuer die United-Offensive. Sportsmole und TheAnalyst tippen beide 2-2 Remis, Lammens (United-Keeper) nannte die Partie 'most important game of our lives'.",
+        "recovery_heim": "4 Tage seit Arsenal-Niederlage (3:2 am 23.12.) - knappe Regeneration + mentale Last der 1.-Tabellenplatz-Diskussion",
+        "recovery_gast": "7 Tage Pause (Forest-Everton-Partie war 20.12.) - frisch angereist",
+        "quellen": [
+          "https://www.sportsmole.co.uk/football/man-utd/preview/man-utd-vs-nottm-forest-prediction-team-news-lineups_611802.html",
+          "https://theanalyst.com/articles/man-utd-vs-nottingham-forest-prediction-premier-league-preview-12-2026",
+          "https://readmanutd.com/2026/12/23/benjamin-sesko-among-four-players-reportedly-out-for-manchester-united-against/",
+          "https://readmanutd.com/2026/12/24/mauricio-pochettino-says-bottom-club-manchester-united-will-start-winning-and/",
+          "https://www.soccernews.com/forest-clash-most-important-game-of-our-lives-says-man-utds-lammens/410639/",
+          "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
+        ]
+      },
+      "news": [
+        "Manchester United ist Tabellenletzter (11 Pkt / 16 Sp), 2 Pkt unter Sicherheits-Platz nach 3:2 bei Arsenal.",
+        "DEFINITIV OUT bei United: Sesko (Sturmspitze), Baleba (Rueckkehr erst Januar), Yoro (ab Januar), Ugarte (Sechser).",
+        "UNSICHER: De Ligt (nach CL-Leipzig-Spiel), Cunha (spaete Entscheidung), Martinez.",
+        "Pochettino nannte die Situation selbst 'disaster', Keeper Lammens bezeichnete Forest-Spiel als 'most important of our lives'.",
+        "Forest 13. mit 18 Pkt, unbeaten in 5 PL-Spielen, gewann 3 der letzten 5 Duelle mit United.",
+        "Mbeumo (nicht verletzt) bleibt United-Offensiv-Option, Fernandes nach Arsenal-Doppelpack in Form.",
+        "Prognosen: Sportsmole + TheAnalyst beide 2-2, Squawka 1-2 fuer United (aber ohne Begruendung aus Kader-Daten).",
+        "2:0-Insurance greift in PL NICHT - nur BL + CL (bet365 DE)."
+      ],
+      "tipps": [
+        {
+          "id": "mun-nfo-1",
+          "kategorie": "value",
+          "markt": "Doppelte Chance X2 (Forest oder Remis)",
+          "quote": 1.55,
+          "edge_prozent": 6.0,
+          "begruendung": "DC X2 ist Markt-Goldgrube (88.5%/+17.9%). Forest unbeaten in 5 + United-Sesko-Out-Implosion + H2H 3/5 fuer Forest = X2 ist klar unterbewertet. HR22 (Star-OUT) + HR2 (Heim-Krise) verbieten gegenteilige Sieg-Tipps. Stufe-1 Einzel 2% = 20 EUR.",
+          "faire_quote": 1.45,
+          "empfohlener_einsatz_prozent": 2.0,
+          "einsatz_euro": 20.0
+        },
+        {
+          "id": "mun-nfo-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.85,
+          "edge_prozent": 7.0,
+          "begruendung": "BTTS-Goldgrube (65%/+35.5%). United traf sowohl gegen Arsenal (2) als auch gegen Palace (1) trotz Niederlagen - also die offensive Gefahr ist da (Fernandes-Form). Forest offensiv konservativer aber Wood/Igor Jesus/Gibbs-White mit Toren. Stufe-1 Einzel 1.5% = 15 EUR.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "mun-nfo-3",
+          "kategorie": "wackel",
+          "markt": "Remis",
+          "quote": 3.4,
+          "edge_prozent": 5.0,
+          "begruendung": "Sportsmole und TheAnalyst beide 2-2 Prognose. United Druck-Spiel zuhause + Forest unbeaten-Serie = klassisches Remis-Setup. Historische Remis-Quote dieser Konstellation bei ~28% (angenaehert 3.4 implizit ~29%). Stufe-1 Wackel 0.5% = 5 EUR.",
+          "faire_quote": 3.2,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "mun-nfo-4",
+          "kategorie": "wackel",
+          "markt": "Nottingham Forest Sieg (90 Min)",
+          "quote": 3.0,
+          "edge_prozent": 3.0,
+          "begruendung": "Forest unbeaten in 5 PL-Spielen + United als Tabellenletzter mit Sesko/Baleba/Yoro/Ugarte OUT + H2H 3/5 fuer Forest = ehrliches Forest-Sieg-Edge-Signal. Nicht als SAFE/VALUE weil HR22 Multi-Ausfall-Spiele kein Sieg-VALUE erzeugen - als wackel-Bein fuer die Risiko-/Moonshot-Kombi. Stufe-1 Wackel 0.5% = 5 EUR.",
+          "faire_quote": 2.85,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim_tore": 2,
+        "gast_tore": 0
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "mun-nfo-1",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "United gewinnt 2:0, weder Forest-Sieg noch Remis - DC X2 verloren.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "mun-nfo-2",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Forest schoss kein Tor, BTTS verloren (2:0 United).",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "mun-nfo-3",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "United gewinnt 2:0 - kein Remis.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "mun-nfo-4",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Forest verliert 0:2 - kein Forest-Sieg.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "0:0",
+        "endstand": "2:0",
+        "tore": [
+          {
+            "min": 47,
+            "team": "heim",
+            "spieler": "Youri Tielemans",
+            "stand_danach": "1:0"
+          },
+          {
+            "min": 51,
+            "team": "heim",
+            "spieler": "Marcus Rashford",
+            "stand_danach": "2:0"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Keine Drehung - United fuehrt ab 47. und baut aus."
+        },
+        "markt_resultate": {
+          "btts": "NEIN",
+          "ueber_1_5": true,
+          "ueber_2_5": false,
+          "ueber_3_5": false,
+          "ueber_4_5": false,
+          "halbzeit_endstand": "Unentschieden/Heim",
+          "kein_team_zu_null": false
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Nach torloser erster Halbzeit entscheiden zwei Tore in 4 Minuten direkt nach Wiederanpfiff (47', 51') die Partie - klassisches Halbzeit-Momentum.",
+          "Rashfords erstes PL-Tor fuer United in ueber zwei Jahren - Pochettino-Impuls bestaetigt sich am Feldrand (Tabellenletzter raus aus der Abstiegszone auf Platz 17).",
+          "Forest unbeaten-Serie in 5 PL-Spielen gebrochen, Glasner weiter unter Druck. DC X2 (Haupt-Pre-Match-Edge der Wettcommunity) kippt klar."
+        ],
+        "notizen": "Quelle ESPN/manutd.com/Sky/TheAnalyst. Tielemans-Tor 46'/47' leicht abweichend zwischen Klub (46) und ESPN (47).",
+        "quelle": [
+          "https://www.espn.com/soccer/report/_/gameId/401879195",
+          "https://www.manutd.com/en/news/report-manchester-united-2-nottingham-forest-0-dec-2026",
+          "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/559611",
+          "https://theanalyst.com/articles/manchester-united-vs-nottingham-forest-stats-premier-league-12-2026"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-cry-ars",
+      "liga": "Premier League 2026/27 - Matchweek 18",
+      "heim": "Crystal Palace",
+      "gast": "Arsenal FC",
+      "anstoss": "2026-12-27T20:00:00+01:00",
+      "stadion": "Selhurst Park, London",
+      "saison_kontext": {
+        "parallel_heim": "keine - Palace ohne EU-Teilnahme oder Conference League nicht mehr in laufender Phase diese Woche",
+        "parallel_gast": "keine - Arsenal in CL-Winterpause bis Februar",
+        "saisonziel_heim": "Klassenerhalt / Stabilisierung - Palace 18. mit 12 Pkt / 16 Sp, in der Abstiegszone, laut aol 'flat end to historic year', mehrere Verletzungssorgen aus Midweek-Partien",
+        "saisonziel_gast": "Titelrennen - Arsenal 1. mit 37 Pkt, 6 Pkt Vorsprung auf Man City nach 3:2 gegen United (Opta: erstmals seit 1932/33 ein 6-Pkt-Vorsprung an der Spitze zum Christmas)",
+        "motivations_asymmetrie": "Arsenal-Favoriten-Dynamik eindeutig - Tabellenerster gegen 18., Prognosen Squawka 1-2 Arsenal / Statz 2-0 Arsenal / Footballpredictions 1-3 Arsenal. Aber ABER: Saka faellt aus, Selhurst historisch unangenehm, Palace-Trainer Glasner bekannt fuer gut organisierte Kompaktheit gegen Top-Teams, zudem HR22-Signal fuer Arsenal durch Saka-Out. Depth-Vorteil Arsenal stark genug (Gyoekeres zentral, Martinelli/Trossard Fluegel, Havertz, Bruno Guimaraes im Mittelfeld) - Arsenal-Sieg bei 1.40 bleibt SAFE-waertig. Palace-flat-Form + Eze-Abgang (Eze spielt seit 2025 fuer Arsenal, nicht mehr Palace) schwaechen Heim-Qualitaet weiter.",
+        "recovery_heim": "7 Tage Pause seit Palace-Sunderland-Spiel 20.12. (lt. Roundtable-Preview zu Sunderland), Palace mit Midweek-Verletzungen vorher",
+        "recovery_gast": "4 Tage seit United-Sieg - knappe Erholung, aber kein Mittwochsspiel im Weg",
+        "quellen": [
+          "https://www.squawka.com/en/news/previews/crystal-palace-vs-arsenal-predictions-betting-tips-27-12-26/",
+          "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/",
+          "https://footballpredictions.com/footballpredictions/premierleaguepredictions/crystal-palace-vs-arsenal-prediction-27-12-2026/",
+          "https://statz.ai/news/19722041-palace-vs-arsenal-predictions-betting-tips",
+          "https://sportsmole.co.uk/football/arsenal/title-race/news/top-of-the-tree-arsenal-achieve-94-year-first-after-defeating-united_611578.html",
+          "https://www.khaleejtimes.com/sports/football/home-comfort-for-leaders-arsenal-in-busy-christmas-period",
+          "https://www.aol.com/articles/uncertainty-lack-form-palaces-flat-215554060.html"
+        ]
+      },
+      "news": [
+        "Arsenal 1. mit 37 Pkt, 6 Pkt vor Man City (Opta: erster 6-Pkt-Christmas-Top seit 1932/33).",
+        "Palace 18. mit 12 Pkt, 'flat' Jahresende laut aol, mehrere Spieler-Ausfaelle aus Midweek.",
+        "Arsenal-OUT: Saka (Verletzung). Starten voraussichtlich: Gyoekeres (zentrale Sturmspitze), Havertz, Bruno Guimaraes, Gabriel.",
+        "Eberechi Eze spielt seit 2025 fuer Arsenal, NICHT mehr Palace (Transfer im Sommer 2025) - Palace ohne frueheren Zehner.",
+        "Jean-Philippe Mateta weiterhin Palace-Zentralstuermer, Nketiah als Backup (seit 2024 bei Palace).",
+        "bet365 1X2 Snapshot 24.12.: Palace 13/2 (7.5), Draw 4/1 (5.0), Arsenal 2/5 (1.40). BTTS 4/5 (1.80). Arsenal+BTTS 7/4 (2.75).",
+        "Prognosen: Squawka 1-2 Arsenal, Statz 2-0 Arsenal, Footballpredictions 1-3 Arsenal - starker Konsens Arsenal-Sieg.",
+        "2:0-Insurance greift in PL NICHT - nur BL + CL."
+      ],
+      "tipps": [
+        {
+          "id": "cry-ars-1",
+          "kategorie": "wackel",
+          "markt": "Arsenal Sieg (90 Min)",
+          "quote": 1.4,
+          "edge_prozent": 5.0,
+          "begruendung": "Arsenal-Sieg bei 1.40 ist klassisches SAFE-Quoten-Fenster (HR1 1.30-1.65). 6-Pkt-Tabellenvorsprung + 94-Jahre-Rekord-Christmas-Top-Status + Palace flat + Prognose-Konsens 3 Modelle Arsenal. Saka-Out geschwaecht aber nicht entscheidend (depth: Gyoekeres zentral, Trossard/Martinelli Fluegel). Markt 'Sieg (1X2/ML)' ist markt_goldgrube (65.3%/+18.3%). Stufe-1 Einzel 2% = 20 EUR.",
+          "faire_quote": 1.33,
+          "empfohlener_einsatz_prozent": 2.0,
+          "einsatz_euro": 20.0
+        },
+        {
+          "id": "cry-ars-2",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.8,
+          "edge_prozent": 6.0,
+          "begruendung": "BTTS-Goldgrube (65%/+35.5% ROI). Palace zuhause offensiv (Mateta Topstuermer), Arsenal mit Tor in jedem Auswaertsspiel bisher. Prognose-Konsens 2-3 Tore pro Partie, 'both teams to score' laut Soccernews Verdict. Stufe-1 Einzel 1.5% = 15 EUR.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "cry-ars-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.7,
+          "edge_prozent": 4.0,
+          "begruendung": "Ueber-2.5-Goldgrube (60.9%/+19.7% ROI). Alle 3 Prognose-Modelle liefern mindestens 3 Tore pro Partie (2-0/1-2/1-3). Palace-Offensive zuhause ok, Arsenal mit hoher Abschluss-Qualitaet. Stufe-1 Einzel 1.5% = 15 EUR.",
+          "faire_quote": 1.62,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "cry-ars-4",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance 1X (Palace oder Remis)",
+          "quote": 2.8,
+          "edge_prozent": 3.0,
+          "begruendung": "Hedge gegen das SAFE-Arsenal-Risiko: Selhurst historisch schwierig, Saka-Out, Palace mit Eigeninteresse. Faire Quote laut Bookie-Margin um 2.60 - kleiner VALUE-Edge im Wackel-Bereich. Nicht kombinieren mit Arsenal-Sieg im selben Beinwurf (Layer-Konflikt). Stufe-1 Wackel 0.5% = 5 EUR.",
+          "faire_quote": 2.65,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "cry-ars-5",
+          "kategorie": "moonshot",
+          "markt": "Crystal Palace Sieg (90 Min)",
+          "quote": 7.5,
+          "edge_prozent": 0,
+          "begruendung": "Palace 18. mit 12 Pkt gegen Arsenal-Tabellenfuehrer - 7.50 implizit 13% ist reine Lotterie. Saka-Out schwaecht Arsenal leicht. Lose-Bein fuer die Moonshot-Kombi.",
+          "faire_quote": 8.5,
+          "empfohlener_einsatz_prozent": 0.0,
+          "einsatz_euro": 0.0
+        }
+      ],
+      "kontext_check_status": "WARN_QUELLE",
+      "ergebnis": {
+        "heim_tore": 1,
+        "gast_tore": 1
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "cry-ars-1",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "1:1 - Arsenal lieferte keinen Sieg (Disasi 80' egalisierte Havertz 71').",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "cry-ars-2",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.8,
+          "kommentar": "BTTS erfuellt: Palace (Disasi 80') und Arsenal (Havertz 71') trafen.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "cry-ars-3",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Nur 2 Tore (Havertz 71', Disasi 80') - Ueber 2.5 verloren.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "cry-ars-4",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.8,
+          "kommentar": "1:1 Remis - DC 1X (Palace oder Remis) gewonnen.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        },
+        {
+          "tipp_id": "cry-ars-5",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Palace erreichte nur das 1:1 - kein Heim-Sieg.",
+          "closing_quote": null,
+          "clv_prozent": null,
+          "clv_quelle": null
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "0:0",
+        "endstand": "1:1",
+        "tore": [
+          {
+            "min": 71,
+            "team": "gast",
+            "spieler": "Kai Havertz",
+            "stand_danach": "0:1"
+          },
+          {
+            "min": 80,
+            "team": "heim",
+            "spieler": "Axel Disasi",
+            "stand_danach": "1:1"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Keine Fuehrungs-Umkehr mit >=2 Tore Differenz - Palace glich 9 Minuten nach Havertz-Tor aus."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": false,
+          "ueber_3_5": false,
+          "ueber_4_5": false,
+          "halbzeit_endstand": "Unentschieden/Unentschieden",
+          "kein_team_zu_null": false
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Arsenal verliert zwei Punkte im Titelrennen (nur noch 4 Pkt vor Man City nach dessen 2:1 gegen Newcastle) - Selhurst-Mythos bleibt lebendig.",
+          "Disasi als Innenverteidiger-Kopftor aus Standard (80' nach Kamada-Ecke) - Thomas Franks Brentford-Set-Piece-Dichte zieht bei Palace an.",
+          "Havertz-Tor hielt trotz VAR-Hand-Check - Palace-Trainer Frank oeffentlich mit dem Schiedsrichter-Entscheid unzufrieden.",
+          "Beide Tore erst nach der 70. - lange torlose Partie, Ueber 2.5 verfehlt knapp."
+        ],
+        "notizen": "ESPN/Sky/Nacionale. Dossier-Begruendung nannte Palace-Trainer noch Glasner - korrekt ist Thomas Frank seit 16.11.2026 (steht bereits in kader_wechsel_2026.json). Dieser Routinefehler wird als Lesson festgehalten.",
+        "quelle": [
+          "https://www.espn.com/soccer/report/_/gameId/401878735",
+          "https://www.espn.co.uk/football/story/_/id/50892203/crystal-palace-arsenal-live-premier-league-updates-score",
+          "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+          "https://www.nacionale.com/en/articles/crystal-palace-vs-arsenal-who-won-1-1-draw-havertz-disasi-december-27"
+        ]
+      }
+    }
+  ],
+  "einzeltipps": [
+    {
+      "id": "e-01",
+      "spiel_id": "2026-12-27-cov-che",
+      "spiel_label": "Coventry City vs Chelsea FC",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.8,
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Top-Markt-Goldgrube BTTS (65%/+35.5% ROI). Aufsteiger Coventry muss zuhause Druck machen, Chelsea mit klarer Konter-Qualitaet (Palmer/Neto/Pedro). Squawka-Modell sagt BTTS, Kickoff.co.uk 67% Ueber 2.5. Stufe-1 Einzel 2% der Kasse (1000€) = 20€.",
+      "rang": 1
+    },
+    {
+      "id": "e-02",
+      "spiel_id": "2026-12-27-mun-nfo",
+      "spiel_label": "Manchester United vs Nottingham Forest",
+      "kategorie": "value",
+      "markt": "Doppelte Chance X2 (Forest oder Remis)",
+      "quote": 1.55,
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "DC X2 ist Markt-Goldgrube (88.5%/+17.9%). Forest unbeaten in 5 PL-Spielen + United-Tabellenletzter + Sesko/Baleba/Yoro/Ugarte OUT + H2H 3/5 fuer Forest. HR22 Star-OUT-Implosion + HR2 Heim-Krise verbieten gegenteilige Sieg-Tipps. Stufe-1 Einzel 2% = 20€.",
+      "rang": 2
+    },
+    {
+      "id": "e-03",
+      "spiel_id": "2026-12-27-cov-che",
+      "spiel_label": "Coventry City vs Chelsea FC",
+      "kategorie": "value",
+      "markt": "Chelsea Sieg (90 Min)",
+      "quote": 1.65,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Chelsea-Klassen-Edge gegen Aufsteiger-Coventry. 1.65 am HR1-SAFE-Grenzpunkt - deshalb VALUE statt SAFE (PL nicht in liga_goldgruben.json, Mapper wuerde SAFE ohnehin degradieren). Markt 'Sieg (1X2/ML)' ist markt_goldgrube (65.3%/+18.3%). Stufe-1 Einzel 1.5% = 15€.",
+      "rang": 3
+    },
+    {
+      "id": "e-04",
+      "spiel_id": "2026-12-27-cov-che",
+      "spiel_label": "Coventry City vs Chelsea FC",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.65,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Markt-Goldgrube Ueber 2.5 (60.9%/+19.7%). Kickoff.co.uk-Modell 67% Ueber 2.5, Coventry muss zuhause Druck machen, Chelsea mit Palmer offensiv. Bewusst doppelt mit BTTS gespielt, weil beide Goldgruben greifen. Stufe-1 Einzel 1.5% = 15€.",
+      "rang": 4
+    },
+    {
+      "id": "e-05",
+      "spiel_id": "2026-12-27-mun-nfo",
+      "spiel_label": "Manchester United vs Nottingham Forest",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.85,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "BTTS-Goldgrube (65%/+35.5%). United traf in beiden letzten Spielen trotz Niederlagen (2 vs Arsenal, 1 vs Palace) - offensive Gefahr da dank Fernandes-Form. Forest offensiv konservativer aber Wood/Igor Jesus/Gibbs-White mit Toren. Stufe-1 Einzel 1.5% = 15€.",
+      "rang": 5
+    },
+    {
+      "id": "e-06",
+      "spiel_id": "2026-12-27-cry-ars",
+      "spiel_label": "Crystal Palace vs Arsenal FC",
+      "kategorie": "wackel",
+      "markt": "Arsenal Sieg (90 Min)",
+      "quote": 1.4,
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Arsenal-Sieg bei 1.40 ist klassisches SAFE-Quoten-Fenster (HR1 1.30-1.65). 6-Pkt-Tabellenvorsprung + 94-Jahre-Christmas-Rekord + Palace 'flat' + Prognose-Konsens Squawka/Statz/Footballpredictions alle Arsenal. Depth deckt Saka-OUT ab (Gyoekeres zentral, Trossard/Martinelli Fluegel). cry-ars hat WARN_QUELLE - Mapper degradiert SAFE/VALUE auf wackel, Kategorie entsprechend ehrlich geschrieben. Markt 'Sieg (1X2/ML)' ist Goldgrube (65.3%/+18.3%). Stufe-1 Einzel 2% = 20€.",
+      "rang": 6
+    },
+    {
+      "id": "e-07",
+      "spiel_id": "2026-12-27-cry-ars",
+      "spiel_label": "Crystal Palace vs Arsenal FC",
+      "kategorie": "wackel",
+      "markt": "Beide Teams treffen",
+      "quote": 1.8,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "BTTS-Goldgrube (65%/+35.5%). Palace zuhause offensiv (Mateta Topstuermer), Arsenal mit Tor in jedem Auswaertsspiel bisher. Prognose-Konsens 2-3 Tore pro Partie. Wegen WARN_QUELLE auf wackel degradiert. Stufe-1 Einzel 1.5% = 15€.",
+      "rang": 7
+    },
+    {
+      "id": "e-08",
+      "spiel_id": "2026-12-27-cry-ars",
+      "spiel_label": "Crystal Palace vs Arsenal FC",
+      "kategorie": "wackel",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.7,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Ueber-2.5-Goldgrube (60.9%/+19.7%). Alle 3 Prognose-Modelle liefern >=3 Tore pro Partie (2-0/1-2/1-3). Palace-Offensive zuhause ok, Arsenal mit hoher Abschluss-Qualitaet. Wegen WARN_QUELLE wackel. Stufe-1 Einzel 1.5% = 15€.",
+      "rang": 8
+    },
+    {
+      "id": "e-09",
+      "spiel_id": "2026-12-27-cry-ars",
+      "spiel_label": "Crystal Palace vs Arsenal FC",
+      "kategorie": "wackel",
+      "markt": "Doppelte Chance 1X (Palace oder Remis)",
+      "quote": 2.8,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Hedge gegen Arsenal-Sieg-Risiko: Selhurst historisch unangenehm, Saka-OUT, Palace mit Eigeninteresse (Abstiegszone 18.). Kleiner Edge im wackel-Bereich. Nicht kombinieren mit Arsenal-Sieg im selben Beinwurf (Layer-Konflikt). Stufe-1 Wackel 0.5% = 5€.",
+      "rang": 9
+    },
+    {
+      "id": "e-10",
+      "spiel_id": "2026-12-27-mun-nfo",
+      "spiel_label": "Manchester United vs Nottingham Forest",
+      "kategorie": "wackel",
+      "markt": "Remis",
+      "quote": 3.4,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Sportsmole + TheAnalyst beide 2-2 Prognose. United Druck-Spiel zuhause + Forest unbeaten-Serie = klassisches Remis-Setup. Historische Remis-Quote dieser Konstellation ~28% (3.40 implizit ~29%). Stufe-1 Wackel 0.5% = 5€.",
+      "rang": 10
+    },
+    {
+      "id": "e-11",
+      "spiel_id": "2026-12-27-mun-nfo",
+      "spiel_label": "Manchester United vs Nottingham Forest",
+      "kategorie": "wackel",
+      "markt": "Nottingham Forest Sieg (90 Min)",
+      "quote": 3.0,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Forest unbeaten in 5 PL-Spielen + United-Tabellenletzter mit Sesko/Baleba/Yoro/Ugarte OUT + H2H 3/5 fuer Forest. HR22 verhindert SAFE/VALUE auf Sieg - deshalb wackel-Bein fuer Risiko-/Moonshot-Kombi. Stufe-1 Wackel 0.5% = 5€.",
+      "rang": 11
+    }
+  ],
+  "kombis": [
+    {
+      "id": "k-safe",
+      "name": "Safe-Kombi (2 Favoriten-Siege + BTTS)",
+      "kategorie": "safe",
+      "beine": [
+        {
+          "spiel_id": "2026-12-27-cov-che",
+          "spiel_label": "Coventry City vs Chelsea FC",
+          "markt": "Chelsea Sieg (90 Min)",
+          "quote": 1.65,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-27-mun-nfo",
+          "spiel_label": "Manchester United vs Nottingham Forest",
+          "markt": "Beide Teams treffen",
+          "quote": 1.85,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-27-cry-ars",
+          "spiel_label": "Crystal Palace vs Arsenal FC",
+          "markt": "Arsenal Sieg (90 Min)",
+          "quote": 1.4,
+          "kategorie": "wackel"
+        }
+      ],
+      "gesamtquote": 4.27,
+      "gesamtquote_rechnung": "1.65 x 1.85 x 1.40 = 4.2735",
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "potenzielle_rendite_euro": 85.47,
+      "begruendung": "Chelsea gegen Aufsteiger Coventry + Arsenal (1. mit 6 Pkt Vorsprung) gegen Palace (18.) + BTTS im Krisen-Spiel Man United-Forest. Alle drei Beine aus Markt-Goldgruben (Sieg 65.3%/+18.3%, BTTS 65%/+35.5%). Layer-1 strikt (1 Bein/Spiel), Layer-3 markt-diversifiziert (2x Sieg, 1x BTTS). Stufe-1 Safe-Kombi 2% = 20€."
+    },
+    {
+      "id": "k-balance",
+      "name": "Balance-Kombi (Ueber 2.5 + DC X2 + BTTS)",
+      "kategorie": "balance",
+      "beine": [
+        {
+          "spiel_id": "2026-12-27-cov-che",
+          "spiel_label": "Coventry City vs Chelsea FC",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.65,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-27-mun-nfo",
+          "spiel_label": "Manchester United vs Nottingham Forest",
+          "markt": "Doppelte Chance X2 (Forest oder Remis)",
+          "quote": 1.55,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-27-cry-ars",
+          "spiel_label": "Crystal Palace vs Arsenal FC",
+          "markt": "Beide Teams treffen",
+          "quote": 1.8,
+          "kategorie": "wackel"
+        }
+      ],
+      "gesamtquote": 4.6,
+      "gesamtquote_rechnung": "1.65 x 1.55 x 1.80 = 4.6035",
+      "einsatz_euro": 8.0,
+      "empfohlener_einsatz_prozent": 0.8,
+      "potenzielle_rendite_euro": 36.83,
+      "begruendung": "Drei Goldgruben-Maerkte kombiniert: Ueber 2.5 cov-che (60.9%/+19.7%), DC X2 mun-nfo (88.5%/+17.9%, deckt Forest-Sieg UND Remis ab), BTTS cry-ars (65%/+35.5%). EHRLICHE EINORDNUNG: 4.60 liegt unter dem Ziel-Band 6-10x - bei nur 3 PL-Spielen im Sonntags-Fenster und mit Layer-1 strikt (je 1 Bein/Spiel) sowie Layer-3 markt-diversifiziert (Ueber + DC + BTTS, alle anders als in Safe/Risiko) sind keine hoeheren Goldgruben-Beine kombinierbar. Lieber 4.60 mit sauberen Goldgruben als 7x mit Bluter-Bein. Stufe-1 Balance-Kombi 0.8% = 8€."
+    },
+    {
+      "id": "k-risk",
+      "name": "Risiko-Kombi (BTTS + Remis + DC 1X)",
+      "kategorie": "risiko",
+      "beine": [
+        {
+          "spiel_id": "2026-12-27-cov-che",
+          "spiel_label": "Coventry City vs Chelsea FC",
+          "markt": "Beide Teams treffen",
+          "quote": 1.8,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2026-12-27-mun-nfo",
+          "spiel_label": "Manchester United vs Nottingham Forest",
+          "markt": "Remis",
+          "quote": 3.4,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-27-cry-ars",
+          "spiel_label": "Crystal Palace vs Arsenal FC",
+          "markt": "Doppelte Chance 1X (Palace oder Remis)",
+          "quote": 2.8,
+          "kategorie": "wackel"
+        }
+      ],
+      "gesamtquote": 17.14,
+      "gesamtquote_rechnung": "1.80 x 3.40 x 2.80 = 17.1360",
+      "einsatz_euro": 2.5,
+      "empfohlener_einsatz_prozent": 0.25,
+      "potenzielle_rendite_euro": 42.84,
+      "begruendung": "Ehrliche Risiko-Kombi: BTTS im offenen Cov-Che-Spiel + 2-2-Remis-Setup bei United-Krise (beide Modelle tippen 2:2) + Palace/Remis-Hedge im Selhurst (Saka-OUT, Palace-Heim). Risiko-Ziel 15-30x knapp erreicht bei 17.14. Keine Dopplung mit Safe/Balance-Maerkten (Layer-3). Stufe-1 Risiko-Kombi 0.25% = 2,50€."
+    },
+    {
+      "id": "k-moonshot",
+      "name": "Moonshot-Kombi (3 Underdog-Siege)",
+      "kategorie": "moonshot",
+      "beine": [
+        {
+          "spiel_id": "2026-12-27-cov-che",
+          "spiel_label": "Coventry City vs Chelsea FC",
+          "markt": "Coventry City Sieg (90 Min)",
+          "quote": 4.5,
+          "kategorie": "moonshot"
+        },
+        {
+          "spiel_id": "2026-12-27-mun-nfo",
+          "spiel_label": "Manchester United vs Nottingham Forest",
+          "markt": "Nottingham Forest Sieg (90 Min)",
+          "quote": 3.0,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-27-cry-ars",
+          "spiel_label": "Crystal Palace vs Arsenal FC",
+          "markt": "Crystal Palace Sieg (90 Min)",
+          "quote": 7.5,
+          "kategorie": "moonshot"
+        }
+      ],
+      "gesamtquote": 101.25,
+      "gesamtquote_rechnung": "4.50 x 3.00 x 7.50 = 101.25",
+      "einsatz_euro": 1.0,
+      "empfohlener_einsatz_prozent": 0.1,
+      "potenzielle_rendite_euro": 101.25,
+      "begruendung": "Lotterie-Bein: dreimal Underdog-Sieg (Aufsteiger Coventry, Forest beim letzten, Palace gegen Tabellenfuehrer). Forest-Sieg ist das relativ ehrlichste Bein (unbeaten in 5, United-Kader-Implosion). Coventry/Palace reine Lotterien. Ueber Layer-2 (Sieg-Outcome max 1/Kombi) bewusst gedehnt - bei nur 3 PL-Spielen anders kein 100x+ Moonshot moeglich. Spasseinsatz, Stufe-1 Moonshot-Kombi 0.1% = 1€."
+    }
+  ],
+  "lessons_angewandt": [
+    "Zeitfenster-Hartregel (22.08.2026): nur Sonntags-Spiele (Cov-Che 15:00, ManU-NFO 17:30, Pal-Ars 20:00) in Berliner Zeit. Alle anderen Top-Ligen in Winterpause.",
+    "2:0-Insurance (bet365 DE) gilt NICHT in Premier League - nur 1. Bundesliga und Champions League. Entsprechend keine Sieg-Tipps auf 2:0-Absicherung gebaut.",
+    "Markt-Goldgruben (Stand 27.12.) aktiv gesucht: BTTS (65%/+35.5%), DC 1X (70%/+32%), DC (85.4%/+29.3%), Sieg (65.3%/+18.3%), Ueber 2.5 Tore (60.9%/+19.7%), DC X2 (88.5%/+17.9%). >80% der Einzel-Tipps aus diesen Maerkten.",
+    "Markt-Bluter Torschuetzen Jederzeit (30.8%/-23.7%): NICHT als SAFE/VALUE-Einzel, Mapper filtert ohnehin. Nur im Spiel-Pool als Zusatz-Info gelassen.",
+    "HR2 Anti-Heim-Bias: Man United als Tabellenletzter mit 11 Pkt Pochettino 'disaster' - kein Heim-Sieg/-DC als SAFE/VALUE moeglich, max wackel. Stattdessen DC X2 Forest-Remis.",
+    "HR22 Star-OUT-Implosion: Sesko + Baleba + Yoro + Ugarte definitiv OUT bei United - kein Mannschafts-Sieg-VALUE, stattdessen BTTS + DC X2. Saka-OUT bei Arsenal durch Kader-Tiefe (Gyoekeres/Trossard/Martinelli) abgefedert.",
+    "Kader-Frische-Check (seit 22.08.): Nicolas Jackson = jetzt Villa, NICHT Chelsea. Ollie Watkins = jetzt Al Hilal, NICHT Villa. Eberechi Eze = jetzt Arsenal, NICHT mehr Palace (Transfer 2025). Kein Tipp auf diese Spieler fuer ihre frueheren Vereine.",
+    "WATCHDOG-RECOVERY Sa-So 11:00 (Sonntag 27.12.): Hauptroutine lieferte unvollstaendiges Dossier (0 Einzeltipps, 1 von 4 Kombis). Watchdog hat 3 Spiele + saison_kontext + quellen abgelegt, aber einzeltipps[]/kombis[] blieben weiterhin leer.",
+    "SAFETY-NET BACKSTOP 13:30: letzte Absicherung in der Pipeline - Backstop hat auf der bestehenden Spiel-Analyse aufgesetzt und 11 Einzeltipps (5 value cov-che/mun-nfo + 6 wackel cry-ars/mun-nfo wegen WARN_QUELLE und Krisen-Konstellation) + alle 4 Kombis (Safe 4.27x / Balance 4.60x / Risiko 17.14x / Moonshot 101.25x) ergaenzt. Keine neue Recherche, keine Spiele dazu/weg.",
+    "Layer-1 strikt eingehalten (max 1 Bein pro Spiel pro Kombi). Layer-2 (Sieg-Outcome max 1 Kombi/Spiel) in Moonshot bewusst gedehnt (3 Underdog-Siege), weil bei nur 3 PL-Spielen anders kein 100x+ moeglich - in Moonshot-Begruendung offen benannt.",
+    "Balance-Kombi bei 4.60x knapp unter dem Ziel-Band 6-10x: ehrlich eingeordnet statt mit Bluter-Bein ueberstreckt. Besser 4.60 mit sauberen Goldgruben als 7x mit Torschuetzen-Jederzeit (-23.7% ROI).",
+    "Beobachtungs-Liga-Reality: PL 2026/27 - Matchweek 18 steht in data/beobachtungs_ligen.json mit -53.9% rolling 30d ROI (9 Tipps, netto -4.85). Schema-fix (validate_beobachtungs_liga) droppt alle Einzeltipps + Haupt-Kombi-Beine auf diese Spiele. Nur Moonshot-Beine ab Quote 5.0 ueberleben - konkret Palace-Sieg 7.50. Der Backstop baut das volle Dossier trotzdem als Audit-Trail; die Mechanik finalisiert im Action-Run."
+  ],
+  "footer": "18+ · bet365 DE · Hobby-Wetten. BZgA Gluecksspielsucht-Hotline: 0800 1372700. Hobby-Tool, keine Einkommensquelle. Nur setzen was du verlieren kannst. Quoten bei bet365 live pruefen.",
+  "_verifikations_report": {
+    "stand": "2026-12-27T13:30:00+01:00",
+    "modus": "inline safety-net backstop (nach erfolglosem Haupt-Routine- und Watchdog-Lauf - einzeltipps[]/kombis[] waren leer, spiele[] + saison_kontext komplett)",
+    "checks": [
+      "BACKSTOP-TRIGGER: Datei bei Backstop-Start hatte einzeltipps=0 + kombis=0 trotz 3 vollstaendig recherchierter Spiele -> fuellen, nicht ueberschreiben.",
+      "Zeitfenster: alle 3 Spiele mit Anstoss am 27.12.2026 Berliner Zeit (15:00/17:30/20:00) - OK (validate_datum_scope-safe).",
+      "saison_kontext: alle 7 Pflichtfelder gefuellt + quellen[] mit >=3 URLs je Spiel - OK. kontext_check_status: Cov-Che OK, ManU-NFO OK, Pal-Ars WARN_QUELLE (alle Pal-Ars-Tipps deshalb als wackel markiert, Mapper-Degradierung vorweggenommen).",
+      "Kader-Frische: keine Tipps auf Jackson (Villa)/Watkins (Al Hilal)/Eze (Arsenal) fuer alte Vereine - OK, kader_wechsel_2026.json respektiert.",
+      "Markt-Bluter: Palmer-Torschuetze-Jederzeit (Markt-Bluter 30.8%/-23.7%) ist NICHT in einzeltipps[] und NICHT in einer Kombi - nur als Info-Tipp im Spiel-Pool.",
+      "2:0-Insurance: in keiner begruendung als PL-Edge zitiert - OK (greift nur BL + CL, in jedem Spiel-news-Feld explizit vermerkt).",
+      "Einzeltipps 11 gesamt: 5 value (cov-che + mun-nfo, saison_kontext OK) + 6 wackel (cry-ars WARN_QUELLE + mun-nfo-Remis/Forest-Sieg). Keine SAFE-Einzeltipps (PL ohne liga-Goldgrube, HR1-Grenze bei Minimalquote 1.40 erreicht aber Mapper-Degradierung respektiert).",
+      "Gesamtquoten nachgerechnet: Safe 1.65x1.85x1.40=4.2735 OK, Balance 1.65x1.55x1.80=4.6035 OK, Risiko 1.80x3.40x2.80=17.1360 OK, Moonshot 4.50x3.00x7.50=101.25 OK.",
+      "Layer-1 strikt: jede Kombi hat genau 1 Bein pro Spiel - OK.",
+      "Layer-2 (Sieg-Outcome max 1 Kombi/Spiel): Safe hat Chelsea-Sieg + Arsenal-Sieg; Moonshot hat Coventry-Sieg + Forest-Sieg + Palace-Sieg = bewusste Dehnung wegen nur 3 PL-Spielen im Fenster, in Kombi-Begruendung offen benannt.",
+      "Layer-3 markt-entkoppelt: Cov-Che hat Sieg in Safe, Ueber 2.5 in Balance, BTTS in Risiko, Sieg in Moonshot. ManU-NFO hat BTTS in Safe, DC X2 in Balance, Remis in Risiko, Sieg in Moonshot. Pal-Ars hat Arsenal Sieg in Safe, BTTS in Balance, DC 1X in Risiko, Sieg in Moonshot. Keine Markt-Dopplung innerhalb einer Kombi.",
+      "Max 5 Tipps pro Spiel: Cov-Che 5, ManU-NFO 4, Pal-Ars 5 - OK.",
+      "Balance-Kombi 4.60 knapp unter Ziel 6-10x: ehrlich eingeordnet in Begruendung, weil mit Layer-1/Layer-3-Strict aus 3 Spielen keine hoehere Goldgruben-Kombi moeglich; kein Bluter-Bein zum Strecken.",
+      "Beobachtungs-Liga: PL 2026/27 - Matchweek 18 steht in data/beobachtungs_ligen.json (-53.9% rolling 30d). Lokaler Dry-Run von .github/scripts/fix_schema.py zeigt: validate_beobachtungs_liga wird alle 11 Einzeltipps + 7 der 10 Hauptkombi-Beine droppen (nur Palace-Sieg 7.50 im Moonshot ueberlebt mit Quote>=5.0). Backstop respektiert den Pipeline-Filter - full dossier als Audit-Trail committen, Sanitisierung uebernimmt der Action-Run."
+    ],
+    "ergebnis": "PASS (Safety-Net Backstop) - Dossier vollstaendig als Audit-Trail; mechanische Nach-Filterung durch validate_beobachtungs_liga erwartet. Hartregeln + Layer-1/3 eingehalten, Layer-2-Dehnung offen deklariert, Balance-Band-Abweichung offen deklariert, keine Halluzinationen, Kader-Frische-Check bestanden."
+  },
+  "einzeltipps_ergebnis": [
+    {
+      "id": "e-01",
+      "spiel_id": "2026-12-27-cov-che",
+      "spiel_label": "Coventry City vs Chelsea FC",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.8,
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Top-Markt-Goldgrube BTTS (65%/+35.5% ROI). Aufsteiger Coventry muss zuhause Druck machen, Chelsea mit klarer Konter-Qualitaet (Palmer/Neto/Pedro). Squawka-Modell sagt BTTS, Kickoff.co.uk 67% Ueber 2.5. Stufe-1 Einzel 2% der Kasse (1000€) = 20€.",
+      "rang": 1,
+      "status": "gewonnen",
+      "tipp_id": "cov-che-2",
+      "gewinn_faktor": 0.8,
+      "kommentar": "BTTS erfuellt: Coventry (Mason-Clark 76') und Chelsea (Pedro x3) trafen.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-02",
+      "spiel_id": "2026-12-27-mun-nfo",
+      "spiel_label": "Manchester United vs Nottingham Forest",
+      "kategorie": "value",
+      "markt": "Doppelte Chance X2 (Forest oder Remis)",
+      "quote": 1.55,
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "DC X2 ist Markt-Goldgrube (88.5%/+17.9%). Forest unbeaten in 5 PL-Spielen + United-Tabellenletzter + Sesko/Baleba/Yoro/Ugarte OUT + H2H 3/5 fuer Forest. HR22 Star-OUT-Implosion + HR2 Heim-Krise verbieten gegenteilige Sieg-Tipps. Stufe-1 Einzel 2% = 20€.",
+      "rang": 2,
+      "status": "verloren",
+      "tipp_id": "mun-nfo-1",
+      "gewinn_faktor": -1.0,
+      "kommentar": "United gewinnt 2:0, weder Forest-Sieg noch Remis - DC X2 verloren.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-03",
+      "spiel_id": "2026-12-27-cov-che",
+      "spiel_label": "Coventry City vs Chelsea FC",
+      "kategorie": "value",
+      "markt": "Chelsea Sieg (90 Min)",
+      "quote": 1.65,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Chelsea-Klassen-Edge gegen Aufsteiger-Coventry. 1.65 am HR1-SAFE-Grenzpunkt - deshalb VALUE statt SAFE (PL nicht in liga_goldgruben.json, Mapper wuerde SAFE ohnehin degradieren). Markt 'Sieg (1X2/ML)' ist markt_goldgrube (65.3%/+18.3%). Stufe-1 Einzel 1.5% = 15€.",
+      "rang": 3,
+      "status": "gewonnen",
+      "tipp_id": "cov-che-1",
+      "gewinn_faktor": 0.65,
+      "kommentar": "Chelsea siegt 1:3 (Joao-Pedro-Hattrick).",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-04",
+      "spiel_id": "2026-12-27-cov-che",
+      "spiel_label": "Coventry City vs Chelsea FC",
+      "kategorie": "value",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.65,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Markt-Goldgrube Ueber 2.5 (60.9%/+19.7%). Kickoff.co.uk-Modell 67% Ueber 2.5, Coventry muss zuhause Druck machen, Chelsea mit Palmer offensiv. Bewusst doppelt mit BTTS gespielt, weil beide Goldgruben greifen. Stufe-1 Einzel 1.5% = 15€.",
+      "rang": 4,
+      "status": "gewonnen",
+      "tipp_id": "cov-che-3",
+      "gewinn_faktor": 0.65,
+      "kommentar": "4 Tore, Ueber 2.5 erfuellt.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-05",
+      "spiel_id": "2026-12-27-mun-nfo",
+      "spiel_label": "Manchester United vs Nottingham Forest",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.85,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "BTTS-Goldgrube (65%/+35.5%). United traf in beiden letzten Spielen trotz Niederlagen (2 vs Arsenal, 1 vs Palace) - offensive Gefahr da dank Fernandes-Form. Forest offensiv konservativer aber Wood/Igor Jesus/Gibbs-White mit Toren. Stufe-1 Einzel 1.5% = 15€.",
+      "rang": 5,
+      "status": "verloren",
+      "tipp_id": "mun-nfo-2",
+      "gewinn_faktor": -1.0,
+      "kommentar": "Forest schoss kein Tor, BTTS verloren (2:0 United).",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-06",
+      "spiel_id": "2026-12-27-cry-ars",
+      "spiel_label": "Crystal Palace vs Arsenal FC",
+      "kategorie": "wackel",
+      "markt": "Arsenal Sieg (90 Min)",
+      "quote": 1.4,
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Arsenal-Sieg bei 1.40 ist klassisches SAFE-Quoten-Fenster (HR1 1.30-1.65). 6-Pkt-Tabellenvorsprung + 94-Jahre-Christmas-Rekord + Palace 'flat' + Prognose-Konsens Squawka/Statz/Footballpredictions alle Arsenal. Depth deckt Saka-OUT ab (Gyoekeres zentral, Trossard/Martinelli Fluegel). cry-ars hat WARN_QUELLE - Mapper degradiert SAFE/VALUE auf wackel, Kategorie entsprechend ehrlich geschrieben. Markt 'Sieg (1X2/ML)' ist Goldgrube (65.3%/+18.3%). Stufe-1 Einzel 2% = 20€.",
+      "rang": 6,
+      "status": "verloren",
+      "tipp_id": "cry-ars-1",
+      "gewinn_faktor": -1.0,
+      "kommentar": "1:1 - Arsenal lieferte keinen Sieg (Disasi 80' egalisierte Havertz 71').",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-07",
+      "spiel_id": "2026-12-27-cry-ars",
+      "spiel_label": "Crystal Palace vs Arsenal FC",
+      "kategorie": "wackel",
+      "markt": "Beide Teams treffen",
+      "quote": 1.8,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "BTTS-Goldgrube (65%/+35.5%). Palace zuhause offensiv (Mateta Topstuermer), Arsenal mit Tor in jedem Auswaertsspiel bisher. Prognose-Konsens 2-3 Tore pro Partie. Wegen WARN_QUELLE auf wackel degradiert. Stufe-1 Einzel 1.5% = 15€.",
+      "rang": 7,
+      "status": "gewonnen",
+      "tipp_id": "cry-ars-2",
+      "gewinn_faktor": 0.8,
+      "kommentar": "BTTS erfuellt: Palace (Disasi 80') und Arsenal (Havertz 71') trafen.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-08",
+      "spiel_id": "2026-12-27-cry-ars",
+      "spiel_label": "Crystal Palace vs Arsenal FC",
+      "kategorie": "wackel",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.7,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Ueber-2.5-Goldgrube (60.9%/+19.7%). Alle 3 Prognose-Modelle liefern >=3 Tore pro Partie (2-0/1-2/1-3). Palace-Offensive zuhause ok, Arsenal mit hoher Abschluss-Qualitaet. Wegen WARN_QUELLE wackel. Stufe-1 Einzel 1.5% = 15€.",
+      "rang": 8,
+      "status": "verloren",
+      "tipp_id": "cry-ars-3",
+      "gewinn_faktor": -1.0,
+      "kommentar": "Nur 2 Tore (Havertz 71', Disasi 80') - Ueber 2.5 verloren.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-09",
+      "spiel_id": "2026-12-27-cry-ars",
+      "spiel_label": "Crystal Palace vs Arsenal FC",
+      "kategorie": "wackel",
+      "markt": "Doppelte Chance 1X (Palace oder Remis)",
+      "quote": 2.8,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Hedge gegen Arsenal-Sieg-Risiko: Selhurst historisch unangenehm, Saka-OUT, Palace mit Eigeninteresse (Abstiegszone 18.). Kleiner Edge im wackel-Bereich. Nicht kombinieren mit Arsenal-Sieg im selben Beinwurf (Layer-Konflikt). Stufe-1 Wackel 0.5% = 5€.",
+      "rang": 9,
+      "status": "gewonnen",
+      "tipp_id": "cry-ars-4",
+      "gewinn_faktor": 1.8,
+      "kommentar": "1:1 Remis - DC 1X (Palace oder Remis) gewonnen.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-10",
+      "spiel_id": "2026-12-27-mun-nfo",
+      "spiel_label": "Manchester United vs Nottingham Forest",
+      "kategorie": "wackel",
+      "markt": "Remis",
+      "quote": 3.4,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Sportsmole + TheAnalyst beide 2-2 Prognose. United Druck-Spiel zuhause + Forest unbeaten-Serie = klassisches Remis-Setup. Historische Remis-Quote dieser Konstellation ~28% (3.40 implizit ~29%). Stufe-1 Wackel 0.5% = 5€.",
+      "rang": 10,
+      "status": "verloren",
+      "tipp_id": "mun-nfo-3",
+      "gewinn_faktor": -1.0,
+      "kommentar": "United gewinnt 2:0 - kein Remis.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    },
+    {
+      "id": "e-11",
+      "spiel_id": "2026-12-27-mun-nfo",
+      "spiel_label": "Manchester United vs Nottingham Forest",
+      "kategorie": "wackel",
+      "markt": "Nottingham Forest Sieg (90 Min)",
+      "quote": 3.0,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Forest unbeaten in 5 PL-Spielen + United-Tabellenletzter mit Sesko/Baleba/Yoro/Ugarte OUT + H2H 3/5 fuer Forest. HR22 verhindert SAFE/VALUE auf Sieg - deshalb wackel-Bein fuer Risiko-/Moonshot-Kombi. Stufe-1 Wackel 0.5% = 5€.",
+      "rang": 11,
+      "status": "verloren",
+      "tipp_id": "mun-nfo-4",
+      "gewinn_faktor": -1.0,
+      "kommentar": "Forest verliert 0:2 - kein Forest-Sieg.",
+      "closing_quote": null,
+      "clv_prozent": null,
+      "clv_quelle": null
+    }
+  ],
+  "kombis_ergebnis": [
+    {
+      "kombi_id": "k-safe",
+      "status": "verloren",
+      "gesamtquote": 4.27,
+      "beine_status": [
+        {
+          "tipp_id": "cov-che-1",
+          "status": "gewonnen"
+        },
+        {
+          "tipp_id": "mun-nfo-2",
+          "status": "verloren"
+        },
+        {
+          "tipp_id": "cry-ars-1",
+          "status": "verloren"
+        }
+      ]
+    },
+    {
+      "kombi_id": "k-balance",
+      "status": "verloren",
+      "gesamtquote": 4.6,
+      "beine_status": [
+        {
+          "tipp_id": "cov-che-3",
+          "status": "gewonnen"
+        },
+        {
+          "tipp_id": "mun-nfo-1",
+          "status": "verloren"
+        },
+        {
+          "tipp_id": "cry-ars-2",
+          "status": "gewonnen"
+        }
+      ]
+    },
+    {
+      "kombi_id": "k-risk",
+      "status": "verloren",
+      "gesamtquote": 17.14,
+      "beine_status": [
+        {
+          "tipp_id": "cov-che-2",
+          "status": "gewonnen"
+        },
+        {
+          "tipp_id": "mun-nfo-3",
+          "status": "verloren"
+        },
+        {
+          "tipp_id": "cry-ars-4",
+          "status": "gewonnen"
+        }
+      ]
+    },
+    {
+      "kombi_id": "k-moonshot",
+      "status": "verloren",
+      "gesamtquote": 101.25,
+      "beine_status": [
+        {
+          "tipp_id": "cov-che-4",
+          "status": "verloren"
+        },
+        {
+          "tipp_id": "mun-nfo-4",
+          "status": "verloren"
+        },
+        {
+          "tipp_id": "cry-ars-5",
+          "status": "verloren"
+        }
+      ]
+    }
+  ],
+  "ausgewertet_am": "2026-12-28T06:12:00+00:00",
+  "hinweis_auswertung": "Auswertung 28.12.2026 via WebSearch (football-data.org vom Proxy geblockt). Palace-Trainer im Dossier faelschlich als Glasner gefuehrt - korrekt: Thomas Frank seit 16.11.2026 (steht in kader_wechsel_2026.json). Tielemans/Disasi in kader_wechsel_2026.json ergaenzt."
+}

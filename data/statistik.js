@@ -1,38 +1,38 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-12-27T06:12:13+00:00",
+  "letzte_berechnung": "2026-12-28T06:14:11+00:00",
   "gesamt": {
-    "tipps": 289,
-    "gewonnen": 182,
-    "verloren": 94,
+    "tipps": 300,
+    "gewonnen": 187,
+    "verloren": 100,
     "push": 1,
     "offen": 12,
-    "einsatz": 277.0,
-    "netto": 60.43,
-    "trefferquote": 65.9,
-    "roi_prozent": 21.8
+    "einsatz": 288.0,
+    "netto": 59.13,
+    "trefferquote": 65.2,
+    "roi_prozent": 20.5
   },
   "letzte_30_tage": {
-    "tipps": 109,
+    "tipps": 110,
     "gewonnen": 74,
-    "verloren": 34,
+    "verloren": 35,
     "push": 1,
     "offen": 0,
-    "einsatz": 109.0,
-    "netto": 28.26,
-    "trefferquote": 68.5,
-    "roi_prozent": 25.9
+    "einsatz": 110.0,
+    "netto": 18.76,
+    "trefferquote": 67.9,
+    "roi_prozent": 17.1
   },
   "letzte_90_tage": {
-    "tipps": 289,
-    "gewonnen": 182,
-    "verloren": 94,
+    "tipps": 300,
+    "gewonnen": 187,
+    "verloren": 100,
     "push": 1,
     "offen": 12,
-    "einsatz": 277.0,
-    "netto": 60.43,
-    "trefferquote": 65.9,
-    "roi_prozent": 21.8
+    "einsatz": 288.0,
+    "netto": 59.13,
+    "trefferquote": 65.2,
+    "roi_prozent": 20.5
   },
   "nach_liga": {
     "Bundesliga 2026/27 - 6. Spieltag": {
@@ -597,15 +597,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 3.3
     },
     "Premier League 2026/27 - Matchweek 18": {
-      "tipps": 9,
-      "gewonnen": 3,
-      "verloren": 6,
+      "tipps": 20,
+      "gewonnen": 8,
+      "verloren": 12,
       "push": 0,
       "offen": 0,
-      "einsatz": 9.0,
-      "netto": -4.85,
-      "trefferquote": 33.3,
-      "roi_prozent": -53.9
+      "einsatz": 20.0,
+      "netto": -6.15,
+      "trefferquote": 40.0,
+      "roi_prozent": -30.8
     }
   },
   "nach_markt": {
@@ -808,15 +808,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -100.0
     },
     "Beide Teams treffen": {
-      "tipps": 18,
-      "gewonnen": 11,
-      "verloren": 7,
+      "tipps": 21,
+      "gewonnen": 13,
+      "verloren": 8,
       "push": 0,
       "offen": 0,
-      "einsatz": 18.0,
-      "netto": 5.6,
-      "trefferquote": 61.1,
-      "roi_prozent": 31.1
+      "einsatz": 21.0,
+      "netto": 6.2,
+      "trefferquote": 61.9,
+      "roi_prozent": 29.5
     },
     "Doppelte Chance ManUnited oder Remis": {
       "tipps": 1,
@@ -830,15 +830,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -100.0
     },
     "Ueber 2.5 Tore": {
-      "tipps": 33,
-      "gewonnen": 20,
-      "verloren": 11,
+      "tipps": 35,
+      "gewonnen": 21,
+      "verloren": 12,
       "push": 0,
       "offen": 2,
-      "einsatz": 31.0,
-      "netto": 5.7,
-      "trefferquote": 64.5,
-      "roi_prozent": 18.4
+      "einsatz": 33.0,
+      "netto": 5.35,
+      "trefferquote": 63.6,
+      "roi_prozent": 16.2
     },
     "Doppelte Chance Juventus oder Remis": {
       "tipps": 2,
@@ -2535,15 +2535,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -100.0
     },
     "Chelsea Sieg (90 Min)": {
-      "tipps": 1,
-      "gewonnen": 0,
+      "tipps": 2,
+      "gewonnen": 1,
       "verloren": 1,
       "push": 0,
       "offen": 0,
-      "einsatz": 1.0,
-      "netto": -1.0,
-      "trefferquote": 0.0,
-      "roi_prozent": -100.0
+      "einsatz": 2.0,
+      "netto": -0.35,
+      "trefferquote": 50.0,
+      "roi_prozent": -17.5
     },
     "Beide Teams treffen (BTTS)": {
       "tipps": 2,
@@ -2698,6 +2698,61 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 0.4,
       "trefferquote": 100.0,
       "roi_prozent": 40.0
+    },
+    "Doppelte Chance X2 (Forest oder Remis)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
+    },
+    "Arsenal Sieg (90 Min)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
+    },
+    "Doppelte Chance 1X (Palace oder Remis)": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 1.8,
+      "trefferquote": 100.0,
+      "roi_prozent": 180.0
+    },
+    "Remis": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
+    },
+    "Nottingham Forest Sieg (90 Min)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
     }
   },
   "nach_markt_typ": {
@@ -2713,15 +2768,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 29.3
     },
     "Ueber 2.5 Tore": {
-      "tipps": 50,
-      "gewonnen": 28,
-      "verloren": 18,
+      "tipps": 52,
+      "gewonnen": 29,
+      "verloren": 19,
       "push": 0,
       "offen": 4,
-      "einsatz": 46.0,
-      "netto": 9.06,
-      "trefferquote": 60.9,
-      "roi_prozent": 19.7
+      "einsatz": 48.0,
+      "netto": 8.71,
+      "trefferquote": 60.4,
+      "roi_prozent": 18.1
     },
     "Unter 3.5 Tore": {
       "tipps": 4,
@@ -2735,15 +2790,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 30.0
     },
     "Sieg (1X2 / ML)": {
-      "tipps": 51,
-      "gewonnen": 32,
-      "verloren": 17,
+      "tipps": 54,
+      "gewonnen": 33,
+      "verloren": 19,
       "push": 0,
       "offen": 2,
-      "einsatz": 49.0,
-      "netto": 8.95,
-      "trefferquote": 65.3,
-      "roi_prozent": 18.3
+      "einsatz": 52.0,
+      "netto": 7.6,
+      "trefferquote": 63.5,
+      "roi_prozent": 14.6
     },
     "Torschuetzen Jederzeit": {
       "tipps": 27,
@@ -2757,15 +2812,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -23.7
     },
     "Beide Teams treffen": {
-      "tipps": 20,
-      "gewonnen": 13,
-      "verloren": 7,
+      "tipps": 23,
+      "gewonnen": 15,
+      "verloren": 8,
       "push": 0,
       "offen": 0,
-      "einsatz": 20.0,
-      "netto": 7.1,
-      "trefferquote": 65.0,
-      "roi_prozent": 35.5
+      "einsatz": 23.0,
+      "netto": 7.7,
+      "trefferquote": 65.2,
+      "roi_prozent": 33.5
     },
     "Beide Teams treffen JA": {
       "tipps": 8,
@@ -2779,26 +2834,26 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -1.6
     },
     "Doppelte Chance 1X": {
-      "tipps": 31,
-      "gewonnen": 21,
+      "tipps": 32,
+      "gewonnen": 22,
       "verloren": 9,
       "push": 0,
       "offen": 1,
-      "einsatz": 30.0,
-      "netto": 9.59,
-      "trefferquote": 70.0,
-      "roi_prozent": 32.0
+      "einsatz": 31.0,
+      "netto": 11.39,
+      "trefferquote": 71.0,
+      "roi_prozent": 36.7
     },
     "Doppelte Chance X2": {
-      "tipps": 27,
+      "tipps": 28,
       "gewonnen": 23,
-      "verloren": 3,
+      "verloren": 4,
       "push": 0,
       "offen": 1,
-      "einsatz": 26.0,
-      "netto": 4.66,
-      "trefferquote": 88.5,
-      "roi_prozent": 17.9
+      "einsatz": 27.0,
+      "netto": 3.66,
+      "trefferquote": 85.2,
+      "roi_prozent": 13.6
     },
     "Guirassy Torschütze jederzeit": {
       "tipps": 1,
@@ -2931,65 +2986,76 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 0.0,
       "trefferquote": 0.0,
       "roi_prozent": 0.0
+    },
+    "Remis": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": -1.0,
+      "trefferquote": 0.0,
+      "roi_prozent": -100.0
     }
   },
   "nach_quoten_range": {
     "1.00-1.50": {
-      "tipps": 133,
+      "tipps": 134,
       "gewonnen": 104,
-      "verloren": 23,
+      "verloren": 24,
       "push": 0,
       "offen": 6,
-      "einsatz": 127.0,
-      "netto": 34.33,
-      "trefferquote": 81.9,
-      "roi_prozent": 27.0
+      "einsatz": 128.0,
+      "netto": 33.33,
+      "trefferquote": 81.2,
+      "roi_prozent": 26.0
     },
     "1.50-2.00": {
-      "tipps": 124,
-      "gewonnen": 71,
-      "verloren": 48,
+      "tipps": 131,
+      "gewonnen": 75,
+      "verloren": 51,
       "push": 0,
       "offen": 5,
-      "einsatz": 119.0,
-      "netto": 29.25,
-      "trefferquote": 59.7,
-      "roi_prozent": 24.6
+      "einsatz": 126.0,
+      "netto": 29.15,
+      "trefferquote": 59.5,
+      "roi_prozent": 23.1
     },
     "2.00-3.00": {
-      "tipps": 23,
-      "gewonnen": 5,
+      "tipps": 24,
+      "gewonnen": 6,
       "verloren": 17,
       "push": 0,
       "offen": 1,
-      "einsatz": 22.0,
-      "netto": -5.85,
-      "trefferquote": 22.7,
-      "roi_prozent": -26.6
+      "einsatz": 23.0,
+      "netto": -4.05,
+      "trefferquote": 26.1,
+      "roi_prozent": -17.6
     },
     "3.00+": {
-      "tipps": 9,
+      "tipps": 11,
       "gewonnen": 2,
-      "verloren": 6,
+      "verloren": 8,
       "push": 1,
       "offen": 0,
-      "einsatz": 9.0,
-      "netto": 2.7,
-      "trefferquote": 25.0,
-      "roi_prozent": 30.0
+      "einsatz": 11.0,
+      "netto": 0.7,
+      "trefferquote": 20.0,
+      "roi_prozent": 6.4
     }
   },
   "nach_kategorie": {
     "value": {
-      "tipps": 160,
-      "gewonnen": 96,
-      "verloren": 57,
+      "tipps": 165,
+      "gewonnen": 99,
+      "verloren": 59,
       "push": 0,
       "offen": 7,
-      "einsatz": 153.0,
-      "netto": 28.27,
+      "einsatz": 158.0,
+      "netto": 28.37,
       "trefferquote": 62.7,
-      "roi_prozent": 18.5
+      "roi_prozent": 18.0
     },
     "safe": {
       "tipps": 67,
@@ -3003,15 +3069,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 29.7
     },
     "wackel": {
-      "tipps": 60,
-      "gewonnen": 30,
-      "verloren": 26,
+      "tipps": 66,
+      "gewonnen": 32,
+      "verloren": 30,
       "push": 1,
       "offen": 3,
-      "einsatz": 57.0,
-      "netto": 11.59,
-      "trefferquote": 53.6,
-      "roi_prozent": 20.3
+      "einsatz": 63.0,
+      "netto": 10.19,
+      "trefferquote": 51.6,
+      "roi_prozent": 16.2
     },
     "risk": {
       "tipps": 2,
@@ -3044,15 +3110,15 @@ window.__MIESMUSCHEL_STAT = {
   "saisons": {
     "aktuelle_saison": "2026/27",
     "gesamt": {
-      "tipps": 289,
-      "gewonnen": 182,
-      "verloren": 94,
+      "tipps": 300,
+      "gewonnen": 187,
+      "verloren": 100,
       "push": 1,
       "offen": 12,
-      "einsatz": 277.0,
-      "netto": 60.43,
-      "trefferquote": 65.9,
-      "roi_prozent": 21.8
+      "einsatz": 288.0,
+      "netto": 59.13,
+      "trefferquote": 65.2,
+      "roi_prozent": 20.5
     },
     "kasse": {
       "name": "2026/27",
@@ -3089,21 +3155,146 @@ window.__MIESMUSCHEL_STAT = {
         "start": "2026-08-22",
         "ende": "2027-06-30",
         "bilanz": {
-          "tipps": 289,
-          "gewonnen": 182,
-          "verloren": 94,
+          "tipps": 300,
+          "gewonnen": 187,
+          "verloren": 100,
           "push": 1,
           "offen": 12,
-          "einsatz": 277.0,
-          "netto": 60.43,
-          "trefferquote": 65.9,
-          "roi_prozent": 21.8
+          "einsatz": 288.0,
+          "netto": 59.13,
+          "trefferquote": 65.2,
+          "roi_prozent": 20.5
         },
         "ist_aktuell": true
       }
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-27",
+      "gesamt": {
+        "tipps": 0,
+        "gewonnen": 0,
+        "verloren": 0,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 0.0,
+        "netto": 0.0,
+        "trefferquote": 0.0,
+        "roi_prozent": 0.0
+      },
+      "spiele": [],
+      "kombis": [
+        {
+          "name": "Safe-Kombi (2 Favoriten-Siege + BTTS)",
+          "kategorie": "safe",
+          "gesamtquote": 4.27,
+          "einsatz_prozent": 2.0,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Chelsea Sieg (90 Min)",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.85,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Arsenal Sieg (90 Min)",
+              "quote": 1.4,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Balance-Kombi (Ueber 2.5 + DC X2 + BTTS)",
+          "kategorie": "balance",
+          "gesamtquote": 4.6,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 1.65,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Doppelte Chance X2 (Forest oder Remis)",
+              "quote": 1.55,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.8,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Risiko-Kombi (BTTS + Remis + DC 1X)",
+          "kategorie": "risiko",
+          "gesamtquote": 17.14,
+          "einsatz_prozent": 0.25,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.8,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Remis",
+              "quote": 3.4,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Doppelte Chance 1X (Palace oder Remis)",
+              "quote": 2.8,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        },
+        {
+          "name": "Moonshot-Kombi (3 Underdog-Siege)",
+          "kategorie": "moonshot",
+          "gesamtquote": 101.25,
+          "einsatz_prozent": 0.1,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Coventry City Sieg (90 Min)",
+              "quote": 4.5,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Nottingham Forest Sieg (90 Min)",
+              "quote": 3.0,
+              "status": "offen",
+              "kommentar": ""
+            },
+            {
+              "markt": "Crystal Palace Sieg (90 Min)",
+              "quote": 7.5,
+              "status": "offen",
+              "kommentar": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-26",
       "gesamt": {
