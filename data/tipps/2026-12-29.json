@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-29",
   "erstellt_am": "2026-12-29T19:02:22Z",
-  "hinweis": "Zwischentage-Slate: BL/LaLiga/Serie A in Winterpause, aktiv ist nur Premier League Matchweek 18 mit 3 Dienstag-Anstoessen (Hull-Leeds 20:30, Spurs-Brighton 20:30, Everton-City 21:15). ABER: PL MW18 ist seit heute morgen (data/beobachtungs_ligen.json stand 2026-12-29T06:06) in Beobachtungsstatus (ROI -30.8% / Hitrate 40% ueber 30 Tage, 20 Tipps). Konsequenz Schema-Mapper: alle SAFE/VALUE-Tipps auf Spielen dieser Liga werden aus einzeltipps[] und Safe/Balance/Risiko-Kombis gedroppt - nur Moonshot-Beine ab Quote 5.0 ueberleben. Honest-Dossier: 3 Spiele mit saison_kontext + Markt-Info als Hintergrund, aber KEINE Haupttipps + KEINE Kombis. Kasse 1000 EUR, Stufe 1 - heute ist ein Pass-Tag. Quoten sind Aggregator-Schnappschuesse, bei bet365 live pruefen.",
+  "hinweis": "Zwischentage-Slate: BL/LaLiga/Serie A in Winterpause, aktiv ist nur Premier League Matchweek 18 mit 3 Dienstag-Anstoessen (Hull-Leeds 20:30, Spurs-Brighton 20:30, Everton-City 21:15). ABER: PL MW18 ist seit heute morgen (data/beobachtungs_ligen.json stand 2026-12-29T06:06) in Beobachtungsstatus (ROI -30.8% / Hitrate 40% ueber 30 Tage, 20 Tipps). Konsequenz Schema-Mapper (validate_beobachtungs_liga in fix_schema.py): ALLE einzeltipps[] auf Spielen dieser Liga werden gedroppt - auch wackel, auch value. Nur Moonshot-Kombi-Beine ab Quote 5.0 ueberleben. Honest-Dossier: 3 Spiele mit saison_kontext + Markt-Info als Hintergrund, aber KEINE Haupttipps + KEINE Kombis. Kasse 1000 EUR, Stufe 1 - heute ist ein Pass-Tag. Quoten sind Aggregator-Schnappschuesse, bei bet365 live pruefen. [BACKSTOP-AUDIT 2026-12-29T20:49Z, Berlin 21:49: Safety-Net-Backstop hat das Pass-Tag-Dossier geprueft. Ergebnis: Pass-Tag haltbar - alle 3 Spiele in Beobachtungsliga PL MW18, Schema-Mapper droppt saemtliche einzeltipps mechanisch. Zum Zeitpunkt des Backstops liefen Hull-Leeds + Spurs-Brighton bereits in Addition-Time (~79 Min), Everton-City in der 34. Min - rueckwaerts-pre-match-Tipps waeren ohnehin sinnlos. Kein Moonshot-Kombi aufgesetzt, weil in den dokumentierten Aggregator-Quoten nur Everton-Sieg (5.25-6.00) >= 5.0 liegt - der Rest waere Correct-Score-Guessing ohne verifizierte bet365-Quoten (Halluzinations-Risiko). Backstop bestaetigt: Dossier ist valide, Pass-Tag ehrlich.]",
   "spiele": [
     {
       "id": "2026-12-29-hul-lee",
@@ -227,6 +227,12 @@
   "footer": "18+ · bet365 DE · Hobby-Wetten · Sucht-Hilfe BZgA: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
   "_verifikations_report": {
     "erstellt_am": "2026-12-29T19:02:22Z",
+    "backstop_audit": {
+      "geprueft_am": "2026-12-29T20:49:50Z",
+      "quelle": "Safety-Net-Backstop (letzte Absicherung nach Haupt-Routine + Watchdog)",
+      "ergebnis": "Pass-Tag bestaetigt. Alle 3 Spiele in Beobachtungsliga PL MW18 - Schema-Mapper validate_beobachtungs_liga droppt saemtliche einzeltipps aus diesen Spielen ohne Filterung nach Kategorie. Zum Audit-Zeitpunkt (Berlin 21:49) liefen die 20:30-Anstoesse bereits in der Nachspielzeit (~79 Min Netto-Spielzeit) und Everton-City in der 34. Minute - Pre-Match-Tipps nachtraeglich einzufuegen waere ohne praktischen Nutzen und ohne live-verifizierte bet365-Quoten unehrlich. Backstop hat nichts hinzugefuegt, sondern den Pass-Tag als haltbar bestaetigt. Einziger Edit: dieser Audit-Eintrag + Hinweis-Update.",
+      "moonshot_check": "Geprueft ob 2+ unabhaengige Beine je Quote >= 5.0 aus den 3 Spielen baubar waren (Layer-1 max 1 Bein/Spiel). Resultat: nur Everton-Sieg @ ~5.75 aus den dokumentierten Aggregator-Quoten >= 5. Zweites und drittes Bein haetten Correct-Score-/Spezial-Markt-Guesses erfordert ohne verifizierte Quoten -> Halluzinations-Risiko, deshalb bewusst verworfen."
+    },
     "drops": [],
     "downgrades": [
       {
