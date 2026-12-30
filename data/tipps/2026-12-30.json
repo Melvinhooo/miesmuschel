@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-30",
   "erstellt_am": "2026-12-30T12:41:41Z",
-  "hinweis": "Mittwochs-Slate 30.12.2026: BL/LaLiga/Serie A/Ligue 1 in Winterpause, aktiv ist nur Premier League Matchweek 18 mit 7 Spielen (5 Anstoesse 20:30 Berlin, 2 Anstoesse 21:15 Berlin). PL MW18 steht seit 2026-12-29 in data/beobachtungs_ligen.json (ROI -30.8%, Trefferquote 40%, 20 Tipps ueber 30 Tage). Schema-Mapper validate_beobachtungs_liga droppt mechanisch saemtliche einzeltipps[] auf Spielen dieser Liga - unabhaengig von Kategorie SAFE/VALUE/wackel - sowie alle Safe/Balance/Risiko-Kombi-Beine. Nur Moonshot-Kombi-Beine ab Quote >= 5.0 ueberleben. Honest-Dossier (wie gestern 29.12.): 7 Spiele mit saison_kontext + wackel-Info-Tipps pro Spiel als Hintergrund, aber KEINE einzeltipps[] und KEINE Kombis. Kasse 1000 EUR, Stufe 1 - heute ist ein Pass-Tag, kein kuenstlich gestreckter Slate. Quoten sind Aggregator-Schnappschuesse, bei bet365 live pruefen. Watchdog Mo-Fr 14:30 (Berlin): Hauptroutine 13:30 hat nicht geliefert, GitHub-Actions-Backstop folgt 15:15.",
+  "hinweis": "Mittwochs-Slate 30.12.2026: BL/LaLiga/Serie A/Ligue 1 in Winterpause, aktiv ist nur Premier League Matchweek 18 mit 7 Spielen (5 Anstoesse 20:30 Berlin, 2 Anstoesse 21:15 Berlin). PL MW18 steht seit 2026-12-29 in data/beobachtungs_ligen.json (ROI -30.8%, Trefferquote 40%, 20 Tipps ueber 30 Tage). Schema-Mapper validate_beobachtungs_liga droppt mechanisch saemtliche einzeltipps[] auf Spielen dieser Liga - unabhaengig von Kategorie SAFE/VALUE/wackel - sowie alle Safe/Balance/Risiko-Kombi-Beine. Nur Moonshot-Kombi-Beine ab Quote >= 5.0 ueberleben. Honest-Dossier (wie gestern 29.12.): 7 Spiele mit saison_kontext + wackel-Info-Tipps pro Spiel als Hintergrund, aber KEINE einzeltipps[] und KEINE Kombis. Kasse 1000 EUR, Stufe 1 - heute ist ein Pass-Tag, kein kuenstlich gestreckter Slate. Quoten sind Aggregator-Schnappschuesse, bei bet365 live pruefen. Watchdog Mo-Fr 14:30 (Berlin): Hauptroutine 13:30 hat nicht geliefert, GitHub-Actions-Backstop folgt 15:15. [BACKSTOP-AUDIT 2026-12-30T22:12Z, Berlin 23:12: Safety-Net-Backstop hat das Pass-Tag-Dossier vor dem Tagesabschluss geprueft. Alle 7 Spiele liegen in Beobachtungsliga PL MW18, fix_schema.validate_beobachtungs_liga droppt saemtliche einzeltipps mechanisch - unabhaengig von Kategorie. Technisch zulaessige Moonshot-Legs @ Quote >= 5.0 waeren nur Underdog-Siege (Sunderland @ Old Trafford ~6.0, Fulham vs Arsenal ohne Saka ~5.0-5.5, Ipswich vs Chelsea ~5.5), aber zum Audit-Zeitpunkt sind die 20:30-Spiele abgepfiffen und die 21:15-Spiele in der Nachspielzeit - Pre-Match-Tipps sind retrospektiv wertlos. Ohne verifizierte bet365-Pre-Match-Quoten und ohne verbleibende Spielzeit kein Moonshot-Zwang: Halluzinations-Risiko und Timing-Problem > Backstop-Wert. Backstop bestaetigt: Dossier ist valide, Pass-Tag ehrlich, spiele[] + saison_kontext + wackel-Info-Tipps genuegen als PWA-Hintergrund. Gleiche Linie wie gestern 29.12.]",
   "spiele": [
     {
       "id": "2026-12-30-ful-ars",
@@ -453,6 +453,13 @@
         "details": "Alle Quoten in dieser Datei sind Aggregator-Schnappschuesse aus Suchergebnissen - bei bet365 live gegen die aktuellen Quoten pruefen."
       }
     ],
-    "lessons_generiert": []
+    "lessons_generiert": [],
+    "backstop_audit": {
+      "geprueft_am": "2026-12-30T22:12Z",
+      "modus": "Safety-Net Backstop (letzter Fallback nach Hauptroutine 13:30 + Watchdog 14:30)",
+      "befund": "Pass-Tag haltbar. 7/7 Spiele in Beobachtungsliga PL MW18, validate_beobachtungs_liga droppt einzeltipps[] jeder Kategorie mechanisch. Moonshot-Kombi mit Beinen @ Quote >= 5.0 waere technisch zulaessig, aber zum Audit-Zeitpunkt sind die 20:30-Spiele abgepfiffen und die 21:15-Spiele in der Nachspielzeit - Pre-Match-Tipps retrospektiv wertlos.",
+      "aenderungen": "Nur Hinweis-Addendum - keine Tipps/Kombis nachtraeglich eingefuegt (Timing + Halluzinations-Risiko bei unverifizierten Underdog-Sieg-Quoten).",
+      "struktur_check": "OK - spiele[] 7 Eintraege, saison_kontext in jedem Spiel 7 Pflichtfelder + quellen[], footer mit BZgA, lessons_angewandt gefuellt, datum == 2026-12-30 fuer alle anstoss."
+    }
   }
 }
