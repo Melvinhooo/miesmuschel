@@ -5081,7 +5081,31 @@ window.__MIESMUSCHEL_LESSONS = {
       "kategorie": "8i Einwechslungs-Boost-Logik - Hattrick-Volumen-Stuermer nach Verletzungsrueckkehr",
       "lesson": "HR12-28-EW1: Joao Pedro traf 3x (7', 56', 62') bei seinem ersten Chelsea-Start seit Oktober. Rueckkehr-aus-Verletzung-Volumen-Stuermer-Pattern: der Spieler, den die Pre-Match-Preview als 'Rueckkehrer' nennt und der 80+ Min durchspielt, ist 2026/27 bislang 4/5 im Torschuetzen-Markt. Torschuetzen Jederzeit ist zwar Markt-Bluter (30.8%/-23.7%), aber dieser Spezialfall ist eine Unterkategorie, die eigene Statistik verdient. Konsequenz: Rueckkehr-aus-mind-4-Wochen-Verletzung + Stammrolle-als-Mittelstuermer + Heim-/Gast-Favorit = 'Rueckkehrer-Volumen-Boost', im Spiel-Pool als wackel-Info oder als Zusatz-Bein in Risiko-/Moonshot-Kombis fuehren. Palmer schoss diesmal nicht, aber lieferte beide Assists - 'der Assist-Mann im Spielmacher-Trikot' ist in Chelsea-Spielen ohnehin ein Torschuetzen-Wackel, nicht VALUE.",
       "bezug_spiel_id": "2026-12-27-cov-che"
+    },
+    {
+      "datum": "2026-12-29",
+      "kategorie": "8g Markt-Pattern aus nicht-getippten Spielen - Pass-Tag-Reality-Check PL MW18",
+      "lesson": "HR12-29-PASS1: PL MW18 lief gestern 3 Spiele (Hull-Leeds 0:5, Spurs-Brighton 1:1, Eve-City 0:0). Haetten wir die 10 Info-Tipps (3+3+4) wirklich bespielt (DC 1X/X2, BTTS, Ueber 2.5, City-Sieg), waere die Bilanz exakt 5/10 Hitrate und bei je 5€ Einsatz ca -17% ROI gewesen (Treffer-Quoten gemittelt ~1.45 vs 5 Nieten). Beobachtungsliga-Regel hat gerettet, was zu retten war - die Pass-Tag-Entscheidung war empirisch korrekt. Markt-Detail: Ueber-2.5-Markt-Goldgrube (60.4%/+18.1%) traf nur 1/3 (Hull-Leeds), BTTS-Goldgrube (65.2%/+33.5%) nur 1/3 (Spurs-Brighton) - PL MW18 ist genau in diesen Flagship-Maerkten varianz-anfaellig. Konsequenz: solange PL MW18 in Beobachtung, auch bei Markt-Goldgruben-Signal NICHT ins einzeltipps[] - die mechanische Regel bleibt richtig.",
+      "bezug_spiel_id": "2026-12-29-hul-lee"
+    },
+    {
+      "datum": "2026-12-29",
+      "kategorie": "8f Drehungs-Cluster - 0 Drehungen in 3 Spielen trotz Favoriten-Druck",
+      "lesson": "HR12-29-DRE1: 0/3 Drehungen gestern in PL MW18, obwohl 2 der 3 Spiele einen klaren Favoriten hatten (Leeds in Hull, City in Everton). Statt Drehung: Favorit-Durchmarsch (Leeds 0:5 ab Minute 5) + Favorit-Patzer (City 0:0) + ehrlicher Coinflip-Remis (Spurs-Brighton 1:1). Pattern: in Beobachtungsliga PL MW18 verwandeln sich Favoriten-Siege entweder in Blowouts (Sprung ueber den Average hinweg) oder in Pass-Punkt-Verluste - beides Varianz-Extreme, die DC-Goldgruben noch gut einfangen (2/3 X2 getroffen) aber Sieg-Tipps nicht (City-Sieg verloren). Konsequenz fuer kommende PL-MW18/19-Slates (noch in Beobachtung): wenn Freischaltung kommt, DC-Maerkte bevorzugen, direkte Sieg-Tipps auf Auswaerts-Favoriten nur bei Quote >= 1.80.",
+      "bezug_spiel_id": "2026-12-29-eve-mci"
+    },
+    {
+      "datum": "2026-12-29",
+      "kategorie": "8i Einwechslungs-Boost-Trigger ohne Tipp - Backup-Stuermer-Signal bestaetigt",
+      "lesson": "HR12-29-EW1: Spurs-Brighton 1:1 lieferte den klassischen Backup-Stuermer-Treffer, der in unserer Datenbank immer wieder auftaucht - Kostoulas (19) traf in Minute 33 fuer Brighton, weil Ferguson (1. Wahl) OUT war und Mitoma noch nicht gesetzt startete. Das Pattern ist konsistent mit Joao Pedro (28.12.) und frueheren Faellen: wenn ein Volumen-Backup-Stuermer durch Ausfall des Stammes zur Start-11-Nummer-9 aufsteigt, ist 'Jederzeit-Torschuetze' bei Quote >= 4.00 ein Moonshot-Kombi-Bein-Kandidat. Wir hatten keinen Torschuetzen-Tipp (Beobachtungsliga + Markt-Bluter-Status von 'Torschuetzen Jederzeit' allgemein) - aber dieser Spezialfall (Backup-steht-fuer-Ausgefallenen) verdient eigene Sub-Statistik. Noch nicht als Markt-Goldgrube anerkannt, aber beobachtet.",
+      "bezug_spiel_id": "2026-12-29-tot-bri"
+    },
+    {
+      "datum": "2026-12-29",
+      "kategorie": "8e Kategorie-Reality - Pass-Tag-Ehrlichkeit hielt der Pruefung stand",
+      "lesson": "HR12-29-PASS2: Erstmals dokumentierter Fall, wo der Backstop-Audit (21:49 Berlin) den kompletten Pass-Tag gegenpruefte und als 'haltbar' bestaetigte. Grund der Richtigkeit retrospektiv: die 3 PL-MW18-Spiele lieferten 1x Blowout, 1x Remis, 1x 0:0 - also exakt das Varianz-Muster, das Beobachtungsliga-Status abfangen soll. Die ehrliche 0-Tipp-Linie (keine kuenstlichen Moonshot-Kombi-Konstruktionen ohne verifizierte bet365-Quoten) ist jetzt empirisch gedeckt - 0€ Einsatz schlaegt -17% ROI bei 50€ Gesamteinsatz. Pattern fuer kuenftige Pass-Tag-Entscheidungen: wenn alle verfuegbaren Spiele in Beobachtungsliga + keine 2 unabhaengigen Quoten >= 5.0 verifizierbar sind, Pass ist strategisch korrekt.",
+      "bezug_spiel_id": null
     }
   ],
-  "stand": "2026-12-28"
+  "stand": "2026-12-30T06:06:59+00:00"
 };

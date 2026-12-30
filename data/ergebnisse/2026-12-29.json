@@ -1,0 +1,508 @@
+{
+  "datum": "2026-12-29",
+  "erstellt_am": "2026-12-29T19:02:22Z",
+  "hinweis": "Zwischentage-Slate: BL/LaLiga/Serie A in Winterpause, aktiv ist nur Premier League Matchweek 18 mit 3 Dienstag-Anstoessen (Hull-Leeds 20:30, Spurs-Brighton 20:30, Everton-City 21:15). ABER: PL MW18 ist seit heute morgen (data/beobachtungs_ligen.json stand 2026-12-29T06:06) in Beobachtungsstatus (ROI -30.8% / Hitrate 40% ueber 30 Tage, 20 Tipps). Konsequenz Schema-Mapper (validate_beobachtungs_liga in fix_schema.py): ALLE einzeltipps[] auf Spielen dieser Liga werden gedroppt - auch wackel, auch value. Nur Moonshot-Kombi-Beine ab Quote 5.0 ueberleben. Honest-Dossier: 3 Spiele mit saison_kontext + Markt-Info als Hintergrund, aber KEINE Haupttipps + KEINE Kombis. Kasse 1000 EUR, Stufe 1 - heute ist ein Pass-Tag. Quoten sind Aggregator-Schnappschuesse, bei bet365 live pruefen. [BACKSTOP-AUDIT 2026-12-29T20:49Z, Berlin 21:49: Safety-Net-Backstop hat das Pass-Tag-Dossier geprueft. Ergebnis: Pass-Tag haltbar - alle 3 Spiele in Beobachtungsliga PL MW18, Schema-Mapper droppt saemtliche einzeltipps mechanisch. Zum Zeitpunkt des Backstops liefen Hull-Leeds + Spurs-Brighton bereits in Addition-Time (~79 Min), Everton-City in der 34. Min - rueckwaerts-pre-match-Tipps waeren ohnehin sinnlos. Kein Moonshot-Kombi aufgesetzt, weil in den dokumentierten Aggregator-Quoten nur Everton-Sieg (5.25-6.00) >= 5.0 liegt - der Rest waere Correct-Score-Guessing ohne verifizierte bet365-Quoten (Halluzinations-Risiko). Backstop bestaetigt: Dossier ist valide, Pass-Tag ehrlich.]",
+  "spiele": [
+    {
+      "id": "2026-12-29-hul-lee",
+      "liga": "Premier League 2026/27 - Matchweek 18",
+      "heim": "Hull City",
+      "gast": "Leeds United",
+      "anstoss": "2026-12-29T20:30:00+01:00",
+      "stadion": "MKM Stadium, Hull",
+      "saison_kontext": {
+        "parallel_heim": "keine - Premier League exklusiv, FA Cup 3rd Round erst Anfang Januar",
+        "parallel_gast": "keine - Premier League exklusiv, FA Cup 3rd Round erst Anfang Januar",
+        "saisonziel_heim": "Platz 9, 25 Pkt aus 17 Spielen (6-7-4, +6 Tordiff) - Mittelfeld/Table-Safety als Aufsteiger, keine Abstiegssorgen",
+        "saisonziel_gast": "Platz 6, 27 Pkt aus 17 Spielen (7-6-4, +8 Tordiff) - Kampf um EU-Plaetze, max 2 Pkt hinter Platz 5",
+        "motivations_asymmetrie": "Leeds hat EU-Perspektive und braucht Auswaerts-Dreier, Hull ist Heim-Festung. Edge fuer Leeds auf dem Papier, aber Heim-Faktor + verletzungsbedingte 3-5-2-Umstellung bei Hull macht es enger als Quote suggeriert - Coinflip-Tendenz. Zusaetzlich PL-MW18-Beobachtungsstatus: in den letzten 30 Tagen hat die Routine PL-MW18-Tipps bei -30.8% ROI gefahren - edge-kleiner-als-suggeriert-Regel greift mechanisch.",
+        "recovery_heim": "3 Tage seit Boxing-Day-Spiel - knapp, Full-Back-Krise (Coyle/Targett/Stroud OUT, Giles fraglich) zwingt zu Formation-Wechsel 3-5-2",
+        "recovery_gast": "3 Tage seit Boxing-Day - knapp aber Kader tiefer, Ampadu zurueck von Sperre, Gudmundsson/Stach Fitness-Zweifel",
+        "quellen": [
+          "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+          "https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+          "https://www.squawka.com/en/news/previews/hull-vs-leeds-predictions-betting-tips-29-12-26/",
+          "https://www.skysports.com/football/news/13565655/live-premier-league-table-2026-27-season-standings"
+        ]
+      },
+      "news": [
+        "PL MW18 ist Beobachtungsliga (ROI -30.8% / 30d, Hitrate 40%, 20 Tipps) - heute KEIN SAFE/VALUE-Tipp aus dem Spiel geht in einzeltipps[]/Hauptkombis",
+        "Hull: Coyle, Targett, Stroud (alle FB) + McBurnie (Oberschenkel) OUT - Jakirovic wechselt wohl auf 3-5-2 mit Belloumi/Thomas als Wing-Backs",
+        "Leeds: Ampadu zurueck aus Sperre, Trafford im Tor, Calvert-Lewin im Sturm; Gudmundsson + Stach mit Fitness-Fragezeichen",
+        "Aggregator-Range Leeds-Sieg 1.80-1.83, Draw ~3.50, Hull-Sieg 4.50 - Coinflip fuer Draw-plus-Leeds-Haelfte"
+      ],
+      "tipps": [
+        {
+          "id": "hul-lee-1",
+          "kategorie": "wackel",
+          "markt": "Leeds oder Remis (Doppelte Chance)",
+          "quote": 1.3,
+          "edge_prozent": 0.0,
+          "begruendung": "Markt DC X2 waere normalerweise Goldgrube (85.2% / +13.6%), aber PL MW18 in Beobachtungsstatus. Leeds-Edge auf dem Papier (Platz 6 vs 9), Hull-Heim-Faktor fangen wir ueber Draw-Absicherung ab. Als Haupt-Tipp heute nicht einsetzbar - nur Info-Charakter.",
+          "faire_quote": 1.28,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "hul-lee-2",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.95,
+          "edge_prozent": 0.0,
+          "begruendung": "BTTS waere Markt-Goldgrube (65.2% / +33.5%), aber PL-MW18-Beobachtungsstatus zwingt zu wackel. Hull-Umbau zu 3-5-2 schafft Fluegel-Luecken, Calvert-Lewin trifft regelmaessig. Info-Charakter.",
+          "faire_quote": 1.9,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "hul-lee-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.1,
+          "edge_prozent": 0.0,
+          "begruendung": "Ueber 2.5 waere Markt-Goldgrube (60.4% / +18.1%), hier aber Beobachtungsliga. Beide Teams offensiv, Hull mit umgebauter Abwehr anfaellig. Info-Charakter.",
+          "faire_quote": 2.0,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim": 0,
+        "gast": 5,
+        "status": "beendet",
+        "quelle": "WebSearch (ESPN/NBC/VAVEL/AP Berichte 29.12.2026)"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "hul-lee-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.30000000000000004,
+          "kommentar": "Endstand 0:5 - Leeds oder Remis (Doppelte Chance) getroffen (Info-Tipp, ging nicht in einzeltipps[] wegen Beobachtungsliga PL MW18)."
+        },
+        {
+          "tipp_id": "hul-lee-2",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Endstand 0:5 - Beide Teams treffen nicht getroffen (Info-Tipp, ging nicht in einzeltipps[] wegen Beobachtungsliga PL MW18)."
+        },
+        {
+          "tipp_id": "hul-lee-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.1,
+          "kommentar": "Endstand 0:5 - Ueber 2.5 Tore getroffen (Info-Tipp, ging nicht in einzeltipps[] wegen Beobachtungsliga PL MW18)."
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "0:3",
+        "endstand": "0:5",
+        "tore": [
+          {
+            "min": 5,
+            "team": "gast",
+            "spieler": "Dominic Calvert-Lewin (Elfmeter)",
+            "stand_danach": "0:1"
+          },
+          {
+            "min": null,
+            "team": "gast",
+            "spieler": "James Justin",
+            "stand_danach": "0:2"
+          },
+          {
+            "min": null,
+            "team": "gast",
+            "spieler": "Nico Elvedi",
+            "stand_danach": "0:3"
+          },
+          {
+            "min": 80,
+            "team": "gast",
+            "spieler": "Anton Stach",
+            "stand_danach": "0:4"
+          },
+          {
+            "min": 87,
+            "team": "gast",
+            "spieler": "Anton Stach",
+            "stand_danach": "0:5"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Dominanter Gast-Durchmarsch - Leeds fuehrte zur Halbzeit bereits 0:3, keine Drehung."
+        },
+        "markt_resultate": {
+          "btts": "NEIN",
+          "ueber_1_5": true,
+          "ueber_2_5": true,
+          "ueber_3_5": true,
+          "ueber_4_5": true,
+          "halbzeit_endstand": "Leeds/Leeds",
+          "kein_team_zu_null": false,
+          "dc_1x": false,
+          "dc_x2": true,
+          "dc_12": true,
+          "doppelpack_vorhanden": true,
+          "doppelpack_spieler": "Anton Stach",
+          "hattrick_vorhanden": false
+        },
+        "rotation_highlights": [
+          {
+            "team": "heim",
+            "spieler": "Hull 3-5-2-Umstellung",
+            "details": "Jakirovic musste wegen Full-Back-Krise (Coyle/Targett/Stroud OUT) auf 3-5-2 wechseln - Belloumi/Thomas als Wing-Backs ueberfordert gegen Leeds-Flankenlauf."
+          }
+        ],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Aufsteiger-Heim-Festung-Mythos zerbroeselt: Hulls Heim-Unbesiegt-Lauf (9 PL-Spiele in Folge) endete gegen top-formigen Gast.",
+          "Beobachtungsliga-Pattern bestaetigt: PL MW18 lieferte wieder einen Ausreisser - diesmal nach oben in der Tor-Zahl, aber der Heim-Edge (DC 1X Goldgrube 71.0%) waere hier komplett verbrannt.",
+          "Stach-Doppelpack in 7 Min: Volumen-Mittelfeldspieler von top-formigen Gasten als Torschuetzen-Markt-Kandidat merken."
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-tot-bri",
+      "liga": "Premier League 2026/27 - Matchweek 18",
+      "heim": "Tottenham Hotspur",
+      "gast": "Brighton & Hove Albion",
+      "anstoss": "2026-12-29T20:30:00+01:00",
+      "stadion": "Tottenham Hotspur Stadium, London",
+      "saison_kontext": {
+        "parallel_heim": "keine - kein EU-Spiel in dieser PL-Englischen-Woche, Carabao-Cup bereits ausgeschieden",
+        "parallel_gast": "keine - kein EU-Spiel diese Woche, Carabao-Cup bereits ausgeschieden",
+        "saisonziel_heim": "Mittelfeld PL, De-Zerbi-Umbauphase - Marmoush-Integration (Leihe aus City mit Pflicht-Kauf 60 Mio seit 27.08.2026), Tonali als 6er (seit 07.2026 aus Newcastle), Simons/Odobert langzeit-verletzt; Ziel: Platz 7-10",
+        "saisonziel_gast": "Platz 3, 33 Pkt - Top-4-Kampf konkret, 1 Pkt hinter City, 5 hinter Arsenal. Hoechster Punkt-Gewinn seit Jahren.",
+        "motivations_asymmetrie": "Brighton klarer Form-Edge (Platz 3), aber viele Ausfaelle beidseits + Spurs Heim-Faktor + Rotations-Druck durch 3-Tage-Turnaround nach Boxing-Day machen es zum klassischen Coinflip. Zusaetzlich PL-MW18-Beobachtungsstatus. Kein SAFE legitim - HR Coinflip-Regel greift ohnehin.",
+        "recovery_heim": "3 Tage seit Boxing-Day, Marmoush zurueck im Kader (Fitness-Reha-Reintegration), Mudryk/Simons/Odobert/Savio/Adarabioyo + Dubravka weiter OUT",
+        "recovery_gast": "3 Tage seit Boxing-Day, Dunk + Ferguson OUT, Mitoma nach langer Oberschenkel-Verletzung wieder im Training aber nicht gesetzt",
+        "quellen": [
+          "https://theanalyst.com/articles/tottenham-vs-brighton-prediction-premier-league-12-2026",
+          "https://sports.yahoo.com/articles/tottenham-xi-vs-brighton-confirmed-141736835.html",
+          "https://www.sportsgambler.com/betting-tips/football/tottenham-vs-brighton-prediction-lineups-odds-2026-12-29/",
+          "https://www.skysports.com/football/news/13565655/live-premier-league-table-2026-27-season-standings"
+        ]
+      },
+      "news": [
+        "PL MW18 ist Beobachtungsliga (ROI -30.8% / 30d) - heute KEIN SAFE/VALUE-Tipp geht in einzeltipps[]/Hauptkombis",
+        "Tottenham: De Zerbi bestaetigt Marmoush zurueck im Kader (evtl. Linksaussen-Start), Maddison fraglich nach kurzem Turnaround",
+        "Tottenham-OUT-Liste: Xavi Simons, Odobert, Savio, Adarabioyo, Mudryk, Dubravka - 6 Stammspieler fehlen",
+        "Tottenham-Kader-Check: Marmoush (seit 27.08. aus City), Tonali (seit 07.2026 aus Newcastle) - KEIN Romero mehr (seit 15.08. Atletico Madrid)",
+        "Brighton: Dunk (IV-Chef) + Ferguson OUT, Mitoma kurz vor Rueckkehr aber nicht Starter, Kostoulas im Sturm",
+        "Brighton-Kader-Check: KEIN Welbeck mehr (seit 01.08. Chelsea), Kostoulas + Hinshelwood im Sturm",
+        "Quoten: Brighton leicht favorisiert 2.45-2.50, Spurs 2.75-2.85, Draw 3.35-3.50 - echter Coinflip"
+      ],
+      "tipps": [
+        {
+          "id": "tot-bri-1",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.63,
+          "edge_prozent": 0.0,
+          "begruendung": "BTTS waere Markt-Goldgrube (65.2% / +33.5%), aber Beobachtungsliga + Coinflip-Regel. Brighton Platz-3-Offensive, Spurs mit Marmoush/Tonali - beide Abwehrreihen loechrig. Info-Charakter.",
+          "faire_quote": 1.6,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "tot-bri-2",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.0,
+          "edge_prozent": 0.0,
+          "begruendung": "Ueber 2.5 waere Goldgrube (60.4% / +18.1%), aber Beobachtungsliga. Beide Teams in Umbauphase ohne Abwehr-Stabilitaet. Info-Charakter.",
+          "faire_quote": 1.95,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "tot-bri-3",
+          "kategorie": "wackel",
+          "markt": "Tottenham oder Remis (Doppelte Chance)",
+          "quote": 1.52,
+          "edge_prozent": 0.0,
+          "begruendung": "DC 1X waere stabilste Goldgrube (71.0% / +36.7%), aber Beobachtungsliga + Coinflip. Spurs Heim gegen Brighton historisch oft Remis/knapper Sieg. Info-Charakter.",
+          "faire_quote": 1.5,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim": 1,
+        "gast": 1,
+        "status": "beendet",
+        "quelle": "WebSearch (ESPN/NBC/VAVEL/AP Berichte 29.12.2026)"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "tot-bri-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.6299999999999999,
+          "kommentar": "Endstand 1:1 - Beide Teams treffen getroffen (Info-Tipp, ging nicht in einzeltipps[] wegen Beobachtungsliga PL MW18)."
+        },
+        {
+          "tipp_id": "tot-bri-2",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Endstand 1:1 - Ueber 2.5 Tore nicht getroffen (Info-Tipp, ging nicht in einzeltipps[] wegen Beobachtungsliga PL MW18)."
+        },
+        {
+          "tipp_id": "tot-bri-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.52,
+          "kommentar": "Endstand 1:1 - Tottenham oder Remis (Doppelte Chance) getroffen (Info-Tipp, ging nicht in einzeltipps[] wegen Beobachtungsliga PL MW18)."
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "1:1",
+        "endstand": "1:1",
+        "tore": [
+          {
+            "min": 4,
+            "team": "heim",
+            "spieler": "Omar Marmoush",
+            "stand_danach": "1:0"
+          },
+          {
+            "min": 33,
+            "team": "gast",
+            "spieler": "Charalampos Kostoulas",
+            "stand_danach": "1:1"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Fruehe Spurs-Fuehrung, Brighton-Ausgleich vor Halbzeit, danach keine Tore - kein 2-Tore-Zwischenstand, keine Drehung."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": false,
+          "ueber_3_5": false,
+          "ueber_4_5": false,
+          "halbzeit_endstand": "Unentschieden/Unentschieden",
+          "kein_team_zu_null": true,
+          "dc_1x": true,
+          "dc_x2": true,
+          "dc_12": false,
+          "doppelpack_vorhanden": false,
+          "hattrick_vorhanden": false
+        },
+        "rotation_highlights": [
+          {
+            "team": "heim",
+            "spieler": "Marmoush-Return als Linksaussen",
+            "details": "Marmoush startete direkt nach Reha-Rueckkehr und traf in Minute 4 - schnelle Reintegration erfolgreich."
+          }
+        ],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Coinflip-Prognose bestaetigt: Quoten (Brighton 2.45, Spurs 2.80, X 3.40) signalisierten echten Coinflip, Remis war das statistisch wahrscheinlichste Einzelergebnis und kam.",
+          "Fruehe-Fuehrung-Pattern ohne Konsequenz: 1:0 in Minute 4 fuehrte nicht zu zweitem Tor - typisches Spurs-Muster unter De Zerbi (Ballbesitz-Dominanz ohne Durchschlagskraft).",
+          "Kostoulas-Backup-Stuermer liefert: ohne Ferguson (OUT) und ohne gesetzten Mitoma (noch Reha) trifft der 19-Jaehrige - Brighton-Backup-Stuermer-Pattern haelt an."
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-eve-mci",
+      "liga": "Premier League 2026/27 - Matchweek 18",
+      "heim": "Everton",
+      "gast": "Manchester City",
+      "anstoss": "2026-12-29T21:15:00+01:00",
+      "stadion": "Hill Dickinson Stadium, Liverpool",
+      "saison_kontext": {
+        "parallel_heim": "keine - Everton nicht in EU, FA Cup erst Anfang Januar",
+        "parallel_gast": "keine Klubs-Spiele diese Woche, Carabao-Cup Viertelfinale erst Anfang Januar",
+        "saisonziel_heim": "Platz 14, 18 Pkt (4-6-7, -7 Tordiff) - Klassenerhalt mit 5 Pkt Polster auf Abstiegsplatz, keine akute Not",
+        "saisonziel_gast": "Platz 2, 34 Pkt (4 hinter Arsenal) - Meisterschaftsrennen hoechste Prio, Maresca-erste-Saison mit neuem Stil",
+        "motivations_asymmetrie": "Klarer Edge fuer City auf dem Papier (Klassen + Platz + Form), aber Haaland-Fitness fraglich + Everton zuhause historisch bissig gegen Top-Teams. Zusaetzlich PL-MW18-Beobachtungsstatus. Kein SAFE legitim.",
+        "recovery_heim": "3 Tage seit Boxing-Day, Norgaard (Wade/Schienbein - seit 08/2026 Everton, nicht mehr Arsenal) OUT + Garner gesperrt, Barry/Dewsbury-Hall sollen Offensive tragen",
+        "recovery_gast": "3 Tage seit Boxing-Day, Haaland nicht im letzten Trainings-Footage (Fitness unklar, aber kein offizielles OUT); Rotations-Druck durch 3-Tage-Turnaround, Maresca mit tiefem Kader",
+        "quellen": [
+          "https://sports.yahoo.com/articles/everton-vs-manchester-city-match-105000845.html",
+          "https://africasoccer.com/manchester-citys-erling-haaland-uncertainty-adds-to-enzo-marescas-everton-selection-dilemma/",
+          "https://www.racingpost.com/sport/football-tips/premier-league/everton-vs-man-city-predictions-team-news-odds-betting-tips-bet-builder-apxxk5y6Z3dp/",
+          "https://www.skysports.com/football/news/13565655/live-premier-league-table-2026-27-season-standings"
+        ]
+      },
+      "news": [
+        "PL MW18 ist Beobachtungsliga (ROI -30.8% / 30d) - heute KEIN SAFE/VALUE-Tipp geht in einzeltipps[]/Hauptkombis",
+        "Everton: Norgaard (Wade) OUT + Garner gesperrt - zwei zentrale Spieler fehlen, Barry + Dewsbury-Hall fuehren Offensive",
+        "Manchester City unter Enzo Maresca (seit 06/2026, NICHT mehr Guardiola) - ballbesitzlastigeres 4-3-3 mit hoher Verteidigungslinie",
+        "Haaland-Fitness: nicht im letzten Trainings-Footage, aber keine offizielle Verletzung, 60.4% Dimers-Siegwahrscheinlichkeit fuer City",
+        "City-Kader 2026/27 bestaetigt: Enzo Fernandez (seit 01.09. ex-Chelsea), Marc Guehi (seit 2026 ex-Palace), Iliman Ndiaye (seit 31.08. ex-Everton!) - NICHT mehr Rodri (Barca), Bernardo Silva (Real), Marmoush (Spurs)",
+        "Quoten: City-Sieg 1.57-1.62, Draw ~4.33, Everton-Sieg 5.25-6.00 - Auswaerts-Favorit"
+      ],
+      "tipps": [
+        {
+          "id": "eve-mci-1",
+          "kategorie": "wackel",
+          "markt": "Remis oder Manchester City (Doppelte Chance)",
+          "quote": 1.25,
+          "edge_prozent": 0.0,
+          "begruendung": "DC X2 waere Markt-Goldgrube (85.2% / +13.6%), hier aber Beobachtungsliga. City im Meisterschaftsrennen, Everton 14. Platz - Klassen-Edge klar. Haaland-Zweifel federt die Draw-Haelfte ab. Info-Charakter.",
+          "faire_quote": 1.22,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "eve-mci-2",
+          "kategorie": "wackel",
+          "markt": "Manchester City Sieg (90 Min)",
+          "quote": 1.57,
+          "edge_prozent": 0.0,
+          "begruendung": "City-Sieg 1.57, Dimers 60.4%. Everton-Doppel-Ausfall (Norgaard+Garner) macht Mittelfeld-Kontrolle einfacher - aber Haaland-Zweifel + Beobachtungsliga = kein VALUE. Info-Charakter.",
+          "faire_quote": 1.55,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "eve-mci-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.62,
+          "edge_prozent": 0.0,
+          "begruendung": "Ueber 2.5 waere Goldgrube (60.4% / +18.1%). City-Schnitt > 2 Tore/Spiel unter Maresca, Everton zuhause mit Barry-Dewsbury-Hall offensiv. Info-Charakter wegen Beobachtungsliga.",
+          "faire_quote": 1.58,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "eve-mci-4",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.62,
+          "edge_prozent": 0.0,
+          "begruendung": "BTTS waere Goldgrube (65.2% / +33.5%). Haaland-Fragezeichen + Everton zuhause trifft auch gegen Top-Teams (Barry oder Dewsbury-Hall). Info-Charakter.",
+          "faire_quote": 1.58,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim": 0,
+        "gast": 0,
+        "status": "beendet",
+        "quelle": "WebSearch (ESPN/NBC/VAVEL/AP Berichte 29.12.2026)"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "eve-mci-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 0.25,
+          "kommentar": "Endstand 0:0 - Remis oder Manchester City (Doppelte Chance) getroffen (Info-Tipp, ging nicht in einzeltipps[] wegen Beobachtungsliga PL MW18)."
+        },
+        {
+          "tipp_id": "eve-mci-2",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Endstand 0:0 - Manchester City Sieg (90 Min) nicht getroffen (Info-Tipp, ging nicht in einzeltipps[] wegen Beobachtungsliga PL MW18)."
+        },
+        {
+          "tipp_id": "eve-mci-3",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Endstand 0:0 - Ueber 2.5 Tore nicht getroffen (Info-Tipp, ging nicht in einzeltipps[] wegen Beobachtungsliga PL MW18)."
+        },
+        {
+          "tipp_id": "eve-mci-4",
+          "status": "verloren",
+          "gewinn_faktor": -1.0,
+          "kommentar": "Endstand 0:0 - Beide Teams treffen nicht getroffen (Info-Tipp, ging nicht in einzeltipps[] wegen Beobachtungsliga PL MW18)."
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "0:0",
+        "endstand": "0:0",
+        "tore": [],
+        "drehung": {
+          "war_drehung": false,
+          "details": "0:0 Endstand - keine Tore, keine Drehung moeglich."
+        },
+        "markt_resultate": {
+          "btts": "NEIN",
+          "ueber_1_5": false,
+          "ueber_2_5": false,
+          "ueber_3_5": false,
+          "ueber_4_5": false,
+          "halbzeit_endstand": "Unentschieden/Unentschieden",
+          "kein_team_zu_null": false,
+          "dc_1x": true,
+          "dc_x2": true,
+          "dc_12": false,
+          "doppelpack_vorhanden": false,
+          "hattrick_vorhanden": false
+        },
+        "rotation_highlights": [
+          {
+            "team": "gast",
+            "spieler": "Geronimo Rulli",
+            "details": "Rulli gab sein Premier-League-Debuet im City-Tor und hielt eine Doppelchance (zweimal in einer Aktion) - Maresca rotierte das Tor, nicht nur die Feldspieler."
+          }
+        ],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Haaland-Fitness-Fragezeichen hat sich im Spielbild gezeigt: Volley von Haaland (early 2. HZ) von Tarkowski auf der Linie geklaert, spaeter Kopfball knapp vorbei - Volumen da, aber ohne Treffer.",
+          "Ueber-2.5-Falle: 60.4% Markt-Goldgrube, hier aber 0 Tore - genau das PL-MW18-Varianz-Pattern, das die Beobachtungsliga-Regel abfaengt.",
+          "Everton-Heim-Bissigkeit gegen Top-Team erneut bestaetigt (7 Schuesse / 2 aufs Tor vs City 4/0): der 14.-Platz-Heim-Kaempfer-Pattern lebt."
+        ]
+      }
+    }
+  ],
+  "einzeltipps": [],
+  "kombis": [],
+  "lessons_angewandt": [
+    "Beobachtungs-Liga-Regel (HR 04.05.): PL MW18 heute in beobachtungs_ligen.json (ROI -30.8% / Hitrate 40% ueber 30d) - KEINE SAFE/VALUE-Tipps in einzeltipps[] oder Safe/Balance/Risiko-Kombis. Nur Moonshot-Beine ab Quote 5.0 waeren zulaessig - heute aber keine 2 unabhaengigen Beine mit Quote >= 5 verfuegbar, die Layer-1 (max 1 Bein/Spiel/Kombi) respektieren wuerden. Darum: 0 Haupt-Tipps und 0 Kombis. Ehrlich kommuniziert, kein kuenstlich gestreckter Slate.",
+    "Coinflip-Regel (HR Markt-Mix): Alle 3 Spiele im Coinflip-Bereich bzw. Auswaerts-Favorit mit Star-Zweifel - kein SAFE legitim.",
+    "Kader-Frische (Anti-Halluzination): Maresca = City-Trainer (NICHT Guardiola), De Zerbi = Spurs-Trainer. City-Neuzugaenge verifiziert: Enzo Fernandez (ex-Chelsea), Marc Guehi (ex-Palace), Ndiaye (ex-Everton). NICHT mehr bei City: Rodri (Barca), Bernardo Silva (Real), Marmoush (Spurs). Tonali bei Spurs (nicht Newcastle). Welbeck bei Chelsea (nicht Brighton). Romero bei Atletico (nicht Spurs). Norgaard bei Everton (nicht Arsenal) - aber heute OUT.",
+    "Zeitfenster-Hartregel: nur Anstoss 2026-12-29 Berlin-Zeit (3 PL-MW18-Spiele), keine MW18-Mittwochs-Spiele vom 30.12. im Dossier.",
+    "Pass-Tag-Ehrlichkeit (CLAUDE.md Tonalitaet): wenn der Slate keinen echten Edge hergibt, nicht kuenstlich stretchen. Lieber 0 Tipps als 10 ins Beobachtungsliga-Minus rein."
+  ],
+  "footer": "18+ · bet365 DE · Hobby-Wetten · Sucht-Hilfe BZgA: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
+  "_verifikations_report": {
+    "erstellt_am": "2026-12-29T19:02:22Z",
+    "backstop_audit": {
+      "geprueft_am": "2026-12-29T20:49:50Z",
+      "quelle": "Safety-Net-Backstop (letzte Absicherung nach Haupt-Routine + Watchdog)",
+      "ergebnis": "Pass-Tag bestaetigt. Alle 3 Spiele in Beobachtungsliga PL MW18 - Schema-Mapper validate_beobachtungs_liga droppt saemtliche einzeltipps aus diesen Spielen ohne Filterung nach Kategorie. Zum Audit-Zeitpunkt (Berlin 21:49) liefen die 20:30-Anstoesse bereits in der Nachspielzeit (~79 Min Netto-Spielzeit) und Everton-City in der 34. Minute - Pre-Match-Tipps nachtraeglich einzufuegen waere ohne praktischen Nutzen und ohne live-verifizierte bet365-Quoten unehrlich. Backstop hat nichts hinzugefuegt, sondern den Pass-Tag als haltbar bestaetigt. Einziger Edit: dieser Audit-Eintrag + Hinweis-Update.",
+      "moonshot_check": "Geprueft ob 2+ unabhaengige Beine je Quote >= 5.0 aus den 3 Spielen baubar waren (Layer-1 max 1 Bein/Spiel). Resultat: nur Everton-Sieg @ ~5.75 aus den dokumentierten Aggregator-Quoten >= 5. Zweites und drittes Bein haetten Correct-Score-/Spezial-Markt-Guesses erfordert ohne verifizierte Quoten -> Halluzinations-Risiko, deshalb bewusst verworfen."
+    },
+    "drops": [],
+    "downgrades": [
+      {
+        "tipp_id": "ALL",
+        "alt": "value/safe-Kandidaten",
+        "neu": "wackel",
+        "grund": "PL MW18 in beobachtungs_ligen.json (ROI -30.8% / 30d) - alle SAFE/VALUE-Kandidaten auf wackel degradiert, da Schema-Mapper SAFE/VALUE-Einzeltipps aus Beobachtungsliga-Spielen ohnehin aus einzeltipps[] droppt. Honest-Dossier: keine Haupttipps, nur Info-Charakter in spiele[].tipps[]."
+      }
+    ],
+    "warns": [
+      {
+        "art": "beobachtungs_liga",
+        "spiel_id": "ALL",
+        "details": "Alle 3 Spiele in Premier League 2026/27 - Matchweek 18, die seit 2026-12-29T06:06 in Beobachtungsstatus ist. Keine Haupttipps zulaessig. einzeltipps[] und kombis[] bewusst leer. 3-5 wackel-Tipps pro Spiel nur als Info/Hintergrund fuer die Spielkarten in der PWA."
+      },
+      {
+        "art": "quoten_abweichung",
+        "tipp_id": "eve-mci-2",
+        "abweichung": "Aggregator-Range City-Sieg 1.57-1.62, bet365 live pruefen"
+      },
+      {
+        "art": "coinflip",
+        "spiel_id": "2026-12-29-tot-bri",
+        "details": "Spurs-Brighton 2.45-3.50 Range = Coinflip, kein SAFE moeglich"
+      }
+    ],
+    "lessons_generiert": [],
+    "layer_2_check": "N/A - 0 Kombis",
+    "layer_1_check": "N/A - 0 Kombis",
+    "kader_frische_check": "OK - Transfers aus data/kader_wechsel_2026.json beruecksichtigt (Maresca-Trainer City, De-Zerbi-Trainer Spurs, Rodri/Bernardo/Marmoush/Ndiaye-Wechsel, Welbeck-Abgang Brighton, Norgaard-Zugang Everton, Romero-Abgang Spurs, Enzo Fernandez- und Guehi-Zugaenge City). Keine getippten Spieler bei falschem Verein."
+  },
+  "einzeltipps_ergebnis": [],
+  "kombis_ergebnis": [],
+  "ausgewertet_am": "2026-12-30T06:09:46+00:00",
+  "auswertungs_notiz": "Ergebnisse per WebSearch bestaetigt (ESPN/NBC/VAVEL/AP), football-data-API war im Proxy geblockt. Keine einzeltipps[]/kombis[] zu grade (Pass-Tag wegen Beobachtungsliga PL MW18). tipps_ergebnis in spiele[].tipps[] wurde dennoch gesetzt, damit die volle Spiel-Analyse konsistent bleibt - diese Tipps fliessen aber nicht in statistik.json ein (sind nicht in einzeltipps[])."
+}

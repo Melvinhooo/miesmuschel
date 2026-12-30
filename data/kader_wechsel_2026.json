@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-28",
+  "stand": "2026-12-30",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -603,6 +603,14 @@
       "datum": "2026-07",
       "hinweis": "Aufgefallen bei Auswertung 20.12.2026 (im Kontext Tzolis-Signing-Verifikation): Trossard im Sommer 2026 nach Besiktas abgegeben, Tzolis als Ersatz geholt. Nicht mehr als Arsenal-Torschuetze tippen.",
       "quelle": "https://skysports.com/football/news/12040/13564283/arsenal-transfer-news-christos-tzolis-signs-in-34m-deal-from-club-brugge-as-replacement-for-leandro-trossard"
+    },
+    {
+      "spieler": "James Trafford",
+      "von": "Manchester City",
+      "nach": "Leeds United",
+      "datum": "2026-08",
+      "hinweis": "Aufgefallen bei Auswertung 29.12.2026 (im Kontext Rulli-Zugang bestaetigt): Trafford war zu Leeds gewechselt bevor Rulli als City-Zweit-Keeper kam. NICHT mehr als City-Torwart tippen.",
+      "quelle": "https://www.mancity.com/news/mens/manchester-city-sign-geronimo-rulli-63922122"
     }
   ],
   "zugaenge_neue_optionen": [
@@ -1343,6 +1351,33 @@
       "hinweis": "Aufgefallen bei Auswertung 2026-12-27: Disasi 80. Kopftor (Kamada-Ecke) zum 1:1 gegen Arsenal in Selhurst - Thomas-Frank-Set-Piece-Dichte (ex-Brentford) zieht an. Season-Leihe von Chelsea OHNE Kaufoption, Palace zahlt Gehalt, Chelsea Leih-Gebuehr. Vorher bei West Ham (Leihe 2025/26). Disasi als Palace-Innenverteidiger + Standard-Kopfball-Kandidat.",
       "quelle": "https://cpfc.co.uk/news/announcement/axel-disasi-joins-crystal-palace-on-loan",
       "stand": "2026-12-28"
+    },
+    {
+      "spieler": "Nico Elvedi",
+      "nach": "Leeds United",
+      "von": "Borussia Moenchengladbach",
+      "datum": "2026-08-19",
+      "ablöse_mio": 8.5,
+      "hinweis": "Aufgefallen bei Auswertung 29.12.2026: Elvedi traf beim 5:0 gegen Hull City - Schweizer IV, jetzt Leeds-Stammspieler unter Farke. Fuer Torschuetzen-Markt in Set-Piece-Situationen Volumen-Option.",
+      "quelle": "https://bundesliga.com/en/bundesliga/news/nico-elvedi-leaves-borussia-monchengladbach-for-leeds-united-38632"
+    },
+    {
+      "spieler": "Geronimo Rulli",
+      "nach": "Manchester City",
+      "von": "Olympique Marseille",
+      "datum": "2026-08-12",
+      "ablöse_mio": 2.0,
+      "hinweis": "Aufgefallen bei Auswertung 29.12.2026: Premier-League-Debut im 0:0 gegen Everton (Doppel-Save). Zweit-Torwart hinter Donnarumma, 2-Jahres-Vertrag bis 2028. Bei Rotationen in Pokal/EFL oder Donnarumma-Verletzung erste Wahl.",
+      "quelle": "https://www.mancity.com/news/mens/manchester-city-sign-geronimo-rulli-63922122"
+    },
+    {
+      "spieler": "James Justin",
+      "nach": "Leeds United",
+      "von": "Leicester City",
+      "datum": "2025-08-25",
+      "ablöse_mio": 10.0,
+      "hinweis": "Aufgefallen bei Auswertung 29.12.2026: Justin traf beim 5:0 gegen Hull City (Full-Back, links/rechts einsetzbar). Seit Sommer 2025 Leeds-Stammspieler. Fuer Standardsituationen-Torschuetzen beachten.",
+      "quelle": "https://www.leedsunited.com/en/news/leeds-united-sign-experienced-defender-james-justin"
     }
   ],
   "trainer_2026_27": [
