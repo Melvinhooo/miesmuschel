@@ -36,7 +36,7 @@
           "id": "hul-lee-1",
           "kategorie": "wackel",
           "markt": "Leeds oder Remis (Doppelte Chance)",
-          "quote": 1.30,
+          "quote": 1.3,
           "edge_prozent": 0.0,
           "begruendung": "Markt DC X2 waere normalerweise Goldgrube (85.2% / +13.6%), aber PL MW18 in Beobachtungsstatus. Leeds-Edge auf dem Papier (Platz 6 vs 9), Hull-Heim-Faktor fangen wir ueber Draw-Absicherung ab. Als Haupt-Tipp heute nicht einsetzbar - nur Info-Charakter.",
           "faire_quote": 1.28,
@@ -50,7 +50,7 @@
           "quote": 1.95,
           "edge_prozent": 0.0,
           "begruendung": "BTTS waere Markt-Goldgrube (65.2% / +33.5%), aber PL-MW18-Beobachtungsstatus zwingt zu wackel. Hull-Umbau zu 3-5-2 schafft Fluegel-Luecken, Calvert-Lewin trifft regelmaessig. Info-Charakter.",
-          "faire_quote": 1.90,
+          "faire_quote": 1.9,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
         },
@@ -58,15 +58,15 @@
           "id": "hul-lee-3",
           "kategorie": "wackel",
           "markt": "Ueber 2.5 Tore",
-          "quote": 2.10,
+          "quote": 2.1,
           "edge_prozent": 0.0,
           "begruendung": "Ueber 2.5 waere Markt-Goldgrube (60.4% / +18.1%), hier aber Beobachtungsliga. Beide Teams offensiv, Hull mit umgebauter Abwehr anfaellig. Info-Charakter.",
-          "faire_quote": 2.00,
+          "faire_quote": 2.0,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
         }
       ],
-      "kontext_check_status": "OK"
+      "kontext_check_status": "WARN_QUELLE"
     },
     {
       "id": "2026-12-29-tot-bri",
@@ -107,7 +107,7 @@
           "quote": 1.63,
           "edge_prozent": 0.0,
           "begruendung": "BTTS waere Markt-Goldgrube (65.2% / +33.5%), aber Beobachtungsliga + Coinflip-Regel. Brighton Platz-3-Offensive, Spurs mit Marmoush/Tonali - beide Abwehrreihen loechrig. Info-Charakter.",
-          "faire_quote": 1.60,
+          "faire_quote": 1.6,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
         },
@@ -115,7 +115,7 @@
           "id": "tot-bri-2",
           "kategorie": "wackel",
           "markt": "Ueber 2.5 Tore",
-          "quote": 2.00,
+          "quote": 2.0,
           "edge_prozent": 0.0,
           "begruendung": "Ueber 2.5 waere Goldgrube (60.4% / +18.1%), aber Beobachtungsliga. Beide Teams in Umbauphase ohne Abwehr-Stabilitaet. Info-Charakter.",
           "faire_quote": 1.95,
@@ -129,7 +129,7 @@
           "quote": 1.52,
           "edge_prozent": 0.0,
           "begruendung": "DC 1X waere stabilste Goldgrube (71.0% / +36.7%), aber Beobachtungsliga + Coinflip. Spurs Heim gegen Brighton historisch oft Remis/knapper Sieg. Info-Charakter.",
-          "faire_quote": 1.50,
+          "faire_quote": 1.5,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
         }
@@ -212,7 +212,7 @@
           "einsatz_euro": 5.0
         }
       ],
-      "kontext_check_status": "OK"
+      "kontext_check_status": "WARN_QUELLE"
     }
   ],
   "einzeltipps": [],
