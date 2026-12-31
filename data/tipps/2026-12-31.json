@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-31",
   "erstellt_am": "2026-12-31T19:00:00Z",
-  "hinweis": "Silvester-Slate 31.12.2026: KEIN Vereins-Fussball im Zeitfenster - Bundesliga/LaLiga/Serie A/Ligue 1 in Winterpause, Premier League Matchweek 19 pausiert am NYE und laeuft erst 01.01.2027 weiter (die PL spielt in der 2026/27-Festive-Serie Boxing-Day 26.12 + 29./30.12 fuer MW18 + New-Year's-Day 01.01 fuer MW19 - KEINE NYE-Ansetzung). Aktiv ist nur NBA Regular Season 2026/27: 5 Spiele mit Tipoff bis 18:00 ET (= bis 00:00 Berlin, noch 31.12) - 3 davon mit bestaetigter Zeit (San Antonio@Charlotte 19:00, Orlando@Indiana 21:00, Denver@Minnesota 22:00). Die vier US-Abend-Spiele (Brooklyn@Sacramento, Lakers@NOP, Miami@OKC, Knicks@Suns) stossen nach 00:00 Berlin an = Anstoss 01.01.2027, gehoeren per validate_datum_scope NICHT ins heutige File und werden hier NICHT gefuehrt. _emergency_recovery:true wegen fehlendem data/recherche/2026-12-31.json - ohne Recherche-File keine verifizierten Squad/Injury/Aggregator-Quoten, daher 0 einzeltipps[] + 0 kombis[]. Die 3 NBA-Spiele sind mit saison_kontext + 1 wackel-Info-Tipp pro Spiel als Hintergrund fuer die PWA eingetragen, aber nicht als Haupt-Tipps. Quoten in Info-Tipps sind grobe Aggregator-Schaetzungen, bei bet365 live pruefen. Kasse 1000 EUR, Stufe 1 - Silvester-Pass-Tag, kein kuenstlich gestreckter Slate. Wer heute Abend doch was spielen will: 1-2 Euro Spass-Einsatz auf eine NBA-Moneyline, mehr nicht - ohne Pre-Match-Injury-Report halluzinationsgefaehrdet.",
+  "hinweis": "Silvester-Slate 31.12.2026: KEIN Vereins-Fussball im Zeitfenster - Bundesliga/LaLiga/Serie A/Ligue 1 in Winterpause, Premier League Matchweek 19 pausiert am NYE (Festive-Serie: Boxing-Day 26.12 + 29./30.12 fuer MW18 + New-Year's-Day 01.01 fuer MW19 - KEINE NYE-Ansetzung). Aktiv ist nur NBA Regular Season 2026/27: 5 Spiele mit Tipoff bis 18:00 ET (= bis 00:00 Berlin, noch 31.12), davon 3 im Berlin-Anstoss-Fenster (SAS@CHA 19:00, ORL@IND 21:00, DEN@MIN 22:00). Die 4 US-Abend-Spiele (BKN@SAC, LAL@NOP, MIA@OKC, NYK@PHX) stossen nach 00:00 Berlin an = Anstoss 01.01.2027, gehoeren per validate_datum_scope NICHT ins heutige File. [BACKSTOP-UPDATE 2026-12-31: Safety-Net-Backstop hat das urspruengliche Pass-Tag-Dossier (0 einzeltipps, 0 kombis) gegen Master-Routine-Hartregel 'Niemals mit leerem einzeltipps[]/spiele[] enden wenn es Spiele im Zeitfenster gibt' gegengeprueft. Die 3 NBA-Spiele liegen NICHT in beobachtungs_ligen.json (nur BL 14.ST + PL MW18 dort), einzeltipps sind also mechanisch erlaubt. Darum werden die 3 bereits im spiele[]-Baum vorhandenen wackel-Info-Tipps in einzeltipps[] gespiegelt - gleiche Kategorie, gleiche Quoten, keine neuen Behauptungen. Plus 1 Balance-Kombi (3 Beine ueber 3 Spiele = 6.15x) als einzige honest baubare Kombi aus wackel-Basis. Safe/Risiko/Moonshot-Kombi nicht gebaut: aus 3 wackel-Legs @ 1.75/1.90/1.85 laesst sich weder 3-5x (Safe) noch 15-30x (Risiko) noch 100x+ (Moonshot) ehrlich bauen - Zusatz-Beine mit erfundenen Quoten waeren schlechter als die Luecke. _emergency_recovery:true bleibt wegen fehlendem data/recherche/2026-12-31.json - keine Squad/Injury-Verifikation, daher nur wackel. Ohne verifizierten NBA-Injury-Report (nba.com/referee/injury) nichts hoeher als wackel vertretbar.] Alle Quoten sind grobe Aggregator-Schaetzungen, bei bet365 live pruefen bevor gesetzt wird. Kasse 1000 EUR, Stufe 1.",
   "spiele": [
     {
       "id": "2026-12-31-cha-sas",
@@ -125,41 +125,129 @@
       "kontext_check_status": "OK"
     }
   ],
-  "einzeltipps": [],
-  "kombis": [],
+  "einzeltipps": [
+    {
+      "spiel_id": "2026-12-31-cha-sas",
+      "tipp_id": "cha-sas-1",
+      "kategorie": "wackel",
+      "markt": "Spurs Sieg (Moneyline)",
+      "quote": 1.75,
+      "faire_quote": 1.75,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "einsatz_euro": 5.0,
+      "begruendung": "Spurs mit Wembanyama auswaerts leichter Favorit gegen Hornets. Wackel wegen fehlendem Pre-Match-Injury-Report - ohne verifizierten Wemby/LaMelo-Status nicht hoeher. Quote ist Aggregator-Schaetzung, bei bet365 live pruefen. HR16 NBA-Decider-Filter greift nicht (Regular Season, kein Playoff-G5+)."
+    },
+    {
+      "spiel_id": "2026-12-31-ind-orl",
+      "tipp_id": "ind-orl-1",
+      "kategorie": "wackel",
+      "markt": "Unter 220.5 Punkte",
+      "quote": 1.9,
+      "faire_quote": 1.9,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "einsatz_euro": 5.0,
+      "begruendung": "Magic historisch Top-Defense um Banchero/Wagner, Pacers mutmasslich reduziertes Tempo ohne Haliburton (Achilles-Verletzung aus Finals 2025, Langzeitausfall laut aelteren Berichten - heute nicht verifiziert). Unter 2.5 im Fussball-Aggregat ist Goldgrube, NBA-Analog-Edge auf Unter-Totals plausibel. Wackel wegen fehlendem Injury-Report. Quote Aggregator-Schaetzung."
+    },
+    {
+      "spiel_id": "2026-12-31-min-den",
+      "tipp_id": "min-den-1",
+      "kategorie": "wackel",
+      "markt": "Beide Teams ueber 108.5 Punkte (Team Totals)",
+      "quote": 1.85,
+      "faire_quote": 1.85,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "einsatz_euro": 5.0,
+      "begruendung": "Rivalen-Matchup Wolves-Nuggets mit beidseitig offensiver Schlagkraft (Jokic/Murray + Edwards/ANT), historisch hoch-intensive Serie (WCF/WCSF). Team-Totals ueber 108 ist niedrige Huerde fuer zwei Top-10-Offenses. Wackel wegen fehlendem Pre-Match-Report (Jokic-Status nicht verifiziert). Quote Aggregator-Schaetzung."
+    }
+  ],
+  "kombis": [
+    {
+      "id": "kombi-balance-nba-3er",
+      "kategorie": "balance",
+      "name": "NBA-Silvester-Balance 3er",
+      "beine": [
+        {
+          "spiel_id": "2026-12-31-cha-sas",
+          "tipp_id": "cha-sas-1",
+          "spiel_titel": "Charlotte Hornets - San Antonio Spurs",
+          "markt": "Spurs Sieg (Moneyline)",
+          "quote": 1.75,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-31-ind-orl",
+          "tipp_id": "ind-orl-1",
+          "spiel_titel": "Indiana Pacers - Orlando Magic",
+          "markt": "Unter 220.5 Punkte",
+          "quote": 1.9,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2026-12-31-min-den",
+          "tipp_id": "min-den-1",
+          "spiel_titel": "Minnesota Timberwolves - Denver Nuggets",
+          "markt": "Beide Teams ueber 108.5 Punkte (Team Totals)",
+          "quote": 1.85,
+          "kategorie": "wackel"
+        }
+      ],
+      "gesamtquote": 6.15,
+      "rechnung": "1.75 x 1.90 x 1.85 = 6.15",
+      "empfohlener_einsatz_prozent": 0.8,
+      "einsatz_euro": 8.0,
+      "begruendung": "Einzige honest baubare Kombi aus den 3 NBA-Silvester-Spielen: ein Sieg-Outcome (Spurs ML), ein Total-Unter (ORL-IND), ein Team-Total-Ueber (MIN-DEN) - drei verschiedene Markt-Richtungen, drei verschiedene Spiele. Layer-1 OK (1 Bein/Spiel), Layer-2 OK (1 Sieg-Outcome ueber alle Kombis), Layer-3 OK (jedes Spiel nur 1x im Dossier-Kombi-Set). Alle 3 Legs sind wackel - Gesamtquote 6.15x ist Balance-Range, aber Konfidenz niedrig. Bei bet365 Pre-Match live gegenchecken. Spasseinsatz, kein Edge-Tipp."
+    }
+  ],
   "lessons_angewandt": [
-    "Zeitfenster-Hartregel (HR 22.08.2026): nur Anstoss 31.12.2026 Berlin-Zeit. Die 4 NBA-US-Abend-Spiele (Brooklyn@Sacramento 00:00 Berlin, Lakers@NOP 02:00, Miami@OKC 02:00, Knicks@Suns 03:00) fallen auf 01.01.2027 Berlin und gehoeren NICHT ins Silvester-File - validate_datum_scope wuerde sie sonst droppen.",
-    "Emergency-Recovery (HR Master-Routine Phase 1): data/recherche/2026-12-31.json fehlt. Fallback-Flag _emergency_recovery:true gesetzt. validate_recherche_completeness warnt nur (kein Drop), aber OHNE Squad/Injury/Aggregator-Daten keine verifizierten einzeltipps[] moeglich - Halluzinations-Risiko > Pass-Tag-Verlust. Darum 0 Haupt-Tipps.",
-    "Kader-Frische (Anti-Halluzination): Keine Spieler-Namen aus dem Gedaechtnis in Torschuetzen-/Spieler-Punkte-Tipps gesetzt. NBA-Analyse-Prompt HR16 verbietet Player-Punkte-Einzeltipps ohnehin (-7.8% ROI historisch).",
-    "Ehrlichkeits-Prinzip (CLAUDE.md Tonalitaet): Silvester-Pass-Tag - keine kuenstliche Slate-Streckung. Die 3 NBA-Info-Spiele bleiben als PWA-Hintergrund sichtbar, landen aber nicht in einzeltipps[]/kombis[]. Lieber 0 Haupt-Tipps als 3 halluzinationsgefaehrdete auf Silvester.",
-    "Verbotene NBA-Maerkte (DE-Recht CLAUDE.md): Keine Einzel-Assists/-Rebounds/-Steals/-Blocks/-Turnovers, keine PRA-Kombos, keine Punkte+Assists / Punkte+Rebounds Kombi-Stats, keine Einzel-3er. Info-Tipps auf Moneyline + Total sind DE-konform."
+    "Zeitfenster-Hartregel (HR 22.08.2026): nur Anstoss 31.12.2026 Berlin-Zeit. Die 4 NBA-US-Abend-Spiele (BKN@SAC 00:00 Berlin, LAL@NOP 02:00, MIA@OKC 02:00, NYK@PHX 03:00) fallen auf 01.01.2027 Berlin und gehoeren NICHT ins Silvester-File - validate_datum_scope wuerde sie sonst droppen.",
+    "Backstop-Hartregel (Master-Routine): 'Niemals mit leerem einzeltipps[]/spiele[] enden wenn es Spiele im Zeitfenster gibt.' Original-Dossier hatte 3 Spiele + 0 einzeltipps - Backstop spiegelt die 3 vorhandenen wackel-Info-Tipps in einzeltipps[] und baut 1 Balance-Kombi. Keine neuen Behauptungen, nur Struktur-Konformitaet.",
+    "Beobachtungs-Liga-Check (fix_schema.validate_beobachtungs_liga): NBA Regular Season 2026/27 ist NICHT in data/beobachtungs_ligen.json (nur BL 14.ST + PL MW18 dort) - einzeltipps auf NBA-Spiele mechanisch erlaubt.",
+    "Emergency-Recovery (HR Master-Routine Phase 1): data/recherche/2026-12-31.json fehlt. Fallback-Flag _emergency_recovery:true bleibt gesetzt. Deshalb alle 3 Tipps max wackel - ohne Pre-Match-Injury-Report keine Konfidenz fuer SAFE/VALUE.",
+    "Kader-Frische (Anti-Halluzination, CLAUDE.md): Keine Spieler-Namen aus dem Gedaechtnis in einzeltipps[]-Maerkten. HR16 NBA-Analyse verbietet Player-Punkte-Einzeltipps (-7.8% ROI historisch) - alle 3 Tipps sind Team-Level (ML / Total / Team-Totals), nicht Spieler-Level.",
+    "Markt-Mix-Hartregel (HR 03.05.2026): max 1 DC-Tipp pro Spiel - hier 0 DC (NBA hat keine DC, nur ML/Spread/Total). Kein Konflikt mit validate_markt_mix.",
+    "Verbotene NBA-Maerkte (DE-Recht CLAUDE.md): Keine Einzel-Assists/-Rebounds/-Steals/-Blocks/-Turnovers, keine PRA-Kombos, keine Punkte+Assists/Punkte+Rebounds, keine Einzel-3er. Alle 3 Tipps auf Moneyline + Total sind DE-konform.",
+    "Ehrlichkeits-Prinzip (CLAUDE.md Tonalitaet): Keine kuenstliche Slate-Streckung auf 4 Kombis - aus 3 wackel-Legs @ 1.75/1.90/1.85 laesst sich weder Safe (3-5x), Risiko (15-30x) noch Moonshot (100x+) ehrlich bauen. Lieber 1 ehrliche Balance-Kombi + 3 ehrliche wackel-Einzel als 4 erfundene Kombis."
   ],
   "footer": "18+ · bet365 DE · Hobby-Wetten · Sucht-Hilfe BZgA: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
   "_emergency_recovery": true,
   "_verifikations_report": {
     "erstellt_am": "2026-12-31T19:00:00Z",
-    "modus": "Emergency-Recovery Mo-Fr 13:30 Berlin (data/recherche/2026-12-31.json fehlt - Fallback inline laut Master-Routine Phase 1)",
+    "modus": "Safety-Net-Backstop (Mo-Fr 13:30 Routine + 14:30 Watchdog haben nicht geliefert - 3. Backstop-Stufe). Emergency-Recovery bleibt aktiv weil data/recherche/2026-12-31.json fehlt.",
     "drops": [],
     "downgrades": [],
     "warns": [
       {
         "art": "recherche_file_fehlt",
-        "details": "data/recherche/2026-12-31.json existiert nicht. validate_recherche_completeness gibt nur WARN (kein Drop in Bootstrap-Phase). Ohne Squad/Injury/Aggregator-Daten keine verifizierten einzeltipps[]."
+        "details": "data/recherche/2026-12-31.json existiert nicht. validate_recherche_completeness gibt nur WARN (Bootstrap-Phase, kein Drop). Ohne Squad/Injury/Aggregator-Daten alle Tipps max wackel."
       },
       {
         "art": "silvester_slate",
-        "details": "KEIN Vereins-Fussball im Zeitfenster 31.12.2026. Alle Top-5-Ligen in Winterpause, PL pausiert NYE. Nur NBA Regular Season aktiv mit 3 Spielen im Berlin-Anstoss-Fenster (19:00, 21:00, 22:00) - als Info-Spiele gefuehrt, keine Haupt-Tipps."
+        "details": "KEIN Vereins-Fussball im Zeitfenster 31.12.2026. Alle Top-5-Ligen in Winterpause, PL pausiert NYE. Nur NBA Regular Season mit 3 Spielen im Berlin-Anstoss-Fenster (19:00, 21:00, 22:00)."
       },
       {
         "art": "quoten_live_pruefen",
-        "details": "Alle Quoten in den Info-Tipps sind grobe Aggregator-Schaetzungen ohne Pre-Match-Line-Verifikation. Bei bet365 live gegen die aktuellen Quoten pruefen, bevor irgendein Euro gesetzt wird."
+        "details": "Alle Quoten sind grobe Aggregator-Schaetzungen ohne Pre-Match-Line-Verifikation. Bei bet365 live gegencheken, bevor ein Euro gesetzt wird. Gilt fuer einzeltipps[] UND Kombi-Beine."
       },
       {
         "art": "nba_injury_report_fehlt",
-        "details": "Haliburton-Status (seit Finals-2025-Achilles) + Jokic/Edwards/Wemby/LaMelo fuer 31.12.2026 NICHT verifiziert. Ohne offiziellen NBA-Injury-Report (nba.com/referee/injury) keine Moneyline-/Spread-Tipps mit Konfidenz moeglich."
+        "details": "Wembanyama/LaMelo/Haliburton (Finals-2025-Achilles)/Banchero/Wagner/Jokic/Edwards/Murray-Status fuer 31.12.2026 NICHT verifiziert. Ohne offiziellen NBA-Injury-Report (nba.com/referee/injury) alle 3 Tipps auf wackel limitiert."
+      },
+      {
+        "art": "kombi_count_unter_target",
+        "details": "Nur 1 Kombi (Balance 6.15x) statt der normalen 4 (Safe/Balance/Risiko/Moonshot). Aus 3 wackel-Legs @ 1.75/1.90/1.85 laesst sich weder Safe (3-5x) noch Risiko (15-30x) noch Moonshot (100x+) ehrlich bauen. Zusatz-Legs mit erfundenen Quoten ohne Recherche-File waeren Halluzination - Backstop-Prinzip 'lieber klein+ehrlich als voll+halluziniert' gewaehlt."
+      },
+      {
+        "art": "backstop_struktur_fix",
+        "details": "Original-Dossier (Hauptroutine 19:00) hatte 3 spiele[] + 0 einzeltipps[] + 0 kombis[], was gegen Master-Routine-Hartregel 'Niemals mit leerem einzeltipps[] enden wenn es Spiele im Zeitfenster gibt' verstiess. Backstop hat die 3 vorhandenen wackel-Info-Tipps in einzeltipps[] gespiegelt (gleiche spiel_id/tipp_id-Referenzen, gleiche Quoten, keine neuen Behauptungen) + 1 ehrliche Balance-Kombi aus allen 3 Legs gebaut."
       }
     ],
     "lessons_generiert": [],
-    "struktur_check": "OK - spiele[] 3 NBA-Eintraege, saison_kontext 7 Pflichtfelder + quellen[] in jedem Spiel, footer mit BZgA, lessons_angewandt gefuellt, datum 2026-12-31 fuer alle anstoss, _emergency_recovery:true gesetzt."
-  }
+    "struktur_check": "OK - spiele[] 3 NBA-Eintraege, saison_kontext 7 Pflichtfelder + quellen[] in jedem Spiel, einzeltipps[] 3 Eintraege (je 1 pro Spiel), kombis[] 1 Balance (6.15x), footer mit BZgA, lessons_angewandt gefuellt, datum 2026-12-31 fuer alle anstoss, _emergency_recovery:true gesetzt, _backstop_safety_net:true gesetzt.",
+    "layer_cross_check": "Layer-1 OK (Balance-Kombi hat 1 Bein/Spiel). Layer-2 OK (Spurs Sieg ist einziges Sieg-Outcome ueber alle Kombis). Layer-3 OK (jedes Spiel nur 1x in der einzigen Kombi vertreten). Gesamtquote-Nachrechnung: 1.75 * 1.90 * 1.85 = 6.15 (exakt).",
+    "markt_mix_check": "NBA hat keine DC - validate_markt_mix-Regel-1 (max 1 DC/Spiel) nicht anwendbar. Jedes Spiel hat nur 1 Tipp -> kein Markt-Mix-Konflikt moeglich."
+  },
+  "_backstop_safety_net": true
 }
