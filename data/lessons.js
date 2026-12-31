@@ -5105,7 +5105,31 @@ window.__MIESMUSCHEL_LESSONS = {
       "kategorie": "8e Kategorie-Reality - Pass-Tag-Ehrlichkeit hielt der Pruefung stand",
       "lesson": "HR12-29-PASS2: Erstmals dokumentierter Fall, wo der Backstop-Audit (21:49 Berlin) den kompletten Pass-Tag gegenpruefte und als 'haltbar' bestaetigte. Grund der Richtigkeit retrospektiv: die 3 PL-MW18-Spiele lieferten 1x Blowout, 1x Remis, 1x 0:0 - also exakt das Varianz-Muster, das Beobachtungsliga-Status abfangen soll. Die ehrliche 0-Tipp-Linie (keine kuenstlichen Moonshot-Kombi-Konstruktionen ohne verifizierte bet365-Quoten) ist jetzt empirisch gedeckt - 0€ Einsatz schlaegt -17% ROI bei 50€ Gesamteinsatz. Pattern fuer kuenftige Pass-Tag-Entscheidungen: wenn alle verfuegbaren Spiele in Beobachtungsliga + keine 2 unabhaengigen Quoten >= 5.0 verifizierbar sind, Pass ist strategisch korrekt.",
       "bezug_spiel_id": null
+    },
+    {
+      "datum": "2026-12-30",
+      "kategorie": "8f Drehungs-Cluster - 2 echte Drehungen an einem Tag",
+      "lesson": "HR12-30-DRE1: Doppelte Drehung in PL MW18 Mittwochs-Slate: Newcastle 2:0 HT -> 2:2 Endstand (Barnes-Doppelpack kassiert, Delap 49. + Gibbs-White 62. drehen) UND Aston Villa 2:0 ab 26. Minute (Pau Torres + McGinn-Elfer) -> 2:5 gegen Liverpool nach Villa-Platzverweis in der 40. und Nyoni-Treffer in der 1.HZ-Nachspielzeit 45+8. Beide Heim-Favoriten mit Fruehfuehrung in Minute <= 26, beide verspielt in der 2.HZ. Pattern konsistent mit 29.11.-Drehungs-Clustern dieser Saison: wenn Heim-Fruehfuehrung in Beobachtungsliga PL, Vorsicht bei Half-time/Full-time-Kombis und direkten Sieg-Tipps auf Heim-Favorit. Sobald PL MW freigeschaltet: HT/FT-Kombi weiter boykottieren, DC X2 auf Auswaerts-Underdog bei Heim-Fruehfuehrungs-Risiko als Hedge-Markt beobachten.",
+      "bezug_spiel_id": "2026-12-30-avl-liv"
+    },
+    {
+      "datum": "2026-12-30",
+      "kategorie": "8g Markt-Pattern aus nicht-getippten Spielen - Ueber 2.5 in 5/7 PL-Spielen",
+      "lesson": "HR12-30-M25: Trotz Beobachtungsliga-Status (PL MW18 ROI -30.8%/30d) lieferte der Slate 5/7 Spiele >= 3 Tore: Fulham-Arsenal 3, Newcastle-Forest 4, Coventry-Brentford 4, Villa-Liverpool 7, Ipswich-Chelsea 4 - zusammen mit dem 29.12.-Slate (Hull-Leeds 5 Tore, Spurs-Brighton 2, Everton-City 0) ergibt das 7/10 PL-MW18-Spielen mit Ueber 2.5. Markt-Goldgrube 'Ueber 2.5 Tore' (aktuell 66.7% / +27.5% ROI, n=18) bleibt also auch in Beobachtungsliga PL ein strategisch tragfaehiger Markt - validate_beobachtungs_liga droppt aktuell aber alle einzeltipps unabhaengig vom Markt. Vorschlag fuer naechste Statistik-Revision: Beobachtungsliga-Filter nach Markt differenzieren (z.B. 'nur Sieg-Tipps droppen, Ueber/Unter + BTTS durchlassen'), sonst verpasst das Tool strukturelle Markt-Edges innerhalb schwacher Liga-Phasen.",
+      "bezug_spiel_id": null
+    },
+    {
+      "datum": "2026-12-30",
+      "kategorie": "8i Einwechslungs-Boost-Trigger ohne Tipp - 5 Joker-Treffer an einem Tag",
+      "lesson": "HR12-30-JOK1: Rekord-Dichte an Einwechsel-Toren im Slate: Brooks (Bournemouth 72.) + Carvalho (Brentford 87.) + Koumas (Liverpool 87.) + Wirtz (Liverpool 89.) + Joao Pedro (Chelsea 83.) - 5 Tore von Einwechselspielern in 7 Spielen. Davon insbesondere Liverpool mit 2 Joker-Toren in 2 Minuten beim 2:5 in Birmingham (Koumas aus Akademie + Wirtz als Sommer-Reset-Zugang). Pattern: in Festive-Period mit 4 Tagen Recovery rotieren Top-Teams aggressiver + Joker-Scoring-Rate steigt. Konsequenz: Volumen-Backup-Stuermer bei Festive-PL-Spielen aktiv in Torschuetzen-Jederzeit (Markt-Goldgrube 50% / +24.4%) tracken. Bei PL-MW19 (31.12.-01.01.) Rotation erwarten - Backup-Stuermer bei Top-6 (Jackson @ Villa, Welbeck @ Chelsea, Koumas @ Liverpool) als Moonshot-Kombi-Kandidat.",
+      "bezug_spiel_id": "2026-12-30-avl-liv"
+    },
+    {
+      "datum": "2026-12-30",
+      "kategorie": "8h Rotations-Pattern - DC X2 Auswaerts-Favoriten lief 7/7",
+      "lesson": "HR12-30-DCFAV: Alle 7 PL-MW18-Spiele am Mittwoch endeten mit Favoritensieg oder Favoriten-Remis: Arsenal (auswaerts 2:1), Man United (heim 2:0), Newcastle (heim Remis 2:2 - Heim-Favorit holt Punkt), Bournemouth (auswaerts 2:0), Brentford (auswaerts 3:1), Liverpool (auswaerts 5:2), Chelsea (auswaerts 4:0). DC auf Favorit haette 7/7 getroffen, DC X2 auf Auswaerts-Favorit (5 Spiele) sogar 5/5. Zusammen mit 29.12. (DC Leeds X2 OK, DC Spurs 1X + Brighton X2 OK via Remis, DC City X2 verloren) ergibt das 7/8 DC-Favorit-Hits. Problem: Beobachtungsliga PL MW18 blockt alle Einzel. Entscheidung fuer Freischaltungs-Review: wenn PL MW aus der Beobachtung rausfaellt, DC-X2-Markt auf Auswaerts-Top-6-Favorit (Quote 1.20-1.40) priorisieren, aber NICHT isoliert einzeln spielen (ROI < 1% bei solcher Quote), sondern als Safe-Kombi-Basis buendeln.",
+      "bezug_spiel_id": null
     }
   ],
-  "stand": "2026-12-30T06:06:59+00:00"
+  "stand": "2026-12-30"
 };
