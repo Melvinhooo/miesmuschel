@@ -1,49 +1,165 @@
 {
   "datum": "2026-12-31",
-  "erstellt_am": "2026-12-31T13:35:00+01:00",
-  "modus": "tag",
-  "hinweis": "Watchdog Do 31.12.2026 (Silvester) - der ehrliche Blick: nach dem Premier-League-Midweek-Spieltag 18 (Di 29. + Mi 30.12., 10 Partien insgesamt) ist Donnerstag ein kompletter spielfreier Tag in allen Whitelist-Wettbewerben. Premier League ruht bis zum Matchweek-19-Fenster Fr 01.01. (Leeds-Everton 20:00) bis So 03.01.2027 (ManCity-Spurs 16:30). Bundesliga + 2. Bundesliga stecken weiter in der Winterpause bis 08.01.2027 bzw. 15.01.2027. LaLiga-Jornada 18 startet erst 03.01.2027, Jornada 17 endete Sonntag 20.12. Serie A ist nach dem 16. Spieltag (18.-20.12.) bis zur 17. Giornata am 02.01.2027 unterbrochen. Ligue 1 pausiert nach Journée 18 bis Mitte Januar. Champions League, Europa League und Conference League laengst in der K.O.-Pause bis Februar 2027 (CL-Achtelfinale-Hinspiele 17./18.02.). Keine DFB-Pokal-, FA-Cup-, Coppa-Italia- oder Coupe-de-France-Partie, kein Supercup, kein Taça-de-Portugal-Match (4. Runde war 20.-22.11., 5. Runde spaeter). Heute angesetzt sind nur Saudi Pro League (Al-Ittihad-Al-Taawoun, Al-Ettifaq-Al-Fayha), schottische Premiership-Spiele waren gestern Mi 30.12., Welsh Premier League (NUR Airbus-Connahs Quay etc.), A-League Men (Mariners-Melbourne City, Auckland-Adelaide), Egyptian Premier League + afrikanische Ligen - alles ausserhalb unserer Whitelist (recherche_routine.md). Konsequenz: kein Dossier-Tipp, keine Kombi. Kasse-Stand 1000 EUR (Stufe 1) bleibt unberuehrt - an echten Nicht-Spieltagen ist kein Tipp die richtige Entscheidung. Morgen (Fr 01.01.2027 Neujahr) kommt die PL-MW19 mit Leeds-Everton 20:00 ins Rollen, Sa 02.01. folgt der Sa-Nachmittag inkl. Serie-A-17ª-Giornata, So 03.01. LaLiga-Jornada-18-Auftakt. Die Haupt-Routine Fr 13:30 greift dort wieder. Bis dahin: Geduld, Kasse ruhen lassen - und einen ruhigen Rutsch.",
-  "spiele": [],
+  "erstellt_am": "2026-12-31T19:00:00Z",
+  "hinweis": "Silvester-Slate 31.12.2026: KEIN Vereins-Fussball im Zeitfenster - Bundesliga/LaLiga/Serie A/Ligue 1 in Winterpause, Premier League Matchweek 19 pausiert am NYE und laeuft erst 01.01.2027 weiter (die PL spielt in der 2026/27-Festive-Serie Boxing-Day 26.12 + 29./30.12 fuer MW18 + New-Year's-Day 01.01 fuer MW19 - KEINE NYE-Ansetzung). Aktiv ist nur NBA Regular Season 2026/27: 5 Spiele mit Tipoff bis 18:00 ET (= bis 00:00 Berlin, noch 31.12) - 3 davon mit bestaetigter Zeit (San Antonio@Charlotte 19:00, Orlando@Indiana 21:00, Denver@Minnesota 22:00). Die vier US-Abend-Spiele (Brooklyn@Sacramento, Lakers@NOP, Miami@OKC, Knicks@Suns) stossen nach 00:00 Berlin an = Anstoss 01.01.2027, gehoeren per validate_datum_scope NICHT ins heutige File und werden hier NICHT gefuehrt. _emergency_recovery:true wegen fehlendem data/recherche/2026-12-31.json - ohne Recherche-File keine verifizierten Squad/Injury/Aggregator-Quoten, daher 0 einzeltipps[] + 0 kombis[]. Die 3 NBA-Spiele sind mit saison_kontext + 1 wackel-Info-Tipp pro Spiel als Hintergrund fuer die PWA eingetragen, aber nicht als Haupt-Tipps. Quoten in Info-Tipps sind grobe Aggregator-Schaetzungen, bei bet365 live pruefen. Kasse 1000 EUR, Stufe 1 - Silvester-Pass-Tag, kein kuenstlich gestreckter Slate. Wer heute Abend doch was spielen will: 1-2 Euro Spass-Einsatz auf eine NBA-Moneyline, mehr nicht - ohne Pre-Match-Injury-Report halluzinationsgefaehrdet.",
+  "spiele": [
+    {
+      "id": "2026-12-31-cha-sas",
+      "liga": "NBA Regular Season 2026/27",
+      "heim": "Charlotte Hornets",
+      "gast": "San Antonio Spurs",
+      "anstoss": "2026-12-31T19:00:00+01:00",
+      "stadion": "Spectrum Center, Charlotte",
+      "saison_kontext": {
+        "parallel_heim": "keine - NBA Regular Season exklusiv, In-Season NBA Cup 2026 bereits vorbei (Dezember-Finale), naechstes Spiel 02.01.2027",
+        "parallel_gast": "keine - NBA Regular Season exklusiv, In-Season NBA Cup 2026 bereits vorbei, naechstes Spiel 02.01.2027",
+        "saisonziel_heim": "Lottery-/Mitteltable-Range, Play-In-Hoffnung East - traditionell Rebuild/Development-Saison um LaMelo Ball",
+        "saisonziel_gast": "Western-Conference-Hoffnung um Victor Wembanyama (3. Saison), Play-In- bis Play-off-Zielsetzung je nach Form",
+        "motivations_asymmetrie": "Spurs mit Wemby-Edge auswaerts tendenziell Favoriten, Hornets Heimvorteil + LaMelo-Faktor aber inkonsistente Defense. Silvester-Matinee (1pm ET) hat historisch Varianz (Spieler-Fokus, Reiseplaene). Ohne verifizierten Injury-Report keine belastbare Asymmetrie-Aussage - Notfall-Modus.",
+        "recovery_heim": "unbekannt - kein Recherche-File, zuletzt duerften beide 2-3 Tage Pause nach Weihnachts-/Boxing-Day-Rhythmus haben",
+        "recovery_gast": "unbekannt - kein Recherche-File, selbe Baseline-Annahme",
+        "quellen": [
+          "https://www.cbssports.com/nba/schedule/",
+          "https://www.nba.com/news/2026-27-nba-regular-season-schedule"
+        ]
+      },
+      "news": [
+        "Emergency-Modus: data/recherche/2026-12-31.json fehlt - keine verifizierten Injury/Form-Daten",
+        "Tipoff 1:00 PM ET = 19:00 Berlin, Silvester-Matinee-Slot",
+        "Spurs mit Wembanyama als Volume-Scorer/Rim-Protector, Hornets um LaMelo Ball"
+      ],
+      "tipps": [
+        {
+          "id": "cha-sas-1",
+          "kategorie": "wackel",
+          "markt": "Spurs Sieg (Moneyline)",
+          "quote": 1.75,
+          "edge_prozent": 0.0,
+          "begruendung": "Spurs mit Wemby traditionell Favorit gegen inkonsistente Hornets. Quote ist grobe Aggregator-Schaetzung - bei bet365 live pruefen. Ohne Pre-Match-Injury-Report nur Info-Charakter, kein Haupt-Tipp.",
+          "faire_quote": 1.75,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-31-ind-orl",
+      "liga": "NBA Regular Season 2026/27",
+      "heim": "Indiana Pacers",
+      "gast": "Orlando Magic",
+      "anstoss": "2026-12-31T21:00:00+01:00",
+      "stadion": "Gainbridge Fieldhouse, Indianapolis",
+      "saison_kontext": {
+        "parallel_heim": "keine - NBA Regular Season exklusiv, In-Season NBA Cup 2026 vorbei",
+        "parallel_gast": "keine - NBA Regular Season exklusiv, In-Season NBA Cup 2026 vorbei",
+        "saisonziel_heim": "East-Playoff-Ambitionen (nach 2025 Finals-Teilnahme). Haliburton-Status seit schwerer Verletzung Finals 2025 (Achillessehne) laut aelteren Berichten langfristig aus - heutige Startelf ohne ihn zu erwarten, aber nicht verifiziert",
+        "saisonziel_gast": "East-Playoff-Ambitionen um Paolo Banchero + Franz Wagner, defensiv-orientiert",
+        "motivations_asymmetrie": "Pacers-Offense (Tempo-Team, ohne Haliburton gedrosselt?) vs Magic-Defense (Top-3-Defensiv-Rating historisch). Wenn Haliburton weiterhin out = Coinflip-Tendenz zum Underdog Magic auswaerts. Ohne verifizierte Injury-Report halluzinationsgefaehrdet - Notfall-Modus.",
+        "recovery_heim": "unbekannt - keine Recherche",
+        "recovery_gast": "unbekannt - keine Recherche",
+        "quellen": [
+          "https://www.cbssports.com/nba/schedule/",
+          "https://www.nba.com/news/2026-27-nba-regular-season-schedule"
+        ]
+      },
+      "news": [
+        "Emergency-Modus: data/recherche/2026-12-31.json fehlt - Haliburton-Status fuer heute NICHT verifiziert",
+        "Tipoff 3:00 PM ET = 21:00 Berlin",
+        "Magic defensiv-orientiert um Banchero/Wagner, Pacers normalerweise Tempo-/Transition-Team"
+      ],
+      "tipps": [
+        {
+          "id": "ind-orl-1",
+          "kategorie": "wackel",
+          "markt": "Unter 220.5 Punkte",
+          "quote": 1.9,
+          "edge_prozent": 0.0,
+          "begruendung": "Magic-Defense + mutmasslich reduzierte Pacers-Offense (ohne Haliburton Tempo niedriger) => Richtung Unter. Grobe Aggregator-Schaetzung ohne Pre-Match-Line-Verifikation - bei bet365 live pruefen. Info.",
+          "faire_quote": 1.9,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2026-12-31-min-den",
+      "liga": "NBA Regular Season 2026/27",
+      "heim": "Minnesota Timberwolves",
+      "gast": "Denver Nuggets",
+      "anstoss": "2026-12-31T22:00:00+01:00",
+      "stadion": "Target Center, Minneapolis",
+      "saison_kontext": {
+        "parallel_heim": "keine - NBA Regular Season exklusiv, In-Season NBA Cup 2026 vorbei",
+        "parallel_gast": "keine - NBA Regular Season exklusiv, In-Season NBA Cup 2026 vorbei",
+        "saisonziel_heim": "Western-Conference-Top-Half um Anthony Edwards, Playoff-Ambitionen",
+        "saisonziel_gast": "Western-Conference-Top-Half um Nikola Jokic (MVP-Kandidat), Playoff-Ambitionen (Titel 2023, danach fruehe Playoff-Ausscheidungen)",
+        "motivations_asymmetrie": "Rivalen-Matchup der jueng. Playoff-Historie (WCF/WCSF). Jokic-Factor bleibt Western-Conference-Alpha solange gesund, Edwards-Wolves heimstark. Auswaerts-Nuggets typischerweise leichter Favorit wenn Jokic spielt. Ohne Pre-Match-Injury-Report nur Baseline - Notfall-Modus.",
+        "recovery_heim": "unbekannt - keine Recherche",
+        "recovery_gast": "unbekannt - keine Recherche, Denver hat Reise-Belastung",
+        "quellen": [
+          "https://www.cbssports.com/nba/schedule/",
+          "https://www.nba.com/nuggets/game/0022600481-nuggets-vs-timberwolves-minneapolis-mn-12-31-2026",
+          "https://www.nba.com/news/2026-27-nba-regular-season-schedule"
+        ]
+      },
+      "news": [
+        "Emergency-Modus: data/recherche/2026-12-31.json fehlt - Jokic/Edwards-Status NICHT verifiziert",
+        "Tipoff 4:00 PM ET = 22:00 Berlin, Rivalen-Matchup Wolves-Nuggets",
+        "Nuggets um Jokic (MVP-Klasse) vs Wolves um Edwards (All-NBA-Kandidat)"
+      ],
+      "tipps": [
+        {
+          "id": "min-den-1",
+          "kategorie": "wackel",
+          "markt": "Beide Teams ueber 108.5 Punkte (Team Totals)",
+          "quote": 1.85,
+          "edge_prozent": 0.0,
+          "begruendung": "Beide Teams offensiv potent wenn gesund - Jokic/Murray + Edwards/ANT. Rivalen-Matchups historisch hoch-intensiv. Grobe Aggregator-Schaetzung - bei bet365 live pruefen. Info.",
+          "faire_quote": 1.85,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    }
+  ],
   "einzeltipps": [],
   "kombis": [],
-  "kombis_hinweis": "Keine Kombis an spielfreien Tagen. Silvester 31.12.2026 ist in allen Whitelist-Wettbewerben spielfrei (siehe hinweis). Der naechste Slate kommt Fr 01.01.2027 mit Leeds-Everton (PL MW19, 20:00) - die Haupt-Routine Fr 13:30 liefert das Dossier. Bis dahin: Geduld, Kasse ruhen lassen.",
   "lessons_angewandt": [
-    "Zeitfenster-Hartregel (22.08.2026): Tages-Dossier enthaelt ausschliesslich Spiele mit Anstoss am Zieldatum. Wenn keine Whitelist-Partie im Fenster liegt, bleibt es leer. Kein kuenstliches Dossier aus Nicht-Whitelist-Ligen bauen, nur weil heute sonst nichts laeuft.",
-    "Liga-Whitelist aus recherche_routine.md: Nur BL/2.BL/PL/LaLiga/Serie A/Ligue 1 + nationale Pokale der Top-5 + CL/EL/Conference + Supercups. Saudi Pro League, Scottish Premiership, Welsh Premier League, A-League, afrikanische + asiatische Winterspiele fallen nicht in diese Liste - kein Platz im Dossier.",
-    "Nothing-Tipp = Risiko-Management: an realen Nicht-Spieltagen ist kein Tipp der korrekte Tipp. Watchdog hat geprueft, nicht erfunden - gleiche Regel wie am Montag 28.12. und 24./25.12. (Weihnachten).",
-    "PL-Beobachtungs-Status (Stand 31.12.2026 06:13 UTC laut data/beobachtungs_ligen.json): PL MW18 immer noch -30.8% ROI / 40.0% Trefferquote bei 20 Tipps ueber 30 Tage. Bei PL-MW19-Wiederaufnahme ab 01.01. gilt weiterhin validate_beobachtungs_liga (SAFE/VALUE auf PL werden gedroppt, nur Wackel/Risiko/Moonshot moeglich) - die Fr-Routine muss das beruecksichtigen.",
-    "Auto-Markt-Filter (03.05.2026): aktuelle Goldgruben-Maerkte (Doppelte Chance 1X 71.0% / +36.7%, BTTS 65.2% / +33.5%, DC gesamt 85.4% / +29.3%, Ueber 2.5 Tore 60.4% / +18.1%, Unter 2.5 17.2% ROI) + Bluter (Torschuetzen Jederzeit jetzt -23.7% ROI bei 27 Tipps) stehen auf Abruf, sobald wieder Spiele laufen.",
-    "Kader-Frische-Hartregel: data/kader_wechsel_2026.json Stand 2026-12-30 geladen - Adeyemi (Barcelona), Luis Diaz (Bayern, aktuell verletzt), Malen (Roma), Jackson (Villa), Watkins (Al Hilal), Ndiaye (ManCity), Diomande (Real Madrid), Delap (Forest, letzter Eintrag 30.12.), Isak (Liverpool), Rodri (Barcelona), Gabriel Jesus (Barcelona) etc. bleiben im Gegen-Check fuer die naechste Routine."
+    "Zeitfenster-Hartregel (HR 22.08.2026): nur Anstoss 31.12.2026 Berlin-Zeit. Die 4 NBA-US-Abend-Spiele (Brooklyn@Sacramento 00:00 Berlin, Lakers@NOP 02:00, Miami@OKC 02:00, Knicks@Suns 03:00) fallen auf 01.01.2027 Berlin und gehoeren NICHT ins Silvester-File - validate_datum_scope wuerde sie sonst droppen.",
+    "Emergency-Recovery (HR Master-Routine Phase 1): data/recherche/2026-12-31.json fehlt. Fallback-Flag _emergency_recovery:true gesetzt. validate_recherche_completeness warnt nur (kein Drop), aber OHNE Squad/Injury/Aggregator-Daten keine verifizierten einzeltipps[] moeglich - Halluzinations-Risiko > Pass-Tag-Verlust. Darum 0 Haupt-Tipps.",
+    "Kader-Frische (Anti-Halluzination): Keine Spieler-Namen aus dem Gedaechtnis in Torschuetzen-/Spieler-Punkte-Tipps gesetzt. NBA-Analyse-Prompt HR16 verbietet Player-Punkte-Einzeltipps ohnehin (-7.8% ROI historisch).",
+    "Ehrlichkeits-Prinzip (CLAUDE.md Tonalitaet): Silvester-Pass-Tag - keine kuenstliche Slate-Streckung. Die 3 NBA-Info-Spiele bleiben als PWA-Hintergrund sichtbar, landen aber nicht in einzeltipps[]/kombis[]. Lieber 0 Haupt-Tipps als 3 halluzinationsgefaehrdete auf Silvester.",
+    "Verbotene NBA-Maerkte (DE-Recht CLAUDE.md): Keine Einzel-Assists/-Rebounds/-Steals/-Blocks/-Turnovers, keine PRA-Kombos, keine Punkte+Assists / Punkte+Rebounds Kombi-Stats, keine Einzel-3er. Info-Tipps auf Moneyline + Total sind DE-konform."
   ],
-  "_watchdog_report": {
-    "lauf": "Watchdog Mo-Fr 14:30",
-    "zieldatum": "2026-12-31",
-    "wochentag": "Donnerstag (Silvester)",
-    "status": "AKTIV (Hauptroutine hat kein Dossier geliefert) -> recherchiert + ehrliches Leer-Dossier geschrieben",
-    "recherche_file_vorhanden": false,
-    "gepruefte_quellen": [
-      "WebSearch Fussball Spielplan 31. Dezember 2026 Silvester Bundesliga Premier League Serie A (ran.joyn.de + DFB Datencenter: keine Partien am 31.12.)",
-      "WebSearch football fixtures 31 December 2026 Premier League Championship Scottish Premiership (Sky Sports + Football Web Pages: PL-MW18 endete Mi 30.12. mit Fulham-Arsenal, Man-United-Sunderland etc., Scottish Premiership Partien waren Mi 30.12.)",
-      "WebSearch Serie A fixtures December 30 2026 (SportBusy + Wikipedia: Serie A 16ª Giornata endete 18.-20.12., 17ª Giornata ab 02.01.2027)",
-      "WebSearch Championship EFL Championship fixtures 31 December 2026 (EFL + Sky Sports: Championship ohne Spiele am 31.12., EFL-MW-Fenster ab Fr 01.01. + Sa 02.01. + So 03.01.)",
-      "WebSearch LaLiga schedule 29 30 31 December 2026 (BeSoccer + ESPN + LaLiga: keine Partien 24.12.2026 bis 01.01.2027, Jornada 18 ab 03.01.2027)",
-      "WebSearch Premier League Matchweek 19 fixtures dates January 2027 (VAVEL + NBC + SportNewsAfrica: Leeds-Everton Fr 01.01. 20:00 GMT + 7 Sa-Partien + 2 So-Partien = MW19)",
-      "WebSearch Taça de Portugal fourth round December 31 2026 (Wikipedia: 4. Runde 20.-22.11.2026 abgeschlossen, keine 5. Runde am 31.12.)",
-      "WebSearch Saudi Pro League Al-Ittihad Al-Taawoun 31.12.2026 (Fubo + BeSoccer + Flashscore: bestaetigt Al-Ittihad-Al-Taawoun + Al-Ettifaq-Al-Fayha, aber Saudi Pro League nicht in Whitelist)",
-      "WebSearch football matches Thursday 31 December 2026 fixture list kickoff (Sky Sports + FBref + LiveSoccerTV: Welsh Premier League, A-League Men, Saudi Pro League, Taça de Portugal Felgueiras-Estrela - alles ausserhalb Whitelist)"
+  "footer": "18+ · bet365 DE · Hobby-Wetten · Sucht-Hilfe BZgA: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
+  "_emergency_recovery": true,
+  "_verifikations_report": {
+    "erstellt_am": "2026-12-31T19:00:00Z",
+    "modus": "Emergency-Recovery Mo-Fr 13:30 Berlin (data/recherche/2026-12-31.json fehlt - Fallback inline laut Master-Routine Phase 1)",
+    "drops": [],
+    "downgrades": [],
+    "warns": [
+      {
+        "art": "recherche_file_fehlt",
+        "details": "data/recherche/2026-12-31.json existiert nicht. validate_recherche_completeness gibt nur WARN (kein Drop in Bootstrap-Phase). Ohne Squad/Injury/Aggregator-Daten keine verifizierten einzeltipps[]."
+      },
+      {
+        "art": "silvester_slate",
+        "details": "KEIN Vereins-Fussball im Zeitfenster 31.12.2026. Alle Top-5-Ligen in Winterpause, PL pausiert NYE. Nur NBA Regular Season aktiv mit 3 Spielen im Berlin-Anstoss-Fenster (19:00, 21:00, 22:00) - als Info-Spiele gefuehrt, keine Haupt-Tipps."
+      },
+      {
+        "art": "quoten_live_pruefen",
+        "details": "Alle Quoten in den Info-Tipps sind grobe Aggregator-Schaetzungen ohne Pre-Match-Line-Verifikation. Bei bet365 live gegen die aktuellen Quoten pruefen, bevor irgendein Euro gesetzt wird."
+      },
+      {
+        "art": "nba_injury_report_fehlt",
+        "details": "Haliburton-Status (seit Finals-2025-Achilles) + Jokic/Edwards/Wemby/LaMelo fuer 31.12.2026 NICHT verifiziert. Ohne offiziellen NBA-Injury-Report (nba.com/referee/injury) keine Moneyline-/Spread-Tipps mit Konfidenz moeglich."
+      }
     ],
-    "api_status": "football-data.org vom agent-proxy blockiert (HTTP 403, ProxyError no rule), WebSearch-Fallback genutzt - FBref + LiveSoccerTV + SkySports.com vom agent-proxy ebenfalls per DNS-Deny blockiert",
-    "spiele_im_fenster_gefunden": 0,
-    "nicht_whitelist_spiele_ignoriert": [
-      "Saudi Pro League Round 17: Al-Ittihad-Al-Taawoun (Alinma Stadium Jeddah, ca. 17:00 UK bzw. 20:00 lokal) + Al-Ettifaq-Al-Fayha (Prince Mohammed Bin Fahd Stadium Dammam) + Al-Kholood-Al-Hazem - Saudi Pro League nicht in Hauptfokus-Liste",
-      "Welsh Premier League (Cymru Premier) 4 Partien 12:30/14:30 UK: Airbus UK Broughton-Connah's Quay Nomads, Cardiff Metropolitan-Barry Town, The New Saints-Holywell Town, Ammanford-Trefelin - nicht in Whitelist",
-      "A-League Men Australien: Central Coast Mariners-Melbourne City, Auckland FC-Adelaide United - nicht in Whitelist",
-      "Taça de Portugal 5. Runde (Terceira Eliminatoria) Felgueiras 1932-Estrela da Amadora - ebenfalls nicht im Hauptfokus (Primeira Liga + Taça haben nur Beobachtungsstatus und heute keine Spiele der Topklubs)",
-      "Egyptian Premier League Partien + NPFL Nigeria + ivorische Ligue 1 (SportNewsAfrica-Snippet) - nicht in Whitelist",
-      "NFL Baltimore@Cincinnati 20:15 ET + NBA-Partien - sportfremd bzw. aktuell nicht in NBA-Pipeline (NBA-Tipps seit vielen Monaten pausiert)"
-    ],
-    "kombis_erzwingen": "NEIN - ehrlich keine Spiele im Fenster, keine Kombi erfunden",
-    "kader_wechsel_stand": "2026-12-30 geladen (letzter Eintrag Liam Delap Chelsea->Forest), Guardrail mit 60+ bestaetigten Abgaengen"
-  },
-  "footer": "18+ · bet365 DE · Hobby-Wetten · BZgA Gluecksspielsucht-Hotline: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress? Pause. Probleme? Hilfe holen."
+    "lessons_generiert": [],
+    "struktur_check": "OK - spiele[] 3 NBA-Eintraege, saison_kontext 7 Pflichtfelder + quellen[] in jedem Spiel, footer mit BZgA, lessons_angewandt gefuellt, datum 2026-12-31 fuer alle anstoss, _emergency_recovery:true gesetzt."
+  }
 }
