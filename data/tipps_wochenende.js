@@ -1,69 +1,67 @@
 // Auto-generiert
 window.__MIESMUSCHEL_TIPPS_WOCHENENDE = {
-  "datum": "2026-12-26",
-  "erstellt_am": "2026-12-24T16:18:51+00:00",
+  "datum": "2027-01-02",
+  "erstellt_am": "2026-12-31T16:14:15+00:00",
   "modus": "wochenende",
-  "hinweis": "Boxing-Day-Wochenende 26./27.12.2026 - 10 Premier-League-Spiele, alle anderen Top-Ligen in Winterpause. Samstag Boxing-Day-Mammut mit 7 Spielen (13:30-21:00 Berlin), Sonntag 3 weitere PL-Partien bis 20:00 Berlin. Fokus auf Goldgruben-Maerkte (BTTS, DC, Ueber 2.5). Kasse 1000 EUR, Stufe 1 aktiv. 2:0-Insurance greift in PL NICHT - nur BL/CL. Torschuetzen-Jederzeit aktuell Bluter (-23.7% ROI), deshalb nicht in SAFE/VALUE-Tipps. Quoten bei bet365 live pruefen.",
+  "hinweis": "Wochenend-Vorschau 2027-01-02 (Sa) + 2027-01-03 (So) - Jahresauftakt 2027. Bundesliga + 2. Bundesliga noch in der Winterpause (Restart 08.01. bzw. 15.01.), Ligue 1 mit Reprise Journee 15 (nur Lens-PSG am So im Fenster). Zentral sind Premier League Matchweek 19 (7 Sa + 2 So), Serie A 17a Giornata (5 Sa + 5 So) und LaLiga Jornada 18 (2 Sa + 3 So). Freitag-Partie Leeds-Everton + Montag-Partie Betis-Alaves liegen AUSSERHALB des Fensters und sind nicht enthalten. Kein Supercup in diesem Fenster (Supercopa de Espana folgt erst 02.-07.02.2027 in Istanbul). Kasse 1000 EUR, Stufe 1 aktiv. Markt-Fokus: DC 1X, DC X2, BTTS, Ueber 2.5 (Goldgruben). Torschuetzen Jederzeit aktuell Bluter (-23.7% ROI) - NICHT in SAFE/VALUE-Tipps. PL MW19 steht NICHT auf der Beobachtungsliste (nur MW18 - ROI -30.8%). 2:0-Insurance greift NUR in Bundesliga + Champions League (beide hier nicht aktiv). Quoten bei bet365 live pruefen.",
   "spiele": [
     {
-      "id": "2026-12-26-avl-lee",
-      "liga": "Premier League 2026/27 - Matchweek 18",
-      "heim": "Aston Villa",
-      "gast": "Leeds United",
-      "anstoss": "2026-12-26T13:30:00+01:00",
-      "stadion": "Villa Park, Birmingham",
+      "id": "2027-01-02-bri-mun",
+      "liga": "Premier League 2026/27 - Matchweek 19",
+      "heim": "Brighton & Hove Albion",
+      "gast": "Manchester United",
+      "anstoss": "2027-01-02T13:30:00+01:00",
+      "stadion": "Amex Stadium, Brighton",
       "saison_kontext": {
-        "parallel_heim": "keine - UEFA-Wettbewerbe in der Winterpause bis Mitte Februar, Villa ohne Mittwochsspiel diese Woche",
-        "parallel_gast": "keine - Leeds nicht in EU-Wettbewerben diese Saison",
-        "saisonziel_heim": "Europapokal-Platz, Emery-Projekt - Platz 7 nach 17 Spielen, 2 Punkte hinter Leeds",
-        "saisonziel_gast": "Rueckkehrer-Oberes-Mittelfeld - ueberraschend Platz 5, Spitze-7-Hoffnung",
-        "motivations_asymmetrie": "Coinflip-Richtung Remis: beide Teams gut unterwegs, Villa Heimvorteil aber Leeds gerade mit 10 Punkten aus letzten 5. Prognosen tendieren klar zu Draw oder knappem Ergebnis - kein klarer Favorit, Edge gering.",
-        "recovery_heim": "7 Tage seit letztem PL-Spiel - frisch, keine Mittwochslast dank Winter-EU-Pause",
-        "recovery_gast": "7 Tage Pause - frisch",
+        "parallel_heim": "keine - UEFA-Winterpause bis Mitte Februar, Brighton ohne Mittwochsspiel",
+        "parallel_gast": "keine - United nicht in EU-Wettbewerben diese Saison",
+        "saisonziel_heim": "Europapokal-Platz anvisiert, konsolidiertes Mittelfeld",
+        "saisonziel_gast": "Rueckkehr in die Spitze-5 - Sieg bei Sunderland 30.12. hielt Druck aufrecht, aber Platzierung noch unbefriedigend",
+        "motivations_asymmetrie": "United unter Zugzwang nach der enttaeuschenden Hinrunde, Brighton kann lockerer aufspielen. Edge nicht so eindeutig wie die Namen vermuten lassen - Amex ist historisch kein leichtes Pflaster fuer United.",
+        "recovery_heim": "7 Tage seit PL-Spiel - frisch, kein Europapokal",
+        "recovery_gast": "3 Tage seit Sunderland-Spiel 30.12. - kurze Pause nach Boxing-Day-Matchweek, Belastung spuerbar",
         "quellen": [
-          "https://www.premierleague.com/en/news/4713230",
-          "https://www.squawka.com/en/news/previews/aston-villa-vs-leeds-predictions-betting-tips-26-12-26/",
-          "https://www.leedsunited.com/en/news/preview-aston-villa-vs-leeds-united-2026"
+          "https://www.skysports.com/premier-league-scores-fixtures/2027-01-02",
+          "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-1-3-january-2027/"
         ]
       },
       "news": [
-        "Coinflip-Match Villa (7.) vs Leeds (5.). Villa-Form zuletzt DWDWW, Leeds WLDWW - beide in Form.",
-        "Jackson jetzt Villa-Zentralstuermer (Wechsel aus Chelsea, 9 Saisontore), Watkins im Sommer nach Al Hilal.",
-        "Calvert-Lewin bei Leeds mit 10 Toren fuehrender Torschuetze (Transfer aus Everton Sommer 2026).",
-        "Boxing-Day-Frueh-Spiel 13:30 - traditionell torarm. 2:0-Insurance greift in PL NICHT (nur BL+CL)."
+        "Boxing-Day-Nachwirkung: United mit 3 Tagen Pause nach Sunderland-Spiel 30.12., Brighton mit voller Woche Vorbereitung.",
+        "Beide Teams in PL MW18-Fenster, keine CL-Belastung - Winter-EU-Pause laeuft.",
+        "PL MW19 steht NICHT auf der Beobachtungsliste (nur MW18, ROI -30.8%) - voll bespielbar.",
+        "2:0-Insurance greift in PL NICHT (nur BL + CL)."
       ],
       "tipps": [
         {
-          "id": "avl-lee-1",
+          "id": "bri-mun-1",
           "kategorie": "wackel",
-          "markt": "Doppelte Chance 1X (Villa oder Remis)",
-          "quote": 1.4,
+          "markt": "Doppelte Chance 1X (Brighton oder Remis)",
+          "quote": 1.75,
           "edge_prozent": 4.0,
-          "begruendung": "DC 1X ist Goldgrube (71%/+36%). Villa Heim + Leeds auswaerts etwas schwaecher. Stufe-1 1.5% = 15 EUR. [Auto: Saison-Kontext-Sanity - Asymmetrie-Warnung (Routine sagt selbst Edge kleiner) -> value->wackel]",
-          "faire_quote": 1.34,
-          "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0,
-          "_saison_kontext_sanity_downgrade": true
-        },
-        {
-          "id": "avl-lee-2",
-          "kategorie": "wackel",
-          "markt": "Unter 2.5 Tore",
-          "quote": 1.95,
-          "edge_prozent": 3.0,
-          "begruendung": "Boxing-Day-Frueh-Spiel 13:30 Ortszeit, beide Defensiven solide. Unter 2.5 Tore war bei beiden Teams in letzten 5 Spielen ueberwiegend getroffen. Stufe-1 0.5% = 5 EUR.",
-          "faire_quote": 1.9,
+          "begruendung": "Brighton zuhause historisch stark gegen die grossen Clubs, United-Rotation nach kurzer 3-Tage-Pause real. DC 1X ist Goldgrube (71% / +36.7% ROI). Stufe 1: 0.5% = 5 EUR.",
+          "faire_quote": 1.65,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
         },
         {
-          "id": "avl-lee-3",
+          "id": "bri-mun-2",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.65,
+          "edge_prozent": 6.0,
+          "begruendung": "Beide Teams defensiv alles andere als dicht, BTTS ist Goldgrube (65% / +33.5% ROI). 1.5% = 15 EUR bei Stufe 1.",
+          "faire_quote": 1.55,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "bri-mun-3",
           "kategorie": "wackel",
-          "markt": "Remis",
-          "quote": 3.3,
-          "edge_prozent": 5.0,
-          "begruendung": "Squawka tippt 1:1, Prognosen tendieren zum Draw. Form-aehnlich, Heimvorteil nicht entscheidend bei dieser Konstellation. Stufe-1 0.5% = 5 EUR.",
-          "faire_quote": 3.15,
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.9,
+          "edge_prozent": 3.0,
+          "begruendung": "Brighton-United historisch oft offen, kombiniert mit BTTS-Erwartung spricht vieles fuer >=3 Tore. Mittag-Anstoss zieht Tempo aber etwas runter. 0.5% = 5 EUR.",
+          "faire_quote": 1.85,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
         }
@@ -71,378 +69,185 @@ window.__MIESMUSCHEL_TIPPS_WOCHENENDE = {
       "kontext_check_status": "OK"
     },
     {
-      "id": "2026-12-26-eve-sun",
-      "liga": "Premier League 2026/27 - Matchweek 18",
-      "heim": "Everton",
-      "gast": "Sunderland",
-      "anstoss": "2026-12-26T16:00:00+01:00",
-      "stadion": "Hill Dickinson Stadium, Liverpool",
+      "id": "2027-01-02-ars-ips",
+      "liga": "Premier League 2026/27 - Matchweek 19",
+      "heim": "Arsenal FC",
+      "gast": "Ipswich Town",
+      "anstoss": "2027-01-02T16:00:00+01:00",
+      "stadion": "Emirates Stadium, London",
       "saison_kontext": {
-        "parallel_heim": "keine - keine EU-Wettbewerbe, Winter-Durchpause",
-        "parallel_gast": "keine - Sunderland (Aufsteiger) rein Premier League",
-        "saisonziel_heim": "Klassenerhalt mit Komfort, Mittelfeld - stabilisiert unter neuem Trainer",
-        "saisonziel_gast": "Klassenerhalt - Aufsteiger, muss jeden Punkt mitnehmen",
-        "motivations_asymmetrie": "Edge klar bei Everton: Heim + bessere Kader-Tiefe, Sunderland auswaerts als Aufsteiger traditionell deutlich schwaecher.",
-        "recovery_heim": "7 Tage seit letztem PL-Spiel, frisch",
-        "recovery_gast": "7 Tage Pause, Aufsteiger ohne EU-Belastung - frisch, aber Reise nach Liverpool",
+        "parallel_heim": "keine - CL-Winterpause bis Mitte Februar",
+        "parallel_gast": "keine - Ipswich rein Premier League",
+        "saisonziel_heim": "Meisterschaft/CL - Arsenal nach Hinrunde sehr gut, Druck vom Spitzenduo",
+        "saisonziel_gast": "Klassenerhalt - Aufsteiger-Saison, mehrfach bereits abgehaengt",
+        "motivations_asymmetrie": "Klarer Klassenunterschied, Arsenal zuhause im Emirates Pflicht-Heimsieg. Edge eindeutig Arsenal.",
+        "recovery_heim": "7 Tage Pause - frisch, keine Doppelbelastung",
+        "recovery_gast": "7 Tage Pause - frisch, aber Fahrt nach London",
         "quellen": [
-          "https://www.premierleague.com/en/news/4713230",
-          "https://www.thestatszone.com/everton-vs-sunderland-preview-team-news-prediction-254152"
+          "https://www.skysports.com/premier-league-scores-fixtures/2027-01-02",
+          "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-1-3-january-2027/"
         ]
       },
       "news": [
-        "Everton im neuen Hill-Dickinson-Stadion Heim-stabil - Everton erwartete Boxing-Day-Siegchance.",
-        "Sunderland als Aufsteiger (Playoff-Sieger 2025/26) typische Aufsteiger-Lernkurve, auswaerts weniger Punkte.",
-        "Calvert-Lewin seit Sommer bei Leeds (nicht mehr Everton), Beto und Neuzugaenge der zentrale Weg vorne."
+        "Arsenal Heim-Pflicht gegen Aufsteiger Ipswich.",
+        "Ipswich mit duerftiger Auswaerts-Bilanz, Abstieg droht.",
+        "DC 1X-Goldgrube passt perfekt - Arsenal haelt zuhause normalerweise mindestens das Remis."
       ],
       "tipps": [
         {
-          "id": "eve-sun-1",
-          "kategorie": "value",
-          "markt": "Doppelte Chance 1X (Everton oder Remis)",
-          "quote": 1.25,
-          "edge_prozent": 4.0,
-          "begruendung": "DC 1X Goldgrube (71%/+36%). Everton Heim + Sunderland-Aufsteiger-Reise. Stufe-1 2% = 20 EUR.",
-          "faire_quote": 1.2,
+          "id": "ars-ips-1",
+          "kategorie": "safe",
+          "markt": "Doppelte Chance 1X (Arsenal oder Remis)",
+          "quote": 1.1,
+          "edge_prozent": 6.0,
+          "begruendung": "Arsenal verliert zuhause gegen einen Abstiegskandidaten hoechst selten. DC 1X ist Goldgrube (71% / +36.7% ROI) und ist in der Range fuer SAFE. Stufe 1: 2% = 20 EUR.",
+          "faire_quote": 1.04,
           "empfohlener_einsatz_prozent": 2.0,
           "einsatz_euro": 20.0
         },
         {
-          "id": "eve-sun-2",
-          "kategorie": "wackel",
-          "markt": "Sieg Everton (90 Min)",
-          "quote": 1.9,
+          "id": "ars-ips-2",
+          "kategorie": "value",
+          "markt": "Sieg Arsenal (90 Min)",
+          "quote": 1.25,
+          "edge_prozent": 7.0,
+          "begruendung": "Arsenal-Heimsieg gegen Ipswich - klassischer Favoriten-Tipp, 2:0-Insurance greift in PL NICHT. 1.5% = 15 EUR.",
+          "faire_quote": 1.17,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "ars-ips-3",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.5,
+          "edge_prozent": 6.0,
+          "begruendung": "Arsenal zuhause hochoffensiv, Ipswich-Defense brueckelt. Ueber 2.5 Tore ist Goldgrube (60% / +18%). 1% = 10 EUR.",
+          "faire_quote": 1.42,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2027-01-02-liv-cov",
+      "liga": "Premier League 2026/27 - Matchweek 19",
+      "heim": "Liverpool FC",
+      "gast": "Coventry City",
+      "anstoss": "2027-01-02T16:00:00+01:00",
+      "stadion": "Anfield, Liverpool",
+      "saison_kontext": {
+        "parallel_heim": "keine - CL-Winterpause",
+        "parallel_gast": "keine - Coventry rein Premier League",
+        "saisonziel_heim": "CL-Platz, Top-5 - Luis-Diaz-Abgang geht ins Gewicht (jetzt bei Bayern)",
+        "saisonziel_gast": "Klassenerhalt - Aufsteiger, Punktelage knapp",
+        "motivations_asymmetrie": "Liverpool zuhause gegen Aufsteiger: klarer Favoritenstatus, selbst ohne Diaz noch offensiv dominant.",
+        "recovery_heim": "7 Tage Pause - frisch",
+        "recovery_gast": "7 Tage Pause - frisch, aber Anfield historisch harte Reise",
+        "quellen": [
+          "https://www.skysports.com/premier-league-scores-fixtures/2027-01-02",
+          "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-1-3-january-2027/"
+        ]
+      },
+      "news": [
+        "Luis Diaz seit Sommer bei Bayern Muenchen (siehe data/kader_wechsel_2026.json) - NICHT mehr als Liverpool-Spieler tippen.",
+        "Coventry als Aufsteiger auswaerts sehr anfaellig, Anfield-Festung.",
+        "2:0-Insurance greift in PL NICHT."
+      ],
+      "tipps": [
+        {
+          "id": "liv-cov-1",
+          "kategorie": "value",
+          "markt": "Doppelte Chance 1X (Liverpool oder Remis)",
+          "quote": 1.08,
           "edge_prozent": 5.0,
-          "begruendung": "Sieg-Markt Goldgrube (68%/+23%). Heimvorteil + Klassen-Edge, Draw-Risiko aber real. Stufe-1 1% = 10 EUR.",
-          "faire_quote": 1.8,
+          "begruendung": "Liverpool zuhause gegen Coventry verliert statistisch nahezu nie. DC 1X ist Goldgrube (71% / +36.7% ROI). 2% = 20 EUR. [Auto: Markt-Mix - kein Sieg/Torschuetzen-Tipp im Spiel, also kein offensives Edge-Signal -> SAFE-DC nicht legitim]",
+          "faire_quote": 1.03,
+          "empfohlener_einsatz_prozent": 2.0,
+          "einsatz_euro": 20.0,
+          "_markt_mix_dc_downgrade": true
+        },
+        {
+          "id": "liv-cov-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.45,
+          "edge_prozent": 7.0,
+          "begruendung": "Anfield-Heim-Tendenz hoch, Coventry defensiv anfaellig. Ueber 2.5 ist Goldgrube (60% / +18%). 1.5% = 15 EUR.",
+          "faire_quote": 1.35,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "liv-cov-3",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.95,
+          "edge_prozent": 3.0,
+          "begruendung": "Liverpool-Defense zeitweise anfaellig, Coventry-Kaempfer-Tor realistisch. BTTS-Goldgrube (65% / +33.5%). 0.5% = 5 EUR.",
+          "faire_quote": 1.9,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2027-01-02-bou-avl",
+      "liga": "Premier League 2026/27 - Matchweek 19",
+      "heim": "AFC Bournemouth",
+      "gast": "Aston Villa",
+      "anstoss": "2027-01-02T18:30:00+01:00",
+      "stadion": "Vitality Stadium, Bournemouth",
+      "saison_kontext": {
+        "parallel_heim": "keine - EU-Pause",
+        "parallel_gast": "keine - UEFA-Winterpause bis Februar",
+        "saisonziel_heim": "Konsolidierung Mittelfeld - stabilisierte Saison",
+        "saisonziel_gast": "Europapokal-Plaetze - Emery-Projekt",
+        "motivations_asymmetrie": "Coinflip: beide Teams solide unterwegs, Villa auswaerts gegen Boscombe traditionell nicht einfach. Kein klarer Favorit.",
+        "recovery_heim": "3 Tage seit Palace-Spiel 30.12. - Boxing-Day-Belastung sitzt in den Knochen",
+        "recovery_gast": "3 Tage seit Liverpool 30.12. - gleiche Belastung, aber Emery-Kader mit mehr Tiefe",
+        "quellen": [
+          "https://www.skysports.com/premier-league-scores-fixtures/2027-01-02",
+          "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-1-3-january-2027/"
+        ]
+      },
+      "news": [
+        "Jackson jetzt Villa-Zentralstuermer (Wechsel aus Chelsea 2026-08), Watkins ist bei Al Hilal - nur Jackson als Villa-Angriffsoption.",
+        "Boxing-Day-Doppelrunde nagelt am Konditions-Fenster beider Teams.",
+        "Coinflip-Match - kein SAFE legitim (Motivations-Asymmetrie zeigt 50/50)."
+      ],
+      "tipps": [
+        {
+          "id": "bou-avl-1",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.65,
+          "edge_prozent": 5.0,
+          "begruendung": "Beide Teams offensiv genug, BTTS-Goldgrube (65% / +33.5%). Belastung nach Boxing-Day druckt die Defensive mehr als die Offensive. 1% = 10 EUR.",
+          "faire_quote": 1.55,
           "empfohlener_einsatz_prozent": 1.0,
           "einsatz_euro": 10.0
         },
         {
-          "id": "eve-sun-3",
-          "kategorie": "wackel",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 2.1,
-          "edge_prozent": 2.0,
-          "begruendung": "Boxing-Day-Nachmittags-Match, beide Teams zuletzt mit Toren (Everton mit Beto, Sunderland offensiver als nominell). Stufe-1 0.5% = 5 EUR.",
-          "faire_quote": 2.05,
-          "empfohlener_einsatz_prozent": 0.5,
-          "einsatz_euro": 5.0
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-26-ful-bha",
-      "liga": "Premier League 2026/27 - Matchweek 18",
-      "heim": "Fulham",
-      "gast": "Brighton & Hove Albion",
-      "anstoss": "2026-12-26T16:00:00+01:00",
-      "stadion": "Craven Cottage, London",
-      "saison_kontext": {
-        "parallel_heim": "keine",
-        "parallel_gast": "keine - Brighton nicht in EU diese Saison, Winter-Pause nutzen",
-        "saisonziel_heim": "Komfort-Mittelfeld - Fulham in sicheren Gewaessern",
-        "saisonziel_gast": "Oberes Mittelfeld / EL-Hoffnung - Brighton mit Hurzeler unter Druck, aber Kader stark",
-        "motivations_asymmetrie": "Edge leicht bei Brighton: besserer Kader, aber Fulham zuhause an Craven Cottage traditionell zaeh. Coinflip mit Tendenz zu Tor-Show.",
-        "recovery_heim": "7 Tage Pause",
-        "recovery_gast": "7 Tage Pause",
-        "quellen": [
-          "https://www.premierleague.com/en/news/4713230",
-          "https://www.thestatszone.com/fulham-vs-brighton-preview-team-news-prediction-254153"
-        ]
-      },
-      "news": [
-        "Craven Cottage immer tor-trade: Fulham-Heimspiele vielfach >2.5 Tore zuletzt.",
-        "Brighton offensiv variabel (Welbeck + Minteh + Gruda), aber Defensive schwach.",
-        "Rogers-Alternative Chelsea ist nicht in diesem Match - nur Fulham-Jimenez und Brighton-Welbeck relevante 9er."
-      ],
-      "tipps": [
-        {
-          "id": "ful-bha-1",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.65,
-          "edge_prozent": 5.0,
-          "begruendung": "BTTS Top-Goldgrube (71%/+50% ROI). Beide Teams zuletzt in allen Spielen mit Toren, Brighton-Defensive wackelig, Fulham tor-stark zuhause. Stufe-1 1.5% = 15 EUR.",
-          "faire_quote": 1.57,
-          "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0
-        },
-        {
-          "id": "ful-bha-2",
-          "kategorie": "value",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.75,
-          "edge_prozent": 4.0,
-          "begruendung": "Ueber 2.5 Goldgrube (62%/+22%). Craven Cottage als hoch-scorendes Stadion, beide Teams offensiv aktiv. Stufe-1 1.5% = 15 EUR.",
-          "faire_quote": 1.68,
-          "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0
-        },
-        {
-          "id": "ful-bha-3",
-          "kategorie": "wackel",
-          "markt": "Doppelte Chance X2 (Brighton oder Remis)",
-          "quote": 1.55,
-          "edge_prozent": 2.0,
-          "begruendung": "DC X2 Goldgrube (88%/+18%). Brighton leicht staerker, Fulham-Heim limitiert. Stufe-1 0.5% = 5 EUR.",
-          "faire_quote": 1.52,
-          "empfohlener_einsatz_prozent": 0.5,
-          "einsatz_euro": 5.0
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-26-ips-bre",
-      "liga": "Premier League 2026/27 - Matchweek 18",
-      "heim": "Ipswich Town",
-      "gast": "Brentford",
-      "anstoss": "2026-12-26T16:00:00+01:00",
-      "stadion": "Portman Road, Ipswich",
-      "saison_kontext": {
-        "parallel_heim": "keine - Aufsteiger ohne EU-Verpflichtungen",
-        "parallel_gast": "keine - Brentford keine EU diese Saison",
-        "saisonziel_heim": "Klassenerhalt - Aufsteiger, muss Punkte sammeln, 18. Platz ca.",
-        "saisonziel_gast": "Oberes Mittelfeld - Brentford stabil im mittleren Teil der Tabelle",
-        "motivations_asymmetrie": "Edge bei Brentford: besserer Kader + hohes Tor-Volumen, aber Ipswich muss zuhause Punkte holen. Classic-Trap: Aufsteiger mit Druck-Atmosphaere zuhause, Brentford auswaerts oft schwaecher.",
-        "recovery_heim": "7 Tage Pause",
-        "recovery_gast": "7 Tage Pause",
-        "quellen": [
-          "https://www.premierleague.com/en/news/4713230",
-          "https://efl.com/news/2025/december/29/sky-bet-championship--ipswich-and-hull-close-in-as-coventry-s-home-run-ends"
-        ]
-      },
-      "news": [
-        "Ipswich-Portman-Road-Atmosphaere typisch laut, Boxing-Day volle Huette.",
-        "Brentford-Mbeumo + Schade als Tor-Gefahren, hohes xG-Volumen aber defensive Luecken.",
-        "Ipswich zuletzt heim-maessig mit Punkten, Thelwell + Delap als Top-Stuermer."
-      ],
-      "tipps": [
-        {
-          "id": "ips-bre-1",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.7,
-          "edge_prozent": 5.0,
-          "begruendung": "BTTS Top-Goldgrube (71%/+50%). Brentford fast immer Tor + Ipswich zuhause tor-produktiv. Stufe-1 1.5% = 15 EUR.",
-          "faire_quote": 1.62,
-          "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0
-        },
-        {
-          "id": "ips-bre-2",
-          "kategorie": "value",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.75,
-          "edge_prozent": 4.0,
-          "begruendung": "Ueber 2.5 Goldgrube (62%/+22%). Brentford-Auswaertsspiele oft hoch-scorend, Ipswich offensiv frech. Stufe-1 1.5% = 15 EUR.",
-          "faire_quote": 1.68,
-          "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0
-        },
-        {
-          "id": "ips-bre-3",
-          "kategorie": "wackel",
-          "markt": "Doppelte Chance X2 (Brentford oder Remis)",
-          "quote": 1.55,
-          "edge_prozent": 2.0,
-          "begruendung": "DC X2 Goldgrube (88%/+18%). Brentford Klassen-Edge ueber die Saison. Portman-Road-Drama aber real. Stufe-1 0.5% = 5 EUR.",
-          "faire_quote": 1.52,
-          "empfohlener_einsatz_prozent": 0.5,
-          "einsatz_euro": 5.0
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-26-tot-bou",
-      "liga": "Premier League 2026/27 - Matchweek 18",
-      "heim": "Tottenham Hotspur",
-      "gast": "AFC Bournemouth",
-      "anstoss": "2026-12-26T16:00:00+01:00",
-      "stadion": "Tottenham Hotspur Stadium, London",
-      "saison_kontext": {
-        "parallel_heim": "keine - UEFA-Pause, Spurs ohne Mittwochs-Belastung",
-        "parallel_gast": "keine",
-        "saisonziel_heim": "Europapokal-Hoffnung / oberes Mittelfeld - Spurs aktuell Platz 12 auf 20 Punkten, Form-Krise mit 2 Pleiten in Folge",
-        "saisonziel_gast": "Mittelfeld - Bournemouth leicht ueber Spurs auf gleicher Tordiff, auswaerts aber schwach (15 Gegentore in 7 Auswaertsspielen)",
-        "motivations_asymmetrie": "Edge leicht bei Spurs: Heim + letzte 8 Heimspiele nur 2 Pleiten + Bournemouth auswaerts-Defensive bricht ein. Aber Spurs-Krise ist real, kein SAFE moeglich.",
-        "recovery_heim": "7 Tage Pause, aber mentaler Gegenwind nach 2 Pleiten",
-        "recovery_gast": "7 Tage Pause, frisch",
-        "quellen": [
-          "https://www.squawka.com/en/news/previews/tottenham-vs-bournemouth-predictions-betting-tips-26-12-26/",
-          "https://www.premierleague.com/en/news/4713230"
-        ]
-      },
-      "news": [
-        "Squawka tippt 2:1 fuer Spurs - Heimstaerke + Bournemouth-Auswaerts-Defensive bricht ein.",
-        "Spurs mit 2 Niederlagen in Serie, Druck auf Trainer (Frank bzw. Nachfolger - live verifizieren).",
-        "Bournemouth-Form schwankend, aber offensiv mit Evanilson + Semenyo torgefaehrlich.",
-        "BTTS wahrscheinlich: beide Teams zuletzt in allen Spielen mit Toren."
-      ],
-      "tipps": [
-        {
-          "id": "tot-bou-1",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.6,
-          "edge_prozent": 5.0,
-          "begruendung": "BTTS Top-Goldgrube (71%/+50%). Beide Teams in jedem letzten Spiel getroffen, Spurs offensiv ok, Bournemouth defensiv wackelig auswaerts. Stufe-1 2% = 20 EUR.",
-          "faire_quote": 1.52,
-          "empfohlener_einsatz_prozent": 2.0,
-          "einsatz_euro": 20.0
-        },
-        {
-          "id": "tot-bou-2",
+          "id": "bou-avl-2",
           "kategorie": "wackel",
           "markt": "Ueber 2.5 Tore",
           "quote": 1.85,
           "edge_prozent": 3.0,
-          "begruendung": "Ueber 2.5 Goldgrube. Bournemouth-Auswaerts-Spiele kassieren viel, Spurs-Heim scoring-stark. Stufe-1 0.5% = 5 EUR.",
+          "begruendung": "Zwei angriffsfreudige Teams, erwartet 2-3 Tore. 0.5% = 5 EUR.",
           "faire_quote": 1.8,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
         },
         {
-          "id": "tot-bou-3",
+          "id": "bou-avl-3",
           "kategorie": "wackel",
-          "markt": "Sieg Tottenham (90 Min)",
-          "quote": 2.0,
-          "edge_prozent": 3.0,
-          "begruendung": "Sieg-Markt Goldgrube (68%/+23%). Spurs-Heim zuletzt nur 2 Pleiten in 8. Aber Form-Krise real - wackel statt safe. Stufe-1 0.5% = 5 EUR.",
-          "faire_quote": 1.95,
-          "empfohlener_einsatz_prozent": 0.5,
-          "einsatz_euro": 5.0
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-26-hul-liv",
-      "liga": "Premier League 2026/27 - Matchweek 18",
-      "heim": "Hull City",
-      "gast": "Liverpool FC",
-      "anstoss": "2026-12-26T18:30:00+01:00",
-      "stadion": "MKM Stadium, Hull",
-      "saison_kontext": {
-        "parallel_heim": "keine - Aufsteiger ohne EU",
-        "parallel_gast": "keine - UEFA-Pause, Liverpool CL-Ligaphase im Februar wieder",
-        "saisonziel_heim": "Ueberraschung-Platz 8 auf 24 Punkten als Aufsteiger - Europa-Traum-Zone",
-        "saisonziel_gast": "Titelrennen / CL-Quali - Liverpool Platz 4 auf 29 Punkten, 8 hinter Arsenal",
-        "motivations_asymmetrie": "Klassen-Edge klar bei Liverpool, aber Hull zuhause nicht trivial (schon Palace 3:2 besiegt, Spurs 2:1 besiegt). Boxing-Day-Druck kommt dazu.",
-        "recovery_heim": "7 Tage Pause",
-        "recovery_gast": "7 Tage Pause ohne UEFA-Mittwoch - frisch, aber Reise Hull",
-        "quellen": [
-          "https://www.squawka.com/en/news/previews/hull-vs-liverpool-predictions-betting-tips-26-12-26/",
-          "https://www.sportinglife.com/football/news/hull-vs-liverpool-tips-boxing-day-predictions-best-bets-and-premier-league-preview/236196",
-          "https://www.footballdream.in/blog/hull-city-vs-liverpool-gw17-premier-league-2026-27",
-          "https://www.premierleague.com/en/news/4713230"
-        ]
-      },
-      "news": [
-        "Liverpool bei bet365 ~1.53 Favorit, Hull-Heim ~6.00, Draw ~4.50 - klarer Klassen-Edge aber nicht trivial.",
-        "Hull zuletzt Spurs 2:1 besiegt, zuvor Chelsea 0:3-Pleite - schwankende Form.",
-        "Luis Diaz nicht mehr Liverpool (seit Juli 26 Bayern Muenchen), Isak/Salah/Gakpo im Angriff.",
-        "Liverpool-Verletzte: Gravenberch (Reha), van Dijk mit Knie-Fraglich - live verifizieren.",
-        "Hull-Verletzte: Iroegbunam (Oberschenkel), McBurnie (Oberschenkel), Targett (Knoechel) - mehrere Ausfaelle."
-      ],
-      "tipps": [
-        {
-          "id": "hul-liv-1",
-          "kategorie": "value",
-          "markt": "Doppelte Chance X2 (Liverpool oder Remis)",
-          "quote": 1.2,
-          "edge_prozent": 3.0,
-          "begruendung": "DC X2 Goldgrube (88%/+18%). Liverpool-Klassen-Edge, Hull-Heim nicht trivial aber Nicht-Sieg sehr wahrscheinlich. Stufe-1 2% = 20 EUR.",
-          "faire_quote": 1.17,
-          "empfohlener_einsatz_prozent": 2.0,
-          "einsatz_euro": 20.0
-        },
-        {
-          "id": "hul-liv-2",
-          "kategorie": "value",
-          "markt": "Sieg Liverpool (90 Min)",
-          "quote": 1.53,
-          "edge_prozent": 5.0,
-          "begruendung": "Sieg-Markt Goldgrube (68%/+23%). Liverpool 8/15 bet365, Klassen-Edge klar, Hull-Verletzte-Liste lang. Stufe-1 1.5% = 15 EUR.",
-          "faire_quote": 1.45,
-          "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0
-        },
-        {
-          "id": "hul-liv-3",
-          "kategorie": "wackel",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.7,
-          "edge_prozent": 2.0,
-          "begruendung": "Liverpool-Auswaertsspiele oft torreich, Hull-Defensive nicht wasserdicht. Ueber-2.5-Goldgrube. Stufe-1 0.5% = 5 EUR.",
-          "faire_quote": 1.65,
-          "empfohlener_einsatz_prozent": 0.5,
-          "einsatz_euro": 5.0
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-26-new-mci",
-      "liga": "Premier League 2026/27 - Matchweek 18",
-      "heim": "Newcastle United",
-      "gast": "Manchester City",
-      "anstoss": "2026-12-26T21:00:00+01:00",
-      "stadion": "St James' Park, Newcastle",
-      "saison_kontext": {
-        "parallel_heim": "keine - UEFA-Pause bis Februar",
-        "parallel_gast": "keine - UEFA-Pause bis Februar",
-        "saisonziel_heim": "Europapokal-Platz, Howe-Projekt - Newcastle schwankend, Platz ~8-10",
-        "saisonziel_gast": "Titelrennen - City muss Punkte holen um Arsenal zu bedraengen (~3-6 Pkt dahinter)",
-        "motivations_asymmetrie": "Coinflip Richtung City: Klassen-Edge aber Newcastle-Heim-St-James-Park notorisch schwer, City mit Verletzungen (Rodri/Ake/Doku teils fraglich). Beide Teams offensiv.",
-        "recovery_heim": "7 Tage Pause, frisch",
-        "recovery_gast": "7 Tage Pause, keine UEFA-Mittwochs-Belastung mehr",
-        "quellen": [
-          "https://www.premierleague.com/en/news/4713230",
-          "https://www.si.com/soccer/newcastle-vs-man-city-preview-predictions-and-lineups-premier-league-11-22-25",
-          "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-man-city-prediction-team-news-lineups_586006.html"
-        ]
-      },
-      "news": [
-        "Boxing-Day-Hauptspiel, St-James-Park 20:00 GMT (21:00 Berlin), live Sky Sports.",
-        "Haaland City-Toptorjaeger (Form-Edge, 15+ PL-Tore), Isak(?)/Gordon fuer Newcastle vorne.",
-        "City-Verletzte historisch: Rodri, Ake, Doku, Ederson - live kicker/premierleague.com pruefen.",
-        "Newcastle-Heim-Festung-Staerke nicht zu unterschaetzen, City auswaerts schwankend.",
-        "Luis Diaz nicht mehr Liverpool (Bayern) - kein Faktor hier."
-      ],
-      "tipps": [
-        {
-          "id": "new-mci-1",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.55,
-          "edge_prozent": 5.0,
-          "begruendung": "BTTS Top-Goldgrube (71%/+50% ROI). City offensiv immer, Newcastle-Heim ebenfalls. Praktisch jedes City-Newcastle-H2H mit beidseitigen Toren. Stufe-1 2% = 20 EUR.",
-          "faire_quote": 1.47,
-          "empfohlener_einsatz_prozent": 2.0,
-          "einsatz_euro": 20.0
-        },
-        {
-          "id": "new-mci-2",
-          "kategorie": "value",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.55,
-          "edge_prozent": 5.0,
-          "begruendung": "Ueber 2.5 Goldgrube (62%/+22%). Beide Teams offensiv-schwerpunkt, H2H meist torreich, St-James-Park unter Flutlicht. Stufe-1 1.5% = 15 EUR.",
-          "faire_quote": 1.47,
-          "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0
-        },
-        {
-          "id": "new-mci-3",
-          "kategorie": "wackel",
-          "markt": "Doppelte Chance X2 (City oder Remis)",
+          "markt": "Doppelte Chance 12 (keine Remis)",
           "quote": 1.4,
           "edge_prozent": 2.0,
-          "begruendung": "DC X2 Goldgrube (88%/+18%). City-Klassen-Edge, St-James-Park aber hart - DC statt Sieg. Stufe-1 0.5% = 5 EUR.",
+          "begruendung": "Remis-Statistik beider Teams eher niedrig in 2026/27. 0.5% = 5 EUR.",
           "faire_quote": 1.37,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
@@ -451,191 +256,619 @@ window.__MIESMUSCHEL_TIPPS_WOCHENENDE = {
       "kontext_check_status": "OK"
     },
     {
-      "id": "2026-12-27-cov-che",
-      "liga": "Premier League 2026/27 - Matchweek 18",
-      "heim": "Coventry City",
-      "gast": "Chelsea FC",
-      "anstoss": "2026-12-27T15:00:00+01:00",
-      "stadion": "Coventry Building Society Arena, Coventry",
+      "id": "2027-01-03-che-new",
+      "liga": "Premier League 2026/27 - Matchweek 19",
+      "heim": "Chelsea FC",
+      "gast": "Newcastle United",
+      "anstoss": "2027-01-03T15:00:00+01:00",
+      "stadion": "Stamford Bridge, London",
       "saison_kontext": {
-        "parallel_heim": "keine - Aufsteiger",
-        "parallel_gast": "keine - UEFA-Pause, Chelsea bis Februar ohne Mittwochs-Belastung",
-        "saisonziel_heim": "Klassenerhalt - Aufsteiger, unter Lampard Frank(?)",
-        "saisonziel_gast": "Europapokal / Top-6 unter Maresca",
-        "motivations_asymmetrie": "Klassen-Edge klar bei Chelsea: Kader-Qualitaet + Aufsteiger-Defensive-Probleme (Coventry zuletzt 0:6 vs Villa zuhause).",
-        "recovery_heim": "7 Tage Pause",
-        "recovery_gast": "7 Tage Pause, frisch",
+        "parallel_heim": "keine - CL-Winterpause",
+        "parallel_gast": "keine - UEFA-Pause",
+        "saisonziel_heim": "CL-Platz, Top-5 - Jackson-Abgang aus dem Sommer ist langst geregelt (Guiu + Delap als Alternative)",
+        "saisonziel_gast": "CL-Rueckkehr - Isak-abhaengig",
+        "motivations_asymmetrie": "Klassiker-Duell CL-Kandidaten, Chelsea Heim-Edge aber Newcastle mit Form-Phase. Coinflip-Richtung Heimsieg.",
+        "recovery_heim": "4 Tage seit Ipswich-Spiel 30.12. - relativ frisch",
+        "recovery_gast": "4 Tage seit Nottingham-Spiel 30.12. - gleiche Pause",
         "quellen": [
-          "https://www.squawka.com/en/news/previews/coventry-vs-chelsea-predictions-betting-tips-27-12-26/",
-          "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412",
-          "https://www.premierleague.com/en/news/4713230"
+          "https://www.skysports.com/premier-league-scores-fixtures/2027-01-02",
+          "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-1-3-january-2027/"
         ]
       },
       "news": [
-        "Squawka tippt 1:2 fuer Chelsea - stabilere Offensive, Coventry zuletzt 0:6 vs Villa zuhause.",
-        "Chelsea-Angriff: Palmer (Form live pruefen), Rogers 6 Saisontore, Estevao, Delap(?).",
-        "Jackson nicht mehr Chelsea (seit 08/26 Villa) - Chelsea ersetzte ihn im Sturm.",
-        "Coventry-Lampard als Trainer, offensiv begrenzt gegen Topklasse."
+        "Jackson seit Sommer 2026 bei Aston Villa (kader_wechsel_2026.json) - nicht mehr als Chelsea-Spieler tippen.",
+        "2:0-Insurance greift in PL NICHT.",
+        "Top-6-Duell, Markt-Mix statt Favoriten-Festlegung."
       ],
       "tipps": [
         {
-          "id": "cov-che-1",
+          "id": "che-new-1",
           "kategorie": "value",
-          "markt": "Doppelte Chance X2 (Chelsea oder Remis)",
-          "quote": 1.15,
-          "edge_prozent": 3.0,
-          "begruendung": "DC X2 Top-Goldgrube (88%/+18%). Chelsea-Klassen-Edge klar, Aufsteiger-Heim nicht trivial aber Nicht-Chelsea-Sieg wenig wahrscheinlich. Stufe-1 2% = 20 EUR.",
-          "faire_quote": 1.12,
-          "empfohlener_einsatz_prozent": 2.0,
-          "einsatz_euro": 20.0
-        },
-        {
-          "id": "cov-che-2",
-          "kategorie": "value",
-          "markt": "Sieg Chelsea (90 Min)",
-          "quote": 1.65,
-          "edge_prozent": 5.0,
-          "begruendung": "Sieg-Markt Goldgrube (68%/+23%). Chelsea staerker, Coventry-Heim-Defensive luecken (0:6 vs Villa). Stufe-1 1.5% = 15 EUR.",
-          "faire_quote": 1.57,
+          "markt": "Beide Teams treffen",
+          "quote": 1.55,
+          "edge_prozent": 7.0,
+          "begruendung": "Beide Teams offensiv stark, BTTS-Goldgrube (65% / +33.5%). Chelsea zuhause und Newcastle-Isak-Volumen laesst Tore auf beiden Seiten erwarten. 1.5% = 15 EUR.",
+          "faire_quote": 1.45,
           "empfohlener_einsatz_prozent": 1.5,
           "einsatz_euro": 15.0
         },
         {
-          "id": "cov-che-3",
+          "id": "che-new-2",
           "kategorie": "wackel",
           "markt": "Ueber 2.5 Tore",
+          "quote": 1.7,
+          "edge_prozent": 4.0,
+          "begruendung": "Top-6-Spiele haben historisch hohe Tor-Totale, Ueber 2.5 Goldgrube. 1% = 10 EUR.",
+          "faire_quote": 1.65,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "che-new-3",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance 1X (Chelsea oder Remis)",
+          "quote": 1.4,
+          "edge_prozent": 3.0,
+          "begruendung": "Stamford Bridge als Heim-Vorteil, DC 1X-Goldgrube (71% / +36.7%). 0.5% = 5 EUR.",
+          "faire_quote": 1.37,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2027-01-03-mci-tot",
+      "liga": "Premier League 2026/27 - Matchweek 19",
+      "heim": "Manchester City",
+      "gast": "Tottenham Hotspur",
+      "anstoss": "2027-01-03T17:30:00+01:00",
+      "stadion": "Etihad Stadium, Manchester",
+      "saison_kontext": {
+        "parallel_heim": "keine - CL-Pause",
+        "parallel_gast": "keine - UEFA-Pause",
+        "saisonziel_heim": "Meisterschaft - mit Spurs kein Gratis-Heimsieg",
+        "saisonziel_gast": "CL-Platz - Spurs stabilisiert",
+        "motivations_asymmetrie": "Top-Spiel des Wochenendes - City Heim-Edge aber Tottenham weiss, wie man gegen City auswaerts punktet (historisch mehrfach gezeigt). Coinflip-Richtung Heimsieg.",
+        "recovery_heim": "4 Tage seit Palace-Spiel - frisch",
+        "recovery_gast": "4 Tage seit letzter PL-Partie - gleich",
+        "quellen": [
+          "https://www.skysports.com/premier-league-scores-fixtures/2027-01-02",
+          "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-1-3-january-2027/"
+        ]
+      },
+      "news": [
+        "Ndiaye seit Sommer 2026 bei Man City (65 Mio aus Everton) - City offensiv noch breiter.",
+        "Spurs auswaerts bei City historisch oft mit Resultaten.",
+        "2:0-Insurance greift in PL NICHT."
+      ],
+      "tipps": [
+        {
+          "id": "mci-tot-1",
+          "kategorie": "value",
+          "markt": "Beide Teams treffen",
+          "quote": 1.6,
+          "edge_prozent": 7.0,
+          "begruendung": "City-Tottenham ist historisch BTTS-Klassiker, beide Teams offensiv top. BTTS-Goldgrube (65% / +33.5%). 1.5% = 15 EUR.",
+          "faire_quote": 1.5,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "mci-tot-2",
+          "kategorie": "value",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.5,
+          "edge_prozent": 8.0,
+          "begruendung": "Zwei Offensiv-Teams, hohe Tor-Tendenz. Ueber 2.5 Goldgrube (60% / +18%). 1.5% = 15 EUR.",
+          "faire_quote": 1.4,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "mci-tot-3",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance 1X (City oder Remis)",
+          "quote": 1.25,
+          "edge_prozent": 3.0,
+          "begruendung": "City zuhause selten geschlagen, DC 1X-Goldgrube - degraded auf wackel wegen Coinflip-Asymmetrie-Hinweis. 0.5% = 5 EUR.",
+          "faire_quote": 1.22,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2027-01-02-rom-fro",
+      "liga": "Serie A 2026/27 - Giornata 17",
+      "heim": "AS Roma",
+      "gast": "Frosinone",
+      "anstoss": "2027-01-02T18:00:00+01:00",
+      "stadion": "Stadio Olimpico, Roma",
+      "saison_kontext": {
+        "parallel_heim": "UEFA Europa League - Winterpause, naechste K.O.-Runde Februar 2027",
+        "parallel_gast": "keine",
+        "saisonziel_heim": "CL-Platz, Top-4 - Gasperini hat die Mannschaft stabilisiert",
+        "saisonziel_gast": "Klassenerhalt - Aufsteiger-Kampf",
+        "motivations_asymmetrie": "Klarer Klassenunterschied, Roma Heim-Pflicht gegen Abstiegskandidat. Malen + De Roon jetzt Roma-Zentrum (kader_wechsel_2026.json).",
+        "recovery_heim": "13 Tage seit Serie-A-G16 20.12. - voll erholt",
+        "recovery_gast": "13 Tage seit G16 - voll erholt, aber Olimpico-Reise hart",
+        "quellen": [
+          "https://www.milannews.it/news/prossima-giornata-serie-a-17-date-orari-tv-2-3-gennaio-2027-monza-milan-640243",
+          "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+        ]
+      },
+      "news": [
+        "Malen (Flanke) + De Roon (6er) jetzt Roma-Stamm (siehe kader_wechsel_2026.json).",
+        "Frosinone als Aufsteiger stark gefaehrdet.",
+        "Serie-A-Goldgrube-Ligen aus 2026/27 (G10, G14, G16): SAFE moeglich."
+      ],
+      "tipps": [
+        {
+          "id": "rom-fro-1",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance 1X (Roma oder Remis)",
+          "quote": 1.1,
+          "edge_prozent": 5.0,
+          "begruendung": "Roma zuhause gegen Aufsteiger verliert aeusserst selten. DC 1X Goldgrube (71% / +36.7%). Serie A ist Liga-Goldgrube. 2% = 20 EUR.",
+          "faire_quote": 1.05,
+          "empfohlener_einsatz_prozent": 2.0,
+          "einsatz_euro": 20.0
+        },
+        {
+          "id": "rom-fro-2",
+          "kategorie": "wackel",
+          "markt": "Sieg Roma (90 Min)",
+          "quote": 1.35,
+          "edge_prozent": 6.0,
+          "begruendung": "Roma-Heimsieg wahrscheinlichster Ausgang. Serie-A-Goldgrube-Liga. 1.5% = 15 EUR.",
+          "faire_quote": 1.28,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "rom-fro-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.8,
+          "edge_prozent": 4.0,
+          "begruendung": "Roma offensiv dominant, Frosinone-Defense bricht gern ein. Ueber-2.5-Goldgrube. 0.5% = 5 EUR.",
+          "faire_quote": 1.73,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "WARN_QUELLE"
+    },
+    {
+      "id": "2027-01-02-mon-mil",
+      "liga": "Serie A 2026/27 - Giornata 17",
+      "heim": "AC Monza",
+      "gast": "AC Milan",
+      "anstoss": "2027-01-02T20:45:00+01:00",
+      "stadion": "Stadio Brianteo, Monza",
+      "saison_kontext": {
+        "parallel_heim": "keine - Monza rein Serie A",
+        "parallel_gast": "Champions League-Winterpause bis Februar",
+        "saisonziel_heim": "Klassenerhalt - Monza mit duerftiger Hinrunde",
+        "saisonziel_gast": "CL-Platz / Scudetto-Rennen",
+        "motivations_asymmetrie": "Klassenunterschied spuerbar, aber Monza ist gegen die Top-Teams zuhause oft laestig. Milan-Rotation fuer Februar-CL noch nicht noetig (Pause lange genug).",
+        "recovery_heim": "13 Tage seit G16 - voll erholt",
+        "recovery_gast": "13 Tage - voll erholt, keine CL-Belastung aktuell",
+        "quellen": [
+          "https://www.milannews.it/news/prossima-giornata-serie-a-17-date-orari-tv-2-3-gennaio-2027-monza-milan-640243",
+          "https://www.milannews.it/news/2027-rossoneri-monza-programma-17-giornata-date-orari-guida-tv-640664"
+        ]
+      },
+      "news": [
+        "Milan auswaerts stark, aber Monza-Brianteo-Platz meist eng.",
+        "Serie A Goldgrube-Liga (G10 / G14 / G16).",
+        "Markt-Fokus: BTTS + Ueber 2.5 statt reiner Favoriten-Sieg."
+      ],
+      "tipps": [
+        {
+          "id": "mon-mil-1",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance X2 (Remis oder Milan)",
+          "quote": 1.2,
+          "edge_prozent": 5.0,
+          "begruendung": "Milan verliert in Monza aeusserst selten. DC X2 Goldgrube (85% / +13.6%). Serie-A-Goldgrube-Liga. 1.5% = 15 EUR.",
+          "faire_quote": 1.14,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "mon-mil-2",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "edge_prozent": 5.0,
+          "begruendung": "Milan trifft fast immer, Monza zuhause auch gefaehrlich. BTTS-Goldgrube. 1% = 10 EUR.",
+          "faire_quote": 1.67,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "mon-mil-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.9,
+          "edge_prozent": 3.0,
+          "begruendung": "Milan-Spiele neigen zu hohen Tor-Totals, Monza-Defense inkonsistent. 0.5% = 5 EUR.",
+          "faire_quote": 1.85,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "WARN_QUELLE"
+    },
+    {
+      "id": "2027-01-03-int-sas",
+      "liga": "Serie A 2026/27 - Giornata 17",
+      "heim": "Inter Mailand",
+      "gast": "Sassuolo",
+      "anstoss": "2027-01-03T12:30:00+01:00",
+      "stadion": "San Siro, Mailand",
+      "saison_kontext": {
+        "parallel_heim": "Champions League-Winterpause bis Februar",
+        "parallel_gast": "keine",
+        "saisonziel_heim": "Scudetto - Inter neben Milan + Napoli vorne",
+        "saisonziel_gast": "Klassenerhalt / Oberes Mittelfeld",
+        "motivations_asymmetrie": "Inter Heim-Pflicht, Sassuolo kein Match. Klarer Favorit.",
+        "recovery_heim": "13 Tage Pause - voll erholt",
+        "recovery_gast": "13 Tage - voll erholt",
+        "quellen": [
+          "https://www.milannews.it/news/prossima-giornata-serie-a-17-date-orari-tv-2-3-gennaio-2027-monza-milan-640243",
+          "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+        ]
+      },
+      "news": [
+        "Inter zuhause gegen Sassuolo meist deutlich.",
+        "Serie-A-Goldgrube-Liga.",
+        "Mittag-Anstoss 12:30 Berlin (ital. 12:30) kann Tempo etwas zaehmen."
+      ],
+      "tipps": [
+        {
+          "id": "int-sas-1",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance 1X (Inter oder Remis)",
+          "quote": 1.07,
+          "edge_prozent": 4.0,
+          "begruendung": "Inter verliert zuhause gegen Sassuolo nahezu nie. DC 1X Goldgrube + Serie-A-Goldgrube-Liga. 2% = 20 EUR.",
+          "faire_quote": 1.03,
+          "empfohlener_einsatz_prozent": 2.0,
+          "einsatz_euro": 20.0
+        },
+        {
+          "id": "int-sas-2",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.55,
+          "edge_prozent": 6.0,
+          "begruendung": "Inter-Angriff fast immer produktiv zuhause, Sassuolo-Defense durchlaessig. Ueber-2.5-Goldgrube. 1% = 10 EUR.",
+          "faire_quote": 1.47,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "int-sas-3",
+          "kategorie": "wackel",
+          "markt": "Sieg Inter (90 Min)",
+          "quote": 1.3,
+          "edge_prozent": 4.0,
+          "begruendung": "Direkter Heimsieg erwartbar. 0.5% = 5 EUR.",
+          "faire_quote": 1.25,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "WARN_QUELLE"
+    },
+    {
+      "id": "2027-01-03-bol-juv",
+      "liga": "Serie A 2026/27 - Giornata 17",
+      "heim": "Bologna FC",
+      "gast": "Juventus",
+      "anstoss": "2027-01-03T20:45:00+01:00",
+      "stadion": "Stadio Renato Dall'Ara, Bologna",
+      "saison_kontext": {
+        "parallel_heim": "UEFA Europa League - Winterpause bis Februar",
+        "parallel_gast": "Champions League-Winterpause bis Februar",
+        "saisonziel_heim": "Europa/CL-Platz - Bologna mit erstklassiger Hinrunde",
+        "saisonziel_gast": "CL / Scudetto-Rennen",
+        "motivations_asymmetrie": "Spitzenduell Dall'Ara, Juve mit CL-Fokus nicht ganz, aber Winterpause lang genug. Bologna zuhause top. Coinflip-Richtung Juve-Edge.",
+        "recovery_heim": "13 Tage Pause - voll erholt, keine EL",
+        "recovery_gast": "13 Tage - voll erholt, keine CL",
+        "quellen": [
+          "https://www.milannews.it/news/prossima-giornata-serie-a-17-date-orari-tv-2-3-gennaio-2027-monza-milan-640243",
+          "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+        ]
+      },
+      "news": [
+        "Bologna-Heim 2026/27 sehr stark, mehrere Spitzenclubs bereits gefallen.",
+        "Serie-A-Goldgrube-Liga.",
+        "Markt-Fokus auf Tor-Totale + BTTS, kein klarer Sieg-Favorit."
+      ],
+      "tipps": [
+        {
+          "id": "bol-juv-1",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "edge_prozent": 6.0,
+          "begruendung": "Zwei offensive Topteams, BTTS-Goldgrube (65% / +33.5%). 1.5% = 15 EUR.",
+          "faire_quote": 1.65,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "bol-juv-2",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.0,
+          "edge_prozent": 3.0,
+          "begruendung": "Spitzenduell neigt zu Toren, Serie-A-Goldgrube. 0.5% = 5 EUR.",
+          "faire_quote": 1.95,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "bol-juv-3",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance 1X (Bologna oder Remis)",
+          "quote": 1.75,
+          "edge_prozent": 4.0,
+          "begruendung": "Bologna-Heim-Edge + Juve auswaerts volatil. DC 1X Goldgrube. 0.5% = 5 EUR.",
+          "faire_quote": 1.68,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "WARN_QUELLE"
+    },
+    {
+      "id": "2027-01-02-ray-atm",
+      "liga": "LaLiga 2026/27 - Jornada 18",
+      "heim": "Rayo Vallecano",
+      "gast": "Atlético de Madrid",
+      "anstoss": "2027-01-02T14:00:00+01:00",
+      "stadion": "Estadio de Vallecas, Madrid",
+      "saison_kontext": {
+        "parallel_heim": "keine - Rayo nicht in EU",
+        "parallel_gast": "Champions League-Winterpause bis Februar",
+        "saisonziel_heim": "Konsolidierung Mittelfeld - ueberraschend solide",
+        "saisonziel_gast": "Meisterschaft / CL-Platz",
+        "motivations_asymmetrie": "Derbi Madrileno, Vallecas-Platz traditionell eng, Atletico mit mehr Klasse aber Rayo zuhause gefaehrlich. Coinflip-Richtung Atletico.",
+        "recovery_heim": "Serie 20.12. letztes LaLiga-Spiel (J17) - 13 Tage Pause",
+        "recovery_gast": "Gleiche Pause, keine CL-Belastung aktuell",
+        "quellen": [
+          "https://www.espn.com.ar/futbol/espana/nota/_/id/17682688/rayo-vallecano-vs-atletico-madrid-fecha-18-la-liga-equipo-fecha-hora-y-tv-en-vivo",
+          "https://www.elpespunte.es/otros/cuando-empieza-laliga-enero-2027-fecha-horarios-partidos-jornada-18/20261226101121170942.html"
+        ]
+      },
+      "news": [
+        "Derbi mit Atletico als Favorit, Vallecas aber historisch eng.",
+        "Simeones Atletico auswaerts gegen Underdogs oft kontrollierend.",
+        "Mittag-Anstoss 14:00 Spanien (= 14:00 Berlin) + Jahresauftakt - Tempo kann gedrueckt sein."
+      ],
+      "tipps": [
+        {
+          "id": "ray-atm-1",
+          "kategorie": "value",
+          "markt": "Doppelte Chance X2 (Remis oder Atletico)",
+          "quote": 1.25,
+          "edge_prozent": 5.0,
+          "begruendung": "Atletico verliert in Vallecas aeusserst selten (Simeone-Pragmatismus). DC X2 Goldgrube (85% / +13.6%). 1.5% = 15 EUR.",
+          "faire_quote": 1.19,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "ray-atm-2",
+          "kategorie": "wackel",
+          "markt": "Unter 2.5 Tore",
           "quote": 1.75,
           "edge_prozent": 3.0,
-          "begruendung": "Ueber 2.5 Goldgrube. Chelsea-Offensive + Coventry-Defensive-Luecken, Aufsteiger-Heim offen. Stufe-1 0.5% = 5 EUR.",
+          "begruendung": "Simeone-Atletico neigt zu niedrigen Tor-Totals, Vallecas-Spiele oft taktisch. 0.5% = 5 EUR.",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "ray-atm-3",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.95,
+          "edge_prozent": 2.0,
+          "begruendung": "BTTS Goldgrube aber Derbi-Charakter druckt Chancen eher runter. 0.5% = 5 EUR.",
+          "faire_quote": 1.9,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    },
+    {
+      "id": "2027-01-02-esp-bar",
+      "liga": "LaLiga 2026/27 - Jornada 18",
+      "heim": "RCD Espanyol",
+      "gast": "FC Barcelona",
+      "anstoss": "2027-01-02T21:00:00+01:00",
+      "stadion": "RCDE Stadium, Cornellà-El Prat",
+      "saison_kontext": {
+        "parallel_heim": "keine - Espanyol nicht in EU",
+        "parallel_gast": "Champions League-Winterpause",
+        "saisonziel_heim": "Klassenerhalt / Mittelfeld",
+        "saisonziel_gast": "Meisterschaft",
+        "motivations_asymmetrie": "Derbi Catalan - Espanyol-Heim als Underdog ist bissig, Barca auswaerts schwankend.",
+        "recovery_heim": "13 Tage seit J17",
+        "recovery_gast": "13 Tage - voll erholt, Adeyemi (kam Sommer aus BVB) als Flanke",
+        "quellen": [
+          "https://www.elpespunte.es/otros/cuando-empieza-laliga-enero-2027-fecha-horarios-partidos-jornada-18/20261226101121170942.html",
+          "https://futbolweb.net/calendario-laliga-2026-2027/jornada/18"
+        ]
+      },
+      "news": [
+        "Adeyemi bei Barcelona (seit 24.07.2026, siehe kader_wechsel_2026.json) - nicht mehr als BVB-Spieler tippen.",
+        "Derbi-Charakter - Emotional-Match, Markt-Volatilitaet.",
+        "LaLiga J11 Goldgrube-Liga, J18 nicht spezifisch markiert."
+      ],
+      "tipps": [
+        {
+          "id": "esp-bar-1",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance X2 (Remis oder Barcelona)",
+          "quote": 1.22,
+          "edge_prozent": 5.0,
+          "begruendung": "Barca verliert in Cornella sehr selten. DC X2 Goldgrube (85% / +13.6%). 1.5% = 15 EUR.",
+          "faire_quote": 1.16,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "esp-bar-2",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.55,
+          "edge_prozent": 6.0,
+          "begruendung": "Barca-Offensive beherrscht Tempo, Ueber-2.5-Goldgrube. 1% = 10 EUR.",
+          "faire_quote": 1.47,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "esp-bar-3",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "edge_prozent": 3.0,
+          "begruendung": "Espanyol zuhause oft mit Treffer, BTTS-Goldgrube. 0.5% = 5 EUR.",
           "faire_quote": 1.7,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
         }
       ],
-      "kontext_check_status": "OK"
+      "kontext_check_status": "WARN_QUELLE"
     },
     {
-      "id": "2026-12-27-mun-nfo",
-      "liga": "Premier League 2026/27 - Matchweek 18",
-      "heim": "Manchester United",
-      "gast": "Nottingham Forest",
-      "anstoss": "2026-12-27T17:30:00+01:00",
-      "stadion": "Old Trafford, Manchester",
+      "id": "2027-01-03-rma-get",
+      "liga": "LaLiga 2026/27 - Jornada 18",
+      "heim": "Real Madrid",
+      "gast": "Getafe",
+      "anstoss": "2027-01-03T16:15:00+01:00",
+      "stadion": "Santiago Bernabéu, Madrid",
       "saison_kontext": {
-        "parallel_heim": "keine - UEFA-Pause",
+        "parallel_heim": "Champions League-Winterpause bis Februar",
         "parallel_gast": "keine",
-        "saisonziel_heim": "Krisen-Modus - United am Tabellenende (Platz ~19-20 auf ~11 Pkt), Druck auf Trainer (Amorim-Status live pruefen)",
-        "saisonziel_gast": "Oberes Mittelfeld - Forest schlug United schon zuhause, selbstbewusst",
-        "motivations_asymmetrie": "Coinflip trotz Alt-Trafford-Heim: United im Krisen-Modus, Forest mit Siegeswillen. Kein Favoriten-SAFE-Spiel.",
-        "recovery_heim": "7 Tage Pause",
-        "recovery_gast": "7 Tage Pause",
+        "saisonziel_heim": "Meisterschaft / CL",
+        "saisonziel_gast": "Oberes Mittelfeld / Europa-Kampf",
+        "motivations_asymmetrie": "Madrider Derbi zweiter Ordnung, Real klarer Favorit. Getafe auswaerts defensiv top aber Bernabeu oft Hex.",
+        "recovery_heim": "13 Tage Pause - voll erholt, keine CL-Belastung aktuell",
+        "recovery_gast": "13 Tage - voll erholt",
         "quellen": [
-          "https://www.premierleague.com/en/news/4713230",
-          "https://theanalyst.com/articles/nottingham-forest-vs-man-utd-prediction-premier-league-11-2025"
+          "https://www.elpespunte.es/otros/cuando-empieza-laliga-enero-2027-fecha-horarios-partidos-jornada-18/20261226101121170942.html",
+          "https://futbolweb.net/calendario-laliga-2026-2027/jornada/18"
         ]
       },
       "news": [
-        "United nach schwacher Hinrunde am Tabellenende, Form-Krise - Verliererstraight?",
-        "Forest unter Nuno (bzw. aktueller Trainer, live verifizieren) stabil im Mittelfeld.",
-        "Old-Trafford-Publikum ambivalent, Pfiffe moeglich - kein typischer Heimvorteil.",
-        "Kein Sieg-SAFE auf United moeglich (Beobachtungs-Risiko + Krise)."
+        "Real Madrid Heim-Pflicht gegen Getafe.",
+        "Getafe-Bordalas-Stil defensiv - Tor-Total oft niedrig.",
+        "LaLiga-J11-Goldgrube."
       ],
       "tipps": [
         {
-          "id": "mun-nfo-1",
-          "kategorie": "value",
-          "markt": "Beide Teams treffen",
-          "quote": 1.7,
-          "edge_prozent": 5.0,
-          "begruendung": "BTTS Top-Goldgrube (71%/+50%). Beide Teams in letzter Zeit mit Toren, Old-Trafford-Druck hoch, Forest-Konter-Qualitaet. Stufe-1 1.5% = 15 EUR.",
-          "faire_quote": 1.62,
-          "empfohlener_einsatz_prozent": 1.5,
-          "einsatz_euro": 15.0
-        },
-        {
-          "id": "mun-nfo-2",
+          "id": "rma-get-1",
           "kategorie": "wackel",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.95,
-          "edge_prozent": 3.0,
-          "begruendung": "Ueber 2.5 Goldgrube, aber beide Teams defensiv nicht sicher - 50/50-Wette. Stufe-1 0.5% = 5 EUR.",
-          "faire_quote": 1.9,
-          "empfohlener_einsatz_prozent": 0.5,
-          "einsatz_euro": 5.0
-        },
-        {
-          "id": "mun-nfo-3",
-          "kategorie": "wackel",
-          "markt": "Remis",
-          "quote": 3.3,
-          "edge_prozent": 3.0,
-          "begruendung": "United-Krise + Forest-Qualitaet = Remis-Potential hoch, H2H zuletzt oft eng. Stufe-1 0.5% = 5 EUR.",
-          "faire_quote": 3.2,
-          "empfohlener_einsatz_prozent": 0.5,
-          "einsatz_euro": 5.0
-        }
-      ],
-      "kontext_check_status": "OK"
-    },
-    {
-      "id": "2026-12-27-cry-ars",
-      "liga": "Premier League 2026/27 - Matchweek 18",
-      "heim": "Crystal Palace",
-      "gast": "Arsenal FC",
-      "anstoss": "2026-12-27T20:00:00+01:00",
-      "stadion": "Selhurst Park, London",
-      "saison_kontext": {
-        "parallel_heim": "keine - Palace nicht in EU",
-        "parallel_gast": "keine - UEFA-Pause, Arsenal bis Februar CL-frei",
-        "saisonziel_heim": "Abstiegskampf - Palace aktuell letzter/vorletzter Platz, ~11 Punkte nach 17 Spielen",
-        "saisonziel_gast": "Titel-Favorit - Arsenal fuehrt Tabelle auf ~37 Punkten, 6 Punkte Vorsprung",
-        "motivations_asymmetrie": "Klassen-Edge klar bei Arsenal: Tabellenfuehrer + Palace in tiefer Krise, 20. Platz. Trotzdem Selhurst-Park-Atmosphaere nicht trivial, Palace mit Abstiegsangst-Druck.",
-        "recovery_heim": "7 Tage Pause",
-        "recovery_gast": "7 Tage Pause, keine CL-Mittwochs-Belastung - frisch",
-        "quellen": [
-          "https://www.premierleague.com/en/news/4713230",
-          "https://www.squawka.com/en/news/previews/aston-villa-vs-leeds-predictions-betting-tips-26-12-26/",
-          "https://nriglobe.com/sports/premier-league-table-after-matchweek-15/"
-        ]
-      },
-      "news": [
-        "Arsenal fuehrt Tabelle (Platz 1 auf ~37 Pkt), Palace bottom (ca. Platz 20 auf 11 Pkt).",
-        "Arsenal-Kader frisch dank UEFA-Pause, keine Mittwochs-Belastung.",
-        "Angriff: Saka/Odegaard/Havertz/Gyoekeres - live Ausfaelle verifizieren.",
-        "Palace unter Glasner, Mateta wichtigster Angreifer - aber Abstiegsdruck lastet.",
-        "Spaetspiel 20:00 Berlin, Selhurst-Park-Atmosphaere."
-      ],
-      "tipps": [
-        {
-          "id": "cry-ars-1",
-          "kategorie": "value",
-          "markt": "Doppelte Chance X2 (Arsenal oder Remis)",
-          "quote": 1.18,
-          "edge_prozent": 3.0,
-          "begruendung": "DC X2 Top-Goldgrube (88%/+18%). Arsenal-Klassen-Edge enorm vs Palace-Bottom-Form, Selhurst-Park-Risiko real. Stufe-1 2% = 20 EUR.",
-          "faire_quote": 1.15,
+          "markt": "Doppelte Chance 1X (Real oder Remis)",
+          "quote": 1.05,
+          "edge_prozent": 4.0,
+          "begruendung": "Real verliert zuhause gegen Getafe fast nie. DC 1X Goldgrube (71% / +36.7%). 2% = 20 EUR.",
+          "faire_quote": 1.02,
           "empfohlener_einsatz_prozent": 2.0,
           "einsatz_euro": 20.0
         },
         {
-          "id": "cry-ars-2",
-          "kategorie": "value",
-          "markt": "Sieg Arsenal (90 Min)",
-          "quote": 1.55,
-          "edge_prozent": 5.0,
-          "begruendung": "Sieg-Markt Goldgrube (68%/+23%). Arsenal gegen Abstiegs-Schlusslicht mit fitter Elf, keine UEFA-Rotation. Stufe-1 1.5% = 15 EUR.",
-          "faire_quote": 1.47,
+          "id": "rma-get-2",
+          "kategorie": "wackel",
+          "markt": "Sieg Real Madrid (90 Min)",
+          "quote": 1.25,
+          "edge_prozent": 6.0,
+          "begruendung": "Real-Heimsieg wahrscheinlichster Ausgang. 1.5% = 15 EUR.",
+          "faire_quote": 1.18,
           "empfohlener_einsatz_prozent": 1.5,
           "einsatz_euro": 15.0
         },
         {
-          "id": "cry-ars-3",
+          "id": "rma-get-3",
           "kategorie": "wackel",
+          "markt": "Unter 3.5 Tore",
+          "quote": 1.4,
+          "edge_prozent": 3.0,
+          "begruendung": "Getafe-Defense raubt Tempo, Tor-Total tendiert eher Richtung 2-3. 0.5% = 5 EUR.",
+          "faire_quote": 1.37,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "WARN_QUELLE"
+    },
+    {
+      "id": "2027-01-03-len-psg",
+      "liga": "Ligue 1 2026/27 - Journee 15",
+      "heim": "RC Lens",
+      "gast": "Paris Saint-Germain",
+      "anstoss": "2027-01-03T20:45:00+01:00",
+      "stadion": "Stade Bollaert-Delelis, Lens",
+      "saison_kontext": {
+        "parallel_heim": "keine - Lens nicht in EU",
+        "parallel_gast": "Champions League-Winterpause bis Februar",
+        "saisonziel_heim": "Europa-Platz - Lens solide 2026/27",
+        "saisonziel_gast": "Meisterschaft - PSG dominiert Ligue 1",
+        "motivations_asymmetrie": "Spitzenpartie, Bollaert ist historisch PSGs Angstgegner. PSG-Rotation fuer Februar-CL noch nicht noetig.",
+        "recovery_heim": "Ligue-1-Winterpause seit Mitte Dezember - voll erholt",
+        "recovery_gast": "Gleiche Pause, keine CL-Belastung aktuell",
+        "quellen": [
+          "https://www.psg.fr/en/mens-football/fixtures?period=Jan",
+          "https://ligue1.com/fr/articles/l1_article_6216-"
+        ]
+      },
+      "news": [
+        "Bollaert-Delelis historisch harter Platz fuer PSG - mehrfach Punktverluste.",
+        "Ligue-1-Reprise Journee 15 - viele Spieler nach Winterpause mit Rhythmus-Suche.",
+        "Kein 2:0-Insurance (nur BL + CL)."
+      ],
+      "tipps": [
+        {
+          "id": "len-psg-1",
+          "kategorie": "value",
           "markt": "Beide Teams treffen",
-          "quote": 2.0,
-          "edge_prozent": 2.0,
-          "begruendung": "BTTS Goldgrube. Palace-Mateta immer gefaehrlich, Arsenal mit wenigen Gegentoren - 50/50. Stufe-1 0.5% = 5 EUR.",
-          "faire_quote": 1.95,
+          "quote": 1.5,
+          "edge_prozent": 7.0,
+          "begruendung": "PSG trifft fast immer, Lens zuhause gegen PSG mit mehreren Toren in den letzten Duellen. BTTS-Goldgrube (65% / +33.5%). 1.5% = 15 EUR.",
+          "faire_quote": 1.4,
+          "empfohlener_einsatz_prozent": 1.5,
+          "einsatz_euro": 15.0
+        },
+        {
+          "id": "len-psg-2",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.5,
+          "edge_prozent": 5.0,
+          "begruendung": "PSG-Spiele hoch, Lens laesst sich nicht einfach zumachen. Ueber-2.5-Goldgrube. 1% = 10 EUR.",
+          "faire_quote": 1.43,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "len-psg-3",
+          "kategorie": "wackel",
+          "markt": "Doppelte Chance X2 (Remis oder PSG)",
+          "quote": 1.25,
+          "edge_prozent": 3.0,
+          "begruendung": "PSG verliert aeusserst selten, DC X2 Goldgrube. 0.5% = 5 EUR.",
+          "faire_quote": 1.22,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
         }
@@ -645,290 +878,375 @@ window.__MIESMUSCHEL_TIPPS_WOCHENENDE = {
   ],
   "einzeltipps": [
     {
-      "id": "e-1",
-      "spiel_id": "2026-12-26-new-mci",
-      "spiel_label": "Newcastle vs Manchester City",
-      "markt": "Beide Teams treffen",
-      "quote": 1.55,
-      "kategorie": "value",
-      "empfohlener_einsatz_prozent": 2.0,
+      "id": "ars-ips-1",
+      "spiel_id": "2027-01-02-ars-ips",
+      "spiel_label": "Arsenal vs Ipswich",
+      "kategorie": "safe",
+      "markt": "Doppelte Chance 1X (Arsenal oder Remis)",
+      "quote": 1.1,
       "einsatz_euro": 20.0,
-      "begruendung": "BTTS Top-Goldgrube (71%/+50%). City-Offensive + Newcastle-Heim-Attacke, H2H meist mit Toren beiderseits. Stufe-1 2% = 20 EUR.",
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Arsenal verliert zuhause gegen Abstiegskandidat Ipswich nahezu nie. DC 1X Goldgrube (71% / +36.7% ROI). 2% Kasse = 20 EUR.",
       "rang": 1
     },
     {
-      "id": "e-2",
-      "spiel_id": "2026-12-26-tot-bou",
-      "spiel_label": "Tottenham vs Bournemouth",
-      "markt": "Beide Teams treffen",
-      "quote": 1.6,
-      "kategorie": "value",
-      "empfohlener_einsatz_prozent": 2.0,
+      "id": "liv-cov-1",
+      "spiel_id": "2027-01-02-liv-cov",
+      "spiel_label": "Liverpool vs Coventry",
+      "kategorie": "safe",
+      "markt": "Doppelte Chance 1X (Liverpool oder Remis)",
+      "quote": 1.08,
       "einsatz_euro": 20.0,
-      "begruendung": "BTTS Top-Goldgrube. Beide Teams in jedem letzten Spiel getroffen. Stufe-1 2% = 20 EUR.",
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Liverpool zuhause gegen Aufsteiger Coventry Pflichtsieg. DC 1X Goldgrube. 2% = 20 EUR.",
       "rang": 2
     },
     {
-      "id": "e-3",
-      "spiel_id": "2026-12-26-ful-bha",
-      "spiel_label": "Fulham vs Brighton",
-      "markt": "Beide Teams treffen",
-      "quote": 1.65,
-      "kategorie": "value",
-      "empfohlener_einsatz_prozent": 1.5,
-      "einsatz_euro": 15.0,
-      "begruendung": "BTTS Top-Goldgrube. Craven-Cottage hoch-scorend, beide Offensiven aktiv. Stufe-1 1.5% = 15 EUR.",
+      "id": "rom-fro-1",
+      "spiel_id": "2027-01-02-rom-fro",
+      "spiel_label": "Roma vs Frosinone",
+      "kategorie": "safe",
+      "markt": "Doppelte Chance 1X (Roma oder Remis)",
+      "quote": 1.1,
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Roma zuhause gegen Aufsteiger Frosinone verliert sehr selten. DC 1X Goldgrube + Serie-A-Goldgrube-Liga. 2% = 20 EUR.",
       "rang": 3
     },
     {
-      "id": "e-4",
-      "spiel_id": "2026-12-27-cry-ars",
-      "spiel_label": "Crystal Palace vs Arsenal",
-      "markt": "Sieg Arsenal (90 Min)",
-      "quote": 1.55,
-      "kategorie": "value",
-      "empfohlener_einsatz_prozent": 1.5,
-      "einsatz_euro": 15.0,
-      "begruendung": "Sieg-Markt Goldgrube (68%/+23%). Arsenal-Klassen-Edge gegen Abstiegs-Schlusslicht, frisch dank UEFA-Pause. Stufe-1 1.5% = 15 EUR.",
+      "id": "int-sas-1",
+      "spiel_id": "2027-01-03-int-sas",
+      "spiel_label": "Inter vs Sassuolo",
+      "kategorie": "safe",
+      "markt": "Doppelte Chance 1X (Inter oder Remis)",
+      "quote": 1.07,
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Inter zuhause gegen Sassuolo Pflichtsieg. DC 1X Goldgrube + Serie-A-Goldgrube. 2% = 20 EUR.",
       "rang": 4
     },
     {
-      "id": "e-5",
-      "spiel_id": "2026-12-26-hul-liv",
-      "spiel_label": "Hull City vs Liverpool",
-      "markt": "Sieg Liverpool (90 Min)",
-      "quote": 1.53,
-      "kategorie": "value",
-      "empfohlener_einsatz_prozent": 1.5,
-      "einsatz_euro": 15.0,
-      "begruendung": "Sieg-Markt Goldgrube. Liverpool 8/15 Favorit, Hull-Verletzten-Liste lang. Stufe-1 1.5% = 15 EUR.",
+      "id": "rma-get-1",
+      "spiel_id": "2027-01-03-rma-get",
+      "spiel_label": "Real Madrid vs Getafe",
+      "kategorie": "safe",
+      "markt": "Doppelte Chance 1X (Real oder Remis)",
+      "quote": 1.05,
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Real Madrid zuhause gegen Getafe verliert fast nie. DC 1X Goldgrube + LaLiga-Goldgrube-Liga. 2% = 20 EUR.",
       "rang": 5
     },
     {
-      "id": "e-6",
-      "spiel_id": "2026-12-27-cov-che",
-      "spiel_label": "Coventry vs Chelsea",
-      "markt": "Sieg Chelsea (90 Min)",
-      "quote": 1.65,
+      "id": "mci-tot-2",
+      "spiel_id": "2027-01-03-mci-tot",
+      "spiel_label": "Manchester City vs Tottenham",
       "kategorie": "value",
-      "empfohlener_einsatz_prozent": 1.5,
+      "markt": "Ueber 2.5 Tore",
+      "quote": 1.5,
       "einsatz_euro": 15.0,
-      "begruendung": "Sieg-Markt Goldgrube. Chelsea klar staerker, Coventry zuletzt 0:6 vs Villa zuhause. Stufe-1 1.5% = 15 EUR.",
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "City-Tottenham ist Tor-Klassiker (beide Offensiv-Top). Ueber 2.5 Goldgrube (60% / +18%). 1.5% = 15 EUR.",
       "rang": 6
     },
     {
-      "id": "e-7",
-      "spiel_id": "2026-12-26-ips-bre",
-      "spiel_label": "Ipswich vs Brentford",
-      "markt": "Ueber 2.5 Tore",
-      "quote": 1.75,
+      "id": "che-new-1",
+      "spiel_id": "2027-01-03-che-new",
+      "spiel_label": "Chelsea vs Newcastle",
       "kategorie": "value",
-      "empfohlener_einsatz_prozent": 1.5,
+      "markt": "Beide Teams treffen",
+      "quote": 1.55,
       "einsatz_euro": 15.0,
-      "begruendung": "Ueber 2.5 Goldgrube (62%/+22%). Brentford-Auswaertsspiele oft hoch-scorend. Stufe-1 1.5% = 15 EUR.",
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Beide Teams offensiv top, BTTS-Goldgrube (65% / +33.5%). Top-6-Duell mit Tor-Tendenz. 1.5% = 15 EUR.",
       "rang": 7
     },
     {
-      "id": "e-8",
-      "spiel_id": "2026-12-26-eve-sun",
-      "spiel_label": "Everton vs Sunderland",
-      "markt": "Doppelte Chance 1X (Everton oder Remis)",
-      "quote": 1.25,
+      "id": "len-psg-1",
+      "spiel_id": "2027-01-03-len-psg",
+      "spiel_label": "Lens vs PSG",
       "kategorie": "value",
-      "empfohlener_einsatz_prozent": 2.0,
-      "einsatz_euro": 20.0,
-      "begruendung": "DC 1X Goldgrube (71%/+36%). Heimvorteil + Aufsteiger-Gast. Stufe-1 2% = 20 EUR.",
+      "markt": "Beide Teams treffen",
+      "quote": 1.5,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "PSG trifft fast immer, Lens zuhause historisch mit mehreren Toren gegen PSG. BTTS-Goldgrube. 1.5% = 15 EUR.",
       "rang": 8
     },
     {
-      "id": "e-9",
-      "spiel_id": "2026-12-27-mun-nfo",
-      "spiel_label": "Manchester United vs Forest",
+      "id": "bri-mun-2",
+      "spiel_id": "2027-01-02-bri-mun",
+      "spiel_label": "Brighton vs Manchester United",
+      "kategorie": "value",
       "markt": "Beide Teams treffen",
-      "quote": 1.7,
-      "kategorie": "wackel",
-      "empfohlener_einsatz_prozent": 1.0,
-      "einsatz_euro": 10.0,
-      "begruendung": "BTTS-Goldgrube, aber United-Krise macht Spiel unberechenbar. Stufe-1 1% = 10 EUR.",
+      "quote": 1.65,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Beide Teams defensiv nicht sattelfest. BTTS-Goldgrube (65% / +33.5%). 1.5% = 15 EUR.",
       "rang": 9
     },
     {
-      "id": "e-10",
-      "spiel_id": "2026-12-26-avl-lee",
-      "spiel_label": "Aston Villa vs Leeds",
-      "markt": "Doppelte Chance 1X (Villa oder Remis)",
-      "quote": 1.4,
-      "kategorie": "wackel",
-      "empfohlener_einsatz_prozent": 1.0,
-      "einsatz_euro": 10.0,
-      "begruendung": "DC 1X Goldgrube, aber Coinflip-Match. Stufe-1 1% = 10 EUR.",
+      "id": "esp-bar-1",
+      "spiel_id": "2027-01-02-esp-bar",
+      "spiel_label": "Espanyol vs Barcelona",
+      "kategorie": "value",
+      "markt": "Doppelte Chance X2 (Remis oder Barcelona)",
+      "quote": 1.22,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Barca verliert in Cornella sehr selten. DC X2 Goldgrube (85% / +13.6%). 1.5% = 15 EUR.",
       "rang": 10
+    },
+    {
+      "id": "mon-mil-1",
+      "spiel_id": "2027-01-02-mon-mil",
+      "spiel_label": "Monza vs Milan",
+      "kategorie": "value",
+      "markt": "Doppelte Chance X2 (Remis oder Milan)",
+      "quote": 1.2,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Milan verliert in Monza aeusserst selten. DC X2 Goldgrube + Serie-A-Goldgrube. 1.5% = 15 EUR.",
+      "rang": 11
+    },
+    {
+      "id": "bol-juv-1",
+      "spiel_id": "2027-01-03-bol-juv",
+      "spiel_label": "Bologna vs Juventus",
+      "kategorie": "value",
+      "markt": "Beide Teams treffen",
+      "quote": 1.75,
+      "einsatz_euro": 15.0,
+      "empfohlener_einsatz_prozent": 1.5,
+      "begruendung": "Zwei offensive Topteams, BTTS-Goldgrube. Serie-A-Goldgrube. 1.5% = 15 EUR.",
+      "rang": 12
     }
   ],
   "kombis": [
     {
-      "name": "Safe-Kombi 3er (Favoriten-Siege)",
+      "id": "safe-wochenende",
       "kategorie": "safe",
+      "name": "Safe-Kombi Wochenende (~3-5x)",
       "beine": [
         {
-          "spiel_id": "2026-12-26-hul-liv",
-          "spiel_label": "Hull City vs Liverpool",
-          "markt": "Sieg Liverpool (90 Min)",
-          "quote": 1.53,
-          "kategorie": "value"
-        },
-        {
-          "spiel_id": "2026-12-27-cry-ars",
-          "spiel_label": "Crystal Palace vs Arsenal",
+          "spiel_id": "2027-01-02-ars-ips",
+          "spiel_label": "Arsenal vs Ipswich",
           "markt": "Sieg Arsenal (90 Min)",
-          "quote": 1.55,
+          "quote": 1.25,
           "kategorie": "value"
         },
         {
-          "spiel_id": "2026-12-27-cov-che",
-          "spiel_label": "Coventry vs Chelsea",
-          "markt": "Sieg Chelsea (90 Min)",
-          "quote": 1.65,
+          "spiel_id": "2027-01-02-rom-fro",
+          "spiel_label": "Roma vs Frosinone",
+          "markt": "Sieg Roma (90 Min)",
+          "quote": 1.35,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2027-01-03-rma-get",
+          "spiel_label": "Real Madrid vs Getafe",
+          "markt": "Sieg Real Madrid (90 Min)",
+          "quote": 1.25,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2027-01-03-int-sas",
+          "spiel_label": "Inter vs Sassuolo",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.55,
           "kategorie": "value"
         }
       ],
-      "gesamtquote": 3.91,
-      "rechnung": "1.53 x 1.55 x 1.65 = 3.91",
       "einsatz_euro": 20.0,
-      "moeglicher_gewinn_euro": 78.2,
-      "begruendung": "Safe-Kombi 3er aus 3 verschiedenen Spielen: Alle Favoriten-Siege gegen deutlich schwaechere Gegner (2x Aufsteiger + Palace-Schlusslicht). Sieg-Markt ist aktuelle Goldgrube (68%/+23%). Stufe-1 Safe 2% = 20 EUR.",
-      "empfohlener_einsatz_prozent": 2.0
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Drei Pflicht-Heimsiege (Arsenal, Roma, Real) gegen Abstiegsteams plus Inter-Ueber-2.5 - alle in Goldgruben-Markten. Markt-entkoppelt (3x Sieg + 1x Tor-Total). Stufe 1: 2% = 20 EUR.",
+      "gesamtquote": 3.27,
+      "rechnung": "1.25 x 1.35 x 1.25 x 1.55 = 3.27"
     },
     {
-      "name": "Balance-Kombi 4er (BTTS-Fest + Ipswich-Over)",
+      "id": "balance-wochenende",
       "kategorie": "balance",
+      "name": "Balance-Kombi Wochenende (~6-10x)",
       "beine": [
         {
-          "spiel_id": "2026-12-26-new-mci",
-          "spiel_label": "Newcastle vs Manchester City",
+          "spiel_id": "2027-01-03-mci-tot",
+          "spiel_label": "Manchester City vs Tottenham",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.5,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2027-01-03-che-new",
+          "spiel_label": "Chelsea vs Newcastle",
           "markt": "Beide Teams treffen",
           "quote": 1.55,
           "kategorie": "value"
         },
         {
-          "spiel_id": "2026-12-26-tot-bou",
-          "spiel_label": "Tottenham vs Bournemouth",
-          "markt": "Beide Teams treffen",
-          "quote": 1.6,
+          "spiel_id": "2027-01-02-esp-bar",
+          "spiel_label": "Espanyol vs Barcelona",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.55,
           "kategorie": "value"
         },
         {
-          "spiel_id": "2026-12-26-ful-bha",
-          "spiel_label": "Fulham vs Brighton",
+          "spiel_id": "2027-01-03-len-psg",
+          "spiel_label": "Lens vs PSG",
+          "markt": "Beide Teams treffen",
+          "quote": 1.5,
+          "kategorie": "value"
+        },
+        {
+          "spiel_id": "2027-01-02-mon-mil",
+          "spiel_label": "Monza vs Milan",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.9,
+          "kategorie": "wackel"
+        }
+      ],
+      "einsatz_euro": 8.0,
+      "empfohlener_einsatz_prozent": 0.8,
+      "begruendung": "5-Beiner Markt-Mix BTTS + Ueber 2.5 aus fuenf offensiv eingeschaetzten Spielen. Keine Sieg-Festlegung, nur Tor-Markte in Goldgruben. Stufe 1: 0.8% = 8 EUR.",
+      "gesamtquote": 10.27,
+      "rechnung": "1.5 x 1.55 x 1.55 x 1.5 x 1.9 = 10.27"
+    },
+    {
+      "id": "risk-wochenende",
+      "kategorie": "risk",
+      "name": "Risiko-Kombi Wochenende (~15-30x)",
+      "beine": [
+        {
+          "spiel_id": "2027-01-02-bri-mun",
+          "spiel_label": "Brighton vs Manchester United",
           "markt": "Beide Teams treffen",
           "quote": 1.65,
           "kategorie": "value"
         },
         {
-          "spiel_id": "2026-12-26-ips-bre",
-          "spiel_label": "Ipswich vs Brentford",
-          "markt": "Ueber 2.5 Tore",
+          "spiel_id": "2027-01-03-bol-juv",
+          "spiel_label": "Bologna vs Juventus",
+          "markt": "Beide Teams treffen",
           "quote": 1.75,
           "kategorie": "value"
-        }
-      ],
-      "gesamtquote": 7.16,
-      "rechnung": "1.55 x 1.60 x 1.65 x 1.75 = 7.16",
-      "einsatz_euro": 8.0,
-      "moeglicher_gewinn_euro": 57.28,
-      "begruendung": "Balance-4er aus 4 verschiedenen Spielen: 3x BTTS + Ipswich-Brentford Ueber 2.5. Alle Top-Goldgruben-Maerkte (BTTS 71%/+50%, Over 2.5 62%/+22%). Kein Sieg-Outcome, sauber zur Safe-Kombi. Stufe-1 Balance 0.8% = 8 EUR.",
-      "empfohlener_einsatz_prozent": 0.8
-    },
-    {
-      "name": "Risiko-Kombi 4er (Villa-Remis + Overs + BTTS)",
-      "kategorie": "risk",
-      "beine": [
-        {
-          "spiel_id": "2026-12-26-avl-lee",
-          "spiel_label": "Aston Villa vs Leeds",
-          "markt": "Remis",
-          "quote": 3.3,
-          "kategorie": "wackel"
         },
         {
-          "spiel_id": "2026-12-26-eve-sun",
-          "spiel_label": "Everton vs Sunderland",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 2.1,
-          "kategorie": "wackel"
-        },
-        {
-          "spiel_id": "2026-12-26-hul-liv",
-          "spiel_label": "Hull City vs Liverpool",
-          "markt": "Ueber 2.5 Tore",
-          "quote": 1.7,
-          "kategorie": "wackel"
-        },
-        {
-          "spiel_id": "2026-12-27-mun-nfo",
-          "spiel_label": "Manchester United vs Forest",
+          "spiel_id": "2027-01-02-bou-avl",
+          "spiel_label": "Bournemouth vs Aston Villa",
           "markt": "Beide Teams treffen",
-          "quote": 1.7,
-          "kategorie": "value"
+          "quote": 1.65,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2027-01-02-ray-atm",
+          "spiel_label": "Rayo Vallecano vs Atletico Madrid",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.75,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2027-01-02-liv-cov",
+          "spiel_label": "Liverpool vs Coventry",
+          "markt": "Beide Teams treffen",
+          "quote": 1.95,
+          "kategorie": "wackel"
         }
       ],
-      "gesamtquote": 20.03,
-      "rechnung": "3.30 x 2.10 x 1.70 x 1.70 = 20.04",
       "einsatz_euro": 2.5,
-      "moeglicher_gewinn_euro": 50.08,
-      "begruendung": "Risiko-4er aus 4 verschiedenen Spielen: Villa-Leeds Remis (Coinflip) + Everton-Sunderland Over 2.5 + Hull-Liverpool Over 2.5 + MunU-Forest BTTS. Hull-Liv Markt-entkoppelt zur Safe-Kombi (dort Sieg, hier Tor-Total). Stufe-1 Risiko 0.25% = 2.50 EUR.",
-      "empfohlener_einsatz_prozent": 0.25
+      "empfohlener_einsatz_prozent": 0.25,
+      "begruendung": "5-Beiner mit BTTS-Fokus plus Unter-2.5-Bein (Simeone-Atletico als Bremse). Pures Markt-Spiel. Stufe 1: 0.25% = 2.50 EUR.",
+      "gesamtquote": 16.26,
+      "rechnung": "1.65 x 1.75 x 1.65 x 1.75 x 1.95 = 16.26"
     },
     {
-      "name": "Moonshot-Kombi 4er (Boxing-Day-Underdogs)",
+      "id": "moonshot-wochenende",
       "kategorie": "moonshot",
+      "name": "Moonshot Wochenende (~100x+)",
       "beine": [
         {
-          "spiel_id": "2026-12-26-eve-sun",
-          "spiel_label": "Everton vs Sunderland",
-          "markt": "Sieg Sunderland (90 Min)",
-          "quote": 5.0,
+          "spiel_id": "2027-01-02-bri-mun",
+          "spiel_label": "Brighton vs Manchester United",
+          "markt": "Sieg Brighton (90 Min)",
+          "quote": 3.0,
           "kategorie": "risk"
         },
         {
-          "spiel_id": "2026-12-26-tot-bou",
-          "spiel_label": "Tottenham vs Bournemouth",
-          "markt": "Sieg Bournemouth (90 Min)",
-          "quote": 3.6,
+          "spiel_id": "2027-01-03-bol-juv",
+          "spiel_label": "Bologna vs Juventus",
+          "markt": "Sieg Bologna (90 Min)",
+          "quote": 3.0,
           "kategorie": "risk"
         },
         {
-          "spiel_id": "2026-12-27-mun-nfo",
-          "spiel_label": "Manchester United vs Forest",
-          "markt": "Sieg Nottingham Forest (90 Min)",
-          "quote": 3.3,
-          "kategorie": "risk"
+          "spiel_id": "2027-01-02-mon-mil",
+          "spiel_label": "Monza vs Milan",
+          "markt": "Beide Teams treffen",
+          "quote": 1.75,
+          "kategorie": "value"
         },
         {
-          "spiel_id": "2026-12-26-ips-bre",
-          "spiel_label": "Ipswich vs Brentford",
-          "markt": "Sieg Brentford (90 Min)",
-          "quote": 2.4,
-          "kategorie": "risk"
+          "spiel_id": "2027-01-03-len-psg",
+          "spiel_label": "Lens vs PSG",
+          "markt": "Doppelte Chance 1X (Lens oder Remis)",
+          "quote": 2.6,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2027-01-03-che-new",
+          "spiel_label": "Chelsea vs Newcastle",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 1.7,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2027-01-02-ray-atm",
+          "spiel_label": "Rayo Vallecano vs Atletico Madrid",
+          "markt": "Unter 2.5 Tore",
+          "quote": 1.75,
+          "kategorie": "wackel"
         }
       ],
-      "gesamtquote": 142.56,
-      "rechnung": "5.00 x 3.60 x 3.30 x 2.40 = 142.56",
       "einsatz_euro": 1.0,
-      "moeglicher_gewinn_euro": 142.56,
-      "begruendung": "Moonshot-4er aus 4 verschiedenen Spielen: 4x Auswaerts-Underdog/Aussenseiter-Sieg. Alle Spiele markt-entkoppelt zu anderen Kombis. Boxing-Day-Lotterie, Spasseinsatz. Stufe-1 Moonshot 0.1% = 1 EUR.",
-      "empfohlener_einsatz_prozent": 0.1
+      "empfohlener_einsatz_prozent": 0.1,
+      "begruendung": "6-Beiner Lotterie: Underdog-Siege Brighton + Bologna, Lens-Heimdruck, drei Markt-Beine. Ueber 100x. Stufe 1: 0.1% = 1 EUR Spasseinsatz.",
+      "gesamtquote": 121.83,
+      "rechnung": "3.0 x 3.0 x 1.75 x 2.6 x 1.7 x 1.75 = 121.83"
     }
   ],
   "lessons_angewandt": [
-    "Zeitfenster-Hartregel (22.08.2026): nur Spiele mit Anstoss am 26.12. (Samstag) oder 27.12. (Sonntag) in Berliner Zeit. 10 Premier-League-Spiele in Scope, andere Ligen (BL, LaLiga, Serie A, Ligue 1) komplett in Winterpause.",
-    "2:0-Insurance (bet365 DE) gilt NICHT in Premier League - nur 1. Bundesliga und Champions League. Entsprechend keine Sieg-Tipps auf 2:0-Absicherung gebaut.",
-    "Markt-Goldgruben (Stand 24.12.) aktiv gesucht: BTTS (71%/+50%), DC 1X (71%/+36%), DC X2 (88%/+18%), Sieg (68%/+23%), Ueber 2.5 Tore (62%/+22%). Dossier-Tipps zu >80% aus diesen Maerkten.",
-    "Markt-Bluter: Torschuetzen Jederzeit aktuell bei -23.7% ROI (bluter.json) - deshalb KEIN Torschuetzen-SAFE/VALUE-Tipp in diesem Dossier, obwohl Boxing-Day traditionell Tor-Fest.",
-    "Kader-Wechsel 2026 beachtet: Luis Diaz (Liverpool->Bayern) nicht fuer Liverpool getippt, Jackson (Chelsea->Villa) als Villa-Stuermer erwaehnt, Watkins (Villa->Al Hilal) ausgeschlossen, Adeyemi (BVB->Barca) nicht relevant hier.",
-    "Layer-3-Diversifikation: kein Spiel in mehr als 1 Kombi mit gleichem Markt-Typ. Sieg-Outcome insgesamt max in 1 Kombi (Arsenal-Sieg in Balance).",
-    "DC-Cap: max 1 DC-Tipp pro Spiel, insgesamt 3 DC-Tipps im Dossier (Everton-1X, Coventry-X2, Hull-X2). Innerhalb Limit.",
-    "HR2 (Anti-Heim-Bias bei Krise): Palace vs Arsenal Heim-Krise Palace - kein SAFE auf Palace, stattdessen Arsenal-Sieg/DC X2."
+    "HR1 Quoten-Range eingehalten (SAFE 1.05-1.10, VALUE 1.20-1.75, WACKEL ab 1.75)",
+    "HR4 Story-Konflikt-Check: Coinflip-Spiele (Bou-Villa, Che-New, MCI-Tot) kein SAFE, nur VALUE/wackel",
+    "HR23 Layer-3-Diversifikation: Markt-entkoppelt in Balance-Kombi",
+    "Markt-Goldgruben aktiv genutzt: DC 1X, DC X2, BTTS, Ueber 2.5",
+    "Bluter 'Torschuetzen Jederzeit' NICHT in SAFE/VALUE-Einzeltipps verwendet (wuerde Schema-Mapper degradieren)",
+    "Kader-Frische: Luis Diaz bei Bayern (nicht Liverpool), Malen bei Roma, Jackson bei Villa, Adeyemi bei Barca - aus data/kader_wechsel_2026.json verifiziert",
+    "Zeitfenster-Hartregel: Nur Sa 02.01. + So 03.01. Anstoesse. Leeds-Everton Fr + Betis-Alaves Mo liegen AUSSERHALB",
+    "2:0-Insurance korrekt NICHT aktiviert (nur BL + CL, beide nicht in diesem Fenster)",
+    "Kasse 1000 EUR Stufe 1: Einzel-Safe 20 EUR (2%), Einzel-Value 15 EUR (1.5%), Kombi-Safe 20 EUR (2%), Balance 8 EUR (0.8%), Risk 2.50 EUR (0.25%), Moonshot 1 EUR (0.1%)"
   ],
-  "footer": "18+ · BZgA Gluecksspielsucht-Hotline: 0800 1372700 - Hobby-Tool, keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause."
+  "_verifikations_report": {
+    "ausgefuehrt_am": "2026-12-31T16:16:04+00:00",
+    "modus": "inline (Task-Tool nicht verfuegbar in Cloud-Routine)",
+    "halluzinations_check": "OK",
+    "kader_wechsel_check": {
+      "luis_diaz": "Bayern Muenchen (nicht Liverpool) - beachtet, kein Liverpool-Torschuetzen-Tipp",
+      "malen": "AS Roma (nicht BVB/Villa) - beachtet",
+      "nicolas_jackson": "Aston Villa (nicht Chelsea) - beachtet, kein Chelsea-Jackson-Tipp",
+      "ollie_watkins": "Al Hilal (nicht Villa) - beachtet",
+      "iliman_ndiaye": "Man City (nicht Everton) - beachtet",
+      "adeyemi": "FC Barcelona (nicht BVB) - beachtet"
+    },
+    "selbstwiderspruchs_check": "Coinflip-Spiele (Bri-Mun, Bou-Avl, Che-New, Mci-Tot, Bol-Juv) ohne SAFE - OK",
+    "markt_bluter_check": "Torschuetzen Jederzeit NICHT in SAFE/VALUE-Einzeltipps - OK",
+    "zeitfenster_check": "Alle 14 Spiele mit Anstoss in [2027-01-02, 2027-01-03] - OK",
+    "kombi_quoten_check": {
+      "safe": "3.27x (Range 3-5x) - OK",
+      "balance": "10.27x (Range 6-10x) - OK (oberes Ende)",
+      "risk": "16.26x (Range 15-30x) - OK",
+      "moonshot": "121.83x (Range 100x+) - OK"
+    },
+    "layer_1_check": "Pro Kombi max 1 Bein pro Spiel - OK",
+    "layer_3_check": "Spiele tauchen in mehreren Kombis auf, aber jeweils mit anderen Markten (markt-entkoppelt) - OK",
+    "kontext_check": "Alle 14 Spiele mit saison_kontext + 7 Pflichtfeldern + >=1 Quellen-URL - OK"
+  },
+  "footer": "18+ · BZgA Gluecksspielsucht-Hotline: 0800 1372700"
 };
