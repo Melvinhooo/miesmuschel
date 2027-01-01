@@ -1,34 +1,34 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2026-12-31T06:13:07+00:00",
+  "letzte_berechnung": "2027-01-01T06:07:51+00:00",
   "gesamt": {
-    "tipps": 300,
+    "tipps": 303,
     "gewonnen": 187,
     "verloren": 100,
     "push": 1,
-    "offen": 12,
+    "offen": 15,
     "einsatz": 288.0,
     "netto": 59.13,
     "trefferquote": 65.2,
     "roi_prozent": 20.5
   },
   "letzte_30_tage": {
-    "tipps": 110,
+    "tipps": 113,
     "gewonnen": 74,
     "verloren": 35,
     "push": 1,
-    "offen": 0,
+    "offen": 3,
     "einsatz": 110.0,
     "netto": 18.76,
     "trefferquote": 67.9,
     "roi_prozent": 17.1
   },
   "letzte_90_tage": {
-    "tipps": 300,
+    "tipps": 303,
     "gewonnen": 187,
     "verloren": 100,
     "push": 1,
-    "offen": 12,
+    "offen": 15,
     "einsatz": 288.0,
     "netto": 59.13,
     "trefferquote": 65.2,
@@ -606,6 +606,17 @@ window.__MIESMUSCHEL_STAT = {
       "netto": -6.15,
       "trefferquote": 40.0,
       "roi_prozent": -30.8
+    },
+    "NBA Regular Season 2026/27": {
+      "tipps": 3,
+      "gewonnen": 0,
+      "verloren": 0,
+      "push": 0,
+      "offen": 3,
+      "einsatz": 0.0,
+      "netto": 0.0,
+      "trefferquote": 0.0,
+      "roi_prozent": 0.0
     }
   },
   "nach_markt": {
@@ -2753,6 +2764,39 @@ window.__MIESMUSCHEL_STAT = {
       "netto": -1.0,
       "trefferquote": 0.0,
       "roi_prozent": -100.0
+    },
+    "Spurs Sieg (Moneyline)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 0,
+      "push": 0,
+      "offen": 1,
+      "einsatz": 0.0,
+      "netto": 0.0,
+      "trefferquote": 0.0,
+      "roi_prozent": 0.0
+    },
+    "Unter 220.5 Punkte": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 0,
+      "push": 0,
+      "offen": 1,
+      "einsatz": 0.0,
+      "netto": 0.0,
+      "trefferquote": 0.0,
+      "roi_prozent": 0.0
+    },
+    "Beide Teams ueber 108.5 Punkte (Team Totals)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 0,
+      "push": 0,
+      "offen": 1,
+      "einsatz": 0.0,
+      "netto": 0.0,
+      "trefferquote": 0.0,
+      "roi_prozent": 0.0
     }
   },
   "nach_markt_typ": {
@@ -2790,11 +2834,11 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 30.0
     },
     "Sieg (1X2 / ML)": {
-      "tipps": 54,
+      "tipps": 55,
       "gewonnen": 33,
       "verloren": 19,
       "push": 0,
-      "offen": 2,
+      "offen": 3,
       "einsatz": 52.0,
       "netto": 7.6,
       "trefferquote": 63.5,
@@ -2997,6 +3041,28 @@ window.__MIESMUSCHEL_STAT = {
       "netto": -1.0,
       "trefferquote": 0.0,
       "roi_prozent": -100.0
+    },
+    "Spieler-Punkte Unter (NBA)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 0,
+      "push": 0,
+      "offen": 1,
+      "einsatz": 0.0,
+      "netto": 0.0,
+      "trefferquote": 0.0,
+      "roi_prozent": 0.0
+    },
+    "Spieler-Punkte Ueber (NBA)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 0,
+      "push": 0,
+      "offen": 1,
+      "einsatz": 0.0,
+      "netto": 0.0,
+      "trefferquote": 0.0,
+      "roi_prozent": 0.0
     }
   },
   "nach_quoten_range": {
@@ -3012,11 +3078,11 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 26.0
     },
     "1.50-2.00": {
-      "tipps": 131,
+      "tipps": 134,
       "gewonnen": 75,
       "verloren": 51,
       "push": 0,
-      "offen": 5,
+      "offen": 8,
       "einsatz": 126.0,
       "netto": 29.15,
       "trefferquote": 59.5,
@@ -3069,11 +3135,11 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 29.7
     },
     "wackel": {
-      "tipps": 66,
+      "tipps": 69,
       "gewonnen": 32,
       "verloren": 30,
       "push": 1,
-      "offen": 3,
+      "offen": 6,
       "einsatz": 63.0,
       "netto": 10.19,
       "trefferquote": 51.6,
@@ -3110,11 +3176,11 @@ window.__MIESMUSCHEL_STAT = {
   "saisons": {
     "aktuelle_saison": "2026/27",
     "gesamt": {
-      "tipps": 300,
+      "tipps": 303,
       "gewonnen": 187,
       "verloren": 100,
       "push": 1,
-      "offen": 12,
+      "offen": 15,
       "einsatz": 288.0,
       "netto": 59.13,
       "trefferquote": 65.2,
@@ -3155,11 +3221,11 @@ window.__MIESMUSCHEL_STAT = {
         "start": "2026-08-22",
         "ende": "2027-06-30",
         "bilanz": {
-          "tipps": 300,
+          "tipps": 303,
           "gewonnen": 187,
           "verloren": 100,
           "push": 1,
-          "offen": 12,
+          "offen": 15,
           "einsatz": 288.0,
           "netto": 59.13,
           "trefferquote": 65.2,
@@ -3170,6 +3236,102 @@ window.__MIESMUSCHEL_STAT = {
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2026-12-31",
+      "gesamt": {
+        "tipps": 3,
+        "gewonnen": 0,
+        "verloren": 0,
+        "push": 0,
+        "offen": 3,
+        "einsatz": 0.0,
+        "netto": 0.0,
+        "trefferquote": 0.0,
+        "roi_prozent": 0.0
+      },
+      "spiele": [
+        {
+          "id": "2026-12-31-cha-sas",
+          "liga": "NBA Regular Season 2026/27",
+          "heim": "Charlotte Hornets",
+          "gast": "San Antonio Spurs",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Spurs Sieg (Moneyline)",
+              "quote": 1.75,
+              "kategorie": "wackel",
+              "status": "offen",
+              "gewinn_faktor": 0.0,
+              "kommentar": "kein API-Match - balldontlie.io im Cloud-Environment blockiert (agent-proxy 403), Silvester-Ersatz-Recherche via WebSearch/WebFetch ebenfalls nicht verfuegbar (espn.com, basketball-reference.com nicht in allowed domains). Bleibt offen fuer manuelle Nachfuehrung."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-ind-orl",
+          "liga": "NBA Regular Season 2026/27",
+          "heim": "Indiana Pacers",
+          "gast": "Orlando Magic",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Unter 220.5 Punkte",
+              "quote": 1.9,
+              "kategorie": "wackel",
+              "status": "offen",
+              "gewinn_faktor": 0.0,
+              "kommentar": "kein API-Match - balldontlie.io im Cloud-Environment blockiert (agent-proxy 403), Silvester-Ersatz-Recherche via WebSearch/WebFetch ebenfalls nicht verfuegbar. Bleibt offen fuer manuelle Nachfuehrung."
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-min-den",
+          "liga": "NBA Regular Season 2026/27",
+          "heim": "Minnesota Timberwolves",
+          "gast": "Denver Nuggets",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Beide Teams ueber 108.5 Punkte (Team Totals)",
+              "quote": 1.85,
+              "kategorie": "wackel",
+              "status": "offen",
+              "gewinn_faktor": 0.0,
+              "kommentar": "kein API-Match - balldontlie.io im Cloud-Environment blockiert (agent-proxy 403), Silvester-Ersatz-Recherche via WebSearch/WebFetch ebenfalls nicht verfuegbar. Bleibt offen fuer manuelle Nachfuehrung."
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "NBA-Silvester-Balance 3er",
+          "kategorie": "balance",
+          "gesamtquote": 6.15,
+          "einsatz_prozent": 0.8,
+          "status": "offen",
+          "beine": [
+            {
+              "markt": "Spurs Sieg (Moneyline)",
+              "quote": 1.75,
+              "status": "offen",
+              "kommentar": "kein API-Match - balldontlie.io im Cloud-Environment blockiert (agent-proxy 403), Silvester-Ersatz-Recherche via WebSearch/WebFetch ebenfalls nicht verfuegbar (espn.com, basketball-reference.com nicht in allowed domains). Bleibt offen fuer manuelle Nachfuehrung."
+            },
+            {
+              "markt": "Unter 220.5 Punkte",
+              "quote": 1.9,
+              "status": "offen",
+              "kommentar": "kein API-Match - balldontlie.io im Cloud-Environment blockiert (agent-proxy 403), Silvester-Ersatz-Recherche via WebSearch/WebFetch ebenfalls nicht verfuegbar. Bleibt offen fuer manuelle Nachfuehrung."
+            },
+            {
+              "markt": "Beide Teams ueber 108.5 Punkte (Team Totals)",
+              "quote": 1.85,
+              "status": "offen",
+              "kommentar": "kein API-Match - balldontlie.io im Cloud-Environment blockiert (agent-proxy 403), Silvester-Ersatz-Recherche via WebSearch/WebFetch ebenfalls nicht verfuegbar. Bleibt offen fuer manuelle Nachfuehrung."
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-27",
       "gesamt": {
