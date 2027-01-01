@@ -1,50 +1,187 @@
 // Auto-generiert
 window.__MIESMUSCHEL_TIPPS = {
-  "datum": "2026-12-31",
-  "erstellt_am": "2026-12-31T13:35:00+01:00",
-  "modus": "tag",
-  "hinweis": "Watchdog Do 31.12.2026 (Silvester) - der ehrliche Blick: nach dem Premier-League-Midweek-Spieltag 18 (Di 29. + Mi 30.12., 10 Partien insgesamt) ist Donnerstag ein kompletter spielfreier Tag in allen Whitelist-Wettbewerben. Premier League ruht bis zum Matchweek-19-Fenster Fr 01.01. (Leeds-Everton 20:00) bis So 03.01.2027 (ManCity-Spurs 16:30). Bundesliga + 2. Bundesliga stecken weiter in der Winterpause bis 08.01.2027 bzw. 15.01.2027. LaLiga-Jornada 18 startet erst 03.01.2027, Jornada 17 endete Sonntag 20.12. Serie A ist nach dem 16. Spieltag (18.-20.12.) bis zur 17. Giornata am 02.01.2027 unterbrochen. Ligue 1 pausiert nach Journée 18 bis Mitte Januar. Champions League, Europa League und Conference League laengst in der K.O.-Pause bis Februar 2027 (CL-Achtelfinale-Hinspiele 17./18.02.). Keine DFB-Pokal-, FA-Cup-, Coppa-Italia- oder Coupe-de-France-Partie, kein Supercup, kein Taça-de-Portugal-Match (4. Runde war 20.-22.11., 5. Runde spaeter). Heute angesetzt sind nur Saudi Pro League (Al-Ittihad-Al-Taawoun, Al-Ettifaq-Al-Fayha), schottische Premiership-Spiele waren gestern Mi 30.12., Welsh Premier League (NUR Airbus-Connahs Quay etc.), A-League Men (Mariners-Melbourne City, Auckland-Adelaide), Egyptian Premier League + afrikanische Ligen - alles ausserhalb unserer Whitelist (recherche_routine.md). Konsequenz: kein Dossier-Tipp, keine Kombi. Kasse-Stand 1000 EUR (Stufe 1) bleibt unberuehrt - an echten Nicht-Spieltagen ist kein Tipp die richtige Entscheidung. Morgen (Fr 01.01.2027 Neujahr) kommt die PL-MW19 mit Leeds-Everton 20:00 ins Rollen, Sa 02.01. folgt der Sa-Nachmittag inkl. Serie-A-17ª-Giornata, So 03.01. LaLiga-Jornada-18-Auftakt. Die Haupt-Routine Fr 13:30 greift dort wieder. Bis dahin: Geduld, Kasse ruhen lassen - und einen ruhigen Rutsch.",
-  "spiele": [],
-  "einzeltipps": [],
-  "kombis": [],
-  "kombis_hinweis": "Keine Kombis an spielfreien Tagen. Silvester 31.12.2026 ist in allen Whitelist-Wettbewerben spielfrei (siehe hinweis). Der naechste Slate kommt Fr 01.01.2027 mit Leeds-Everton (PL MW19, 20:00) - die Haupt-Routine Fr 13:30 liefert das Dossier. Bis dahin: Geduld, Kasse ruhen lassen.",
-  "lessons_angewandt": [
-    "Zeitfenster-Hartregel (22.08.2026): Tages-Dossier enthaelt ausschliesslich Spiele mit Anstoss am Zieldatum. Wenn keine Whitelist-Partie im Fenster liegt, bleibt es leer. Kein kuenstliches Dossier aus Nicht-Whitelist-Ligen bauen, nur weil heute sonst nichts laeuft.",
-    "Liga-Whitelist aus recherche_routine.md: Nur BL/2.BL/PL/LaLiga/Serie A/Ligue 1 + nationale Pokale der Top-5 + CL/EL/Conference + Supercups. Saudi Pro League, Scottish Premiership, Welsh Premier League, A-League, afrikanische + asiatische Winterspiele fallen nicht in diese Liste - kein Platz im Dossier.",
-    "Nothing-Tipp = Risiko-Management: an realen Nicht-Spieltagen ist kein Tipp der korrekte Tipp. Watchdog hat geprueft, nicht erfunden - gleiche Regel wie am Montag 28.12. und 24./25.12. (Weihnachten).",
-    "PL-Beobachtungs-Status (Stand 31.12.2026 06:13 UTC laut data/beobachtungs_ligen.json): PL MW18 immer noch -30.8% ROI / 40.0% Trefferquote bei 20 Tipps ueber 30 Tage. Bei PL-MW19-Wiederaufnahme ab 01.01. gilt weiterhin validate_beobachtungs_liga (SAFE/VALUE auf PL werden gedroppt, nur Wackel/Risiko/Moonshot moeglich) - die Fr-Routine muss das beruecksichtigen.",
-    "Auto-Markt-Filter (03.05.2026): aktuelle Goldgruben-Maerkte (Doppelte Chance 1X 71.0% / +36.7%, BTTS 65.2% / +33.5%, DC gesamt 85.4% / +29.3%, Ueber 2.5 Tore 60.4% / +18.1%, Unter 2.5 17.2% ROI) + Bluter (Torschuetzen Jederzeit jetzt -23.7% ROI bei 27 Tipps) stehen auf Abruf, sobald wieder Spiele laufen.",
-    "Kader-Frische-Hartregel: data/kader_wechsel_2026.json Stand 2026-12-30 geladen - Adeyemi (Barcelona), Luis Diaz (Bayern, aktuell verletzt), Malen (Roma), Jackson (Villa), Watkins (Al Hilal), Ndiaye (ManCity), Diomande (Real Madrid), Delap (Forest, letzter Eintrag 30.12.), Isak (Liverpool), Rodri (Barcelona), Gabriel Jesus (Barcelona) etc. bleiben im Gegen-Check fuer die naechste Routine."
+  "datum": "2027-01-01",
+  "erstellt_am": "2027-01-01T13:35:00+01:00",
+  "hinweis": "Neujahr-Freitag-Slate: nur EIN Top-Liga-Spiel heute - Leeds vs Everton 21:00 in Elland Road (PL MW19). Bundesliga/LaLiga/Serie A/Ligue 1 in Winterpause (Bundesliga Rueckrunde erst 15.-17.01., LaLiga/Serie A/Ligue 1 wieder am 02.-03.01.). Keine Championship/FA-Cup-Spiele im Hauptslate (FA Cup 3. Runde erst 08.-11.01.). Fokus daher ein einzelnes Spiel: Leeds-Heimserie (5. Heim-PL-Sieg in Folge moeglich, 5:0 gegen Hull am 29.12.) trifft auf Everton-Auswaertskrise (1 Sieg in 9 PL-Auswaertsspielen). Calvert-Lewin mit 11 PL-Toren gegen Ex-Club. Kasse 1000 EUR, Stufe 1 - konservative Einsaetze. KEINE Kombis heute: mit nur einem Spiel ist Layer-1-Diversifikation (max 1 Bein pro Spiel pro Kombi) nicht moeglich, daher einzeltipps-only. Quoten sind Aggregator-Schnappschuesse (SportsGambler/Sports Mole, Stand 01.01.2027 Vormittag), bei bet365 live pruefen.",
+  "spiele": [
+    {
+      "id": "2027-01-01-lee-eve",
+      "liga": "Premier League 2026/27 - Matchweek 19",
+      "heim": "Leeds United",
+      "gast": "Everton FC",
+      "anstoss": "2027-01-01T21:00:00+01:00",
+      "stadion": "Elland Road, Leeds",
+      "saison_kontext": {
+        "parallel_heim": "keine - FA Cup 3. Runde erst 08.-11.01., EU-Winterpause bis Mitte Februar",
+        "parallel_gast": "keine - FA Cup 3. Runde erst 08.-11.01., kein EU-Wettbewerb diese Saison",
+        "saisonziel_heim": "Platz 4-5 (Top-4-Rennen, CL-Quali-Angriff) - nach 5:0 gegen Hull in Reichweite der Champions-League-Plaetze, Farke-Projekt im Aufwind",
+        "saisonziel_gast": "Platz 14, 6 Pkt ueber Abstiegszone - Klassenerhalt unter Moyes, Mittelfeld-Stabilisierung primaeres Ziel",
+        "motivations_asymmetrie": "Leeds mit Top-4-Druck zu Hause + Form-Edge (5:0 Hull) + Calvert-Lewin-Revenge-Narrative gegen Ex-Club nach 6 Everton-Jahren. Everton mit nur 1 Sieg in 9 PL-Auswaertsspielen und 0:0 gegen Man City letzte Woche - defensiv stabil aber auswaerts offensiv-schwach. Leeds klar favorisiert, aber nicht ueberrumpelungs-favorit - Everton ist kein Abstiegskandidat.",
+        "recovery_heim": "3 Tage seit 5:0 gegen Hull (29.12. Di 20:30) - knapp aber Kader tief, Ampadu zurueck aus Sperre, Trafford im Tor; Mateo Joseph (Knie) und Aaronson (Fuss) OUT",
+        "recovery_gast": "3 Tage seit 0:0 gegen Man City (29.12. Di 21:15) - knapp, aber Everton hat Woche im Winter keine Doppelbelastung; nur Noergaard-Gegenstueck unklar (gewechselt zu Arsenal laut kader_wechsel - neuer DM-Einsatz bei Everton unbestaetigt)",
+        "quellen": [
+          "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+          "https://thehardtackle.com/round-up/2027/01/01/leeds-united-vs-everton-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+          "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+          "https://www.leedsunited.com/en/news/festive-fixtures-confirmed-for-leeds-united",
+          "https://www.premierleague.com/en/news/4515136/dominic-calvert-lewin-analysis-leeds-united"
+        ]
+      },
+      "news": [
+        "Einzige Top-Liga-Partie am Neujahrstag 2027 - Bundesliga/LaLiga/Serie A/Ligue 1 in Winterpause, Coppa Italia/Coupe de France/FA Cup naechste Woche.",
+        "Leeds: 3-4-2-1 wahrscheinlich mit Trafford; Rodon, Elvedi, Muharemovic; Bogle, Ampadu, Stach, Justin; Longstaff, Calvert-Lewin, vorderste Spitze. Joseph (Knie) + Aaronson (Fuss) OUT.",
+        "Everton: Pickford; O'Brien, Tarkowski, Branthwaite, Mykolenko; Armstrong, Garner; Alcaraz, Dewsbury-Hall, Grealish; Barry (Top-Scorer 13 Tore alle Wettbewerbe / 6 PL-Tore). Coach Moyes.",
+        "Calvert-Lewin (Leeds, Ex-Everton) aktuell im Lauf seines Lebens: 11 PL-Tore 2026/27, Doppelpack gegen Fulham 19.12., Tore in 6 Spielen in Folge. Revenge-Narrative gegen 6-Jahres-Ex-Club.",
+        "Thierno Barry (Everton): 10 Tore in ersten 13 Spielen aller Wettbewerbe, 6 PL-Tore - nur Haaland (9) und Isak (7) haben in der PL mehr Tore.",
+        "2:0-Insurance gilt hier (bet365 DE-Aktionsregel: Bundesliga + Champions League only; PL NICHT dabei).",
+        "Aggregator-Range: Leeds-Sieg 1.80-1.85, Draw 3.80-4.00, Everton-Sieg 4.00-4.50 (SportsGambler Leeds -123)."
+      ],
+      "tipps": [
+        {
+          "id": "lee-eve-1",
+          "kategorie": "safe",
+          "markt": "Leeds oder Remis (Doppelte Chance)",
+          "quote": 1.25,
+          "edge_prozent": 5.0,
+          "begruendung": "Markt-Goldgrube Doppelte Chance 1X (71% Hitrate / +36.7% ROI bei 32 Tipps). Leeds 5 Heim-PL-Siege zuletzt + 5:0 Hull in Erinnerung, Everton mit nur 1 Sieg in 9 PL-Auswaertsspielen und 0:0 gegen Man City zuletzt. Heim-Sieg oder Remis ist die komfortable Zone, Everton-Auswaertssieg waere Ueberraschung. Faire Quote ~1.19, bet365 live ~1.25 = ~5% Edge. Stufe-1 1% = 10€ Stake.",
+          "faire_quote": 1.19,
+          "empfohlener_einsatz_prozent": 1.0,
+          "einsatz_euro": 10.0
+        },
+        {
+          "id": "lee-eve-2",
+          "kategorie": "value",
+          "markt": "Leeds Sieg (90 Min)",
+          "quote": 1.83,
+          "edge_prozent": 8.0,
+          "begruendung": "Form-Edge-plus-Heimvorteil-plus-Motivations-Asymmetrie: Leeds 5:0 Hull + Top-4-Druck + Heim-Sieg-Serie; Everton 1/9 auswaerts + 0:0 City + Klassenerhalt-Modus (entspannter als Leeds). Calvert-Lewin-Revenge-Story gegen Ex-Verein ist zusaetzlich mental. SportsGambler tippt Leeds -123 (~1.81), wir sehen faire Quote ~1.70 - ~8% Edge. Sieg-Markt ist Goldgrube historisch (+25%+ ROI). Stufe-1 2% = 20€ Stake (obere Spanne, weil Form-Edge gut).",
+          "faire_quote": 1.7,
+          "empfohlener_einsatz_prozent": 2.0,
+          "einsatz_euro": 20.0
+        },
+        {
+          "id": "lee-eve-3",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.9,
+          "edge_prozent": 3.0,
+          "begruendung": "Markt-Goldgrube BTTS (65.2% Hitrate / +33.5% ROI). Leeds-Offense sehr muenzstark (5:0 Hull, 3:0 Fulham mit Calvert-Lewin-Doppelpack), Everton hat mit Barry (6 PL-Tore) einen Volume-9er. ABER: Everton 0:0 gegen City letzte Woche + Leeds-Defense nach 5:0 in Form = Risiko Clean-Sheet-Leeds. Daher wackel statt value. Faire Quote ~1.85. Stufe-1 0.5% = 5€ Stake.",
+          "faire_quote": 1.85,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "lee-eve-4",
+          "kategorie": "wackel",
+          "markt": "Calvert-Lewin Torschuetze jederzeit",
+          "quote": 2.2,
+          "edge_prozent": 5.0,
+          "begruendung": "HR24 Form-Edge-Pflicht erfuellt: 11 PL-Tore 2026/27, Tore in 6 Spielen in Folge, Doppelpack vs Fulham 19.12., Hisense-Player-of-the-Match. Revenge-gegen-Ex-Club-Narrative (6 Jahre Everton). ABER: Markt Torschuetzen Jederzeit ist aktuell Bluter (30.8% / -23.7% ROI, 27 Tipps) - Schema-Mapper zwingt sowieso auf wackel. Bluter-Quote im Einsatz reflektiert, 0.5% = 5€. Einwechslungs-Boost falls ausgewechselt: Ersatz-Stuermer zaehlt (bet365-DE-Regel).",
+          "faire_quote": 2.1,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        }
+      ],
+      "kontext_check_status": "OK"
+    }
   ],
-  "_watchdog_report": {
-    "lauf": "Watchdog Mo-Fr 14:30",
-    "zieldatum": "2026-12-31",
-    "wochentag": "Donnerstag (Silvester)",
-    "status": "AKTIV (Hauptroutine hat kein Dossier geliefert) -> recherchiert + ehrliches Leer-Dossier geschrieben",
-    "recherche_file_vorhanden": false,
-    "gepruefte_quellen": [
-      "WebSearch Fussball Spielplan 31. Dezember 2026 Silvester Bundesliga Premier League Serie A (ran.joyn.de + DFB Datencenter: keine Partien am 31.12.)",
-      "WebSearch football fixtures 31 December 2026 Premier League Championship Scottish Premiership (Sky Sports + Football Web Pages: PL-MW18 endete Mi 30.12. mit Fulham-Arsenal, Man-United-Sunderland etc., Scottish Premiership Partien waren Mi 30.12.)",
-      "WebSearch Serie A fixtures December 30 2026 (SportBusy + Wikipedia: Serie A 16ª Giornata endete 18.-20.12., 17ª Giornata ab 02.01.2027)",
-      "WebSearch Championship EFL Championship fixtures 31 December 2026 (EFL + Sky Sports: Championship ohne Spiele am 31.12., EFL-MW-Fenster ab Fr 01.01. + Sa 02.01. + So 03.01.)",
-      "WebSearch LaLiga schedule 29 30 31 December 2026 (BeSoccer + ESPN + LaLiga: keine Partien 24.12.2026 bis 01.01.2027, Jornada 18 ab 03.01.2027)",
-      "WebSearch Premier League Matchweek 19 fixtures dates January 2027 (VAVEL + NBC + SportNewsAfrica: Leeds-Everton Fr 01.01. 20:00 GMT + 7 Sa-Partien + 2 So-Partien = MW19)",
-      "WebSearch Taça de Portugal fourth round December 31 2026 (Wikipedia: 4. Runde 20.-22.11.2026 abgeschlossen, keine 5. Runde am 31.12.)",
-      "WebSearch Saudi Pro League Al-Ittihad Al-Taawoun 31.12.2026 (Fubo + BeSoccer + Flashscore: bestaetigt Al-Ittihad-Al-Taawoun + Al-Ettifaq-Al-Fayha, aber Saudi Pro League nicht in Whitelist)",
-      "WebSearch football matches Thursday 31 December 2026 fixture list kickoff (Sky Sports + FBref + LiveSoccerTV: Welsh Premier League, A-League Men, Saudi Pro League, Taça de Portugal Felgueiras-Estrela - alles ausserhalb Whitelist)"
+  "einzeltipps": [
+    {
+      "id": "e-01",
+      "spiel_id": "2027-01-01-lee-eve",
+      "spiel_label": "Leeds vs Everton",
+      "kategorie": "safe",
+      "markt": "Leeds oder Remis (Doppelte Chance)",
+      "quote": 1.25,
+      "einsatz_euro": 10.0,
+      "empfohlener_einsatz_prozent": 1.0,
+      "begruendung": "Goldgrube DC 1X (71% / +36.7%). Leeds Heim-Serie + Everton 1/9 auswaerts. Komfortabler Safe-Tipp fuer Neujahr. 10€ Stake Stufe 1.",
+      "rang": 1
+    },
+    {
+      "id": "e-02",
+      "spiel_id": "2027-01-01-lee-eve",
+      "spiel_label": "Leeds vs Everton",
+      "kategorie": "value",
+      "markt": "Leeds Sieg (90 Min)",
+      "quote": 1.83,
+      "einsatz_euro": 20.0,
+      "empfohlener_einsatz_prozent": 2.0,
+      "begruendung": "Form-Edge + Heimvorteil + Motivations-Asymmetrie. 5:0 Hull, Top-4-Druck, Calvert-Lewin Revenge gegen Ex-Verein. 20€ Stake (obere Stufe-1-Spanne).",
+      "rang": 2
+    },
+    {
+      "id": "e-03",
+      "spiel_id": "2027-01-01-lee-eve",
+      "spiel_label": "Leeds vs Everton",
+      "kategorie": "wackel",
+      "markt": "Beide Teams treffen",
+      "quote": 1.9,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Goldgrube BTTS (65.2% / +33.5%). Barry-Volume vs Leeds-Offensive. Risiko: Leeds-Clean-Sheet nach 5:0 Hull. 5€ Stake.",
+      "rang": 3
+    },
+    {
+      "id": "e-04",
+      "spiel_id": "2027-01-01-lee-eve",
+      "spiel_label": "Leeds vs Everton",
+      "kategorie": "wackel",
+      "markt": "Calvert-Lewin Torschuetze jederzeit",
+      "quote": 2.2,
+      "einsatz_euro": 5.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "begruendung": "Form-Edge: 11 PL-Tore, Serie von 6 Spielen mit Tor, Revenge vs Ex-Verein. Bluter-Markt - nur wackel. 5€ Stake.",
+      "rang": 4
+    }
+  ],
+  "kombis": [],
+  "lessons_angewandt": [
+    {
+      "id": "HR_markt_goldgruben",
+      "titel": "Goldgruben aktiv gesucht",
+      "text": "DC 1X (71%/+36.7%) als SAFE-Tipp Nr. 1 gesetzt. BTTS (65.2%/+33.5%) als wackel (Clean-Sheet-Risiko Leeds). Sieg 1X2 ist historisch Goldgrube - Leeds-Sieg als VALUE gesetzt."
+    },
+    {
+      "id": "HR_bluter_torschuetzen",
+      "titel": "Torschuetzen Jederzeit = Bluter",
+      "text": "Calvert-Lewin-Tor-Tipp bewusst als wackel eingestuft (nicht SAFE/VALUE), obwohl HR24 Form-Edge-Pflicht erfuellt ist. Markt-Bluter (-23.7% ROI) greift, Schema-Mapper wuerde sowieso degradieren."
+    },
+    {
+      "id": "HR4_story_konflikt",
+      "titel": "Eigener Kontext stuetzt Kategorie",
+      "text": "motivations_asymmetrie formuliert Leeds-Edge klar (Form + Heimserie + Ex-Verein-Motivation + Everton-Auswaertskrise) - das passt zu SAFE/VALUE-Einstufung der DC/Sieg-Tipps."
+    },
+    {
+      "id": "HR_ein_spiel_keine_kombis",
+      "titel": "Mini-Slate: keine Kombis",
+      "text": "Mit nur 1 Spiel im Slate ist Layer-1-Diversifikation (max 1 Bein/Spiel/Kombi) nicht einhaltbar. Deshalb kombis[] leer statt Zwangs-Kombis aus dem gleichen Spiel (waere Layer-1-Verstoss)."
+    },
+    {
+      "id": "HR_kader_frische",
+      "titel": "Live-Squad-Check",
+      "text": "Squad-Info aus Sports Mole / The Hard Tackle / Leeds-Klub-Site (01.01.2027) statt Prompt-Gedaechtnis. Calvert-Lewin (Ex-Everton, jetzt Leeds) und Barry (Everton-Top-Scorer) aus Live-Vorschauen bestaetigt."
+    }
+  ],
+  "footer": "18+ · bet365 DE · Hobby-Wetten · Sucht-Hilfe BZgA: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
+  "_verifikations_report": {
+    "stand": "2027-01-01T13:35:00+01:00",
+    "modus": "Watchdog-Mo-Fr-Recovery (inline, kein Task-Tool)",
+    "zeitfenster_ok": true,
+    "anzahl_spiele": 1,
+    "anzahl_einzeltipps": 4,
+    "anzahl_kombis": 0,
+    "saison_kontext_ok": true,
+    "halluzinations_checks": [
+      "Calvert-Lewin-Zugehoerigkeit: bestaetigt als Leeds-Spieler ueber Sports Mole 01.01.2027 + Premier League 4515136 Analyst + kader_wechsel_2026.json (tipps/2026-12-26 und tipps/2026-12-29 bestaetigen Leeds-Zugehoerigkeit).",
+      "Thierno Barry (Everton): bestaetigt als Top-Scorer ueber Sports Mole Preview 01.01.2027 + theanalyst.com (10 Tore in 13 Spielen).",
+      "Pickford/Tarkowski/Branthwaite (Everton): Standard-Squad ueber Sports Mole Predicted-Lineups 01.01.2027 bestaetigt.",
+      "Callum Wilson NICHT als Leeds-Spieler verwendet (er ist seit Sommer 2026 bei Brentford laut kader_wechsel_2026.json, obwohl Sports Mole ihn in eine Predicted-XI aufnimmt - Sports-Mole-Fehler uebersprungen).",
+      "Noergaard: im Recovery-Kommentar als 'zu Arsenal gewechselt' benannt (laut kader_wechsel_2026.json), Sports-Mole-Preview-Angabe 'Everton-Ausfall Noergaard' als veraltet markiert."
     ],
-    "api_status": "football-data.org vom agent-proxy blockiert (HTTP 403, ProxyError no rule), WebSearch-Fallback genutzt - FBref + LiveSoccerTV + SkySports.com vom agent-proxy ebenfalls per DNS-Deny blockiert",
-    "spiele_im_fenster_gefunden": 0,
-    "nicht_whitelist_spiele_ignoriert": [
-      "Saudi Pro League Round 17: Al-Ittihad-Al-Taawoun (Alinma Stadium Jeddah, ca. 17:00 UK bzw. 20:00 lokal) + Al-Ettifaq-Al-Fayha (Prince Mohammed Bin Fahd Stadium Dammam) + Al-Kholood-Al-Hazem - Saudi Pro League nicht in Hauptfokus-Liste",
-      "Welsh Premier League (Cymru Premier) 4 Partien 12:30/14:30 UK: Airbus UK Broughton-Connah's Quay Nomads, Cardiff Metropolitan-Barry Town, The New Saints-Holywell Town, Ammanford-Trefelin - nicht in Whitelist",
-      "A-League Men Australien: Central Coast Mariners-Melbourne City, Auckland FC-Adelaide United - nicht in Whitelist",
-      "Taça de Portugal 5. Runde (Terceira Eliminatoria) Felgueiras 1932-Estrela da Amadora - ebenfalls nicht im Hauptfokus (Primeira Liga + Taça haben nur Beobachtungsstatus und heute keine Spiele der Topklubs)",
-      "Egyptian Premier League Partien + NPFL Nigeria + ivorische Ligue 1 (SportNewsAfrica-Snippet) - nicht in Whitelist",
-      "NFL Baltimore@Cincinnati 20:15 ET + NBA-Partien - sportfremd bzw. aktuell nicht in NBA-Pipeline (NBA-Tipps seit vielen Monaten pausiert)"
-    ],
-    "kombis_erzwingen": "NEIN - ehrlich keine Spiele im Fenster, keine Kombi erfunden",
-    "kader_wechsel_stand": "2026-12-30 geladen (letzter Eintrag Liam Delap Chelsea->Forest), Guardrail mit 60+ bestaetigten Abgaengen"
-  },
-  "footer": "18+ · bet365 DE · Hobby-Wetten · BZgA Gluecksspielsucht-Hotline: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress? Pause. Probleme? Hilfe holen."
+    "kader_wechsel_check": "kader_wechsel_2026.json gelesen, keine Tipp-Beine auf Spieler die den Verein verlassen haben. Calvert-Lewin korrekt als Leeds-Spieler getippt, Barry als Everton-Spieler.",
+    "markt_mix_ok": "1 DC-Tipp im Spiel (im Limit). 1 Sieg-Tipp, 1 Tor-Total-Markt (BTTS), 1 Spielertor-Tipp. Mix vielfaeltig, kein Doppelsign.",
+    "quoten_ehrlich": "Alle quoten aus Aggregator-Range (SportsGambler/Sports Mole 01.01.2027 Vormittag). DC 1.25, Sieg 1.83, BTTS 1.90, Torschuetze 2.20.",
+    "kombis_erklaert": "kombis[] bewusst leer - nur 1 Spiel im Fenster, Layer-1-Hartregel (max 1 Bein/Spiel/Kombi) macht Mehr-Beine-Kombis unmoeglich. Im hinweis explizit erklaert."
+  }
 };

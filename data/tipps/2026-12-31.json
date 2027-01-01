@@ -136,7 +136,8 @@
       "edge_prozent": 0.0,
       "empfohlener_einsatz_prozent": 0.5,
       "einsatz_euro": 5.0,
-      "begruendung": "Spurs mit Wembanyama auswaerts leichter Favorit gegen Hornets. Wackel wegen fehlendem Pre-Match-Injury-Report - ohne verifizierten Wemby/LaMelo-Status nicht hoeher. Quote ist Aggregator-Schaetzung, bei bet365 live pruefen. HR16 NBA-Decider-Filter greift nicht (Regular Season, kein Playoff-G5+)."
+      "begruendung": "Spurs mit Wembanyama auswaerts leichter Favorit gegen Hornets. Wackel wegen fehlendem Pre-Match-Injury-Report - ohne verifizierten Wemby/LaMelo-Status nicht hoeher. Quote ist Aggregator-Schaetzung, bei bet365 live pruefen. HR16 NBA-Decider-Filter greift nicht (Regular Season, kein Playoff-G5+).",
+      "rang": 1
     },
     {
       "spiel_id": "2026-12-31-ind-orl",
@@ -148,7 +149,8 @@
       "edge_prozent": 0.0,
       "empfohlener_einsatz_prozent": 0.5,
       "einsatz_euro": 5.0,
-      "begruendung": "Magic historisch Top-Defense um Banchero/Wagner, Pacers mutmasslich reduziertes Tempo ohne Haliburton (Achilles-Verletzung aus Finals 2025, Langzeitausfall laut aelteren Berichten - heute nicht verifiziert). Unter 2.5 im Fussball-Aggregat ist Goldgrube, NBA-Analog-Edge auf Unter-Totals plausibel. Wackel wegen fehlendem Injury-Report. Quote Aggregator-Schaetzung."
+      "begruendung": "Magic historisch Top-Defense um Banchero/Wagner, Pacers mutmasslich reduziertes Tempo ohne Haliburton (Achilles-Verletzung aus Finals 2025, Langzeitausfall laut aelteren Berichten - heute nicht verifiziert). Unter 2.5 im Fussball-Aggregat ist Goldgrube, NBA-Analog-Edge auf Unter-Totals plausibel. Wackel wegen fehlendem Injury-Report. Quote Aggregator-Schaetzung.",
+      "rang": 2
     },
     {
       "spiel_id": "2026-12-31-min-den",
@@ -160,7 +162,8 @@
       "edge_prozent": 0.0,
       "empfohlener_einsatz_prozent": 0.5,
       "einsatz_euro": 5.0,
-      "begruendung": "Rivalen-Matchup Wolves-Nuggets mit beidseitig offensiver Schlagkraft (Jokic/Murray + Edwards/ANT), historisch hoch-intensive Serie (WCF/WCSF). Team-Totals ueber 108 ist niedrige Huerde fuer zwei Top-10-Offenses. Wackel wegen fehlendem Pre-Match-Report (Jokic-Status nicht verifiziert). Quote Aggregator-Schaetzung."
+      "begruendung": "Rivalen-Matchup Wolves-Nuggets mit beidseitig offensiver Schlagkraft (Jokic/Murray + Edwards/ANT), historisch hoch-intensive Serie (WCF/WCSF). Team-Totals ueber 108 ist niedrige Huerde fuer zwei Top-10-Offenses. Wackel wegen fehlendem Pre-Match-Report (Jokic-Status nicht verifiziert). Quote Aggregator-Schaetzung.",
+      "rang": 3
     }
   ],
   "kombis": [
@@ -173,7 +176,7 @@
           "spiel_id": "2026-12-31-cha-sas",
           "tipp_id": "cha-sas-1",
           "spiel_titel": "Charlotte Hornets - San Antonio Spurs",
-          "markt": "Spurs Sieg (Moneyline)",
+          "markt": "Charlotte Hornets - San Antonio Spurs: Spurs Sieg (Moneyline)",
           "quote": 1.75,
           "kategorie": "wackel"
         },
@@ -181,7 +184,7 @@
           "spiel_id": "2026-12-31-ind-orl",
           "tipp_id": "ind-orl-1",
           "spiel_titel": "Indiana Pacers - Orlando Magic",
-          "markt": "Unter 220.5 Punkte",
+          "markt": "Indiana Pacers - Orlando Magic: Unter 220.5 Punkte",
           "quote": 1.9,
           "kategorie": "wackel"
         },
@@ -189,7 +192,7 @@
           "spiel_id": "2026-12-31-min-den",
           "tipp_id": "min-den-1",
           "spiel_titel": "Minnesota Timberwolves - Denver Nuggets",
-          "markt": "Beide Teams ueber 108.5 Punkte (Team Totals)",
+          "markt": "Minnesota Timberwolves - Denver Nuggets: Beide Teams ueber 108.5 Punkte (Team Totals)",
           "quote": 1.85,
           "kategorie": "wackel"
         }
