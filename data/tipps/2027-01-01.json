@@ -46,10 +46,10 @@
           "id": "lee-eve-2",
           "kategorie": "wackel",
           "markt": "Ueber 2.5 Tore",
-          "quote": 2.00,
+          "quote": 2.0,
           "edge_prozent": 0.0,
           "begruendung": "Ueber 2.5 ist Markt-Goldgrube (60.4% Hitrate / +18.1% ROI bei n=52, staerkster Over-Markt im System). PL-Festive-Block-Spiele haben historisch hoehere Tor-Varianz durch Muedigkeit/schwaechere Defense-Organisation. Wackel weil ohne verifizierten Form-/Ausfall-Report kein Edge-Kalibrierung moeglich. Quote Aggregator-Schaetzung.",
-          "faire_quote": 2.00,
+          "faire_quote": 2.0,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
         },
@@ -62,7 +62,7 @@
           "begruendung": "Hoeherer Over-Markt fuer Balance-Kombi-Bein. NICHT als Einzel-Bankroll empfohlen - Edge unklar ohne Recherche. Wird in Balance-Kombi gegen NBA-Ueber-Punkte gestellt, um beide Over-Richtungen ohne Sieg-Outcome zu koppeln (Layer-2-konform). Quote Aggregator-Schaetzung.",
           "faire_quote": 2.85,
           "empfohlener_einsatz_prozent": 0.25,
-          "einsatz_euro": 2.50
+          "einsatz_euro": 2.5
         }
       ],
       "kontext_check_status": "OK"
@@ -97,10 +97,10 @@
           "id": "was-sas-1",
           "kategorie": "wackel",
           "markt": "Spurs Sieg (Moneyline)",
-          "quote": 1.40,
+          "quote": 1.4,
           "edge_prozent": 0.0,
           "begruendung": "Spurs mit Wemby traditionell klarer Favorit gegen rebuildende Wizards (Home-Slide-Historie in aelteren Previews dokumentiert). Niedrig-Quote-Sieg-Favorit, aber Wackel wegen fehlendem Pre-Match-Injury-Report - Wemby-Ausfall waere Game-Changer, Status nicht verifiziert. Quote Aggregator-Schaetzung.",
-          "faire_quote": 1.40,
+          "faire_quote": 1.4,
           "empfohlener_einsatz_prozent": 0.5,
           "einsatz_euro": 5.0
         },
@@ -119,12 +119,12 @@
           "id": "was-sas-3",
           "kategorie": "wackel",
           "markt": "Ueber 230.5 Punkte (Total)",
-          "quote": 2.50,
+          "quote": 2.5,
           "edge_prozent": 0.0,
           "begruendung": "Hoeheres Game-Total fuer Balance-Kombi-Bein. Wizards defensiv durchlaessig (Young-Roster), Spurs mit Wemby offensiv produktiv - Over-Tendenz plausibel. Wackel weil ohne verifizierten Injury-Report + ohne Pace-Daten keine belastbare Edge-Aussage. NICHT als Einzel-Bankroll, nur Balance-Bein. Quote Aggregator-Schaetzung.",
-          "faire_quote": 2.50,
+          "faire_quote": 2.5,
           "empfohlener_einsatz_prozent": 0.25,
-          "einsatz_euro": 2.50
+          "einsatz_euro": 2.5
         }
       ],
       "kontext_check_status": "OK"
@@ -149,8 +149,8 @@
       "tipp_id": "was-sas-1",
       "kategorie": "wackel",
       "markt": "Spurs Sieg (Moneyline)",
-      "quote": 1.40,
-      "faire_quote": 1.40,
+      "quote": 1.4,
+      "faire_quote": 1.4,
       "edge_prozent": 0.0,
       "empfohlener_einsatz_prozent": 0.5,
       "einsatz_euro": 5.0,
@@ -162,8 +162,8 @@
       "tipp_id": "lee-eve-2",
       "kategorie": "wackel",
       "markt": "Ueber 2.5 Tore",
-      "quote": 2.00,
-      "faire_quote": 2.00,
+      "quote": 2.0,
+      "faire_quote": 2.0,
       "edge_prozent": 0.0,
       "empfohlener_einsatz_prozent": 0.5,
       "einsatz_euro": 5.0,
@@ -188,11 +188,11 @@
       "tipp_id": "was-sas-3",
       "kategorie": "wackel",
       "markt": "Ueber 230.5 Punkte (Total)",
-      "quote": 2.50,
-      "faire_quote": 2.50,
+      "quote": 2.5,
+      "faire_quote": 2.5,
       "edge_prozent": 0.0,
       "empfohlener_einsatz_prozent": 0.25,
-      "einsatz_euro": 2.50,
+      "einsatz_euro": 2.5,
       "begruendung": "Hoeheres Game-Total, Wizards-Defense durchlaessig. Nur fuer Balance-Kombi-Bein gedacht, kleiner Einsatz. Quote Aggregator-Schaetzung.",
       "rang": 5
     },
@@ -205,7 +205,7 @@
       "faire_quote": 2.85,
       "edge_prozent": 0.0,
       "empfohlener_einsatz_prozent": 0.25,
-      "einsatz_euro": 2.50,
+      "einsatz_euro": 2.5,
       "begruendung": "Hoeherer Over-Markt fuer Balance-Kombi-Bein. NICHT als Einzel-Bankroll. Kleiner Spasseinsatz.",
       "rang": 6
     }
@@ -220,7 +220,7 @@
           "spiel_id": "2027-01-01-lee-eve",
           "tipp_id": "lee-eve-1",
           "spiel_titel": "Leeds United - Everton FC",
-          "markt": "Beide Teams treffen",
+          "markt": "Leeds United - Everton FC: Beide Teams treffen",
           "quote": 1.85,
           "kategorie": "wackel"
         },
@@ -228,7 +228,7 @@
           "spiel_id": "2027-01-01-was-sas",
           "tipp_id": "was-sas-2",
           "spiel_titel": "Washington Wizards - San Antonio Spurs",
-          "markt": "Spurs -4.5 Handicap",
+          "markt": "Washington Wizards - San Antonio Spurs: Spurs -4.5 Handicap",
           "quote": 1.85,
           "kategorie": "wackel"
         }
@@ -248,7 +248,7 @@
           "spiel_id": "2027-01-01-lee-eve",
           "tipp_id": "lee-eve-3",
           "spiel_titel": "Leeds United - Everton FC",
-          "markt": "Ueber 3.5 Tore",
+          "markt": "Leeds United - Everton FC: Ueber 3.5 Tore",
           "quote": 2.85,
           "kategorie": "wackel"
         },
@@ -256,8 +256,8 @@
           "spiel_id": "2027-01-01-was-sas",
           "tipp_id": "was-sas-3",
           "spiel_titel": "Washington Wizards - San Antonio Spurs",
-          "markt": "Ueber 230.5 Punkte (Total)",
-          "quote": 2.50,
+          "markt": "Washington Wizards - San Antonio Spurs: Ueber 230.5 Punkte (Total)",
+          "quote": 2.5,
           "kategorie": "wackel"
         }
       ],
