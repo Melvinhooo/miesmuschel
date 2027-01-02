@@ -1,5 +1,5 @@
 {
-  "stand": "2027-01-01T06:07:51+00:00",
+  "stand": "2027-01-02T06:12:19+00:00",
   "kriterium": "ROI > 15.0% ODER (Trefferquote >= 65.0% UND ROI > 0%) bei min. 5 Tipps",
   "wirkung": "Schema-Mapper bestaetigt SAFE-Tipps in diesen Ligen. Andere SAFE-Tipps werden auf VALUE downgegradet wenn der Markt-Typ nicht in markt_goldgruben.json ist (Hebel C ROI-Sanierung 04.05.).",
   "ligen": [
@@ -9,6 +9,13 @@
       "trefferquote": 83.3,
       "roi_prozent": 160.8,
       "netto": 9.65
+    },
+    {
+      "liga": "NBA Regular Season 2026/27",
+      "tipps": 6,
+      "trefferquote": 66.7,
+      "roi_prozent": 108.3,
+      "netto": 3.25
     },
     {
       "liga": "UEFA Europa League 2026/27 - Ligaphase Spieltag 5",

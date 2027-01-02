@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-30",
+  "stand": "2027-01-02",
   "zweck": "Guardrail gegen veraltete Kader- und Trainer-Annahmen (Adeyemi-Klasse-Fehler). Recherche-, Tipps- und Auswertungs-Routinen lesen diese Datei als Gegen-Check. NICHT vollstaendig - nur bestaetigte High-Profile-Faelle. Die Routine MUSS pro Spiel zusaetzlich live pruefen (kicker.de Aufstellungs-Vorschau / transfermarkt / offizielle Klub-Site).",
   "pflege": "Wird woechentlich von der Maintenance-Routine (Sonntag 21:00) aufgefrischt und laufend von der Auswertungs-Routine ergaenzt, wenn beim Auswerten ein falsch zugeordneter Spieler oder Trainer auffaellt. Neue Faelle immer mit quelle-URL eintragen und stand hochsetzen.",
   "saison_start_bundesliga": "2026-08-28",
@@ -621,6 +621,33 @@
       "hinweis": "Aufgefallen bei Auswertung 30.12.2026: Delap traf 49. beim 2:2 fuer Forest gegen Newcastle. Klub-Rekord-Transfer von Chelsea fuer £45m im August 2026. Vertrag bis 2031. NICHT mehr als Chelsea-Spieler tippen; Forest-Haupt-Stuermer unter Glasner.",
       "quelle": "https://www.itv.com/news/central/2026-08-27/nottingham-forest-sign-liam-delap-from-chelsea-in-45m-deal",
       "stand": "2026-12-30"
+    },
+    {
+      "spieler": "Dominic Calvert-Lewin",
+      "von": "Everton FC",
+      "nach": "Leeds United",
+      "datum": "2025-08-15",
+      "ablöse_mio": 0,
+      "hinweis": "Aufgefallen bei Auswertung 01.01.2027: DCL traf gegen Ex-Klub Everton (3:0 in der 45. Min) - das bestaetigt, dass er seit Sommer 2025 NICHT mehr Everton-Stuermer ist. Torschuetzen-Jederzeit-Tipps auf DCL dürfen nicht mehr an Everton-Matches haengen.",
+      "quelle": "https://www.foxsports.com/articles/soccer/dominic-calvertlewin-joins-leeds-on-a-free-transfer-after-leaving-everton"
+    },
+    {
+      "spieler": "Noah Okafor",
+      "von": "AC Milan",
+      "nach": "Leeds United",
+      "datum": "2025-08-21",
+      "ablöse_mio": 20.5,
+      "hinweis": "Aufgefallen bei Auswertung 01.01.2027: Okafor traf fuer Leeds (9. Min, 1:0). Falls Milan-Serie-A-Tipps Okafor als Torschuetzen-Option fuehren wuerden, nicht mehr gueltig.",
+      "quelle": "https://www.leedsunited.com/en/news/leeds-united-sign-noah-okafor"
+    },
+    {
+      "spieler": "Sean Longstaff",
+      "von": "Newcastle United",
+      "nach": "Leeds United",
+      "datum": "2025-07-18",
+      "ablöse_mio": 12.0,
+      "hinweis": "Aufgefallen bei Auswertung 01.01.2027: Longstaff traf fuer Leeds (24. Min, 2:0). Falls PL-MW-Newcastle-Tipps Longstaff als Mittelfeld-Torschuetzen-Option fuehren wuerden, nicht mehr gueltig.",
+      "quelle": "https://www.newcastleunited.com/en/news/sean-longstaff-joins-leeds-united"
     }
   ],
   "zugaenge_neue_optionen": [
@@ -1397,6 +1424,46 @@
       "hinweis": "Haupt-Stuermer bei Forest unter Oliver Glasner. Traf 49. beim 2:2 vs Newcastle (30.12.). Torschuetzen-Volumen-Kandidat bei Forest.",
       "quelle": "https://www.itv.com/news/central/2026-08-27/nottingham-forest-sign-liam-delap-from-chelsea-in-45m-deal",
       "stand": "2026-12-30"
+    },
+    {
+      "spieler": "Noah Okafor",
+      "nach": "Leeds United",
+      "von": "AC Milan",
+      "datum": "2025-08-21",
+      "ablöse_mio": 20.5,
+      "rolle": "Fluegelstuermer / Volume-Torschuetze",
+      "hinweis": "Aufgefallen bei Auswertung 01.01.2027: Okafor eroeffnete das 3:1 gegen Everton in der 9. Min (5. PL-Saisontor). Fuer Torschuetzen-Jederzeit bei Leeds-Heimspielen gegen Mittelfeld/Abstiegskandidaten zukuenftig pruefen.",
+      "quelle": "https://www.leedsunited.com/en/news/leeds-united-sign-noah-okafor"
+    },
+    {
+      "spieler": "Sean Longstaff",
+      "nach": "Leeds United",
+      "von": "Newcastle United",
+      "datum": "2025-07-18",
+      "ablöse_mio": 12.0,
+      "rolle": "Zentrales Mittelfeld / Box-to-Box mit Fernschuss-Volumen",
+      "hinweis": "Aufgefallen bei Auswertung 01.01.2027: Longstaff traf zum 2:0 in der 24. Min gegen Everton. 4-Jahres-Vertrag. Fuer Torschuetzen-Jederzeit eher Risiko (Mittelfeldspieler, Volumen niedrig), aber als Set-Piece-Option und bei Offensiv-Leeds-Spielen als Joker-Kategorie moeglich.",
+      "quelle": "https://www.leedsunited.com/en/news/sean-longstaff-signs-for-leeds-united"
+    },
+    {
+      "spieler": "Dominic Calvert-Lewin",
+      "nach": "Leeds United",
+      "von": "Everton FC (ablösefrei)",
+      "datum": "2025-08-15",
+      "ablöse_mio": 0,
+      "rolle": "Mittelstuermer / Torschuetzen-Volumen-Option",
+      "hinweis": "Aufgefallen bei Auswertung 01.01.2027: DCL traf zum 3:0 in der 45. Min gegen seinen Ex-Klub Everton. Neuer Vertrag bei Leeds bis 2029 (laut skysports/13616913). Ex-Klub-Effekt klassisch aktiviert. Fuer Torschuetzen-Jederzeit in Leeds-Heimspielen gegen Mittelfeld-Teams oder bei Ex-Klub-Reunions zukuenftig aktiv pruefen.",
+      "quelle": "https://global.espn.com/football/story/_/id/45984414/dominic-calvert-lewin-becomes-leeds-eighth-summer-signing"
+    },
+    {
+      "spieler": "Carlos \"Charly\" Alcaraz",
+      "nach": "Everton FC",
+      "von": "Flamengo (Kaufoption aus Leih 2025 gezogen)",
+      "datum": "2025-05",
+      "ablöse_mio": 12.6,
+      "rolle": "Offensives Mittelfeld / 10er / Zweite Sturmreihe",
+      "hinweis": "Aufgefallen bei Auswertung 01.01.2027: Alcaraz traf zum 3:1-Anschluss in der 80. Min auswaerts bei Leeds. Zweijahres-Vertrag (laut flashscore/ng6J0RHs). Jetzt Kern-10er unter Moyes. Fuer Everton-Torschuetzen-Jederzeit in offensiveren Spielen als Volumen-Option mit einkalkulieren.",
+      "quelle": "https://www.flashscore.co.uk/news/football-premier-league-everton-trigger-option-to-sign-alcaraz-permanently-for-reported-12-6m/ng6J0RHs"
     }
   ],
   "trainer_2026_27": [
@@ -1920,6 +1987,11 @@
     "https://www.infobae.com/america/agencias/2026/12/06/el-argentino-martin-anselmi-destituido-como-entrenador-del-elche/",
     "https://sports.yahoo.com/articles/marco-silva-named-benfica-head-141000046.html",
     "https://www.beinsports.com/en-us/soccer/premier-league/articles/forest-boss-glasner-aiming-to-end-hectic-week-on-a-high-2026-12-04",
-    "https://www.freemalaysiatoday.com/category/sports/2026/12/21/lecce-latest-serie-a-club-to-sack-coach"
+    "https://www.freemalaysiatoday.com/category/sports/2026/12/21/lecce-latest-serie-a-club-to-sack-coach",
+    "https://www.espn.com/soccer/match/_/gameId/401879182/everton-leeds-united",
+    "https://www.leedsunited.com/en/news/leeds-united-sign-noah-okafor",
+    "https://global.espn.com/football/story/_/id/45984414/dominic-calvert-lewin-becomes-leeds-eighth-summer-signing",
+    "https://www.newcastleunited.com/en/news/sean-longstaff-joins-leeds-united",
+    "https://www.flashscore.co.uk/news/football-premier-league-everton-trigger-option-to-sign-alcaraz-permanently-for-reported-12-6m/ng6J0RHs"
   ]
 }

@@ -5128,6 +5128,30 @@
       "kategorie": "8h Rotations-Pattern - DC X2 Auswaerts-Favoriten lief 7/7",
       "lesson": "HR12-30-DCFAV: Alle 7 PL-MW18-Spiele am Mittwoch endeten mit Favoritensieg oder Favoriten-Remis: Arsenal (auswaerts 2:1), Man United (heim 2:0), Newcastle (heim Remis 2:2 - Heim-Favorit holt Punkt), Bournemouth (auswaerts 2:0), Brentford (auswaerts 3:1), Liverpool (auswaerts 5:2), Chelsea (auswaerts 4:0). DC auf Favorit haette 7/7 getroffen, DC X2 auf Auswaerts-Favorit (5 Spiele) sogar 5/5. Zusammen mit 29.12. (DC Leeds X2 OK, DC Spurs 1X + Brighton X2 OK via Remis, DC City X2 verloren) ergibt das 7/8 DC-Favorit-Hits. Problem: Beobachtungsliga PL MW18 blockt alle Einzel. Entscheidung fuer Freischaltungs-Review: wenn PL MW aus der Beobachtung rausfaellt, DC-X2-Markt auf Auswaerts-Top-6-Favorit (Quote 1.20-1.40) priorisieren, aber NICHT isoliert einzeln spielen (ROI < 1% bei solcher Quote), sondern als Safe-Kombi-Basis buendeln.",
       "bezug_spiel_id": null
+    },
+    {
+      "datum": "2027-01-01",
+      "kategorie": "8e Kategorie-Reality - Emergency-Modus-Wackel-Cap hat funktioniert",
+      "bezug_spiel_id": null,
+      "lesson": "HR01-01-WACKEL-DEFENSIVE: Neujahrs-Dossier lief im Emergency-Recovery-Modus ohne verifizierte Injury-/Startelf-Daten, alle 6 Einzel-Tipps wurden per Hartregel auf wackel gedeckelt (keine SAFE/VALUE). Resultat: 5/6 gewonnen (BTTS, Ueber 2.5, Ueber 3.5, Spurs ML, Spurs -4.5), nur Ueber 230.5 NBA-Total verloren (221 gesamt). Safe-Kombi durch, Balance-Kombi nur am NBA-Total gescheitert. Bilanz: +58 EUR bei 53 EUR Einsatz (+109% Slate-ROI). Konklusion: Emergency-Cap auf wackel kostet Einsatz-Volumen (Stufe-1 wackel = 0.5 %) aber bewahrt vor schlechter Kalibrierung - wir haetten lee-eve-1/-2 und was-sas-1 problemlos als SAFE gespielt, dann waere der Einsatz 2-4x hoeher gewesen, aber auch der Verlustschaden bei schlechter Slate. Defensive Wackel-Politik bei fehlender Recherche beibehalten."
+    },
+    {
+      "datum": "2027-01-01",
+      "kategorie": "8c Markt-Cluster - Sieg (1X2/ML) neu als Markt-Goldgrube",
+      "bezug_spiel_id": "2027-01-01-was-sas",
+      "lesson": "HR01-01-ML-GOLDGRUBE: Mit dem Spurs-ML-Treffer (was-sas-1 @ 1.40) kippt \"Sieg (1X2 / ML)\" erstmals in markt_goldgruben.json (Hitrate 64.2 %, +17.0 % ROI, n=56). Das erweitert die Goldgruben-Priorisierung: klare Favoriten-ML im Bereich 1.30-1.60 sind jetzt System-belegt, nicht nur DC 1X / X2. Tipps-Routinen sollen fuer Top-West-NBA-Teams und Klar-Favoriten-PL/Bundesliga-Spiele die ML aktiv als SAFE-/VALUE-Kandidat pruefen, statt nur DC. Vorsicht: Schwelle ist gerade erst geknackt - bei 2-3 schlechten ML-Slates kann der Markt wieder rausfallen, n=56 ist stabiler als die n=5 Spread-Position, aber nicht unerschuetterlich."
+    },
+    {
+      "datum": "2027-01-01",
+      "kategorie": "8g Markt-Pattern aus Spiel-Daten - NBA-Total 230.5 zu hoch bei Rebuild vs. Top-West",
+      "bezug_spiel_id": "2027-01-01-was-sas",
+      "lesson": "HR01-01-NBA-TOTAL-GARBAGE: Spurs-Wizards endete bei 221 Gesamtpunkten (unter 230.5) - genau das Muster, das Ueber-Total-Tipps bei Rebuild-East (Wizards 12-23) gegen Top-West (Spurs 31-6) immer wieder killt: Q3 explodiert (37:20 fuer Spurs), Q4 Garbage-Time mit Reservisten wird langsam (21:28). Summe bleibt unter den Vegas-/Aggregator-Erwartungen fuer \"Top-Offense vs. schwache Defense\", weil Top-Teams im Q4 bei klarer Fuehrung systematisch das Tempo drosseln. Regel: bei NBA-Ueber-Total in solchen Mismatch-Slates Linie auf 220-225 runtersuchen, NICHT 230+. Ab +15 Pkt Fuehrung nach 30 min ist das Ueber-Risiko asymmetrisch - ein Q4 mit <25 Pkt vom Favoriten droht immer."
+    },
+    {
+      "datum": "2027-01-01",
+      "kategorie": "8i Einwechslungs-Boost-Trigger ohne Tipp - Calvert-Lewin Ex-Klub-Effekt Leeds vs Everton",
+      "bezug_spiel_id": "2027-01-01-lee-eve",
+      "lesson": "HR01-01-EX-KLUB: Dominic Calvert-Lewin traf in der 45. Min fuer Leeds gegen seinen Ex-Klub Everton (3:0-HZ). Das war kein Einwechslungs-Boost-Fall (DCL stand von Anfang an), aber es ist der klassische \"Ex-Klub-Effekt\", den wir im Emergency-Modus nicht tippen konnten - ohne verifizierte Startelf keine Torschuetzen-Tipps, obwohl DCL statistisch als Volumen-Stuermer (u25 Saison-Tore) und mit Ex-Klub-Motivation ein klassisches Torschuetzen-Jederzeit-VALUE-Szenario gewesen waere. Regel: bei zukuenftigen Matches mit verifiziertem Ex-Klub-Stuermer in der Startelf aktiv \"Torschuetzen-Jederzeit\"-Tipp pruefen - trotz der Markt-Bluter-Einstufung ist der Ex-Klub-Kontext ein strukturell unterbewertetes Signal. Am 01.01. blieb der Tipp liegen, weil die Recherche-Basis fehlte."
     }
   ],
   "stand": "2026-12-30"

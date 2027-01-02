@@ -1,38 +1,38 @@
 // Automatisch erzeugt von scripts/statistik_berechnen.py — bitte nicht von Hand editieren.
 window.__MIESMUSCHEL_STAT = {
-  "letzte_berechnung": "2027-01-01T06:07:51+00:00",
+  "letzte_berechnung": "2027-01-02T06:12:19+00:00",
   "gesamt": {
-    "tipps": 303,
-    "gewonnen": 187,
-    "verloren": 100,
+    "tipps": 309,
+    "gewonnen": 192,
+    "verloren": 101,
     "push": 1,
     "offen": 15,
-    "einsatz": 288.0,
-    "netto": 59.13,
-    "trefferquote": 65.2,
-    "roi_prozent": 20.5
+    "einsatz": 294.0,
+    "netto": 69.08,
+    "trefferquote": 65.5,
+    "roi_prozent": 23.5
   },
   "letzte_30_tage": {
-    "tipps": 113,
-    "gewonnen": 74,
-    "verloren": 35,
+    "tipps": 119,
+    "gewonnen": 79,
+    "verloren": 36,
     "push": 1,
     "offen": 3,
-    "einsatz": 110.0,
-    "netto": 18.76,
-    "trefferquote": 67.9,
-    "roi_prozent": 17.1
+    "einsatz": 116.0,
+    "netto": 28.71,
+    "trefferquote": 68.7,
+    "roi_prozent": 24.8
   },
   "letzte_90_tage": {
-    "tipps": 303,
-    "gewonnen": 187,
-    "verloren": 100,
+    "tipps": 309,
+    "gewonnen": 192,
+    "verloren": 101,
     "push": 1,
     "offen": 15,
-    "einsatz": 288.0,
-    "netto": 59.13,
-    "trefferquote": 65.2,
-    "roi_prozent": 20.5
+    "einsatz": 294.0,
+    "netto": 69.08,
+    "trefferquote": 65.5,
+    "roi_prozent": 23.5
   },
   "nach_liga": {
     "Bundesliga 2026/27 - 6. Spieltag": {
@@ -608,15 +608,26 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -30.8
     },
     "NBA Regular Season 2026/27": {
-      "tipps": 3,
-      "gewonnen": 0,
-      "verloren": 0,
+      "tipps": 6,
+      "gewonnen": 2,
+      "verloren": 1,
       "push": 0,
       "offen": 3,
-      "einsatz": 0.0,
-      "netto": 0.0,
-      "trefferquote": 0.0,
-      "roi_prozent": 0.0
+      "einsatz": 3.0,
+      "netto": 3.25,
+      "trefferquote": 66.7,
+      "roi_prozent": 108.3
+    },
+    "Premier League 2026/27 - Matchweek 19": {
+      "tipps": 3,
+      "gewonnen": 3,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 3.0,
+      "netto": 6.7,
+      "trefferquote": 100.0,
+      "roi_prozent": 223.3
     }
   },
   "nach_markt": {
@@ -819,15 +830,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -100.0
     },
     "Beide Teams treffen": {
-      "tipps": 21,
-      "gewonnen": 13,
+      "tipps": 22,
+      "gewonnen": 14,
       "verloren": 8,
       "push": 0,
       "offen": 0,
-      "einsatz": 21.0,
-      "netto": 6.2,
-      "trefferquote": 61.9,
-      "roi_prozent": 29.5
+      "einsatz": 22.0,
+      "netto": 8.05,
+      "trefferquote": 63.6,
+      "roi_prozent": 36.6
     },
     "Doppelte Chance ManUnited oder Remis": {
       "tipps": 1,
@@ -841,15 +852,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -100.0
     },
     "Ueber 2.5 Tore": {
-      "tipps": 35,
-      "gewonnen": 21,
+      "tipps": 36,
+      "gewonnen": 22,
       "verloren": 12,
       "push": 0,
       "offen": 2,
-      "einsatz": 33.0,
-      "netto": 5.35,
-      "trefferquote": 63.6,
-      "roi_prozent": 16.2
+      "einsatz": 34.0,
+      "netto": 7.35,
+      "trefferquote": 64.7,
+      "roi_prozent": 21.6
     },
     "Doppelte Chance Juventus oder Remis": {
       "tipps": 2,
@@ -2260,15 +2271,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 15.0
     },
     "Ueber 3.5 Tore": {
-      "tipps": 2,
-      "gewonnen": 2,
+      "tipps": 3,
+      "gewonnen": 3,
       "verloren": 0,
       "push": 0,
       "offen": 0,
-      "einsatz": 2.0,
-      "netto": 1.5,
+      "einsatz": 3.0,
+      "netto": 4.35,
       "trefferquote": 100.0,
-      "roi_prozent": 75.0
+      "roi_prozent": 145.0
     },
     "Sieg Bournemouth (90 Min)": {
       "tipps": 1,
@@ -2766,15 +2777,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -100.0
     },
     "Spurs Sieg (Moneyline)": {
-      "tipps": 1,
-      "gewonnen": 0,
+      "tipps": 2,
+      "gewonnen": 1,
       "verloren": 0,
       "push": 0,
       "offen": 1,
-      "einsatz": 0.0,
-      "netto": 0.0,
-      "trefferquote": 0.0,
-      "roi_prozent": 0.0
+      "einsatz": 1.0,
+      "netto": 1.4,
+      "trefferquote": 100.0,
+      "roi_prozent": 140.0
     },
     "Unter 220.5 Punkte": {
       "tipps": 1,
@@ -2797,6 +2808,28 @@ window.__MIESMUSCHEL_STAT = {
       "netto": 0.0,
       "trefferquote": 0.0,
       "roi_prozent": 0.0
+    },
+    "Spurs -4.5 Handicap": {
+      "tipps": 1,
+      "gewonnen": 1,
+      "verloren": 0,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 1.85,
+      "trefferquote": 100.0,
+      "roi_prozent": 185.0
+    },
+    "Ueber 230.5 Punkte (Total)": {
+      "tipps": 1,
+      "gewonnen": 0,
+      "verloren": 1,
+      "push": 0,
+      "offen": 0,
+      "einsatz": 1.0,
+      "netto": 0.0,
+      "trefferquote": 0.0,
+      "roi_prozent": 0.0
     }
   },
   "nach_markt_typ": {
@@ -2812,15 +2845,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 29.3
     },
     "Ueber 2.5 Tore": {
-      "tipps": 52,
-      "gewonnen": 29,
+      "tipps": 53,
+      "gewonnen": 30,
       "verloren": 19,
       "push": 0,
       "offen": 4,
-      "einsatz": 48.0,
-      "netto": 8.71,
-      "trefferquote": 60.4,
-      "roi_prozent": 18.1
+      "einsatz": 49.0,
+      "netto": 10.71,
+      "trefferquote": 61.2,
+      "roi_prozent": 21.9
     },
     "Unter 3.5 Tore": {
       "tipps": 4,
@@ -2834,15 +2867,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 30.0
     },
     "Sieg (1X2 / ML)": {
-      "tipps": 55,
-      "gewonnen": 33,
+      "tipps": 56,
+      "gewonnen": 34,
       "verloren": 19,
       "push": 0,
       "offen": 3,
-      "einsatz": 52.0,
-      "netto": 7.6,
-      "trefferquote": 63.5,
-      "roi_prozent": 14.6
+      "einsatz": 53.0,
+      "netto": 9.0,
+      "trefferquote": 64.2,
+      "roi_prozent": 17.0
     },
     "Torschuetzen Jederzeit": {
       "tipps": 27,
@@ -2856,15 +2889,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": -23.7
     },
     "Beide Teams treffen": {
-      "tipps": 23,
-      "gewonnen": 15,
+      "tipps": 24,
+      "gewonnen": 16,
       "verloren": 8,
       "push": 0,
       "offen": 0,
-      "einsatz": 23.0,
-      "netto": 7.7,
-      "trefferquote": 65.2,
-      "roi_prozent": 33.5
+      "einsatz": 24.0,
+      "netto": 9.55,
+      "trefferquote": 66.7,
+      "roi_prozent": 39.8
     },
     "Beide Teams treffen JA": {
       "tipps": 8,
@@ -2966,15 +2999,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 150.0
     },
     "Spread/Handicap": {
-      "tipps": 4,
-      "gewonnen": 4,
+      "tipps": 5,
+      "gewonnen": 5,
       "verloren": 0,
       "push": 0,
       "offen": 0,
-      "einsatz": 4.0,
-      "netto": 2.75,
+      "einsatz": 5.0,
+      "netto": 4.6,
       "trefferquote": 100.0,
-      "roi_prozent": 68.8
+      "roi_prozent": 92.0
     },
     "Beide Teams treffen NEIN": {
       "tipps": 3,
@@ -2988,15 +3021,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 15.0
     },
     "Ueber 3.5 Tore": {
-      "tipps": 3,
-      "gewonnen": 2,
+      "tipps": 4,
+      "gewonnen": 3,
       "verloren": 1,
       "push": 0,
       "offen": 0,
-      "einsatz": 3.0,
-      "netto": 1.5,
-      "trefferquote": 66.7,
-      "roi_prozent": 50.0
+      "einsatz": 4.0,
+      "netto": 4.35,
+      "trefferquote": 75.0,
+      "roi_prozent": 108.7
     },
     "Füllkrug Torschütze jederzeit": {
       "tipps": 1,
@@ -3054,12 +3087,12 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 0.0
     },
     "Spieler-Punkte Ueber (NBA)": {
-      "tipps": 1,
+      "tipps": 2,
       "gewonnen": 0,
-      "verloren": 0,
+      "verloren": 1,
       "push": 0,
       "offen": 1,
-      "einsatz": 0.0,
+      "einsatz": 1.0,
       "netto": 0.0,
       "trefferquote": 0.0,
       "roi_prozent": 0.0
@@ -3067,37 +3100,37 @@ window.__MIESMUSCHEL_STAT = {
   },
   "nach_quoten_range": {
     "1.00-1.50": {
-      "tipps": 134,
-      "gewonnen": 104,
+      "tipps": 135,
+      "gewonnen": 105,
       "verloren": 24,
       "push": 0,
       "offen": 6,
-      "einsatz": 128.0,
-      "netto": 33.33,
-      "trefferquote": 81.2,
-      "roi_prozent": 26.0
+      "einsatz": 129.0,
+      "netto": 34.73,
+      "trefferquote": 81.4,
+      "roi_prozent": 26.9
     },
     "1.50-2.00": {
-      "tipps": 134,
-      "gewonnen": 75,
+      "tipps": 136,
+      "gewonnen": 77,
       "verloren": 51,
       "push": 0,
       "offen": 8,
-      "einsatz": 126.0,
-      "netto": 29.15,
-      "trefferquote": 59.5,
-      "roi_prozent": 23.1
+      "einsatz": 128.0,
+      "netto": 32.85,
+      "trefferquote": 60.2,
+      "roi_prozent": 25.7
     },
     "2.00-3.00": {
-      "tipps": 24,
-      "gewonnen": 6,
-      "verloren": 17,
+      "tipps": 27,
+      "gewonnen": 8,
+      "verloren": 18,
       "push": 0,
       "offen": 1,
-      "einsatz": 23.0,
-      "netto": -4.05,
-      "trefferquote": 26.1,
-      "roi_prozent": -17.6
+      "einsatz": 26.0,
+      "netto": 0.8,
+      "trefferquote": 30.8,
+      "roi_prozent": 3.1
     },
     "3.00+": {
       "tipps": 11,
@@ -3135,15 +3168,15 @@ window.__MIESMUSCHEL_STAT = {
       "roi_prozent": 29.7
     },
     "wackel": {
-      "tipps": 69,
-      "gewonnen": 32,
-      "verloren": 30,
+      "tipps": 75,
+      "gewonnen": 37,
+      "verloren": 31,
       "push": 1,
       "offen": 6,
-      "einsatz": 63.0,
-      "netto": 10.19,
-      "trefferquote": 51.6,
-      "roi_prozent": 16.2
+      "einsatz": 69.0,
+      "netto": 20.14,
+      "trefferquote": 54.4,
+      "roi_prozent": 29.2
     },
     "risk": {
       "tipps": 2,
@@ -3176,15 +3209,15 @@ window.__MIESMUSCHEL_STAT = {
   "saisons": {
     "aktuelle_saison": "2026/27",
     "gesamt": {
-      "tipps": 303,
-      "gewonnen": 187,
-      "verloren": 100,
+      "tipps": 309,
+      "gewonnen": 192,
+      "verloren": 101,
       "push": 1,
       "offen": 15,
-      "einsatz": 288.0,
-      "netto": 59.13,
-      "trefferquote": 65.2,
-      "roi_prozent": 20.5
+      "einsatz": 294.0,
+      "netto": 69.08,
+      "trefferquote": 65.5,
+      "roi_prozent": 23.5
     },
     "kasse": {
       "name": "2026/27",
@@ -3221,21 +3254,147 @@ window.__MIESMUSCHEL_STAT = {
         "start": "2026-08-22",
         "ende": "2027-06-30",
         "bilanz": {
-          "tipps": 303,
-          "gewonnen": 187,
-          "verloren": 100,
+          "tipps": 309,
+          "gewonnen": 192,
+          "verloren": 101,
           "push": 1,
           "offen": 15,
-          "einsatz": 288.0,
-          "netto": 59.13,
-          "trefferquote": 65.2,
-          "roi_prozent": 20.5
+          "einsatz": 294.0,
+          "netto": 69.08,
+          "trefferquote": 65.5,
+          "roi_prozent": 23.5
         },
         "ist_aktuell": true
       }
     ]
   },
   "tages_verlauf": [
+    {
+      "datum": "2027-01-01",
+      "gesamt": {
+        "tipps": 6,
+        "gewonnen": 5,
+        "verloren": 1,
+        "push": 0,
+        "offen": 0,
+        "einsatz": 6.0,
+        "netto": 9.95,
+        "trefferquote": 83.3,
+        "roi_prozent": 165.8
+      },
+      "spiele": [
+        {
+          "id": "2027-01-01-lee-eve",
+          "liga": "Premier League 2026/27 - Matchweek 19",
+          "heim": "Leeds United",
+          "gast": "Everton FC",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.85,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.85,
+              "kommentar": "BTTS: beide Teams getroffen (Leeds 3, Everton 1 via Alcaraz 80.)."
+            },
+            {
+              "markt": "Ueber 2.5 Tore",
+              "quote": 2.0,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 2.0,
+              "kommentar": "4 Tore gesamt (3:1) > 2.5 - klar ueber."
+            },
+            {
+              "markt": "Ueber 3.5 Tore",
+              "quote": 2.85,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 2.85,
+              "kommentar": "4 Tore gesamt (3:1) > 3.5 - Balance-Kombi-Bein gewonnen."
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-was-sas",
+          "liga": "NBA Regular Season 2026/27",
+          "heim": "Washington Wizards",
+          "gast": "San Antonio Spurs",
+          "endstand": "—",
+          "tipps": [
+            {
+              "markt": "Spurs Sieg (Moneyline)",
+              "quote": 1.4,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.4,
+              "kommentar": "Spurs Sieg klar: 120-101 (+19). Wemby 24+10, Harper 21+9+12."
+            },
+            {
+              "markt": "Spurs -4.5 Handicap",
+              "quote": 1.85,
+              "kategorie": "wackel",
+              "status": "gewonnen",
+              "gewinn_faktor": 1.85,
+              "kommentar": "Spurs gewinnen mit +19 Punkten - Spread -4.5 deutlich gedeckt."
+            },
+            {
+              "markt": "Ueber 230.5 Punkte (Total)",
+              "quote": 2.5,
+              "kategorie": "wackel",
+              "status": "verloren",
+              "gewinn_faktor": 0.0,
+              "kommentar": "Gesamtpunkte 221 - unter 230.5. 4. Viertel (21:28) war mit Abstand schwaechstes Offensiv-Viertel der Spurs, Wizards aber nicht produktiv genug zum Retten."
+            }
+          ]
+        }
+      ],
+      "kombis": [
+        {
+          "name": "Neujahrs-Safe 2er (BTTS + Spurs-Spread)",
+          "kategorie": "safe",
+          "gesamtquote": 3.42,
+          "einsatz_prozent": 2.0,
+          "status": "gewonnen",
+          "beine": [
+            {
+              "markt": "Beide Teams treffen",
+              "quote": 1.85,
+              "status": "gewonnen",
+              "kommentar": "BTTS: beide Teams getroffen (Leeds 3, Everton 1 via Alcaraz 80.)."
+            },
+            {
+              "markt": "Spurs -4.5 Handicap",
+              "quote": 1.85,
+              "status": "gewonnen",
+              "kommentar": "Spurs gewinnen mit +19 Punkten - Spread -4.5 deutlich gedeckt."
+            }
+          ]
+        },
+        {
+          "name": "Neujahrs-Balance 2er (Ueber 3.5 + NBA-Ueber)",
+          "kategorie": "balance",
+          "gesamtquote": 7.13,
+          "einsatz_prozent": 0.8,
+          "status": "verloren",
+          "beine": [
+            {
+              "markt": "Ueber 3.5 Tore",
+              "quote": 2.85,
+              "status": "gewonnen",
+              "kommentar": "4 Tore gesamt (3:1) > 3.5 - Balance-Kombi-Bein gewonnen."
+            },
+            {
+              "markt": "Ueber 230.5 Punkte (Total)",
+              "quote": 2.5,
+              "status": "verloren",
+              "kommentar": "Gesamtpunkte 221 - unter 230.5. 4. Viertel (21:28) war mit Abstand schwaechstes Offensiv-Viertel der Spurs, Wizards aber nicht produktiv genug zum Retten."
+            }
+          ]
+        }
+      ]
+    },
     {
       "datum": "2026-12-31",
       "gesamt": {

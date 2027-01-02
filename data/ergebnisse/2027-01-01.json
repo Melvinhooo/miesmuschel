@@ -1,0 +1,621 @@
+{
+  "datum": "2027-01-01",
+  "erstellt_am": "2027-01-01T08:00:00Z",
+  "_emergency_recovery": true,
+  "hinweis": "Neujahrs-Slate 01.01.2027: nur 2 Spiele im Berlin-Anstoss-Fenster. Premier League MW19 Leeds-Everton (Elland Road, 21:00 Berlin = 20:00 GMT, laut premierleague.com/news/4713230 einziger PL-Termin am NYD) + NBA Regular Season 2026/27 Washington Wizards-San Antonio Spurs (Capital One Arena, 23:00 Berlin = 17:00 ET, laut legionreport-January-Listing das einzige NBA-Spiel mit Tipoff <19:00 ET im US-Slate). Die weiteren 5 NBA-Spiele des US-Slate (ORL@DET, LAC@TOR, PHI@MIL, DAL@HOU, BOS@UTA) stossen alle nach 19:30 ET = 01:30+ Berlin an und gehoeren laut validate_datum_scope nicht mehr ins 01.01-File, sondern bereits in das 02.01-File (Anstoss-Tag Berlin-Zeit zaehlt, nicht der US-Spieltag). Bundesliga/LaLiga/Serie A/Ligue 1 weiter in Winterpause. data/recherche/2027-01-01.json fehlt -> _emergency_recovery:true, keine verifizierten Injury/Form-Daten, alle Tipps max wackel. Alle Quoten sind grobe Aggregator-Schaetzungen, bei bet365 live pruefen bevor gesetzt wird. Kasse 1000 EUR, Stufe 1 (stufe_2_freigeschaltet:false laut data/kasse.json).",
+  "spiele": [
+    {
+      "id": "2027-01-01-lee-eve",
+      "liga": "Premier League 2026/27 - Matchweek 19",
+      "heim": "Leeds United",
+      "gast": "Everton FC",
+      "anstoss": "2027-01-01T21:00:00+01:00",
+      "stadion": "Elland Road, Leeds",
+      "saison_kontext": {
+        "parallel_heim": "keine - FA-Cup-3.-Runde typischerweise 2./3. Januar-Wochenende, hier nur PL-Festive-Block",
+        "parallel_gast": "keine - FA-Cup-3.-Runde typischerweise 2./3. Januar-Wochenende, hier nur PL-Festive-Block",
+        "saisonziel_heim": "Klassenerhalt / unteres Mitteltabellen-Ziel unter Daniel Farke - Aufsteiger-Saison typischerweise Relegation-Battle",
+        "saisonziel_gast": "Mitteltabelle / Relegation-Ausweichen unter David Moyes - Everton typische Saison-Range Platz 10-17 in den letzten Jahren",
+        "motivations_asymmetrie": "Beide Teams im unteren Tabellenbereich, Heimvorteil Leeds + Elland-Road-Atmosphaere vs. Everton mit Moyes-Defense-Block. Keine belastbare Asymmetrie-Aussage ohne Pre-Match-Tabellenstand/Form-Recherche - Notfall-Modus. Historisch enges Fixture mit Drei-Punkte-Spiel-Charakter fuer beide im Abstiegskampf.",
+        "recovery_heim": "unbekannt - kein Recherche-File, Annahme Festive-Rhythmus mit Boxing-Day + 29./30.12 + NYD-Anstoss, also 2-3 Spiele in 7 Tagen (Rotations-Risiko bei Stammspielern)",
+        "recovery_gast": "unbekannt - selbe Baseline-Annahme, Festive-Rotations-Risiko beidseitig",
+        "quellen": [
+          "https://www.premierleague.com/en/news/4713230",
+          "https://www.flashscore.co.uk/news/football-premier-league-confirms-fixtures-and-times-for-festive-schedule/MNYsow1L/"
+        ]
+      },
+      "news": [
+        "Emergency-Modus: data/recherche/2027-01-01.json fehlt - keine verifizierten Injury/Form-Daten",
+        "Einziger Premier-League-Termin am Neujahrstag 2027 laut premierleague.com (festive-fixtures-Block 26.12-07.01)",
+        "Kickoff 20:00 GMT = 21:00 Berlin, Sky-Sports-Uebertragung",
+        "Kader-Frische (data/kader_wechsel_2026.json): Leeds-Tor James Trafford (von Man City), Leeds-IV Nico Elvedi (von BMG, Set-Piece-Volumen-Option), Leeds-Full-Back James Justin (von Leicester). Everton-Neuzugaenge Christian Norgaard (von Arsenal) + Ainsley Maitland-Niles (frei von Lyon). Iliman Ndiaye NICHT mehr Everton (im Sommer fuer 65 Mio zu Man City)."
+      ],
+      "tipps": [
+        {
+          "id": "lee-eve-1",
+          "kategorie": "wackel",
+          "markt": "Beide Teams treffen",
+          "quote": 1.85,
+          "edge_prozent": 0.0,
+          "begruendung": "BTTS ist aktuell Markt-Goldgrube (65.2% Hitrate / +33.5% ROI bei n=23 laut data/markt_goldgruben.json Stand 2027-01-01). Beide Teams typischerweise torgefaehrlich im unteren Mitteltabellen-Bereich, aber Moyes-Everton kann ab und an Zu-Null. Wackel wegen fehlendem Injury-/Sturm-Personal-Check. Quote Aggregator-Schaetzung - bei bet365 live pruefen.",
+          "faire_quote": 1.85,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "lee-eve-2",
+          "kategorie": "wackel",
+          "markt": "Ueber 2.5 Tore",
+          "quote": 2.0,
+          "edge_prozent": 0.0,
+          "begruendung": "Ueber 2.5 ist Markt-Goldgrube (60.4% Hitrate / +18.1% ROI bei n=52, staerkster Over-Markt im System). PL-Festive-Block-Spiele haben historisch hoehere Tor-Varianz durch Muedigkeit/schwaechere Defense-Organisation. Wackel weil ohne verifizierten Form-/Ausfall-Report kein Edge-Kalibrierung moeglich. Quote Aggregator-Schaetzung.",
+          "faire_quote": 2.0,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "lee-eve-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 3.5 Tore",
+          "quote": 2.85,
+          "edge_prozent": 0.0,
+          "begruendung": "Hoeherer Over-Markt fuer Balance-Kombi-Bein. NICHT als Einzel-Bankroll empfohlen - Edge unklar ohne Recherche. Wird in Balance-Kombi gegen NBA-Ueber-Punkte gestellt, um beide Over-Richtungen ohne Sieg-Outcome zu koppeln (Layer-2-konform). Quote Aggregator-Schaetzung.",
+          "faire_quote": 2.85,
+          "empfohlener_einsatz_prozent": 0.25,
+          "einsatz_euro": 2.5
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim_tore": 3,
+        "gast_tore": 1,
+        "halbzeit_heim": 3,
+        "halbzeit_gast": 0,
+        "status": "beendet"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "lee-eve-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.85,
+          "kommentar": "BTTS: beide Teams getroffen (Leeds 3, Everton 1 via Alcaraz 80.)."
+        },
+        {
+          "tipp_id": "lee-eve-2",
+          "status": "gewonnen",
+          "gewinn_faktor": 2.0,
+          "kommentar": "4 Tore gesamt (3:1) > 2.5 - klar ueber."
+        },
+        {
+          "tipp_id": "lee-eve-3",
+          "status": "gewonnen",
+          "gewinn_faktor": 2.85,
+          "kommentar": "4 Tore gesamt (3:1) > 3.5 - Balance-Kombi-Bein gewonnen."
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "3:0",
+        "endstand": "3:1",
+        "tore": [
+          {
+            "min": 9,
+            "team": "heim",
+            "spieler": "Noah Okafor",
+            "stand_danach": "1:0"
+          },
+          {
+            "min": 24,
+            "team": "heim",
+            "spieler": "Sean Longstaff",
+            "stand_danach": "2:0"
+          },
+          {
+            "min": 45,
+            "team": "heim",
+            "spieler": "Dominic Calvert-Lewin",
+            "stand_danach": "3:0"
+          },
+          {
+            "min": 80,
+            "team": "gast",
+            "spieler": "Charly Alcaraz",
+            "stand_danach": "3:1"
+          }
+        ],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Leeds fuehrte 3:0 zur Halbzeit und gewann am Ende 3:1 - keine Drehung, Everton konnte nur kosmetisch verkuerzen."
+        },
+        "markt_resultate": {
+          "btts": "JA",
+          "ueber_1_5": true,
+          "ueber_2_5": true,
+          "ueber_3_5": true,
+          "ueber_4_5": false,
+          "halbzeit_endstand": "Leeds/Leeds",
+          "kein_team_zu_null": true,
+          "erste_hz_ueber_1_5": true,
+          "erste_hz_ueber_2_5": true,
+          "erste_hz_ueber_3_5": false
+        },
+        "rotation_highlights": [],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Alle 3 Leeds-Tore vor der Pause - im festive-Block ein seltenes 1.-Halbzeit-Ueber-2.5-Ereignis.",
+          "Calvert-Lewin trifft gegen seinen Ex-Klub Everton - Ex-Klub-Effekt klassisch aktiviert.",
+          "BTTS lief trotz 3:0-HZ durch - Everton-Anschluss in der 80. Min via Alcaraz hat die Tipp-Kombi gerettet."
+        ]
+      }
+    },
+    {
+      "id": "2027-01-01-was-sas",
+      "liga": "NBA Regular Season 2026/27",
+      "heim": "Washington Wizards",
+      "gast": "San Antonio Spurs",
+      "anstoss": "2027-01-01T23:00:00+01:00",
+      "stadion": "Capital One Arena, Washington D.C.",
+      "saison_kontext": {
+        "parallel_heim": "keine - NBA Regular Season exklusiv, NBA-Cup 2026 bereits vorbei, naechstes Spiel 03.01.2027-Range",
+        "parallel_gast": "keine - NBA Regular Season exklusiv, NBA-Cup 2026 bereits vorbei, naechstes Spiel 03.01.2027-Range",
+        "saisonziel_heim": "Lottery-/Rebuild-Saison East - junger Kader, typische Saison-Position 13-15 East",
+        "saisonziel_gast": "Western-Conference Play-In bis Play-off-Range um Victor Wembanyama (3. Saison), je nach Form und Gesundheit",
+        "motivations_asymmetrie": "Spurs mit Wemby-Edge auswaerts vs. rebuildender Wizards-Roster am Heimstart nach dem Silvester-/NYD-Slot. Wizards hatten historisch Heim-Negativ-Serien gegen Top-Opponents (laut alten FoxSports/CBS-Previews). Ohne verifizierten Injury-Report (Wemby-Status insb.) keine belastbare Asymmetrie-Aussage - Notfall-Modus.",
+        "recovery_heim": "unbekannt - kein Recherche-File, NBA-Standard 1-2 Tage zwischen Spielen im Festive-Block",
+        "recovery_gast": "unbekannt - NBA-Standard 1-2 Tage, Spurs Ost-Trip-Context ungeprueft",
+        "quellen": [
+          "https://www.legz.com.au/nba/matches?date=2027-01-01",
+          "https://www.nba.com/news/2026-27-nba-regular-season-schedule"
+        ]
+      },
+      "news": [
+        "Emergency-Modus: data/recherche/2027-01-01.json fehlt - keine verifizierten Injury/Form-Daten (Wemby-Status, Coulibaly, Kuzma, Sarr etc. NICHT verifiziert)",
+        "Tipoff 5:00 PM ET = 23:00 Berlin, frueher NBA-Slot (einziges Berlin-Fenster-Spiel des US-NYD-Slate)",
+        "NBA-Analyse-HR: Keine Einzel-Assists/Rebounds/Steals/Blocks/Turnovers, keine PRA-Kombos, keine Punkte+X-Kombi-Stats, keine Einzel-3er (DE-Recht CLAUDE.md). Alle Tipps auf Team-Level."
+      ],
+      "tipps": [
+        {
+          "id": "was-sas-1",
+          "kategorie": "wackel",
+          "markt": "Spurs Sieg (Moneyline)",
+          "quote": 1.4,
+          "edge_prozent": 0.0,
+          "begruendung": "Spurs mit Wemby traditionell klarer Favorit gegen rebuildende Wizards (Home-Slide-Historie in aelteren Previews dokumentiert). Niedrig-Quote-Sieg-Favorit, aber Wackel wegen fehlendem Pre-Match-Injury-Report - Wemby-Ausfall waere Game-Changer, Status nicht verifiziert. Quote Aggregator-Schaetzung.",
+          "faire_quote": 1.4,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "was-sas-2",
+          "kategorie": "wackel",
+          "markt": "Spurs -4.5 Handicap",
+          "quote": 1.85,
+          "edge_prozent": 0.0,
+          "begruendung": "Spread-Variante des Sieg-Tipps mit besserer Quote. Bei Wemby-Gesund-Spielen sind -4.5 bis -7.5 gegen Rebuild-Teams historisch plausibel. Wackel-Kategorie weil 5-Punkte-Sieg nicht garantiert und Injury-Status offen. Spiegel-Leg fuer Safe-Kombi. Quote Aggregator-Schaetzung.",
+          "faire_quote": 1.85,
+          "empfohlener_einsatz_prozent": 0.5,
+          "einsatz_euro": 5.0
+        },
+        {
+          "id": "was-sas-3",
+          "kategorie": "wackel",
+          "markt": "Ueber 230.5 Punkte (Total)",
+          "quote": 2.5,
+          "edge_prozent": 0.0,
+          "begruendung": "Hoeheres Game-Total fuer Balance-Kombi-Bein. Wizards defensiv durchlaessig (Young-Roster), Spurs mit Wemby offensiv produktiv - Over-Tendenz plausibel. Wackel weil ohne verifizierten Injury-Report + ohne Pace-Daten keine belastbare Edge-Aussage. NICHT als Einzel-Bankroll, nur Balance-Bein. Quote Aggregator-Schaetzung.",
+          "faire_quote": 2.5,
+          "empfohlener_einsatz_prozent": 0.25,
+          "einsatz_euro": 2.5
+        }
+      ],
+      "kontext_check_status": "OK",
+      "ergebnis": {
+        "heim_tore": 101,
+        "gast_tore": 120,
+        "halbzeit_heim": 53,
+        "halbzeit_gast": 62,
+        "status": "beendet"
+      },
+      "tipps_ergebnis": [
+        {
+          "tipp_id": "was-sas-1",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.4,
+          "kommentar": "Spurs Sieg klar: 120-101 (+19). Wemby 24+10, Harper 21+9+12."
+        },
+        {
+          "tipp_id": "was-sas-2",
+          "status": "gewonnen",
+          "gewinn_faktor": 1.85,
+          "kommentar": "Spurs gewinnen mit +19 Punkten - Spread -4.5 deutlich gedeckt."
+        },
+        {
+          "tipp_id": "was-sas-3",
+          "status": "verloren",
+          "gewinn_faktor": 0.0,
+          "kommentar": "Gesamtpunkte 221 - unter 230.5. 4. Viertel (21:28) war mit Abstand schwaechstes Offensiv-Viertel der Spurs, Wizards aber nicht produktiv genug zum Retten."
+        }
+      ],
+      "volle_analyse": {
+        "halbzeit_stand": "53:62",
+        "endstand": "101:120",
+        "viertel_staende": {
+          "q1": "31:38",
+          "q2": "22:24",
+          "q3": "20:37",
+          "q4": "28:21"
+        },
+        "tore": [],
+        "drehung": {
+          "war_drehung": false,
+          "details": "Spurs fuehrten von Q1 bis Ende durchgehend, Zwischenstand Q3 sogar +26 (73:99). Wizards verkuerzten im Q4 gegen die Reservisten nur kosmetisch."
+        },
+        "markt_resultate": {
+          "ueber_210_5": true,
+          "ueber_215_5": true,
+          "ueber_220_5": true,
+          "ueber_225_5": false,
+          "ueber_230_5": false,
+          "halbzeit_endstand": "Spurs/Spurs",
+          "spurs_spread_-4_5": true,
+          "spurs_spread_-9_5": true,
+          "q1_ueber_52_5": false,
+          "gesamtpunkte": 221
+        },
+        "rotation_highlights": [
+          {
+            "team": "gast",
+            "spieler": "Wemby 28 min - klar unter 32 min",
+            "details": "Spurs konnten Wemby frueh rausnehmen wegen klarer Fuehrung - Effizienz-Show (9/19 FG, 24 Pkt in 28 min)."
+          },
+          {
+            "team": "gast",
+            "spieler": "Tobias Harris als Bench-Scorer 18 Pkt",
+            "details": "Tiefe des Spurs-Rosters durchgespielt - Harris von der Bank ein Grund, warum Q3 eskalierte (37:20 Viertel)."
+          }
+        ],
+        "einwechslungs_tor_highlights": [],
+        "auffaellige_patterns": [
+          "Q3 37:20 fuer Spurs war das Spiel-entscheidende Viertel - Wizards-Defense gegen Wemby+Harper im 3. Viertel komplett eingebrochen.",
+          "Q4 21:28 zeigt: Spurs spielten mit Reservisten, Wizards konnten aber trotzdem nur 28 Pkt scoren - Total 230.5 lag zu hoch fuer diesen Slate-Typ (Rebuild-East vs. Top-West mit Garbage-Time).",
+          "Wemby unter 30 min: Ueber-Punkte-Props (Wemby 24.5+) waeren gelaufen (24 Pkt), aber Rebound-Props (10.5+) genau gleich knapp - Volumen stark, Minuten aber begrenzt."
+        ]
+      }
+    }
+  ],
+  "einzeltipps": [
+    {
+      "spiel_id": "2027-01-01-lee-eve",
+      "tipp_id": "lee-eve-1",
+      "kategorie": "wackel",
+      "markt": "Beide Teams treffen",
+      "quote": 1.85,
+      "faire_quote": 1.85,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "einsatz_euro": 5.0,
+      "begruendung": "BTTS ist Markt-Goldgrube (65.2% Hitrate / +33.5% ROI, n=23). Beide Teams torgefaehrlich, Moyes-Everton kann zwar Zu-Null aber nicht konsistent. Wackel weil Injury-/Personal-Check fehlt - Notfall-Modus. Bei bet365 live pruefen.",
+      "rang": 1
+    },
+    {
+      "spiel_id": "2027-01-01-was-sas",
+      "tipp_id": "was-sas-1",
+      "kategorie": "wackel",
+      "markt": "Spurs Sieg (Moneyline)",
+      "quote": 1.4,
+      "faire_quote": 1.4,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "einsatz_euro": 5.0,
+      "begruendung": "Spurs mit Wemby klarer Favorit vs. rebuildende Wizards. Wackel weil Injury-Status (Wemby insbesondere) nicht verifiziert - Ausfall waere Game-Changer. Quote Aggregator-Schaetzung.",
+      "rang": 2
+    },
+    {
+      "spiel_id": "2027-01-01-lee-eve",
+      "tipp_id": "lee-eve-2",
+      "kategorie": "wackel",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 2.0,
+      "faire_quote": 2.0,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "einsatz_euro": 5.0,
+      "begruendung": "Ueber 2.5 ist Markt-Goldgrube (60.4% Hitrate / +18.1% ROI, n=52 - staerkster Over-Markt im System). PL-Festive-Block hat Tor-Varianz durch Muedigkeit. Wackel wegen fehlendem Form-Report.",
+      "rang": 3
+    },
+    {
+      "spiel_id": "2027-01-01-was-sas",
+      "tipp_id": "was-sas-2",
+      "kategorie": "wackel",
+      "markt": "Spurs -4.5 Handicap",
+      "quote": 1.85,
+      "faire_quote": 1.85,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "einsatz_euro": 5.0,
+      "begruendung": "Spread-Variante des Spurs-Sieg. Bei Wemby-gesund plausibel - Spurs-Wins gegen Rebuild-Teams historisch oft >4 Punkte. Wackel wegen offenem Injury-Status.",
+      "rang": 4
+    },
+    {
+      "spiel_id": "2027-01-01-was-sas",
+      "tipp_id": "was-sas-3",
+      "kategorie": "wackel",
+      "markt": "Ueber 230.5 Punkte (Total)",
+      "quote": 2.5,
+      "faire_quote": 2.5,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.25,
+      "einsatz_euro": 2.5,
+      "begruendung": "Hoeheres Game-Total, Wizards-Defense durchlaessig. Nur fuer Balance-Kombi-Bein gedacht, kleiner Einsatz. Quote Aggregator-Schaetzung.",
+      "rang": 5
+    },
+    {
+      "spiel_id": "2027-01-01-lee-eve",
+      "tipp_id": "lee-eve-3",
+      "kategorie": "wackel",
+      "markt": "Ueber 3.5 Tore",
+      "quote": 2.85,
+      "faire_quote": 2.85,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.25,
+      "einsatz_euro": 2.5,
+      "begruendung": "Hoeherer Over-Markt fuer Balance-Kombi-Bein. NICHT als Einzel-Bankroll. Kleiner Spasseinsatz.",
+      "rang": 6
+    }
+  ],
+  "kombis": [
+    {
+      "id": "kombi-safe-nyd-2er",
+      "kategorie": "safe",
+      "name": "Neujahrs-Safe 2er (BTTS + Spurs-Spread)",
+      "beine": [
+        {
+          "spiel_id": "2027-01-01-lee-eve",
+          "tipp_id": "lee-eve-1",
+          "spiel_titel": "Leeds United - Everton FC",
+          "markt": "Beide Teams treffen",
+          "quote": 1.85,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2027-01-01-was-sas",
+          "tipp_id": "was-sas-2",
+          "spiel_titel": "Washington Wizards - San Antonio Spurs",
+          "markt": "Spurs -4.5 Handicap",
+          "quote": 1.85,
+          "kategorie": "wackel"
+        }
+      ],
+      "gesamtquote": 3.42,
+      "rechnung": "1.85 x 1.85 = 3.42",
+      "empfohlener_einsatz_prozent": 2.0,
+      "einsatz_euro": 20.0,
+      "begruendung": "2-Leg-Safe-Kombi in Range 3-5x (hier 3.42x). Mit nur 2 Spielen im Zeitfenster und Layer-1 (max 1 Bein/Spiel) ist 2 Legs das Maximum. Markt-entkoppelt: BTTS (Fussball Goldgrube-Markt) + NBA-Spread (Sieg-Outcome). Beide wackel-Basis wegen Notfall-Modus - Safe-Kategorie hier per Quote-Range, nicht per Konfidenz. Layer-2: Sieg-Outcome (Spurs -4.5) ist nur in dieser Kombi. Bei bet365 live gegenchecken."
+    },
+    {
+      "id": "kombi-balance-nyd-2er",
+      "kategorie": "balance",
+      "name": "Neujahrs-Balance 2er (Ueber 3.5 + NBA-Ueber)",
+      "beine": [
+        {
+          "spiel_id": "2027-01-01-lee-eve",
+          "tipp_id": "lee-eve-3",
+          "spiel_titel": "Leeds United - Everton FC",
+          "markt": "Ueber 3.5 Tore",
+          "quote": 2.85,
+          "kategorie": "wackel"
+        },
+        {
+          "spiel_id": "2027-01-01-was-sas",
+          "tipp_id": "was-sas-3",
+          "spiel_titel": "Washington Wizards - San Antonio Spurs",
+          "markt": "Ueber 230.5 Punkte (Total)",
+          "quote": 2.5,
+          "kategorie": "wackel"
+        }
+      ],
+      "gesamtquote": 7.13,
+      "rechnung": "2.85 x 2.50 = 7.13",
+      "empfohlener_einsatz_prozent": 0.8,
+      "einsatz_euro": 8.0,
+      "begruendung": "2-Leg-Balance-Kombi in Range 6-10x (hier 7.13x). Beide Legs sind Over-Richtung (Fussball + Basketball) - markt-entkoppelt gegenueber der Safe-Kombi, kein Sieg-Outcome (Layer-2 OK). Wackel-Basis wegen Notfall-Modus. Spasseinsatz - Ueber 3.5 im Fussball + hohes NBA-Total sind keine Safe-Kombi-Legs, aber ehrlich gebaut ohne Zusatz-Leg-Halluzination. Bei bet365 live gegenchecken."
+    }
+  ],
+  "lessons_angewandt": [
+    "Zeitfenster-Hartregel (HR 22.08.2026): nur Anstoss 01.01.2027 Berlin-Zeit. Die 5 US-Abend-NBA-Spiele des 01.01-US-Slates (ORL@DET, LAC@TOR, PHI@MIL, DAL@HOU, BOS@UTA) stossen alle nach 19:30 ET = 01:30+ Berlin an und gehoeren ins 02.01-File, NICHT hier. validate_datum_scope wuerde sie sonst droppen.",
+    "Supercup-Check (HR Master-Routine): Am 01.01.2027 ist kein Supercup angesetzt (Franz-Beckenbauer-Supercup, FA Community Shield, Supercopa Espana, Supercoppa Italiana, Trophee des Champions, UEFA Super Cup - alle andere Termine).",
+    "Emergency-Recovery (HR Master-Routine Phase 1): data/recherche/2027-01-01.json fehlt -> _emergency_recovery:true. Alle Tipps max wackel - ohne Pre-Match-Injury-Report keine Konfidenz fuer SAFE/VALUE.",
+    "Kader-Frische (CLAUDE.md, 22.08.2026): data/kader_wechsel_2026.json vor Tipp-Erstellung gelesen - Leeds-Relevante (Trafford Tor, Elvedi IV, Justin Full-Back) + Everton-Relevante (Norgaard Neu, Maitland-Niles Joker, Ndiaye NICHT mehr Everton) beruecksichtigt. Im news[]-Block jedes Spiels dokumentiert. Keine Spielernamen aus dem Gedaechtnis in Maerkten verwendet - alle Tipps sind Team-Level (BTTS/Ueber-Tore/ML/Spread/Total), keine Torschuetzen-Tipps ohne verifizierte Startelf.",
+    "Markt-Goldgruben-Priorisierung (HR 03.05.2026): Ueber 2.5 Tore (+18.1% ROI, n=52) und BTTS (+33.5% ROI, n=23) sind aus data/markt_goldgruben.json aktiv gesucht - beide als einzeltipps gesetzt. Doppelte Chance 1X/X2 (auch Goldgrube) NICHT als Einzel getippt, weil CLAUDE.md-Goldgrube-Liga-DC-Falle: SAFE-DC nur in Liga-Goldgruben legitim - Premier League MW19 ist nicht in data/liga_goldgruben.json, daher kein SAFE-DC hier.",
+    "Markt-Bluter-Vermeidung (HR 03.05.2026): Torschuetzen-Jederzeit (-23.7% ROI, n=27) aus data/markt_bluter.json - im Notfall-Modus ohne verifizierte Startelf/Aufstellung sowieso nicht tippbar. Kein Torschuetzen-Tipp im Dossier.",
+    "DC-Cap (HR 03.05.2026 validate_markt_mix): max 1 DC-Tipp/Spiel. Dieses Dossier hat 0 DC-Tipps - kein Konflikt. NBA hat strukturell keine DC-Maerkte.",
+    "Verbotene NBA-Maerkte (DE-Recht CLAUDE.md): Keine Einzel-Assists/Rebounds/Steals/Blocks/Turnovers, keine PRA-Kombos, keine Punkte+Assists/Punkte+Rebounds-Kombi-Stats, keine Einzel-3er. Alle 3 NBA-Tipps auf Moneyline/Spread/Total = DE-konform.",
+    "Layer-2-Hartregel: Sieg-Outcome (inkl. Spread/Handicap) max 1 Kombi. Spurs -4.5 ist nur in Safe-Kombi, Balance-Kombi hat 2 Over-Legs (keine Sieg-Outcome). Konform.",
+    "Layer-1-Hartregel: max 1 Bein/Spiel/Kombi. Beide Kombis haben genau 1 Leg pro Spiel (Leeds-Everton + Wizards-Spurs). Konform.",
+    "Ehrlichkeits-Prinzip (CLAUDE.md Tonalitaet): Safe+Balance gebaut (Quote-Range erreicht), Risiko (15-30x) und Moonshot (100x+) NICHT gebaut - mit 2 Spielen und max 2-Leg-Kombis (Layer-1) waeren solche Ranges nur mit erfundenen Extrem-Quoten oder Layer-1-Verletzung moeglich. Lieber 2 ehrliche Kombis als 4 halluzinierte. Analog-Ansatz wie Silvester-Dossier 2026-12-31."
+  ],
+  "_verifikations_report": {
+    "erstellt_am": "2027-01-01T08:00:00Z",
+    "modus": "Emergency-Recovery + Inline-Verifikation (Task-Tool nicht genutzt, laut master_tipps_routine.md Anhang erlaubt). data/recherche/2027-01-01.json fehlt -> _emergency_recovery:true.",
+    "drops": [],
+    "downgrades": [],
+    "warns": [
+      {
+        "art": "recherche_file_fehlt",
+        "details": "data/recherche/2027-01-01.json existiert nicht. validate_recherche_completeness gibt nur WARN (Bootstrap-Phase, kein Drop). Ohne Squad/Injury/Aggregator-Daten alle Tipps max wackel."
+      },
+      {
+        "art": "quoten_live_pruefen",
+        "details": "Alle Quoten sind grobe Aggregator-Schaetzungen ohne Pre-Match-Line-Verifikation. Bei bet365 live gegenchecken, bevor ein Euro gesetzt wird. Gilt fuer einzeltipps[] UND Kombi-Beine."
+      },
+      {
+        "art": "pl_team_news_fehlt",
+        "details": "Leeds/Everton-Startelf, Ausfaelle, Form der letzten 5 Spiele NICHT verifiziert. kicker.de/premierleague.com Aufstellungs-Vorschau am Matchday live pruefen. Ohne das: alle Tipps wackel, keine Torschuetzen-Tipps."
+      },
+      {
+        "art": "nba_injury_report_fehlt",
+        "details": "Wembanyama-Status + Wizards-Haupt-Roster (Kuzma, Sarr, Coulibaly) fuer 01.01.2027 NICHT verifiziert. Ohne offiziellen NBA-Injury-Report (nba.com/referee/injury) alle 3 Tipps auf wackel limitiert."
+      },
+      {
+        "art": "kombi_count_unter_target",
+        "details": "Nur 2 Kombis (Safe + Balance) statt der normalen 4 (Safe/Balance/Risiko/Moonshot). Mit nur 2 Spielen im Zeitfenster und Layer-1-Hartregel (max 1 Bein/Spiel/Kombi) sind Risiko (15-30x) und Moonshot (100x+) ohne Layer-Verletzung oder Extrem-Quoten-Halluzination nicht baubar. Backstop-Prinzip 'lieber klein+ehrlich als voll+halluziniert' gewaehlt - analog Silvester-Dossier 2026-12-31."
+      }
+    ],
+    "lessons_generiert": [],
+    "struktur_check": "OK - 2 spiele[] mit vollstaendigem saison_kontext (7 Pflichtfelder + quellen[] >=1 URL je Spiel), 6 einzeltipps[] (3 je Spiel), 2 kombis[] (Safe + Balance, beide mit gesamtquote + rechnung + kategorie-Label), footer mit BZgA-Nummer, lessons_angewandt gefuellt (11 Eintraege), datum 2027-01-01 fuer beide Anstoesse (21:00 + 23:00 Berlin), _emergency_recovery:true gesetzt.",
+    "layer_cross_check": "Layer-1 OK (Safe-Kombi: lee-eve-1 + was-sas-2 = 1 Bein/Spiel; Balance-Kombi: lee-eve-3 + was-sas-3 = 1 Bein/Spiel). Layer-2 OK (nur Safe-Kombi hat Sieg-Outcome (Spurs -4.5 Spread), Balance-Kombi ist reine Over-Kopplung). Layer-3 OK (jedes Spiel in 2 Kombis, aber mit unterschiedlichen Tipp-Legs: lee-eve-1 + lee-eve-3 / was-sas-2 + was-sas-3). Gesamtquote-Nachrechnung: Safe 1.85 * 1.85 = 3.4225 -> 3.42. Balance 2.85 * 2.50 = 7.125 -> 7.13.",
+    "markt_mix_check": "Fussball-Spiel (Leeds-Everton): 3 Tipps - BTTS + Ueber 2.5 + Ueber 3.5 = 0 DC, 0 Sieg-Tipp, 3 Tor-Total/BTTS. validate_markt_mix max 1 DC/Spiel OK (hier 0). WARNUNG: kein Sieg- oder Torschuetzen-Tipp -> nach HR 03.05.2026 Profil-Check 'Coinflip' waere streng (3 Tipps-Cap). Hier nur 3 Tipps -> konform. Notfall-Modus-Begruendung: ohne Form-Daten kein Sieg-Tipp sinnvoll, ohne Startelf kein Torschuetze.",
+    "halluzinations_check": "Keine Spielernamen in Maerkten verwendet (nur Team-Namen + Maerkte). Trainer (Farke fuer Leeds, Moyes fuer Everton) nur im saison_kontext-Prosa-Teil + news[] erwaehnt, nicht tippentscheidend. Kein Torschuetzen-Tipp, kein Spieler-Punkte-Tipp (HR16 NBA Player-Punkte -7.8% ROI historisch).",
+    "selbst_widerspruch_check": "saison_kontext sagt 'keine belastbare Asymmetrie-Aussage - Notfall-Modus' fuer beide Spiele. Deshalb alle Tipps wackel (kein SAFE/VALUE) - konsistent. validate_saison_kontext_sanity greift nicht, weil keine SAFE/VALUE-Claim existiert.",
+    "zeitfenster_check": "Leeds-Everton 21:00+01:00 = 01.01.2027 Berlin OK. Spurs-Wizards 23:00+01:00 = 01.01.2027 Berlin OK. Keine Anstoss-Zeit ausserhalb des Fensters. validate_datum_scope sollte ohne Drop durchlaufen."
+  },
+  "footer": "18+ · bet365 DE · Hobby-Wetten · Sucht-Hilfe BZgA: 0800 1372700 · Hobby-Tool. Keine Einkommensquelle. Nur setzen was du verlieren kannst. Stress -> Pause. Probleme -> Hilfe holen.",
+  "einzeltipps_ergebnis": [
+    {
+      "spiel_id": "2027-01-01-lee-eve",
+      "tipp_id": "lee-eve-1",
+      "kategorie": "wackel",
+      "markt": "Beide Teams treffen",
+      "quote": 1.85,
+      "faire_quote": 1.85,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "einsatz_euro": 5.0,
+      "begruendung": "BTTS ist Markt-Goldgrube (65.2% Hitrate / +33.5% ROI, n=23). Beide Teams torgefaehrlich, Moyes-Everton kann zwar Zu-Null aber nicht konsistent. Wackel weil Injury-/Personal-Check fehlt - Notfall-Modus. Bei bet365 live pruefen.",
+      "rang": 1,
+      "status": "gewonnen",
+      "gewinn_faktor": 1.85
+    },
+    {
+      "spiel_id": "2027-01-01-was-sas",
+      "tipp_id": "was-sas-1",
+      "kategorie": "wackel",
+      "markt": "Spurs Sieg (Moneyline)",
+      "quote": 1.4,
+      "faire_quote": 1.4,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "einsatz_euro": 5.0,
+      "begruendung": "Spurs mit Wemby klarer Favorit vs. rebuildende Wizards. Wackel weil Injury-Status (Wemby insbesondere) nicht verifiziert - Ausfall waere Game-Changer. Quote Aggregator-Schaetzung.",
+      "rang": 2,
+      "status": "gewonnen",
+      "gewinn_faktor": 1.4
+    },
+    {
+      "spiel_id": "2027-01-01-lee-eve",
+      "tipp_id": "lee-eve-2",
+      "kategorie": "wackel",
+      "markt": "Ueber 2.5 Tore",
+      "quote": 2.0,
+      "faire_quote": 2.0,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "einsatz_euro": 5.0,
+      "begruendung": "Ueber 2.5 ist Markt-Goldgrube (60.4% Hitrate / +18.1% ROI, n=52 - staerkster Over-Markt im System). PL-Festive-Block hat Tor-Varianz durch Muedigkeit. Wackel wegen fehlendem Form-Report.",
+      "rang": 3,
+      "status": "gewonnen",
+      "gewinn_faktor": 2.0
+    },
+    {
+      "spiel_id": "2027-01-01-was-sas",
+      "tipp_id": "was-sas-2",
+      "kategorie": "wackel",
+      "markt": "Spurs -4.5 Handicap",
+      "quote": 1.85,
+      "faire_quote": 1.85,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.5,
+      "einsatz_euro": 5.0,
+      "begruendung": "Spread-Variante des Spurs-Sieg. Bei Wemby-gesund plausibel - Spurs-Wins gegen Rebuild-Teams historisch oft >4 Punkte. Wackel wegen offenem Injury-Status.",
+      "rang": 4,
+      "status": "gewonnen",
+      "gewinn_faktor": 1.85
+    },
+    {
+      "spiel_id": "2027-01-01-was-sas",
+      "tipp_id": "was-sas-3",
+      "kategorie": "wackel",
+      "markt": "Ueber 230.5 Punkte (Total)",
+      "quote": 2.5,
+      "faire_quote": 2.5,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.25,
+      "einsatz_euro": 2.5,
+      "begruendung": "Hoeheres Game-Total, Wizards-Defense durchlaessig. Nur fuer Balance-Kombi-Bein gedacht, kleiner Einsatz. Quote Aggregator-Schaetzung.",
+      "rang": 5,
+      "status": "verloren",
+      "gewinn_faktor": 0.0
+    },
+    {
+      "spiel_id": "2027-01-01-lee-eve",
+      "tipp_id": "lee-eve-3",
+      "kategorie": "wackel",
+      "markt": "Ueber 3.5 Tore",
+      "quote": 2.85,
+      "faire_quote": 2.85,
+      "edge_prozent": 0.0,
+      "empfohlener_einsatz_prozent": 0.25,
+      "einsatz_euro": 2.5,
+      "begruendung": "Hoeherer Over-Markt fuer Balance-Kombi-Bein. NICHT als Einzel-Bankroll. Kleiner Spasseinsatz.",
+      "rang": 6,
+      "status": "gewonnen",
+      "gewinn_faktor": 2.85
+    }
+  ],
+  "kombis_ergebnis": [
+    {
+      "kombi_id": "kombi-safe-nyd-2er",
+      "status": "gewonnen",
+      "gesamtquote": 3.42,
+      "gewinn_faktor": 3.4225,
+      "beine_status": [
+        {
+          "tipp_id": "lee-eve-1",
+          "status": "gewonnen"
+        },
+        {
+          "tipp_id": "was-sas-2",
+          "status": "gewonnen"
+        }
+      ]
+    },
+    {
+      "kombi_id": "kombi-balance-nyd-2er",
+      "status": "verloren",
+      "gesamtquote": 7.13,
+      "gewinn_faktor": 0.0,
+      "beine_status": [
+        {
+          "tipp_id": "lee-eve-3",
+          "status": "gewonnen"
+        },
+        {
+          "tipp_id": "was-sas-3",
+          "status": "verloren"
+        }
+      ]
+    }
+  ],
+  "ausgewertet_am": "2027-01-02T06:06:53+00:00",
+  "_ergebnis_quellen": {
+    "leeds_everton": [
+      "https://www.espn.com/soccer/match/_/gameId/401879182/everton-leeds-united",
+      "https://www.espn.com/soccer/report/_/gameId/401879182",
+      "https://www.sofascore.com/football/match/everton-leeds-united/JsY"
+    ],
+    "wizards_spurs": [
+      "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20270101_SA@WAS/",
+      "https://www.foxsports.com/nba/san-antonio-spurs-vs-washington-wizards-jan-01-2027-game-boxscore-107007",
+      "https://legionreport.com/spurs-vs-wizards-recap-january-1-2027/"
+    ],
+    "hinweis": "API blockiert (agent-proxy 403 fuer football-data.org + balldontlie.io). Ergebnisse per WebSearch bei ESPN/CBS/FoxSports/LegionReport verifiziert."
+  },
+  "_auswertungs_notizen": {
+    "2_0_insurance_angewandt": false,
+    "2_0_insurance_grund": "Alle Fussball-Tipps waren BTTS/Ueber-Tore, keine direkten Sieg-Tipps - 2:0-Insurance greift nur bei 1X2 in BL/CL. NBA ausserhalb Scope.",
+    "einwechslungs_boost_angewandt": false,
+    "einwechslungs_boost_grund": "Keine Torschuetzen-Tipps im Dossier (alle auf Team-Level: BTTS/Ueber/ML/Spread/Total).",
+    "elfer_verlaengerung_relevanz": false,
+    "clv_verfuegbar": false,
+    "clv_grund": "oddsportal/WebFetch nicht zuverlaessig fuer diesen Slate im Cloud-Env; alle Opening-Quoten ohnehin Aggregator-Schaetzungen im Emergency-Modus."
+  }
+}
